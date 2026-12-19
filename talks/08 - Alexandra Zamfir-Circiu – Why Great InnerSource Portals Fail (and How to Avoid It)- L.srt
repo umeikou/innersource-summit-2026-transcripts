@@ -1,0 +1,1732 @@
+1
+00:00:05,600 --> 00:00:10,860
+[Alexandra Zamfir-Circiu（ZF）] Today, I'd like to share what we learned from working with our InnerSource portal here at ZF.
+
+2
+00:00:11,240 --> 00:00:16,200
+[Alexandra Zamfir-Circiu（ZF）] Because we actually built a portal, it worked, people could access it, and projects were visible.
+
+3
+00:00:16,860 --> 00:00:19,340
+[Alexandra Zamfir-Circiu（ZF）] Technically, we had done what we planned to do.
+
+4
+00:00:19,960 --> 00:00:22,460
+[Alexandra Zamfir-Circiu（ZF）] But collaboration didn't suddenly appear with Concetti.
+
+5
+00:00:23,120 --> 00:00:26,880
+[Alexandra Zamfir-Circiu（ZF）] Engineers did not automatically start finding every useful project.
+
+6
+00:00:27,100 --> 00:00:30,380
+[Alexandra Zamfir-Circiu（ZF）] reusing existing solutions, and contributing across teams.
+
+7
+00:00:31,460 --> 00:00:33,280
+[Alexandra Zamfir-Circiu（ZF）] So once the portal was live, we started
+
+8
+00:00:33,280 --> 00:00:34,440
+[Alexandra Zamfir-Circiu（ZF）] asking a different question.
+
+9
+00:00:35,220 --> 00:00:38,380
+[Alexandra Zamfir-Circiu（ZF）] What happens after you build the actual InnerSource portal?
+
+10
+00:00:39,460 --> 00:00:41,560
+[Alexandra Zamfir-Circiu（ZF）] What happens when the platform exists,
+
+11
+00:00:41,800 --> 00:00:44,680
+[Alexandra Zamfir-Circiu（ZF）] but people still are hesitant to contribute or to use it?
+
+12
+00:00:45,160 --> 00:00:47,240
+[Alexandra Zamfir-Circiu（ZF）] That is the story I want to share today.
+
+13
+00:00:47,820 --> 00:00:49,740
+[Alexandra Zamfir-Circiu（ZF）] Our InnerSource journey is still in progress.
+
+14
+00:00:50,100 --> 00:00:53,200
+[Alexandra Zamfir-Circiu（ZF）] that this is not a perfect success story.
+
+15
+00:00:53,700 --> 00:00:55,360
+[Alexandra Zamfir-Circiu（ZF）] And I'm not here with a magic formula.
+
+16
+00:00:56,400 --> 00:00:58,680
+[Alexandra Zamfir-Circiu（ZF）] So I think, I hope that this is clear.
+
+17
+00:00:59,860 --> 00:01:02,580
+[Alexandra Zamfir-Circiu（ZF）] But this is the story that I wanna share today
+
+18
+00:01:03,280 --> 00:01:05,920
+[Alexandra Zamfir-Circiu（ZF）] because we have learned a lot by looking at the experience
+
+19
+00:01:05,920 --> 00:01:07,380
+[Alexandra Zamfir-Circiu（ZF）] from the contributor's point of view.
+
+20
+00:01:07,540 --> 00:01:10,420
+[Alexandra Zamfir-Circiu（ZF）] I'll show you what we changed and why we changed it
+
+21
+00:01:10,420 --> 00:01:12,520
+[Alexandra Zamfir-Circiu（ZF）] and what we still want to improve.
+
+22
+00:01:13,200 --> 00:01:16,560
+[Alexandra Zamfir-Circiu（ZF）] And to explain why I care so much about that experience,
+
+23
+00:01:16,840 --> 00:01:19,620
+[Alexandra Zamfir-Circiu（ZF）] let me first tell you a little bit about my role.
+
+24
+00:01:22,900 --> 00:01:26,240
+[Alexandra Zamfir-Circiu（ZF）] I'm Alexandra and I work at ZF in open source,
+
+25
+00:01:26,380 --> 00:01:28,900
+[Alexandra Zamfir-Circiu（ZF）] InnerSource, agile and community activities.
+
+26
+00:01:29,540 --> 00:01:32,080
+[Alexandra Zamfir-Circiu（ZF）] One of my main responsibilities is coordinating
+
+27
+00:01:32,080 --> 00:01:33,900
+[Alexandra Zamfir-Circiu（ZF）] and improving our InnerSource platform.
+
+28
+00:01:34,640 --> 00:01:36,400
+[Alexandra Zamfir-Circiu（ZF）] I was not part of the development team
+
+29
+00:01:36,400 --> 00:01:38,400
+[Alexandra Zamfir-Circiu（ZF）] that actually built the technical platform.
+
+30
+00:01:38,680 --> 00:01:41,780
+[Alexandra Zamfir-Circiu（ZF）] My work starts with a question that come afterwards.
+
+31
+00:01:42,460 --> 00:01:43,960
+[Alexandra Zamfir-Circiu（ZF）] Can people find the right project?
+
+32
+00:01:44,560 --> 00:01:46,780
+[Alexandra Zamfir-Circiu（ZF）] When they find it, do they understand what it does?
+
+33
+00:01:47,700 --> 00:01:50,440
+[Alexandra Zamfir-Circiu（ZF）] Do they know whether they can use or contribute to it?
+
+34
+00:01:50,800 --> 00:01:52,360
+[Alexandra Zamfir-Circiu（ZF）] And can they take the next step
+
+35
+00:01:52,360 --> 00:01:54,960
+[Alexandra Zamfir-Circiu（ZF）] without contacting five different people?
+
+36
+00:01:55,900 --> 00:01:57,000
+[Alexandra Zamfir-Circiu（ZF）] I'm also a Scrum Master,
+
+37
+00:01:57,060 --> 00:02:00,260
+[Alexandra Zamfir-Circiu（ZF）] so I spend a lot of time working with development teams,
+
+38
+00:02:00,640 --> 00:02:01,380
+[Alexandra Zamfir-Circiu（ZF）] processes, and people.
+
+39
+00:02:02,140 --> 00:02:05,860
+[Alexandra Zamfir-Circiu（ZF）] And I'm also the mother of a very energetic nine-year-old,
+
+40
+00:02:05,960 --> 00:02:07,680
+[Alexandra Zamfir-Circiu（ZF）] so getting people to follow processes
+
+41
+00:02:07,680 --> 00:02:09,620
+[Alexandra Zamfir-Circiu（ZF）] they did not personally ask for
+
+42
+00:02:09,620 --> 00:02:10,940
+[Alexandra Zamfir-Circiu（ZF）] is apparently a useful skill.
+
+43
+00:02:11,900 --> 00:02:13,600
+[Alexandra Zamfir-Circiu（ZF）] in more than one part of my life.
+
+44
+00:02:14,660 --> 00:02:16,800
+[Alexandra Zamfir-Circiu（ZF）] But what I enjoy most is connecting people
+
+45
+00:02:16,800 --> 00:02:19,940
+[Alexandra Zamfir-Circiu（ZF）] and making it easier for them to share what they actually know.
+
+46
+00:02:20,220 --> 00:02:22,120
+[Alexandra Zamfir-Circiu（ZF）] That is the point of view I bring to the portal.
+
+47
+00:02:22,860 --> 00:02:25,480
+[Alexandra Zamfir-Circiu（ZF）] I'm interested in what happens when a real person opens it
+
+48
+00:02:25,480 --> 00:02:26,600
+[Alexandra Zamfir-Circiu（ZF）] and tries to use it.
+
+49
+00:02:26,880 --> 00:02:28,860
+[Alexandra Zamfir-Circiu（ZF）] And when we started looking at the experience,
+
+50
+00:02:29,220 --> 00:02:32,180
+[Alexandra Zamfir-Circiu（ZF）] we noticed a gap between what we expected after launch
+
+51
+00:02:32,180 --> 00:02:33,320
+[Alexandra Zamfir-Circiu（ZF）] and what actually happened.
+
+52
+00:02:37,500 --> 00:02:39,460
+[Alexandra Zamfir-Circiu（ZF）] Let's see, why didn't the adoption fall?
+
+53
+00:02:40,420 --> 00:02:42,240
+[Alexandra Zamfir-Circiu（ZF）] Our original expectation was quite simple.
+
+54
+00:02:42,660 --> 00:02:45,300
+[Alexandra Zamfir-Circiu（ZF）] If projects become visible, people will find them.
+
+55
+00:02:45,740 --> 00:02:47,360
+[Alexandra Zamfir-Circiu（ZF）] If they find them, they will reuse them.
+
+56
+00:02:47,520 --> 00:02:49,260
+[Alexandra Zamfir-Circiu（ZF）] And if the repositories are accessible,
+
+57
+00:02:49,720 --> 00:02:50,360
+[Alexandra Zamfir-Circiu（ZF）] contributions will fall.
+
+58
+00:02:50,900 --> 00:02:51,960
+[Alexandra Zamfir-Circiu（ZF）] It sounds pretty logical.
+
+59
+00:02:52,920 --> 00:02:55,180
+[Alexandra Zamfir-Circiu（ZF）] But visibility is actually only the first step.
+
+60
+00:02:56,040 --> 00:02:57,500
+[Alexandra Zamfir-Circiu（ZF）] An engineer can find a project
+
+61
+00:02:57,500 --> 00:02:58,660
+[Alexandra Zamfir-Circiu（ZF）] and still have many questions.
+
+62
+00:02:59,000 --> 00:03:01,040
+[Alexandra Zamfir-Circiu（ZF）] What does it do? Is it useful for my team?
+
+63
+00:03:01,200 --> 00:03:02,880
+[Alexandra Zamfir-Circiu（ZF）] Is it still active? Can I contribute?
+
+64
+00:03:03,040 --> 00:03:05,100
+[Alexandra Zamfir-Circiu（ZF）] Who owns it? And if I submit something,
+
+65
+00:03:05,480 --> 00:03:06,540
+[Alexandra Zamfir-Circiu（ZF）] will anyone review it?
+
+66
+00:03:07,680 --> 00:03:09,260
+[Alexandra Zamfir-Circiu（ZF）] These are all reasonable questions,
+
+67
+00:03:09,560 --> 00:03:11,320
+[Alexandra Zamfir-Circiu（ZF）] but if the answers are difficult to find,
+
+68
+00:03:11,460 --> 00:03:12,640
+[Alexandra Zamfir-Circiu（ZF）] people will hesitate.
+
+69
+00:03:13,400 --> 00:03:14,500
+[Alexandra Zamfir-Circiu（ZF）] And when someone is busy,
+
+70
+00:03:14,880 --> 00:03:17,260
+[Alexandra Zamfir-Circiu（ZF）] hesitation is often enough to stop completing a journey.
+
+71
+00:03:18,200 --> 00:03:20,320
+[Alexandra Zamfir-Circiu（ZF）] They close the project, go back to their own work,
+
+72
+00:03:20,520 --> 00:03:22,600
+[Alexandra Zamfir-Circiu（ZF）] and may decide that building something from scratch
+
+73
+00:03:22,600 --> 00:03:23,620
+[Alexandra Zamfir-Circiu（ZF）] is actually easier.
+
+74
+00:03:24,800 --> 00:03:27,760
+[Alexandra Zamfir-Circiu（ZF）] We thought adoption might arrive in a small cardboard box
+
+75
+00:03:27,760 --> 00:03:28,480
+[Alexandra Zamfir-Circiu（ZF）] after go live.
+
+76
+00:03:29,140 --> 00:03:30,180
+[Alexandra Zamfir-Circiu（ZF）] It actually did not.
+
+77
+00:03:30,700 --> 00:03:34,180
+[Alexandra Zamfir-Circiu（ZF）] What we learned was that access and visibility are necessary,
+
+78
+00:03:34,440 --> 00:03:36,300
+[Alexandra Zamfir-Circiu（ZF）] but people also need enough information
+
+79
+00:03:36,300 --> 00:03:37,620
+[Alexandra Zamfir-Circiu（ZF）] and confidence to act.
+
+80
+00:03:38,280 --> 00:03:41,800
+[Alexandra Zamfir-Circiu（ZF）] That changed how we looked at the role of the portal itself.
+
+81
+00:03:43,260 --> 00:03:45,620
+[Alexandra Zamfir-Circiu（ZF）] Because actually a portal enables it InnerSource.
+
+82
+00:03:46,400 --> 00:03:48,100
+[Alexandra Zamfir-Circiu（ZF）] This became one of our main lessons.
+
+83
+00:03:48,900 --> 00:03:50,840
+[Alexandra Zamfir-Circiu（ZF）] The portal can bring projects together.
+
+84
+00:03:51,280 --> 00:03:52,980
+[Alexandra Zamfir-Circiu（ZF）] It can make information searchable
+
+85
+00:03:52,980 --> 00:03:55,500
+[Alexandra Zamfir-Circiu（ZF）] and provide links to documentation and repositories.
+
+86
+00:03:56,280 --> 00:03:58,280
+[Alexandra Zamfir-Circiu（ZF）] But it cannot build trust between teams.
+
+87
+00:03:58,720 --> 00:04:00,460
+[Alexandra Zamfir-Circiu（ZF）] It cannot give maintainers more time.
+
+88
+00:04:01,160 --> 00:04:03,020
+[Alexandra Zamfir-Circiu（ZF）] It cannot make someone feel comfortable
+
+89
+00:04:03,020 --> 00:04:05,620
+[Alexandra Zamfir-Circiu（ZF）] asking a question in an unfamiliar community.
+
+90
+00:04:06,180 --> 00:04:08,360
+[Alexandra Zamfir-Circiu（ZF）] And it cannot create a habit of collaboration
+
+91
+00:04:08,360 --> 00:04:09,720
+[Alexandra Zamfir-Circiu（ZF）] simply because it exists.
+
+92
+00:04:10,600 --> 00:04:13,260
+[Alexandra Zamfir-Circiu（ZF）] I sometimes think of the portal as a very good door.
+
+93
+00:04:14,260 --> 00:04:16,980
+[Alexandra Zamfir-Circiu（ZF）] The door may be easy to find and beautifully designed,
+
+94
+00:04:17,540 --> 00:04:21,120
+[Alexandra Zamfir-Circiu（ZF）] but people still need to know where it leads, who is inside,
+
+95
+00:04:21,200 --> 00:04:23,420
+[Alexandra Zamfir-Circiu（ZF）] and whether they are welcome to enter or not.
+
+96
+00:04:24,500 --> 00:04:27,520
+[Alexandra Zamfir-Circiu（ZF）] So the platform needs support from clear processes
+
+97
+00:04:27,520 --> 00:04:30,160
+[Alexandra Zamfir-Circiu（ZF）] and useful documentation, training, communication,
+
+98
+00:04:30,320 --> 00:04:32,400
+[Alexandra Zamfir-Circiu（ZF）] and people who are actually available to help them.
+
+99
+00:04:33,000 --> 00:04:34,960
+[Alexandra Zamfir-Circiu（ZF）] The technical solution gives us the starting point.
+
+100
+00:04:35,600 --> 00:04:39,440
+[Alexandra Zamfir-Circiu（ZF）] the experience around it, decides whether people actually use it or not.
+
+101
+00:04:40,060 --> 00:04:43,500
+[Alexandra Zamfir-Circiu（ZF）] Before I show you the changes we made, it is worth explaining why it's not,
+
+102
+00:04:43,500 --> 00:04:45,440
+[Alexandra Zamfir-Circiu（ZF）] it matters for a company like ZF.
+
+103
+00:04:47,560 --> 00:04:52,120
+[Alexandra Zamfir-Circiu（ZF）] So ZF is a large organization with many teams working on different projects,
+
+104
+00:04:52,340 --> 00:04:53,720
+[Alexandra Zamfir-Circiu（ZF）] locations, and technologies.
+
+105
+00:04:54,580 --> 00:04:57,420
+[Alexandra Zamfir-Circiu（ZF）] Useful software and knowledge exists across the company.
+
+106
+00:04:58,160 --> 00:05:00,500
+[Alexandra Zamfir-Circiu（ZF）] Very often the problem is not that we have no solution.
+
+107
+00:05:00,900 --> 00:05:04,420
+[Alexandra Zamfir-Circiu（ZF）] The problem is that another team probably has already solved it.
+
+108
+00:05:04,700 --> 00:05:06,980
+[Alexandra Zamfir-Circiu（ZF）] But the people who need it do not know it exists.
+
+109
+00:05:07,660 --> 00:05:10,840
+[Alexandra Zamfir-Circiu（ZF）] So teams can spend time solving similar problems more than once.
+
+110
+00:05:11,400 --> 00:05:14,420
+[Alexandra Zamfir-Circiu（ZF）] That doesn't happen because anyone wants to duplicate work.
+
+111
+00:05:14,620 --> 00:05:18,080
+[Alexandra Zamfir-Circiu（ZF）] It actually happens because knowledge usually stays close to the team that
+
+112
+00:05:18,080 --> 00:05:19,360
+[Alexandra Zamfir-Circiu（ZF）] actually created it.
+
+113
+00:05:20,100 --> 00:05:23,980
+[Alexandra Zamfir-Circiu（ZF）] But inner search gives us a way to make existing solutions easier to find,
+
+114
+00:05:24,220 --> 00:05:25,360
+[Alexandra Zamfir-Circiu（ZF）] reuse, and improve together.
+
+115
+00:05:27,000 --> 00:05:30,900
+[Alexandra Zamfir-Circiu（ZF）] But a visual repository is not actually useful to someone outside your HLV team.
+
+116
+00:05:31,160 --> 00:05:35,860
+[Alexandra Zamfir-Circiu（ZF）] People need to understand what the project does, whether it fits their needs, and how they can get involved.
+
+117
+00:05:36,280 --> 00:05:39,200
+[Alexandra Zamfir-Circiu（ZF）] So the goal is not simply to collect as many rebel as possible.
+
+118
+00:05:39,560 --> 00:05:43,000
+[Alexandra Zamfir-Circiu（ZF）] The goal is to help teams find and use each other's team's work.
+
+119
+00:05:44,020 --> 00:05:48,620
+[Alexandra Zamfir-Circiu（ZF）] With that in mind, let's follow the experience of an engineer who opens a portal looking for a solution.
+
+120
+00:05:49,280 --> 00:05:51,160
+[Alexandra Zamfir-Circiu（ZF）] The first challenge is actually discovery.
+
+121
+00:05:53,600 --> 00:05:56,820
+[Alexandra Zamfir-Circiu（ZF）] So this is our real project catalog today.
+
+122
+00:05:57,020 --> 00:05:57,780
+[Alexandra Zamfir-Circiu（ZF）] This is how it looks.
+
+123
+00:05:58,760 --> 00:06:01,320
+[Alexandra Zamfir-Circiu（ZF）] Imagine that I'm an engineer looking for a component
+
+124
+00:06:01,320 --> 00:06:02,480
+[Alexandra Zamfir-Circiu（ZF）] that my team needs.
+
+125
+00:06:03,420 --> 00:06:04,820
+[Alexandra Zamfir-Circiu（ZF）] I know that someone in the company
+
+126
+00:06:04,820 --> 00:06:08,380
+[Alexandra Zamfir-Circiu（ZF）] may already have built it, but I do not
+
+127
+00:06:08,380 --> 00:06:11,340
+[Alexandra Zamfir-Circiu（ZF）] know exactly the project name or the team that does it.
+
+128
+00:06:12,040 --> 00:06:14,300
+[Alexandra Zamfir-Circiu（ZF）] We learned that a project could be listed in a catalog
+
+129
+00:06:14,300 --> 00:06:15,800
+[Alexandra Zamfir-Circiu（ZF）] as it will be difficult to find.
+
+130
+00:06:17,100 --> 00:06:20,160
+[Alexandra Zamfir-Circiu（ZF）] So we started improving the discovery experience.
+
+131
+00:06:20,900 --> 00:06:22,400
+[Alexandra Zamfir-Circiu（ZF）] We've added filters and categories.
+
+132
+00:06:22,880 --> 00:06:25,340
+[Alexandra Zamfir-Circiu（ZF）] People can also sort projects using information
+
+133
+00:06:25,340 --> 00:06:27,500
+[Alexandra Zamfir-Circiu（ZF）] such as open issues, pull requests,
+
+134
+00:06:27,780 --> 00:06:30,080
+[Alexandra Zamfir-Circiu（ZF）] commits, contributors, or the last topic.
+
+135
+00:06:31,000 --> 00:06:32,660
+[Alexandra Zamfir-Circiu（ZF）] We also changed the project cards.
+
+136
+00:06:33,500 --> 00:06:34,740
+[Alexandra Zamfir-Circiu（ZF）] Instead of showing only a name,
+
+137
+00:06:34,980 --> 00:06:36,960
+[Alexandra Zamfir-Circiu（ZF）] the cards now include a career description
+
+138
+00:06:36,960 --> 00:06:40,360
+[Alexandra Zamfir-Circiu（ZF）] and a more organized description.
+
+139
+00:06:41,700 --> 00:06:43,940
+[Alexandra Zamfir-Circiu（ZF）] People can see the responsible team, technologies,
+
+140
+00:06:44,560 --> 00:06:46,840
+[Alexandra Zamfir-Circiu（ZF）] license information, and project status at this point.
+
+141
+00:06:47,560 --> 00:06:49,640
+[Alexandra Zamfir-Circiu（ZF）] This helps our engineer decide if a project
+
+142
+00:06:49,640 --> 00:06:52,080
+[Alexandra Zamfir-Circiu（ZF）] could be relevant before opening every repository.
+
+143
+00:06:52,560 --> 00:06:54,220
+[Alexandra Zamfir-Circiu（ZF）] Before these changes, the portal was a little
+
+144
+00:06:54,220 --> 00:06:57,480
+[Alexandra Zamfir-Circiu（ZF）] like a library where every book had a title
+
+145
+00:06:57,480 --> 00:06:59,660
+[Alexandra Zamfir-Circiu（ZF）] but not always a useful summary on the back.
+
+146
+00:07:00,260 --> 00:07:01,880
+[Alexandra Zamfir-Circiu（ZF）] We cannot claim that these changes
+
+147
+00:07:01,880 --> 00:07:03,700
+[Alexandra Zamfir-Circiu（ZF）] automatically created more contribution.
+
+148
+00:07:04,400 --> 00:07:06,980
+[Alexandra Zamfir-Circiu（ZF）] but they reduced some of the searching at the start.
+
+149
+00:07:07,680 --> 00:07:09,520
+[Alexandra Zamfir-Circiu（ZF）] Now our engineer has found a project
+
+150
+00:07:09,520 --> 00:07:11,040
+[Alexandra Zamfir-Circiu（ZF）] that looks promising for him.
+
+151
+00:07:11,380 --> 00:07:12,800
+[Alexandra Zamfir-Circiu（ZF）] The next challenge is understanding
+
+152
+00:07:12,800 --> 00:07:14,520
+[Alexandra Zamfir-Circiu（ZF）] what they have actually found.
+
+153
+00:07:17,020 --> 00:07:19,700
+[Alexandra Zamfir-Circiu（ZF）] So, this slideshow shows a real before
+
+154
+00:07:19,700 --> 00:07:21,280
+[Alexandra Zamfir-Circiu（ZF）] and now example from our portal.
+
+155
+00:07:22,000 --> 00:07:24,540
+[Alexandra Zamfir-Circiu（ZF）] The earlier view offered a really basic information,
+
+156
+00:07:25,140 --> 00:07:28,060
+[Alexandra Zamfir-Circiu（ZF）] but it also expected engineers to understand the project
+
+157
+00:07:28,060 --> 00:07:29,240
+[Alexandra Zamfir-Circiu（ZF）] from a repository name.
+
+158
+00:07:29,600 --> 00:07:31,060
+[Alexandra Zamfir-Circiu（ZF）] and a few details.
+
+159
+00:07:31,340 --> 00:07:32,760
+[Alexandra Zamfir-Circiu（ZF）] For the team that created the project,
+
+160
+00:07:32,980 --> 00:07:34,220
+[Alexandra Zamfir-Circiu（ZF）] the meaning may be obvious.
+
+161
+00:07:35,160 --> 00:07:37,680
+[Alexandra Zamfir-Circiu（ZF）] They know why it exists, what technology it uses,
+
+162
+00:07:37,680 --> 00:07:39,440
+[Alexandra Zamfir-Circiu（ZF）] and how active it is.
+
+163
+00:07:39,940 --> 00:07:42,640
+[Alexandra Zamfir-Circiu（ZF）] But someone seeing the project for the very first time
+
+164
+00:07:42,640 --> 00:07:43,900
+[Alexandra Zamfir-Circiu（ZF）] does not have that context.
+
+165
+00:07:44,640 --> 00:07:47,520
+[Alexandra Zamfir-Circiu（ZF）] So we improved the details of that page.
+
+166
+00:07:48,420 --> 00:07:49,220
+[Alexandra Zamfir-Circiu（ZF）] The new views.
+
+167
+00:07:49,600 --> 00:07:51,520
+[Alexandra Zamfir-Circiu（ZF）] shows a clear purpose and description.
+
+168
+00:07:51,740 --> 00:07:54,660
+[Alexandra Zamfir-Circiu（ZF）] It includes the repository type, topics, technologies,
+
+169
+00:07:54,980 --> 00:07:56,840
+[Alexandra Zamfir-Circiu（ZF）] activity information, and of course,
+
+170
+00:07:56,980 --> 00:07:58,420
+[Alexandra Zamfir-Circiu（ZF）] the direct access to the readme file.
+
+171
+00:07:59,120 --> 00:08:01,020
+[Alexandra Zamfir-Circiu（ZF）] Now our engineer can answer important questions
+
+172
+00:08:01,020 --> 00:08:01,540
+[Alexandra Zamfir-Circiu（ZF）] more quickly.
+
+173
+00:08:02,320 --> 00:08:03,320
+[Alexandra Zamfir-Circiu（ZF）] What does the project do?
+
+174
+00:08:03,780 --> 00:08:04,760
+[Alexandra Zamfir-Circiu（ZF）] Does it match my needs?
+
+175
+00:08:05,240 --> 00:08:06,580
+[Alexandra Zamfir-Circiu（ZF）] What technology does it use?
+
+176
+00:08:07,140 --> 00:08:08,220
+[Alexandra Zamfir-Circiu（ZF）] Does it appear active?
+
+177
+00:08:08,500 --> 00:08:11,580
+[Alexandra Zamfir-Circiu（ZF）] And where can I learn more before contacting the team?
+
+178
+00:08:12,000 --> 00:08:13,660
+[Alexandra Zamfir-Circiu（ZF）] We do not yet have numbers proving
+
+179
+00:08:13,660 --> 00:08:15,580
+[Alexandra Zamfir-Circiu（ZF）] that this new view creates more contributions,
+
+180
+00:08:15,880 --> 00:08:17,340
+[Alexandra Zamfir-Circiu（ZF）] but it gives people more context
+
+181
+00:08:17,340 --> 00:08:19,340
+[Alexandra Zamfir-Circiu（ZF）] and removes some of the guesswork.
+
+182
+00:08:20,020 --> 00:08:22,260
+[Alexandra Zamfir-Circiu（ZF）] And while working on discovery and project details,
+
+183
+00:08:22,440 --> 00:08:23,560
+[Alexandra Zamfir-Circiu（ZF）] we realize something else.
+
+184
+00:08:24,280 --> 00:08:25,960
+[Alexandra Zamfir-Circiu（ZF）] Finding and understanding the project
+
+185
+00:08:25,960 --> 00:08:27,640
+[Alexandra Zamfir-Circiu（ZF）] are only the first two steps.
+
+186
+00:08:28,080 --> 00:08:30,480
+[Alexandra Zamfir-Circiu（ZF）] The contributor still has a long way to go.
+
+187
+00:08:33,180 --> 00:08:35,400
+[Alexandra Zamfir-Circiu（ZF）] The realization led us to look
+
+188
+00:08:35,400 --> 00:08:36,620
+[Alexandra Zamfir-Circiu（ZF）] at the full contributor journey.
+
+189
+00:08:36,900 --> 00:08:39,600
+[Alexandra Zamfir-Circiu（ZF）] The journey does not end when someone finds a repository.
+
+190
+00:08:40,260 --> 00:08:42,360
+[Alexandra Zamfir-Circiu（ZF）] First, they need to discover a useful project.
+
+191
+00:08:42,640 --> 00:08:44,340
+[Alexandra Zamfir-Circiu（ZF）] Then they need to understand it.
+
+192
+00:08:45,020 --> 00:08:46,840
+[Alexandra Zamfir-Circiu（ZF）] They need to set it up without getting stuck.
+
+193
+00:08:47,100 --> 00:08:49,800
+[Alexandra Zamfir-Circiu（ZF）] After that, they need to find the safe first contribution.
+
+194
+00:08:50,420 --> 00:08:52,180
+[Alexandra Zamfir-Circiu（ZF）] Once they contribute, they wait for feedback.
+
+195
+00:08:52,900 --> 00:08:54,860
+[Alexandra Zamfir-Circiu（ZF）] And finally, we should ask whether the experience
+
+196
+00:08:54,860 --> 00:08:56,180
+[Alexandra Zamfir-Circiu（ZF）] was good enough for them to return.
+
+197
+00:08:56,980 --> 00:08:58,940
+[Alexandra Zamfir-Circiu（ZF）] So we actually look at six stages.
+
+198
+00:08:59,320 --> 00:09:00,920
+[Alexandra Zamfir-Circiu（ZF）] Discover, understand, set up.
+
+199
+00:09:01,700 --> 00:09:03,660
+[Alexandra Zamfir-Circiu（ZF）] First contribution, feedback, and return.
+
+200
+00:09:04,460 --> 00:09:06,460
+[Alexandra Zamfir-Circiu（ZF）] Each stage gives us a simple question.
+
+201
+00:09:07,140 --> 00:09:08,380
+[Alexandra Zamfir-Circiu（ZF）] Can I find something useful?
+
+202
+00:09:08,940 --> 00:09:09,940
+[Alexandra Zamfir-Circiu（ZF）] Do I understand it?
+
+203
+00:09:10,000 --> 00:09:10,760
+[Alexandra Zamfir-Circiu（ZF）] Can I get started?
+
+204
+00:09:11,080 --> 00:09:12,480
+[Alexandra Zamfir-Circiu（ZF）] Is there a clear first step?
+
+205
+00:09:12,760 --> 00:09:14,560
+[Alexandra Zamfir-Circiu（ZF）] Will someone respond and help me?
+
+206
+00:09:14,700 --> 00:09:15,640
+[Alexandra Zamfir-Circiu（ZF）] And would I do it again?
+
+207
+00:09:16,640 --> 00:09:19,220
+[Alexandra Zamfir-Circiu（ZF）] This journey helps us see where people may stop.
+
+208
+00:09:19,860 --> 00:09:21,540
+[Alexandra Zamfir-Circiu（ZF）] Someone can successfully discover
+
+209
+00:09:21,540 --> 00:09:22,660
+[Alexandra Zamfir-Circiu（ZF）] and understand the project,
+
+210
+00:09:23,300 --> 00:09:25,520
+[Alexandra Zamfir-Circiu（ZF）] but still leave because the setup is unclear.
+
+211
+00:09:26,300 --> 00:09:29,220
+[Alexandra Zamfir-Circiu（ZF）] or they might contribute once, receive no response,
+
+212
+00:09:29,280 --> 00:09:30,040
+[Alexandra Zamfir-Circiu（ZF）] and never return.
+
+213
+00:09:30,540 --> 00:09:33,400
+[Alexandra Zamfir-Circiu（ZF）] So let's continue following our engineer.
+
+214
+00:09:33,940 --> 00:09:35,360
+[Alexandra Zamfir-Circiu（ZF）] They have found a relevant project
+
+215
+00:09:35,360 --> 00:09:36,600
+[Alexandra Zamfir-Circiu（ZF）] and understand what it does.
+
+216
+00:09:37,000 --> 00:09:38,480
+[Alexandra Zamfir-Circiu（ZF）] Now they want to get started.
+
+217
+00:09:40,940 --> 00:09:43,580
+[Alexandra Zamfir-Circiu（ZF）] At this point, the question becomes very practical.
+
+218
+00:09:43,900 --> 00:09:44,660
+[Alexandra Zamfir-Circiu（ZF）] What do I do now?
+
+219
+00:09:45,580 --> 00:09:47,740
+[Alexandra Zamfir-Circiu（ZF）] This is another real example from our portal,
+
+220
+00:09:48,040 --> 00:09:49,320
+[Alexandra Zamfir-Circiu（ZF）] the FAQ and guidance area.
+
+221
+00:09:49,660 --> 00:09:51,060
+[Alexandra Zamfir-Circiu（ZF）] It gives people a starting point.
+
+222
+00:09:51,300 --> 00:09:52,280
+[Alexandra Zamfir-Circiu（ZF）] for common questions.
+
+223
+00:09:52,640 --> 00:09:54,040
+[Alexandra Zamfir-Circiu（ZF）] They can find links to developer
+
+224
+00:09:54,040 --> 00:09:55,420
+[Alexandra Zamfir-Circiu（ZF）] and project management guidelines,
+
+225
+00:09:55,860 --> 00:09:56,620
+[Alexandra Zamfir-Circiu（ZF）] on-line resource training,
+
+226
+00:09:56,780 --> 00:09:58,380
+[Alexandra Zamfir-Circiu（ZF）] and more information about contributing.
+
+227
+00:09:59,280 --> 00:10:01,360
+[Alexandra Zamfir-Circiu（ZF）] The FAQ also explains the first steps,
+
+228
+00:10:01,560 --> 00:10:02,920
+[Alexandra Zamfir-Circiu（ZF）] the benefits of using the portal,
+
+229
+00:10:03,060 --> 00:10:04,420
+[Alexandra Zamfir-Circiu（ZF）] and where people can send feedback.
+
+230
+00:10:05,260 --> 00:10:07,720
+[Alexandra Zamfir-Circiu（ZF）] These resources are already available today on the portal.
+
+231
+00:10:08,360 --> 00:10:10,260
+[Alexandra Zamfir-Circiu（ZF）] They reduce the need to search in different places
+
+232
+00:10:10,260 --> 00:10:13,180
+[Alexandra Zamfir-Circiu（ZF）] or ask someone for every basic piece of information.
+
+233
+00:10:13,900 --> 00:10:19,440
+[Alexandra Zamfir-Circiu（ZF）] At the same time, we are still working on making the full onboarding path clear and more consistent.
+
+234
+00:10:20,080 --> 00:10:24,000
+[Alexandra Zamfir-Circiu（ZF）] People should understand what information a project needs, how access and permission work,
+
+235
+00:10:24,080 --> 00:10:27,540
+[Alexandra Zamfir-Circiu（ZF）] and how to move from finding a project to actually making the first contribution.
+
+236
+00:10:28,400 --> 00:10:32,100
+[Alexandra Zamfir-Circiu（ZF）] Documentation helps, but documentation alone is not always enough.
+
+237
+00:10:32,660 --> 00:10:34,720
+[Alexandra Zamfir-Circiu（ZF）] People arrive with different levels of experience.
+
+238
+00:10:35,980 --> 00:10:37,920
+[Alexandra Zamfir-Circiu（ZF）] Some have contributed across teams before.
+
+239
+00:10:38,200 --> 00:10:39,940
+[Alexandra Zamfir-Circiu（ZF）] Others have never done it.
+
+240
+00:10:40,300 --> 00:10:41,900
+[Alexandra Zamfir-Circiu（ZF）] Sometimes they need a short training session
+
+241
+00:10:41,900 --> 00:10:43,720
+[Alexandra Zamfir-Circiu（ZF）] or simply a person that they can ask.
+
+242
+00:10:44,140 --> 00:10:45,440
+[Alexandra Zamfir-Circiu（ZF）] Documentation is not glamorous.
+
+243
+00:10:46,160 --> 00:10:49,760
+[Alexandra Zamfir-Circiu（ZF）] But it's exactly what people search for at 4.45
+
+244
+00:10:49,760 --> 00:10:52,960
+[Alexandra Zamfir-Circiu（ZF）] on a Friday afternoon when everyone has mysteriously
+
+245
+00:10:52,960 --> 00:10:54,020
+[Alexandra Zamfir-Circiu（ZF）] became unavailable.
+
+246
+00:10:54,740 --> 00:10:58,360
+[Alexandra Zamfir-Circiu（ZF）] And even with good guidance, one important question remains.
+
+247
+00:10:59,300 --> 00:11:02,200
+[Alexandra Zamfir-Circiu（ZF）] Is the project actually ready to receive a contribution?
+
+248
+00:11:05,300 --> 00:11:07,080
+[Alexandra Zamfir-Circiu（ZF）] So coming back to the first contribution,
+
+249
+00:11:07,700 --> 00:11:10,540
+[Alexandra Zamfir-Circiu（ZF）] this slide shows what a project readiness could look like.
+
+250
+00:11:11,060 --> 00:11:14,120
+[Alexandra Zamfir-Circiu（ZF）] I want to be clear that what we do not currently have
+
+251
+00:11:14,120 --> 00:11:16,300
+[Alexandra Zamfir-Circiu（ZF）] a complete ready to contribute studies
+
+252
+00:11:16,300 --> 00:11:17,300
+[Alexandra Zamfir-Circiu（ZF）] in the portal at this point.
+
+253
+00:11:17,920 --> 00:11:20,020
+[Alexandra Zamfir-Circiu（ZF）] This is a future direction that we have in mind,
+
+254
+00:11:20,240 --> 00:11:21,960
+[Alexandra Zamfir-Circiu（ZF）] not the future that we have already implemented.
+
+255
+00:11:22,780 --> 00:11:24,800
+[Alexandra Zamfir-Circiu（ZF）] On the left, the project is actually visible,
+
+256
+00:11:25,200 --> 00:11:26,600
+[Alexandra Zamfir-Circiu（ZF）] but important information is missing.
+
+257
+00:11:27,100 --> 00:11:28,120
+[Alexandra Zamfir-Circiu（ZF）] There is no clear owner.
+
+258
+00:11:28,420 --> 00:11:29,620
+[Alexandra Zamfir-Circiu（ZF）] There is no contribution guide.
+
+259
+00:11:30,000 --> 00:11:33,100
+[Alexandra Zamfir-Circiu（ZF）] No good first issue and no clear project status.
+
+260
+00:11:34,340 --> 00:11:38,000
+[Alexandra Zamfir-Circiu（ZF）] So our engineer can see the project but still has no idea how to approach it.
+
+261
+00:11:38,900 --> 00:11:42,440
+[Alexandra Zamfir-Circiu（ZF）] That project gives us a rather strong please do not touch feeling.
+
+262
+00:11:43,160 --> 00:11:45,760
+[Alexandra Zamfir-Circiu（ZF）] On the right, the basic questions have answers.
+
+263
+00:11:46,160 --> 00:11:49,220
+[Alexandra Zamfir-Circiu（ZF）] Who owns the project? Where is the contribution guide?
+
+264
+00:11:49,720 --> 00:11:51,560
+[Alexandra Zamfir-Circiu（ZF）] Is there a suitable first issue?
+
+265
+00:11:51,840 --> 00:11:54,240
+[Alexandra Zamfir-Circiu（ZF）] Is the project adaptive and open for contributions?
+
+266
+00:11:55,000 --> 00:11:59,780
+[Alexandra Zamfir-Circiu（ZF）] This is the kind of information that can make a first step feel safer, easier.
+
+267
+00:12:00,480 --> 00:12:03,920
+[Alexandra Zamfir-Circiu（ZF）] The filters, improved project cards, project details, read-me access,
+
+268
+00:12:04,700 --> 00:12:08,420
+[Alexandra Zamfir-Circiu（ZF）] those are changes that we have already made. The readiness model shown
+
+269
+00:12:08,420 --> 00:12:12,760
+[Alexandra Zamfir-Circiu（ZF）] here is something that we want to develop further, because the project can be
+
+270
+00:12:12,760 --> 00:12:15,280
+[Alexandra Zamfir-Circiu（ZF）] listed and technically accessible when still feeling
+
+271
+00:12:15,280 --> 00:12:16,580
+[Alexandra Zamfir-Circiu（ZF）] close to newcomers.
+
+272
+00:12:17,200 --> 00:12:20,460
+[Alexandra Zamfir-Circiu（ZF）] So what is the most basic thing that can make a project feel ready?
+
+273
+00:12:21,240 --> 00:12:23,080
+[Alexandra Zamfir-Circiu（ZF）] Very often it starts with documentation.
+
+274
+00:12:26,060 --> 00:12:30,020
+[Alexandra Zamfir-Circiu（ZF）] For a new contributor, documentation is their first real experience with a project.
+
+275
+00:12:30,620 --> 00:12:34,760
+[Alexandra Zamfir-Circiu（ZF）] Before they speak to the maintainer or open a pull request aid, usually meets the readme.
+
+276
+00:12:35,420 --> 00:12:38,020
+[Alexandra Zamfir-Circiu（ZF）] That documentation should answer four basic questions.
+
+277
+00:12:38,600 --> 00:12:41,240
+[Alexandra Zamfir-Circiu（ZF）] What does the project do? How do I set it up?
+
+278
+00:12:41,800 --> 00:12:43,860
+[Alexandra Zamfir-Circiu（ZF）] Where can I find the safe first step,
+
+279
+00:12:44,180 --> 00:12:45,200
+[Alexandra Zamfir-Circiu（ZF）] and where do I ask for help?
+
+280
+00:12:46,080 --> 00:12:48,100
+[Alexandra Zamfir-Circiu（ZF）] A clear readme and contribution guide
+
+281
+00:12:48,100 --> 00:12:51,020
+[Alexandra Zamfir-Circiu（ZF）] can answer those questions before someone needs to ask them
+
+282
+00:12:51,020 --> 00:12:52,980
+[Alexandra Zamfir-Circiu（ZF）] in a channel with 400 people.
+
+283
+00:12:53,720 --> 00:12:55,920
+[Alexandra Zamfir-Circiu（ZF）] The difficult part is keeping the information clear
+
+284
+00:12:55,920 --> 00:12:56,860
+[Alexandra Zamfir-Circiu（ZF）] and up to date.
+
+285
+00:12:57,340 --> 00:12:59,220
+[Alexandra Zamfir-Circiu（ZF）] Maintainers know their own project very well.
+
+286
+00:12:59,520 --> 00:13:01,220
+[Alexandra Zamfir-Circiu（ZF）] Because of that, they may not notice
+
+287
+00:13:01,220 --> 00:13:02,620
+[Alexandra Zamfir-Circiu（ZF）] what is missing for someone new.
+
+288
+00:13:04,000 --> 00:13:08,040
+[Alexandra Zamfir-Circiu（ZF）] A useful test is to ask a person outside the team to look at the project.
+
+289
+00:13:09,000 --> 00:13:11,940
+[Alexandra Zamfir-Circiu（ZF）] Can they understand why it exists? Can they get running?
+
+290
+00:13:12,860 --> 00:13:15,140
+[Alexandra Zamfir-Circiu（ZF）] So they know what kind of contribution would be useful.
+
+291
+00:13:15,760 --> 00:13:18,340
+[Alexandra Zamfir-Circiu（ZF）] If not, the documentation still has work to do.
+
+292
+00:13:18,600 --> 00:13:22,160
+[Alexandra Zamfir-Circiu（ZF）] The documentation removes some of the fear around the first contribution,
+
+293
+00:13:22,640 --> 00:13:26,380
+[Alexandra Zamfir-Circiu（ZF）] but documents cannot reveal code, answer follow-up questions,
+
+294
+00:13:26,780 --> 00:13:28,260
+[Alexandra Zamfir-Circiu（ZF）] or welcome someone to the project.
+
+295
+00:13:28,500 --> 00:13:30,220
+[Alexandra Zamfir-Circiu（ZF）] For that, we need maintainers.
+
+296
+00:13:33,220 --> 00:13:35,540
+[Alexandra Zamfir-Circiu（ZF）] The contributor experience depends heavily
+
+297
+00:13:35,540 --> 00:13:36,960
+[Alexandra Zamfir-Circiu（ZF）] on maintainer experience.
+
+298
+00:13:37,620 --> 00:13:39,320
+[Alexandra Zamfir-Circiu（ZF）] Maintainers need to answer questions,
+
+299
+00:13:39,520 --> 00:13:41,480
+[Alexandra Zamfir-Circiu（ZF）] review contributions, explain decisions,
+
+300
+00:13:41,580 --> 00:13:44,200
+[Alexandra Zamfir-Circiu（ZF）] and help someone from other teams understand the project.
+
+301
+00:13:44,800 --> 00:13:45,960
+[Alexandra Zamfir-Circiu（ZF）] And that takes time.
+
+302
+00:13:46,660 --> 00:13:48,020
+[Alexandra Zamfir-Circiu（ZF）] InnerSource cannot work for long
+
+303
+00:13:48,020 --> 00:13:51,320
+[Alexandra Zamfir-Circiu（ZF）] if maintainers are expected to fit this somewhere
+
+304
+00:13:51,320 --> 00:13:53,120
+[Alexandra Zamfir-Circiu（ZF）] between the normal rule and launch.
+
+305
+00:13:53,700 --> 00:13:56,580
+[Alexandra Zamfir-Circiu（ZF）] They need clear expectations and support from their managers.
+
+306
+00:13:56,840 --> 00:13:59,160
+[Alexandra Zamfir-Circiu（ZF）] They also need enough time to review and respond.
+
+307
+00:13:59,840 --> 00:14:01,720
+[Alexandra Zamfir-Circiu（ZF）] And their community work should be recognized.
+
+308
+00:14:02,180 --> 00:14:05,820
+[Alexandra Zamfir-Circiu（ZF）] Helping another team reuse a project creates value.
+
+309
+00:14:06,060 --> 00:14:08,960
+[Alexandra Zamfir-Circiu（ZF）] Even that work does not appear in the maintainer's original plan.
+
+310
+00:14:09,280 --> 00:14:11,000
+[Alexandra Zamfir-Circiu（ZF）] We also need to think about what happens
+
+311
+00:14:11,000 --> 00:14:12,540
+[Alexandra Zamfir-Circiu（ZF）] when the maintainer is unavailable.
+
+312
+00:14:13,100 --> 00:14:13,740
+[Alexandra Zamfir-Circiu（ZF）] Who responds?
+
+313
+00:14:13,900 --> 00:14:15,500
+[Alexandra Zamfir-Circiu（ZF）] How long should the contributor wait?
+
+314
+00:14:16,140 --> 00:14:17,900
+[Alexandra Zamfir-Circiu（ZF）] Who helps when a contributor is useful?
+
+315
+00:14:18,600 --> 00:14:21,040
+[Alexandra Zamfir-Circiu（ZF）] Contribution is useful, but it does not fit
+
+316
+00:14:21,040 --> 00:14:22,780
+[Alexandra Zamfir-Circiu（ZF）] the current direction of the project.
+
+317
+00:14:23,380 --> 00:14:24,980
+[Alexandra Zamfir-Circiu（ZF）] These are process and people questions,
+
+318
+00:14:25,180 --> 00:14:26,100
+[Alexandra Zamfir-Circiu（ZF）] not platform questions.
+
+319
+00:14:26,320 --> 00:14:29,020
+[Alexandra Zamfir-Circiu（ZF）] So when we ask how to make a contribution easier,
+
+320
+00:14:29,380 --> 00:14:31,120
+[Alexandra Zamfir-Circiu（ZF）] we also need to ask whether maintainers
+
+321
+00:14:31,120 --> 00:14:32,380
+[Alexandra Zamfir-Circiu（ZF）] have the support required
+
+322
+00:14:32,380 --> 00:14:34,160
+[Alexandra Zamfir-Circiu（ZF）] in order to provide a good experience.
+
+323
+00:14:35,100 --> 00:14:37,620
+[Alexandra Zamfir-Circiu（ZF）] Without them, even the best portal and documentation
+
+324
+00:14:37,620 --> 00:14:39,560
+[Alexandra Zamfir-Circiu（ZF）] would only take us far of the way.
+
+325
+00:14:39,940 --> 00:14:42,780
+[Alexandra Zamfir-Circiu（ZF）] When contributors and maintainers are both supported,
+
+326
+00:14:43,300 --> 00:14:44,920
+[Alexandra Zamfir-Circiu（ZF）] something else starts to happen.
+
+327
+00:14:45,600 --> 00:14:47,980
+[Alexandra Zamfir-Circiu（ZF）] We begin moving from a catalog of projects
+
+328
+00:14:47,980 --> 00:14:50,140
+[Alexandra Zamfir-Circiu（ZF）] toward actually a real community.
+
+329
+00:14:52,320 --> 00:14:53,880
+[Alexandra Zamfir-Circiu（ZF）] So the goal was never to create
+
+330
+00:14:53,880 --> 00:14:56,720
+[Alexandra Zamfir-Circiu（ZF）] a very well-organized catalog and stop there.
+
+331
+00:14:57,020 --> 00:14:58,520
+[Alexandra Zamfir-Circiu（ZF）] The portal is the starting point
+
+332
+00:14:58,520 --> 00:15:00,920
+[Alexandra Zamfir-Circiu（ZF）] because people can discover a project,
+
+333
+00:15:01,060 --> 00:15:02,540
+[Alexandra Zamfir-Circiu（ZF）] understand it, and make a contribution.
+
+334
+00:15:02,880 --> 00:15:04,400
+[Alexandra Zamfir-Circiu（ZF）] But over time, we want collaboration
+
+335
+00:15:04,400 --> 00:15:06,000
+[Alexandra Zamfir-Circiu（ZF）] across teams to feel normal.
+
+336
+00:15:06,900 --> 00:15:09,440
+[Alexandra Zamfir-Circiu（ZF）] A contributor today may later become a maintainer
+
+337
+00:15:09,440 --> 00:15:11,320
+[Alexandra Zamfir-Circiu（ZF）] or help another colleague get started.
+
+338
+00:15:11,880 --> 00:15:13,460
+[Alexandra Zamfir-Circiu（ZF）] A thing that reuses one project
+
+339
+00:15:13,460 --> 00:15:15,480
+[Alexandra Zamfir-Circiu（ZF）] may later show something useful of its own.
+
+340
+00:15:16,100 --> 00:15:19,020
+[Alexandra Zamfir-Circiu（ZF）] People start recognizing names, knowing whom to ask
+
+341
+00:15:19,020 --> 00:15:20,960
+[Alexandra Zamfir-Circiu（ZF）] and sharing what they learned with others.
+
+342
+00:15:21,640 --> 00:15:23,860
+[Alexandra Zamfir-Circiu（ZF）] That is how catalog starts becoming a community.
+
+343
+00:15:24,340 --> 00:15:25,540
+[Alexandra Zamfir-Circiu（ZF）] We are not presenting this slide
+
+344
+00:15:25,540 --> 00:15:27,120
+[Alexandra Zamfir-Circiu（ZF）] as something we have already completed.
+
+345
+00:15:27,680 --> 00:15:30,400
+[Alexandra Zamfir-Circiu（ZF）] No, it actually shows the direction we wanna follow.
+
+346
+00:15:33,120 --> 00:15:36,640
+[Alexandra Zamfir-Circiu（ZF）] The portal connects projects to people and people to projects.
+
+347
+00:15:36,840 --> 00:15:39,160
+[Alexandra Zamfir-Circiu（ZF）] The community helps people connect with each other.
+
+348
+00:15:39,640 --> 00:15:42,320
+[Alexandra Zamfir-Circiu（ZF）] And that is where the real value of inner stress starts to appear.
+
+349
+00:15:42,780 --> 00:15:45,300
+[Alexandra Zamfir-Circiu（ZF）] But communities do not grow only because we want them to.
+
+350
+00:15:45,440 --> 00:15:47,380
+[Alexandra Zamfir-Circiu（ZF）] They need regular and practical support.
+
+351
+00:15:49,660 --> 00:15:55,100
+[Alexandra Zamfir-Circiu（ZF）] People really change the way they work because they received what excellent launch email.
+
+352
+00:15:55,500 --> 00:15:58,720
+[Alexandra Zamfir-Circiu（ZF）] If it were that easy, we'd be finished all by Tuesday.
+
+353
+00:15:59,420 --> 00:16:01,380
+[Alexandra Zamfir-Circiu（ZF）] So adaption needs repeated and practical support.
+
+354
+00:16:01,620 --> 00:16:03,740
+[Alexandra Zamfir-Circiu（ZF）] Short training sessions can show how people
+
+355
+00:16:03,740 --> 00:16:06,380
+[Alexandra Zamfir-Circiu（ZF）] to find the project, what information to check
+
+356
+00:16:06,380 --> 00:16:07,640
+[Alexandra Zamfir-Circiu（ZF）] and how to begin contributing.
+
+357
+00:16:08,200 --> 00:16:09,140
+[Alexandra Zamfir-Circiu（ZF）] Team onboarding and training
+
+358
+00:16:09,140 --> 00:16:11,100
+[Alexandra Zamfir-Circiu（ZF）] are already part of our work today.
+
+359
+00:16:11,680 --> 00:16:14,340
+[Alexandra Zamfir-Circiu（ZF）] Other ideas on the slide are areas we want to develop
+
+360
+00:16:14,340 --> 00:16:15,720
+[Alexandra Zamfir-Circiu（ZF）] or make more consistent.
+
+361
+00:16:16,480 --> 00:16:16,880
+[Alexandra Zamfir-Circiu（ZF）] Like...
+
+362
+00:16:17,800 --> 00:16:20,700
+[Alexandra Zamfir-Circiu（ZF）] Local champions could help connect teams and explain
+
+363
+00:16:20,700 --> 00:16:22,640
+[Alexandra Zamfir-Circiu（ZF）] InnerSource in the context of your own areas.
+
+364
+00:16:22,860 --> 00:16:24,220
+[Alexandra Zamfir-Circiu（ZF）] Recognition is also important.
+
+365
+00:16:24,820 --> 00:16:26,420
+[Alexandra Zamfir-Circiu（ZF）] Contributor and maintainers need to see
+
+366
+00:16:26,420 --> 00:16:28,120
+[Alexandra Zamfir-Circiu（ZF）] that this work is useful and supported.
+
+367
+00:16:28,520 --> 00:16:30,700
+[Alexandra Zamfir-Circiu（ZF）] None of these activities need to be large.
+
+368
+00:16:31,620 --> 00:16:33,740
+[Alexandra Zamfir-Circiu（ZF）] A short training session can give someone confidence
+
+369
+00:16:33,740 --> 00:16:34,540
+[Alexandra Zamfir-Circiu（ZF）] to open the portal.
+
+370
+00:16:35,060 --> 00:16:37,300
+[Alexandra Zamfir-Circiu（ZF）] A useful answer can prevent them from giving up.
+
+371
+00:16:37,620 --> 00:16:40,040
+[Alexandra Zamfir-Circiu（ZF）] A positive first view can make them want to contribute again.
+
+372
+00:16:40,700 --> 00:16:45,700
+[Alexandra Zamfir-Circiu（ZF）] And together, these touch points help people see that working across teams is actually possible.
+
+373
+00:16:46,460 --> 00:16:50,780
+[Alexandra Zamfir-Circiu（ZF）] And if we invest time in all these activities, we also need to understand whether they're helping or not.
+
+374
+00:16:54,500 --> 00:16:58,040
+[Alexandra Zamfir-Circiu（ZF）] Contribution numbers are useful, but they do not actually
+
+375
+00:16:58,040 --> 00:16:59,220
+[Alexandra Zamfir-Circiu（ZF）] tell the whole story.
+
+376
+00:17:00,300 --> 00:17:01,880
+[Alexandra Zamfir-Circiu（ZF）] Counting contribution is like counting
+
+377
+00:17:01,880 --> 00:17:04,480
+[Alexandra Zamfir-Circiu（ZF）] how many people enter the restaurant without asking them
+
+378
+00:17:04,480 --> 00:17:05,720
+[Alexandra Zamfir-Circiu（ZF）] whether anyone enjoyed the meal.
+
+379
+00:17:05,780 --> 00:17:07,120
+[Alexandra Zamfir-Circiu（ZF）] So we need to ask more questions.
+
+380
+00:17:07,380 --> 00:17:08,000
+[Alexandra Zamfir-Circiu（ZF）] First, reach.
+
+381
+00:17:08,600 --> 00:17:11,640
+[Alexandra Zamfir-Circiu（ZF）] Do the relevant teams know that the portal and the available
+
+382
+00:17:11,640 --> 00:17:12,580
+[Alexandra Zamfir-Circiu（ZF）] project exists?
+
+383
+00:17:13,020 --> 00:17:13,480
+[Alexandra Zamfir-Circiu（ZF）] Then adoption.
+
+384
+00:17:13,720 --> 00:17:16,500
+[Alexandra Zamfir-Circiu（ZF）] Are people finding projects and engaging with the information?
+
+385
+00:17:17,000 --> 00:17:18,140
+[Alexandra Zamfir-Circiu（ZF）] Next, we have experience.
+
+386
+00:17:18,700 --> 00:17:20,280
+[Alexandra Zamfir-Circiu（ZF）] It's contributing clear and welcoming.
+
+387
+00:17:20,580 --> 00:17:21,700
+[Alexandra Zamfir-Circiu（ZF）] Why are people getting stuck?
+
+388
+00:17:22,400 --> 00:17:24,780
+[Alexandra Zamfir-Circiu（ZF）] Are teams actually working together across boundaries?
+
+389
+00:17:25,620 --> 00:17:28,380
+[Alexandra Zamfir-Circiu（ZF）] Is shared development helping teams to solve real problems?
+
+390
+00:17:28,780 --> 00:17:30,940
+[Alexandra Zamfir-Circiu（ZF）] We are still working on how to measure these areas
+
+391
+00:17:30,940 --> 00:17:31,900
+[Alexandra Zamfir-Circiu（ZF）] in a consistent way.
+
+392
+00:17:32,540 --> 00:17:33,660
+[Alexandra Zamfir-Circiu（ZF）] I'm not showing you a dashboard
+
+393
+00:17:33,660 --> 00:17:35,280
+[Alexandra Zamfir-Circiu（ZF）] when inventing success numbers today.
+
+394
+00:17:35,620 --> 00:17:37,400
+[Alexandra Zamfir-Circiu（ZF）] The point is not to measure the things
+
+395
+00:17:37,400 --> 00:17:38,300
+[Alexandra Zamfir-Circiu（ZF）] that helps us improve.
+
+396
+00:17:38,500 --> 00:17:41,020
+[Alexandra Zamfir-Circiu（ZF）] A project is not the same as we use.
+
+397
+00:17:41,300 --> 00:17:46,520
+[Alexandra Zamfir-Circiu（ZF）] A first-cast distribution does not automatically mean that someone will return, and a large
+
+398
+00:17:46,520 --> 00:17:49,600
+[Alexandra Zamfir-Circiu（ZF）] catalog does not always mean that we have a healthy InnerSource community.
+
+399
+00:17:50,060 --> 00:17:52,860
+[Alexandra Zamfir-Circiu（ZF）] Measurement should help us find the weak points in the journey.
+
+400
+00:17:53,460 --> 00:17:54,420
+[Alexandra Zamfir-Circiu（ZF）] Where do people stop?
+
+401
+00:17:54,820 --> 00:17:55,980
+[Alexandra Zamfir-Circiu（ZF）] What information is missing?
+
+402
+00:17:56,620 --> 00:17:59,360
+[Alexandra Zamfir-Circiu（ZF）] Those answers bring us back to the main lesson of the story.
+
+403
+00:18:01,320 --> 00:18:02,300
+[Alexandra Zamfir-Circiu（ZF）] We started with a portal.
+
+404
+00:18:02,300 --> 00:18:06,080
+[Alexandra Zamfir-Circiu（ZF）] We expect that visibility to lead naturally to reuse and contribution.
+
+405
+00:18:06,600 --> 00:18:08,900
+[Alexandra Zamfir-Circiu（ZF）] Then we followed the experience of a real contributor.
+
+406
+00:18:09,300 --> 00:18:12,240
+[Alexandra Zamfir-Circiu（ZF）] And so that there were many steps
+
+407
+00:18:12,240 --> 00:18:14,740
+[Alexandra Zamfir-Circiu（ZF）] between finding a project and actually wanting to do it.
+
+408
+00:18:14,880 --> 00:18:18,560
+[Alexandra Zamfir-Circiu（ZF）] So if you remember three things from today, I would choose this.
+
+409
+00:18:18,820 --> 00:18:21,840
+[Alexandra Zamfir-Circiu（ZF）] First, project needs to be ready for contribution.
+
+410
+00:18:22,260 --> 00:18:23,900
+[Alexandra Zamfir-Circiu（ZF）] People need to understand what a project does,
+
+411
+00:18:24,020 --> 00:18:26,040
+[Alexandra Zamfir-Circiu（ZF）] how to get started, and where to ask for help.
+
+412
+00:18:26,640 --> 00:18:28,600
+[Alexandra Zamfir-Circiu（ZF）] Second, maintainers need time and support.
+
+413
+00:18:29,320 --> 00:18:31,380
+[Alexandra Zamfir-Circiu（ZF）] A good contributor experience depends on how
+
+414
+00:18:31,600 --> 00:18:34,300
+[Alexandra Zamfir-Circiu（ZF）] people who can answer questions, review contributions,
+
+415
+00:18:34,560 --> 00:18:35,840
+[Alexandra Zamfir-Circiu（ZF）] and guide newcomers.
+
+416
+00:18:36,100 --> 00:18:39,120
+[Alexandra Zamfir-Circiu（ZF）] And third, we need to understand the full contributor journey
+
+417
+00:18:39,120 --> 00:18:40,400
+[Alexandra Zamfir-Circiu（ZF）] and keep improving it.
+
+418
+00:18:40,920 --> 00:18:43,140
+[Alexandra Zamfir-Circiu（ZF）] At the TIFF, we have already made practical changes.
+
+419
+00:18:43,920 --> 00:18:46,660
+[Alexandra Zamfir-Circiu（ZF）] As we added filters, categories, improved project cards,
+
+420
+00:18:46,920 --> 00:18:48,600
+[Alexandra Zamfir-Circiu（ZF）] added easier read-me access, and provided
+
+421
+00:18:48,600 --> 00:18:50,760
+[Alexandra Zamfir-Circiu（ZF）] ethic cues, guidelines, and training sessions.
+
+422
+00:18:51,420 --> 00:18:53,240
+[Alexandra Zamfir-Circiu（ZF）] We also know that the work is not finished.
+
+423
+00:18:54,400 --> 00:18:56,740
+[Alexandra Zamfir-Circiu（ZF）] Project readiness, onboarding, maintainer support,
+
+424
+00:18:57,020 --> 00:18:58,920
+[Alexandra Zamfir-Circiu（ZF）] community activities, and measurement are areas
+
+425
+00:18:58,920 --> 00:19:00,900
+[Alexandra Zamfir-Circiu（ZF）] we still want to develop and to improve.
+
+426
+00:19:01,620 --> 00:19:03,360
+[Alexandra Zamfir-Circiu（ZF）] The portal makes collaboration possible.
+
+427
+00:19:03,920 --> 00:19:06,280
+[Alexandra Zamfir-Circiu（ZF）] Community trust and support make it actually real.
+
+428
+00:19:07,100 --> 00:19:09,500
+[Alexandra Zamfir-Circiu（ZF）] And personally, I find it very worrying
+
+429
+00:19:09,500 --> 00:19:11,080
+[Alexandra Zamfir-Circiu（ZF）] when people connect across teams
+
+430
+00:19:11,080 --> 00:19:12,880
+[Alexandra Zamfir-Circiu（ZF）] and realize they do not have to solve
+
+431
+00:19:12,880 --> 00:19:14,320
+[Alexandra Zamfir-Circiu（ZF）] every problem on their own.
+
+432
+00:19:14,960 --> 00:19:17,560
+[Alexandra Zamfir-Circiu（ZF）] And that is when InnerSource becomes more than a portal.
+
+433
+00:19:18,840 --> 00:19:19,280
+[Alexandra Zamfir-Circiu（ZF）] Thank you.
+

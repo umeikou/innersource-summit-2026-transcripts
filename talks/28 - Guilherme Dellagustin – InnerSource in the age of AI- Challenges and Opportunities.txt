@@ -1,0 +1,468 @@
+Let's get started.
+InnerSource in the age of AI challenges and opportunities.
+Hmm.
+What a very specific title, isn't it?
+Not generic at all.
+I mean, super original, so original
+that we already had a talk before in this event
+that also started within InnerSource in the age of AI.
+Is it possible that I was not very sure
+about what I was going to talk about
+when I submitted the talk?
+Well, I'm not going to confirm nor deny that,
+but you will be the judge on whether I could put up
+something very good.
+or innovative to bring to you here.
+So let's start with the agenda.
+Of course, challenges and opportunities,
+that's in the title.
+That's the first topic,
+but I will divide it into four more specific sections.
+What about adoption of InnerSource?
+What about contributions?
+What about how it can be impact awareness or?
+or foster awareness or not, and security,
+which is obviously one very important topic here.
+Then the second part of my presentation,
+I will talk about one very specific opportunity
+that is InnerSource agentic user experience.
+I think this topic is new.
+I think this maybe I'm even coining the term here.
+then bring the takeaways and we'll go into the Q&A.
+So let's start with the challenges and opportunities.
+And as mentioned, I will divide it into four sections.
+So we'll start with InnerSource, in adoption.
+And each of the sections I have divided further
+into the opportunities, the challenges,
+but also potential solutions for these challenges.
+Potential, that's why you see a question mark there.
+There, I may have seen this already in practice,
+but they were not exactly tested,
+all of them and they are not proven.
+So let's start with the opportunities here.
+Well, first of all, with AI,
+people are developing more software,
+more people are developing.
+software now, basically vibe coding. I'm sure you've done it. You saw people doing it in different
+ways. And what this means here, another opportunity or an opportunity that comes from this is that
+we have more things to potentially InnerSource. So a larger addressable market. But with that,
+we have some challenges that come from these opportunities that are first for the people who
+are not developing software before or have not been developing it for a while, we have lack of
+software development experience. And for the people that are developing more stuff, even if
+they were already developers, we may also have the lack of InnerSource experience here.
+And these two things, they create yet another opportunity
+that is experience or expertise as a contribution.
+So this happened to me recently,
+that is a colleague developed a software that.
+He wanted to distribute in the organization,
+but he was not confident that it was good enough
+or that it was according to our compliance guidelines
+and all those things.
+So he asked me for my experience
+or if I could bring somebody to help him review
+the software for publication.
+And that is what I've done.
+And that's why I came with this idea
+that now experience is also one opportunity
+to contribute back.
+Bye!
+And how do we find these opportunities or how do we promote these opportunities?
+There is already at least one potential solution that is documented in Inner
+Source Commons as a pattern that is the Geek Marketplace.
+So now maybe that is one of the things that we need to put there in the Geek
+Marketplace, that is, hey, review my VibeCoded thing and help me
+put it up to the standards that are needed.
+Now some other potential solutions here are of course AI assisted development best practices
+like reusable skills that will tell everybody or allow everybody to reuse this and
+tell their agents how to develop software according to the guidelines of your organization.
+and also.
+AI assisted InnerSource breast practices as reusable skills
+so that they also know how to set it up
+the best way for getting contributions from humans
+and agents, both reading the same documentation.
+Of course, they should not be independent,
+or ideally, they should come as a bundle because you're
+InnerSource AI assisted InnerSource best practices
+should be part of your development best practices.
+And they should ideally be distributed
+to everybody who is developing software
+with the last friction as possible and easy to find.
+So our next topic here is contributions.
+And here, the opportunity that we have
+is that contributing has never been easier,
+meaning more people can now look at source code
+and ask their agents questions about the source code,
+tell them to implement something, and send a pull request.
+But with that come some challenges.
+So first.
+I have tooling that can help me do contributions,
+but can I find how to do it?
+Where is the source code?
+Where are the contribution guidelines?
+Even if I have an agent that assists me,
+can the agent find this?
+Can I tell the agent where to find it?
+And here, the solution is something
+that I will explore a little bit later.
+But I would say it's InnerSource user experience
+or InnerSource agentic user experience.
+We need to think about the InnerSource use cases
+as part of the user experience.
+If they are using or reusing something
+as part of that experience of use and reuse,
+they should be able to easily find how to contribute.
+So we cannot.
+expected just because the source code is open and put on GitHub that they will simply find this.
+AI is not going to intrinsically help here
+if we did not work to give it the pathways
+to find this information.
+So the other challenge here was already addressed
+many times in the event that is too many pull requests
+or unwanted contributions.
+And here,
+Maybe I am also coining a new term here
+that I call defensive InnerSource.
+And what that means is adopting InnerSource
+to prevent unwanted contributions.
+So for most people here that are in the InnerSource game
+already for a while, this is just adopting InnerSource.
+So what's the difference between defensive InnerSource
+and just adopting InnerSource?
+I think it's the intent behind it and focusing on
+documenting what is in scope, what is part of the vision of the project, what is not,
+so that you don't waste, or not you, but the people contributing, don't waste tokens on
+their time creating contributions that will not be accepted.
+And also telling exactly how you want these contributions to be and which contributions
+you want to accept.
+Do you even want code contributions?
+I have seen people documenting that day.
+send me a plan, because coding is not a bottleneck anymore.
+Send me a plan, and then I will check with project management
+if that's OK.
+Then we will implement the code using our own agents.
+But we don't want code contributions coming
+from agents.
+And that was already also a recommendation.
+This has to be clear.
+It should not be ambiguous.
+So we should think about that.
+Then we have, of course, the assisted reviews.
+If you get contributions, you probably
+want to use AI to review the pull requests,
+be them code, be them a plan, or whatever,
+and facilitate the lives of the reviewers.
+But this, I think, it's already taken almost for granted
+or should go without saying.
+But since we are looking to this,
+I thought it would be good to mention.
+Now, one thing that I would like to say
+that it's still a challenge, it's not solved by AI
+and I don't know how to solve this is.
+why to do that to the wInnerSource.
+I mean, not from the contribution side,
+because when people are contributing,
+they usually have a motivation to do so.
+They will get something out of the contribution,
+they will get a feature, they will get a bug fix,
+their lives will be easier after the contribution
+is accepted.
+But for the people accepting the contributions,
+this is where we need to think about incentives,
+because if they don't have the right incentives
+to take something into the.
+scope of their project, something that they will have to maintain afterwards, then there's
+no amount of tokens that you can give people that will solve this issue.
+unless maybe the tokens are the incentives.
+But I didn't actually try that.
+I just like to say that around kind of as a joke, kind of not.
+All right, next part, awareness.
+Here, I think the opportunity is on high-profile internal AI
+projects.
+Every company now I'm sure have AI related projects
+that a lot of people inside your organizations
+are interested in.
+And this is where we could go.
+like go with the hype and have strategic,
+loud and resource adoption on these AI projects,
+basically leading by example.
+And what I mean by loud is not just be open
+for contributions, but make it clear,
+hey, we are in InnerSource
+and this is what InnerSource means.
+So that our people can get in contact with InnerSource
+by using these projects.
+And here a challenge is the teams working.
+on these projects are likely under high pressure,
+even more than the other teams.
+And we will certainly have this kind of situation.
+I don't know who created this comic here,
+but everybody has seen it before.
+No thanks.
+think that you were mostly in the position of the guy with the round wheels,
+but I think that everybody has been in both sides of this situation.
+So we have to be understanding of those teams and what we can do here.
+So first, when you talk to them, be clear of what's in for them.
+You want to get out, uh,
+get something out of this relationship by people learning about InnerSource from
+their adoption, but they have to get something out of it.
+So you have to make that clear.
+And here also offer help to contribute
+the InnerSource adoption.
+Don't just expect them to follow your advice and adopt it,
+but really offer help to set up the contribution guidelines
+to set the settings for them,
+maybe work with them for one or something like that,
+but really effectively contribute here to the adoption.
+And of course, this is kind of,
+together with the what's in for them,
+that is convince product managers.
+They are often the ones that are creating the pressure.
+And if the product managers can buy into the adoption
+of InnerSource and relieve a little bit the pressure
+of the development team, this can also be helpful.
+And here again, these two topics, maybe.
+Defensive architecture, if these teams are under high pressure
+but also receiving pull requests, questions,
+all those things and they have not adopted an InnerSource,
+they don't have a community, they don't have
+a forum where people can help each other
+or they are receiving nonsense contributions,
+you can sell the idea to them
+with this idea of defensive InnerSource.
+So security, here, opportunities.
+Frontier models are very good at finding vulnerabilities.
+So that means that we can use them
+to make our own software more secure.
+But the challenge is this is not an opportunity
+just for ourselves, it's an opportunity for the attackers too.
+And what that means is we can expect an increased impact
+or potentially increased impact if there are.
+code leaks and what that means is.
+security folks are getting more worried about it.
+And when they get more worried about this,
+what they tend to do is advocate more
+for need to know basis.
+I'm not saying this with judgment, it's their job.
+Their job is to reduce risks.
+Our job is to create more information flow
+to promote a cross team collaboration.
+So sometimes there will be a trade off.
+So this can cause more barriers to find information and to contribute to projects.
+And what are solutions here? I would say, first of all, secure it before it leaks,
+but this is usually not something that InnerSource program offices can do by themselves,
+but it's something that we should keep in our minds and help if possible with that.
+Then observe and monitor what's going on on security.
+decide whether you should bring this or not,
+if it's the right time,
+if you have the time to support them,
+if you bring this to avoid any kind of misunderstanding
+and express your concerns.
+It's the thing that if they do go with...
+less visibility reflects transparency, then there will be an impact in collaboration.
+So make that really clear that closing things down is not without its side effects.
+And, of course, again, offer help, if possible.
+Show that you are interested so that this
+can be a good working relationship with them.
+And regarding this, we already do have a pattern.
+I don't think it's published yet,
+but it's in its initial stage for a while.
+And I think it can already be used not
+to address specifically this concern,
+but to address, in general, how to create a relationship
+with the folks.
+since.
+security and work together to balance security and openness.
+Now, InnerSource agentic user experience.
+So I mentioned this a little bit before.
+What is this?
+First of all,
+InnerSource user experience.
+Here I go back a long time
+for when I had my first InnerSource experience.
+That was, we had this internal dashboard called Bridge
+and I was a user of it.
+I knew open source, but I didn't knew InnerSource
+and I needed something out of this dashboard
+that it could not do.
+And what I found out very easily from the user interface
+was a clear invitation to contribute.
+So the use case of turning.
+a user into a contributor was considered as part of the user experience of the software.
+And this is the, let's say, high-level idea of InnerSource user experience, is thinking
+about the InnerSource user stories and use cases when developing the software from a
+user experience perspective.
+And what's happening now is that we do have kind of a new user
+interface.
+It's not really new, but it's getting more popular because
+of large language models.
+And it's even becoming sometimes the ubiquitous user interface.
+And in one side, we do have the user.
+In the other side, what we do have many times
+is reusable skills.
+We have A2A servers and MCP servers
+that this user interface, this harness connects to.
+This here is your work, which is our own harness and...
+chat and user interface, agentic user interface.
+Our customers use it, but we also use it internally.
+So we should look at it from the lenses of open source.
+But what happens here is that behind these things
+that are reused by our chat,
+the reusable skills and servers,
+there may be hopefully.
+uh, InnerSource projects. So these things are being maintained by other
+people and maybe they made it open for open source for contributions for
+InnerSource. But can the internal user discovered this?
+through our chat here.
+So first question, how can the user find
+about the opportunities to contribute from this UI?
+And second question, can the user propose
+a contribution directly from this UI?
+So this is the novelty that I think I'm bringing here
+where I'm going to kind of demo something,
+not really demo, it's screenshots, but it is demoable,
+it is real, it's just for the sake of time.
+What I have done here to test.
+this is to create a demo MCP server that is an InnerSource
+projects catalog.
+This is just a demo scenario, but it's not
+what I am really demoing.
+What I'm really demoing here is that the user
+will ask something that can't be done with what
+the server offers right now, so it's a missing feature.
+And the user interface or agentic harness
+will inform the user that the feature is missing,
+but also that contributions are welcome and offered to propose
+and implement that.
+contribution and do the implementation for us.
+So how does this look like?
+We do have an internal user and this internal user
+is wondering, can I find projects
+to which I can contribute?
+So...
+He asks, or she asks, they ask the chat,
+list projects to which I can contribute at SAP.
+So next thing, we do have a list of projects
+coming out of the chat.
+This list of projects is coming from our InnerSource project
+server.
+But you can see that it has a number of forks here.
+But our user thinks, well, I want that this sorted by stars.
+So next thing we ask, sorted by stars.
+And what we get back is that the project,
+the data returned by the server
+doesn't have the star fields, only forks and name.
+And...
+Typically, if you don't tweak your server in some way,
+this is where you stop.
+There is no way to get to the point
+where you do a feature request or anything like that.
+But in our case, we have instrumented
+our InnerSource project, MCP server here,
+to tell, hey, we accept contributions.
+Would you like to go on and propose this contribution?
+So I'll say yes.
+And here, what the chat gets from the MCP server
+are instructions on how to contribute.
+So it tells the user,
+this is how you should do a contribution,
+read the contribution guidelines,
+clone the repository, so on, so on.
+And it offers, should we do that?
+And then I say, yes.
+And what happens next is my harness here
+looks at the contribution guidelines.
+checks the source code, performs a contribution,
+and sends a pull request directly
+to the repository source code.
+How was this enabled?
+And this is an experiment.
+It's not the solution, but it's one way
+I found how to do this so that we can start this discussion.
+So first, these are four layers, and they
+were implemented with AI, of course,
+even helped me with the ideas here.
+First server instructions, these are passed to the harness,
+which then goes to the LLM.
+in the discovery part of the handshake with the MCP server.
+Then declared capabilities on two responses.
+So every response like the list of projects that come
+also comes with declared capabilities saying,
+I am open for contributions.
+I can sort it by this and this and that.
+Then an executable action that is the server
+offers an additional tool called proposed contributions
+to increase the chances that there will be an action
+to be done.
+done, and loud actionable failures.
+If I say, please sort it by stars, and that's not
+supported, then instead of an error message,
+it will respond back saying, this is not supported,
+but we welcome contributions, and here's what to do.
+So we are driving the harness to steer also the user
+into contributing missing features,
+so also bringing in their source awareness and
+promoting a culture of collaboration.
+Here, I would say there are side effects
+or there are things that I expect to be an issue,
+like context pollution.
+This came from a colleague that gave me feedback.
+There is only so much attention to give even for machines.
+And this is something that we need to think of
+in these scenarios that is.
+Yes, we are using the context
+and we are competing for the usage with other things.
+So when we adopt this, we have to be mindful of that.
+It is a trade-off.
+So it is demoable.
+If you want to try that out with your own harness.
+whichever harness that supports MCP server,
+please scan the source code.
+I'll post a link in the chat later,
+and then you can try it out.
+But please understand that this is just proof of concept.
+Think about not how to solve it,
+but about the question, how we can enable
+this type of user experience.
+with agentic solutions.
+That's the most important thing,
+and that's a discussion we should have as a community.
+All right, so key takeaways.
+AI brings a lot of opportunities,
+but the effort is required to maximize the value out of them.
+It doesn't solve all the problems.
+That's the second one.
+The intrinsic benefits of AI do not
+solve all InnerSource challenges.
+We really still need to put a lot of effort
+from the side of the InnerSource program offices
+or OSPOS that are driving InnerSource.
+And last one, user experience.
+InnerSource user experience is still relevant.
+This is a problem we had not solved yet before AI,
+but it's still relevant in AI, and we should discuss this.
+We should discuss how to bring the InnerSource user
+stories, the InnerSource use cases,
+into the overall user experience of what we are delivering here
+so that people learn that they can contribute
+and also learn about InnerSource
+through the usage of the things or what they reuse.
+Final thing here, one quote from a colleague
+that asked me for information
+and I told him the information,
+but I also told him,
+hey, in the future you will be able to find that information
+onto Wax with AI.
+And he said,
+I would always appreciate the chance to reach out to you in person to wax is no replacement
+for a great colleague and it never will be.
+So I think we need to keep an eye on the need for human connection.
+And I think this was also mentioned here before in another presentation that is in their source
+can erode relationships.
+I think it was from Claire, great presentation.
+And this goes into that direction.
+and we should always keep an eye on that and think.
+How can?
+we mitigate that or even revert the situation and use AI to promote relationships.
+And that's, I think, one role or one task that is left for us because it's very related
+to InnerSource and we cannot expect other people to solve that for us.
+So with that, thank you very much.

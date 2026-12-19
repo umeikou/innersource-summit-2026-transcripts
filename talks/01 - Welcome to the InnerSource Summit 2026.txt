@@ -1,0 +1,494 @@
+Ladies and gentlemen, welcome to the InnerSource Summit 2026.
+My name is Shane Coughlan and I'm the vice president of InnerSource Commons.
+I'm one of the members of the board.
+As a little bit of background, I've been doing open source
+and I've been helping companies with open innovation
+for about 20 years now.
+A lot of that work in practice has been about
+starting with InnerSource, building up from there
+and trying to create ways to have internal
+and eventually external innovation occur.
+Now this year we have a very exciting schedule for you.
+This is an event that will run for approximately 20 hours.
+And in the next few slides,
+I'm going to give you details of how we're organizing it
+and how you can not only be a part of the audience,
+but be part of the interactive nature of the event.
+Now, this year, the theme is InnerSource in motion and navigating these shifting tides.
+In the next few slides, you'll find out how and why that's an important, indeed critical
+aspect of where InnerSource is going next.
+InnerSource Commons and the InnerSource community are a remarkable achievement.
+of bringing people together to talk about how innovation can occur in companies
+in a way that is not siloed. The value of that, the value of this community
+is immense and it is just fantastic to have you here as part of the audience.
+Now,
+I must thank our sponsors this year.
+Our silver sponsors, SAP, Airbus, and Dataev.
+Our bronze sponsors, Port and Mitsubishi Electric.
+And a special shout out to Mitsubishi Electric
+here in APEC.
+These companies are companies that are
+very, very keen on innovation
+and being at the forefront of where it's going.
+And as we approach the shifting tides of innovation
+as AI, for example, becomes critical,
+the support of these companies for the InnerSource Commons,
+the work they do to help build our community
+is utterly critical.
+It's a very special thing to have the shoulders of giants
+to bring this community forward and to ensure
+that this event, by way of example,
+is able to come to you.
+These are the greatest number of sponsors
+we've ever had for the event, and our appreciation
+is very deep indeed.
+Speaking of appreciation, we also need to talk about the InnerSource Commons Foundation sponsors.
+Apart from this event, the InnerSource commons is doing many things around the world to support open
+innovation. The sponsors of the foundation are critical to this. They help fund operations,
+they help provide insight.
+they help provide the support that we need
+to deliver activities around the world.
+Our partners include Analog Devices,
+Microsoft, GitHub, and IBM.
+Our supporters include SAP, Bosch,
+Mercedes-Benz, Red Hat, Comcast, and Capital One.
+Their activities in supporting us help ensure that the InnerSource Commons is freely available
+for everyone. In itself, that is a remarkable achievement. Not only embracing internal
+innovation, thinking about how open innovation can occur in InnerSource,
+but helping the community at large benefit from that
+is a remarkable, notable, and worth celebrating.
+Now, we must thank the people behind this event.
+This event is enormous,
+crossing 20 hours and three continents.
+Organizing this event is no small thing,
+and the people doing so.
+I think we should applaud immediately and keep applauding them as we enjoy 20 hours
+of programming.
+So Michaela Eller is a great supporter and a great leader of this event.
+Olive Cannon, who has done so much in the background to bring it to life.
+Jeff Bailey, who is a remarkable person.
+working day and night to support InnerSource.
+Winner Bright, Katie Chutes, Russ Rutledge,
+Paul Bershchek, and Mia Westerman
+are all worthy of comment.
+I want to give a special call out to Katie,
+Operations Director, helping to do things in the background
+to keep all the plates spinning.
+And of course, Russ.
+who tirelessly works as our executive director.
+Everyone on this slide is very special.
+Everyone on this slide
+is the reason that we have this event.
+The companies they work for,
+for instance, EY and Nike,
+are also deserving of special credit
+for allowing them to spend their time
+on something like this.
+to help a community grow.
+And I think it's worthy of note that these people
+working to organize this event
+are based all around the world,
+reflecting the international nature of what we do.
+Now our moderators, the people who will be helping
+introduce the talks, helping to introduce.
+what we call the postcards,
+where we'll have little additional insights
+are of special note as well.
+People who moderate are the people who carry an event.
+Matt Coby, Mishari Macbill are helping us in APEC,
+helping ensure that the next few hours of talks
+are delivered to you with great cheer.
+great enthusiasm, and of course, the optimism
+that we all share around innovation.
+You should feel entirely open to embrace their work
+and to, for instance, participate in the Q&As
+that they will run.
+Without our moderators, we wouldn't have this event,
+this community, and of course fundamentally,
+wouldn't have InnerSource commons without this type of contribution. Now
+before we begin some of the admin stuff we are live which means of course that
+the next 20 hours following the Sun will be based on the fact that we're doing
+our best but if anything goes wrong bear with us. We do have a plan
+contingencies, and if there's any technical hiccup,
+we'll deal with it.
+We're going to have these little postcards occurring
+from the community, board, and foundation members
+in between the main sessions.
+They are little additional things that can help inspire,
+provide insight, and hopefully provoke conversation.
+Now, for obvious reasons, there's no lunch break.
+This is a long event and there's no one place in the world
+that we can say is lunchtime.
+People watching this event are everywhere.
+So manage your own schedule, pop in and out as needed.
+And if you miss a talk, don't worry.
+We are recording the individual talks,
+though not the Q&A.
+Now, our moderators will introduce each speaker.
+They'll run the Q&As and the postcards.
+As I mentioned, they are a critical part of what we do.
+And of course, they are the faces of carrying the event.
+Now, we do have a code of conduct.
+It applies all day in every session in everything we do
+and in the comments of the event.
+Not only is that a normal part of all modern events,
+it's a critical part of making sure
+that everyone feels welcome
+and that we are fully inclusive.
+Q and A, this is something
+that I think is a little bit special.
+Events should not be static.
+We should have the ability to lean in,
+ask questions and obtain answers.
+These are perhaps.
+the hallway track of a live event.
+So you can ask questions in the comments at any time
+and your moderator will bring them to the speakers.
+Everything that is happening in the Q&A
+is under Chatham House Rule.
+What that means is that you can use the knowledge
+that you obtain, but you don't reveal who said what
+or where they work.
+Because those comments are a free-form discussion,
+they're not people taking a strong personal stance
+or a strong professional stance.
+They are the brainstorming.
+The Q&A is not recorded.
+It is live.
+So it is one of the critical parts
+of enjoying the conference
+and being part of where we're going.
+Now, there is something that we call the InnerSource Digital
+Passport, and this is about engagement around the event.
+And it has prizes involved, so we are encouraging engagement
+with actual things.
+You earn stamps for being part of the event,
+engage with the calls, help share the event.
+We are tracking your stamps.
+We are tracking the information.
+And these little stamps based on your interaction
+and supporting the event will be part
+of getting you those prizes.
+We will be having prizes for each of the three continents
+that the event is running on.
+You'll see a QR code up on the screen.
+That'll help you participate and win.
+It's a little bit of fun to help you enjoy the show
+and get a little bit extra as we go.
+Now, our APEC speakers,
+we have a wonderful lineup for you today.
+Yuji Sanada from Mitsubishi Electric,
+Mishari McBull, who's there
+from his Mishari.net representation,
+Sudeep Poonami from NatWest.
+Wiki Lee from HSBC, Yoshitake Kobayashi from Toshiba,
+Jerry Tan from Kopu, Alexandra Zamfir-Circiu from ZF Group.
+Everyone there is full of knowledge, enthusiasm,
+capability, and experience.
+We're very fortunate to have them as our speakers
+in this part of the event.
+You can see our schedule on the screen.
+This opening, of course, is taking place from 12.30 until 1 o'clock Japan Standard Time.
+And the schedule that you see on the screen is all based on Japan Standard Time.
+It is the APEC schedule.
+We will have the full schedule on the website where you can see where we are on each continent.
+and see all of the wonderful speakers across 20 hours.
+UG Sonata will be opening this event
+with the keynote, Hidden Barriers to Open Source.
+We will have Alexandra Zamfir-Circiu
+closing the APEC session
+with why great open source portals fail
+and how to avoid it.
+In between that, lots of great speeches.
+I'm going to highlight one speech,
+Yoshitake Kobayashi's speech,
+InnerSource in the Age of AI,
+Rediscovering the Source in InnerSource.
+That talk is an example of something that perfectly fits
+our main theme of the overall conference,
+the Shifting Tides.
+Indeed, all of the talks, all over our event,
+are touching on that core theme.
+So you can expect everything to be tied together
+in knowledge and, of course, in inspiration.
+Now, InnerSource Commons itself,
+I want to give you a little bit of background on it
+in case you're new here.
+It is a member-owned nonprofit.
+It was founded, well, gosh, 2015,
+where, if you think about it, it was
+a moment of great innovation.
+But since then, we've accelerated.
+We're now 11 years in to helping open innovation inside companies,
+taking things further, encouraging people to do more.
+There are over 4,000 practitioners of InnerSource, over 1,000 organizations.
+Membership in our foundation is key.
+Members own and govern the foundation, a little bit like shareholders in a company.
+It's free for individuals, and new members are elected each year.
+The community and the community activities
+are open to everyone, not just members.
+But membership is a very important part
+of supporting InnerSource
+and supporting the InnerSource Commons.
+Now we have some new foundation members
+to celebrate and welcome.
+I think we always look at the encouraging growth
+of having new ideas and new innovation.
+So I want to thank Frederick Sikot-Moray from Airbus,
+Jenna Ritten from IBM,
+Michaela Eller, of course, from EY,
+and Shingo Oidate from Mitsubishi Electric.
+Each of these individuals has contributed inspiration
+to InnerSource Commons
+and to the InnerSource movement as a whole.
+I am a great believer and everyone that works alongside me is a great believer in celebrating
+the individuals because the individuals are the community and the community is the strength
+and key to InnerSource succeeding.
+It's the strength and key to all open source, InnerSource and open innovation.
+People.
+Always people are the center of what we do.
+We not only must not forget that, but always celebrate it.
+Now, we want you to get involved
+in the InnerSource Commons, and this is a critical point.
+What we do is something that is open to everyone.
+which is potentially shared to everyone,
+and of course, helpful to everyone.
+The more people who know about the InnerSource Commons,
+the more people who can be part of our foundation,
+who can take part in our activities,
+the more benefit we spread.
+At a fundamental level,
+we believe in the value of InnerSource.
+We believe in the value of open innovation.
+We believe in the values of individual inspiration.
+We want you to be active participants
+in spreading that word.
+We have community calls, next one is on December 15th,
+where people can share ideas and notes,
+where people can share.
+the type of inspiration that leads to genuine,
+impactful change that helps individual companies,
+that helps whole sectors,
+that helps everyone in the world
+who benefits from innovation.
+InnerSource is one of the first steps that companies take
+to understanding that silos are not the key to...
+the most effective path towards innovation.
+That collaboration across departments, across teams,
+allows sparks of inspiration.
+Now, you'll find us on LinkedIn,
+where of course you can benefit from following us
+and seeing what we're up to,
+but you can also actively help.
+by sharing the information that we post.
+Individuals sharing posts on LinkedIn
+is always a more powerful thing
+because people trust people.
+Side note, LinkedIn nowadays has a lot of AI stuff on it
+and a lot of noise.
+I think that a sincere message from an individual sharing something useful from, for example,
+the InnerSource Commons Foundation cuts through the noise and it gives people genuine inspiration,
+It gives people genuine support in their journey
+as they try to do things that.
+support their own imagination, their own enthusiasm, but also that of others.
+Now we have a new website and it's in multiple languages. We've done a lot of work on making
+our message clearer and making it more impactful. We would love you to do two things. Explore our
+website and potentially benefit from it, we're fairly confident.
+it will help you on your InnerSource journey, but also share that website with others. When people
+say, what is InnerSource? Why should I care about it? Tell them to have a look at the website. It's
+the onboarding ramp for anyone, people familiar with InnerSource, but also those who are not.
+Now, we have a Slack,
+so if people want to get in on a conversation
+which can be active between individuals,
+you can join that.
+Everyone is very welcome to be part of it.
+And Katie Shoots, our community ambassador,
+will be welcoming you and providing support
+on that conversational journey.
+In other words,
+There are a lot of ways to get involved.
+Choose one, choose two, choose them all.
+We're here for you.
+And you, of course, are here for us.
+Now, we have some new initiatives.
+We are doing things around AI.
+I alluded to that already.
+One of the important things we're doing
+is the InnerSource AI Capture Rate Initiative.
+This is about benchmarking AI reuse,
+validating the AI capture rate model,
+and helping to quantify InnerSource impact
+on AI efficiency and spending.
+I think it's no exaggeration to say
+that that's one of the most important things
+in the industry's.
+that are using technology today.
+And that's every industry.
+Everyone is either experimenting or using AI.
+Everyone is benefiting from it, but everyone
+is facing the question of how efficient are we
+and how much are we spending?
+How do we delineate getting efficiency
+without spending too much money?
+Now we're helping to quantify how InnerSource supports that.
+The benchmarking, explanation of the impact,
+and then sharing that information with the community.
+We want you to help work with us on that topic.
+We want you to define the benchmark for AI reuse.
+There's an email on the screen.
+where you can talk to our AI capture rate team.
+And by using that, you will be part of perhaps doing
+the most important thing this year
+and in the years ahead for InnerSource.
+There can be no doubt that we will be intertwined with AI
+for many years to come.
+There can be no that AI will have a positive impact.
+on many aspects of innovation,
+but there can also be no doubt
+that we need to manage it effectively.
+InnerSource will be a critical part of that,
+and you will be a critical of InnerSource.
+Now, I wanted to highlight the community.
+I've mentioned community a few times in my speech today,
+and that's because...
+In my 20 years dealing with different parts
+of open innovation, the true heart has not been money.
+It hasn't been products.
+It hasn't been services.
+The true part has been the community.
+That continues to be true.
+And it's very true of InnerSource.
+Whereas we break down silos, we need individuals.
+communication between individuals
+and trust between individuals.
+Now in APEC, we're very fortunate to have active
+and inspirational local chapters.
+I am of course familiar with these.
+I live in Japan and I am encouraged, enthusiastic
+and inspired by what happens
+with the InnerSource China community.
+and the InnerSource Japan community.
+These photographs give an indication,
+but not full justice to the enthusiasm,
+the energy, the contribution,
+and the knowledge of the people involved.
+Of course, each community is very different.
+It suits the local market.
+And that's the point.
+The whole point is that,
+InnerSource, open innovation, collaboration can be different in different countries and
+different cultures. That's why a homogenous whole is not the key to community. The key
+to community is bringing people together and allowing them to communicate in their languages
+with their cultural aspects.
+and then to build bridges. Build bridges across countries and across continents.
+If you want to start your own local chapter, we don't just encourage it, we actively support it.
+So email local at InnerSource Commons.org to get started. Of course, our team will
+be responsive to you. Our team will cheer you on.
+and we will welcome you.
+And so will our other local chapters.
+Everyone loves a new part of the community coming to life.
+Now we have some InnerSource news from APEC.
+I just want to touch from that
+as we're approaching the end of my introduction.
+One of the things, our approach to adopting AI,
+Commonwealth Banks, JNAI Playbook.
+it draws on the InnerSource and that's one of the things that I think we can usefully do in this
+field. We can help people understand how InnerSource and AI is intertwined in the modern age.
+We can provide practical case studies like this which help people get grounded. What is
+company doing? Why is it doing it?
+What are the advantages and disadvantages that they've found?
+As we share these things, we will
+become increasingly confident that we
+have found the right mix, the right approach
+to use AI to support innovation.
+We will, of course, be optimizing
+how InnerSource does this.
+And we are confident that InnerSource is.
+and shall remain at the core.
+Now the Japan Digital Agency has also been both aware
+of the innovation supported by InnerSource
+and supportive of it.
+So for instance, during an expert committee member meeting,
+there was a comment made
+that looking at international best practices,
+we often see work start with InnerSource.
+first and then open up if it looks promising.
+That has been my personal experience as well.
+What we start in InnerSource often becomes open source.
+What we start with internal innovation
+often becomes external innovation.
+One of our privileges is to help support that journey,
+to help people do more.
+and then to help people help others.
+Another spotlight for the region here in EMEA.
+We have some local chapters
+that some of you might be aware of.
+For example, Frederic Sycomore
+has started the French Innocence chapter.
+The next session, by the way,
+will take place on November 14th,
+so that's right around the corner.
+I would also like to call out the FOSS Backstage Event.
+And that's an event where many InnerSource people will meet.
+Happens in Berlin.
+And I can wholeheartedly recommend this event.
+At this point, it's my favorite conference of the year.
+Just the right size and awesome people.
+And it turns out we also have a lively community in Africa,
+which is headed by Regina and Ken Schorr.
+And we also see many of our African community members in the Berlin Summit, by the way.
+If you are interested in sharing, or sorry, in starting a local chapter yourself,
+also please reach out to Mia Westermann, her email should be in the chat right now.
+The United Nations has run an 8-week InnerSource accelerator.
+So there were 100 people from 40 offices and entities,
+and they built 15 prototypes.
+And what I think is really cool that two of those
+are actually now live in the UN missions in Cyprus
+and South Sudan.
+So that's the reach that InnerSource can have.
+And our case study is on the InnerSource Commons website and Omar Muzin will tell the
+story himself at 12.30 this morning.
+We now have our local chapters highlighted on our LinkedIn.
+And I want to just take a minute to talk about two, I know we have other chapters, but two
+really fantastic groups in the Americas.
+We have a Portland
+chapter that held its first meetup in January and is having in-person meetups with regularity
+that's led by Jeff of Nike.
+So if you are local to the Portland area, please look it up.
+You can learn more either in our Slack channels and or in our LinkedIn page.
+And then the other chapter that I want to talk about is InnerSource in LaTam.
+Some of these faces may look familiar to you,
+Galerme and Tiago Fernando,
+they have been leading kind of this virtual meeting
+to discuss trends in AI, trends in InnerSource,
+new challenges and ways to face those challenges together.
+They meet online every month.
+So if you are in the Latam region,
+I encourage you to join this meetup.
+It's a great conversation and a wonderful opportunity.
+Now, I'm going to hand over in just a moment
+to Matt Coby, who is our moderator
+and will be carrying you through the journey today
+as you address InnerSource and as you address
+what's happening in APEC.
+He is going to be the key.
+of all the talks coming forward,
+he's going to be the center point
+of what's happening in the early part of our APEC meeting.
+It's an honor and a privilege to have had a chance
+to open this event for you.
+I'm just one tiny part.
+of the InnerSource movement.
+I'm a tiny part of the open innovation movement.
+I'm a tiny of contributing to things
+like open source as well.
+20 years in the industry of innovation
+has taught me one thing.
+And that is that you can have a tremendous impact.
+One person can do more than they think.
+especially with persistence
+and continuing to lean into innovation.
+I'm so glad that we have a wonderful lineup of speakers
+and I'm so glad
+that Matt can carry you through that discussion.
+Thank you very much for your time and enjoy the show.

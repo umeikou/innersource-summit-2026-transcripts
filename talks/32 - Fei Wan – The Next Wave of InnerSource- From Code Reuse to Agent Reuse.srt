@@ -1,0 +1,1252 @@
+1
+00:00:05,500 --> 00:00:06,260
+[Fei Wan（Comcast）] Hello, everyone.
+
+2
+00:00:07,160 --> 00:00:07,960
+[Fei Wan（Comcast）] My name is Fei Wan.
+
+3
+00:00:08,320 --> 00:00:10,900
+[Fei Wan（Comcast）] I'm a distinguished architect at Comcast.
+
+4
+00:00:13,580 --> 00:00:18,460
+[Fei Wan（Comcast）] My focus is on the agentic, my focus
+
+5
+00:00:18,460 --> 00:00:20,360
+[Fei Wan（Comcast）] is on the cross-organizational problems
+
+6
+00:00:20,360 --> 00:00:23,880
+[Fei Wan（Comcast）] and the AI native SDLC transformation.
+
+7
+00:00:24,880 --> 00:00:26,660
+[Fei Wan（Comcast）] I'm also an InnerSource Commons member.
+
+8
+00:00:27,400 --> 00:00:31,060
+[Fei Wan（Comcast）] I've been involved in the InnerSource Commons community
+
+9
+00:00:31,060 --> 00:00:32,240
+[Fei Wan（Comcast）] since the pandemic.
+
+10
+00:00:32,740 --> 00:00:35,920
+[Fei Wan（Comcast）] It's been a great pleasure sharing and learning
+
+11
+00:00:35,920 --> 00:00:38,520
+[Fei Wan（Comcast）] from each other in the InnerSource community.
+
+12
+00:00:38,840 --> 00:00:42,600
+[Fei Wan（Comcast）] I've learned a lot and also met a lot of great folks.
+
+13
+00:00:43,660 --> 00:00:47,720
+[Fei Wan（Comcast）] So today I will talk about the next wave of InnerSource
+
+14
+00:00:48,320 --> 00:00:50,960
+[Fei Wan（Comcast）] from code reuse to agent reuse.
+
+15
+00:00:54,800 --> 00:00:57,600
+[Fei Wan（Comcast）] Last year, last November specifically,
+
+16
+00:00:57,920 --> 00:01:01,900
+[Fei Wan（Comcast）] I gave a talk about reimagining the InnerSource
+
+17
+00:01:01,900 --> 00:01:03,740
+[Fei Wan（Comcast）] at agentic AI error.
+
+18
+00:01:05,000 --> 00:01:07,760
+[Fei Wan（Comcast）] Last November was pretty much the time
+
+19
+00:01:07,760 --> 00:01:09,960
+[Fei Wan（Comcast）] when we noticed things were changing.
+
+20
+00:01:11,000 --> 00:01:14,320
+[Fei Wan（Comcast）] The agentic harness were getting powerful,
+
+21
+00:01:15,000 --> 00:01:17,280
+[Fei Wan（Comcast）] and the models were getting really smart.
+
+22
+00:01:18,200 --> 00:01:25,060
+[Fei Wan（Comcast）] So last year, I talked about how we could use those agentic workflows that are portable across
+
+23
+00:01:25,060 --> 00:01:33,560
+[Fei Wan（Comcast）] different tools to apply the company rules to make those pay books executable. And also, of course,
+
+24
+00:01:33,800 --> 00:01:41,440
+[Fei Wan（Comcast）] rubrics that usually we have to read and score, all of those can become agentic workflows to make
+
+25
+00:01:41,440 --> 00:01:42,280
+[Fei Wan（Comcast）] and executable.
+
+26
+00:01:43,900 --> 00:01:45,440
+[Fei Wan（Comcast）] One year went by.
+
+27
+00:01:46,420 --> 00:01:49,440
+[Fei Wan（Comcast）] So now we actually know what I was
+
+28
+00:01:49,440 --> 00:01:53,180
+[Fei Wan（Comcast）] referring to as the agent workflows got an official name.
+
+29
+00:01:53,480 --> 00:01:54,980
+[Fei Wan（Comcast）] It's the agent skills.
+
+30
+00:01:55,740 --> 00:01:59,860
+[Fei Wan（Comcast）] I think you have heard many talk about the agent skills today.
+
+31
+00:02:00,840 --> 00:02:03,100
+[Fei Wan（Comcast）] This is an open standard from Entropic.
+
+32
+00:02:04,560 --> 00:02:07,400
+[Fei Wan（Comcast）] When this is an open standard, it means pretty much
+
+33
+00:02:07,800 --> 00:02:11,640
+[Fei Wan（Comcast）] All the agentic harness support this method,
+
+34
+00:02:12,940 --> 00:02:17,140
+[Fei Wan（Comcast）] regardless what is Cloud Code, Codecs, GitHub Copilot, Cursor.
+
+35
+00:02:17,520 --> 00:02:20,940
+[Fei Wan（Comcast）] All of those agentic harness support the agent skills.
+
+36
+00:02:21,980 --> 00:02:26,700
+[Fei Wan（Comcast）] And this makes it possible to really turn the expertise
+
+37
+00:02:26,700 --> 00:02:28,680
+[Fei Wan（Comcast）] to be executable.
+
+38
+00:02:29,600 --> 00:02:31,520
+[Fei Wan（Comcast）] And when we have the InnerSource community
+
+39
+00:02:31,520 --> 00:02:33,360
+[Fei Wan（Comcast）] coming together to collaborate,
+
+40
+00:02:34,020 --> 00:02:37,780
+[Fei Wan（Comcast）] we can get to the reuse at the enterprise scale
+
+41
+00:02:37,780 --> 00:02:39,280
+[Fei Wan（Comcast）] with a high quality.
+
+42
+00:02:42,500 --> 00:02:44,640
+[Fei Wan（Comcast）] You might wonder, what is agent skills?
+
+43
+00:02:45,020 --> 00:02:46,340
+[Fei Wan（Comcast）] We've heard about that a lot.
+
+44
+00:02:46,780 --> 00:02:48,780
+[Fei Wan（Comcast）] So this is the open standard.
+
+45
+00:02:49,400 --> 00:02:53,140
+[Fei Wan（Comcast）] It's a reusable kind of package for expertise.
+
+46
+00:02:54,360 --> 00:02:57,800
+[Fei Wan（Comcast）] Let's use architecture discovery as example.
+
+47
+00:02:59,980 --> 00:03:02,360
+[Fei Wan（Comcast）] The folder name is architecture discovery.
+
+48
+00:03:02,560 --> 00:03:05,180
+[Fei Wan（Comcast）] So that becomes the name of this agent skill.
+
+49
+00:03:06,200 --> 00:03:10,900
+[Fei Wan（Comcast）] And within this folder, you must have a skill.markdown file.
+
+50
+00:03:11,640 --> 00:03:12,920
+[Fei Wan（Comcast）] This is a required file.
+
+51
+00:03:13,580 --> 00:03:18,080
+[Fei Wan（Comcast）] It has the metadata to tell the agent what the skill is about,
+
+52
+00:03:18,760 --> 00:03:20,220
+[Fei Wan（Comcast）] what kind of problem it can solve.
+
+53
+00:03:21,360 --> 00:03:26,240
+[Fei Wan（Comcast）] It also has the sections for the instructions telling the agent
+
+54
+00:03:26,240 --> 00:03:30,200
+[Fei Wan（Comcast）] how to execute this when this agent skill is being invoked.
+
+55
+00:03:31,700 --> 00:03:35,700
+[Fei Wan（Comcast）] It also has a set of optional folders, for example,
+
+56
+00:03:35,900 --> 00:03:38,740
+[Fei Wan（Comcast）] the scripts, the references, the assets.
+
+57
+00:03:40,160 --> 00:03:47,420
+[Fei Wan（Comcast）] These include executable scripts or additional information.
+
+58
+00:03:47,600 --> 00:03:51,980
+[Fei Wan（Comcast）] The references, the examples, or templates, a lot of things
+
+59
+00:03:51,980 --> 00:03:55,400
+[Fei Wan（Comcast）] that you can add in the skill directory.
+
+60
+00:03:55,900 --> 00:03:57,560
+[Fei Wan（Comcast）] to make this comprehensive.
+
+61
+00:03:58,460 --> 00:04:01,860
+[Fei Wan（Comcast）] So you might think this is just like, hey, one agent skill.
+
+62
+00:04:02,060 --> 00:04:04,400
+[Fei Wan（Comcast）] It can do pretty sophisticated stuff.
+
+63
+00:04:06,280 --> 00:04:08,140
+[Fei Wan（Comcast）] Why does this matter for InnerSource?
+
+64
+00:04:08,420 --> 00:04:10,460
+[Fei Wan（Comcast）] Because we see a lot of similar patterns.
+
+65
+00:04:12,220 --> 00:04:15,260
+[Fei Wan（Comcast）] This is kind of portable because this is open standard,
+
+66
+00:04:15,340 --> 00:04:17,980
+[Fei Wan（Comcast）] so you can use on all sorts of coding harness.
+
+67
+00:04:18,600 --> 00:04:22,320
+[Fei Wan（Comcast）] Cloud, Code S, GitHub Copilot, anything.
+
+68
+00:04:22,820 --> 00:04:26,020
+[Fei Wan（Comcast）] When the big company sometimes has multiple tools
+
+69
+00:04:26,020 --> 00:04:29,280
+[Fei Wan（Comcast）] in adoption, this is one method that you
+
+70
+00:04:29,280 --> 00:04:33,620
+[Fei Wan（Comcast）] can share across the teams working for all those tools.
+
+71
+00:04:35,920 --> 00:04:39,480
+[Fei Wan（Comcast）] Secondly, these files are reviewable.
+
+72
+00:04:40,300 --> 00:04:42,880
+[Fei Wan（Comcast）] Markdown files, those are just plain text files
+
+73
+00:04:42,880 --> 00:04:44,120
+[Fei Wan（Comcast）] with some syntax there.
+
+74
+00:04:44,600 --> 00:04:45,740
+[Fei Wan（Comcast）] Everyone can read it.
+
+75
+00:04:46,000 --> 00:04:49,400
+[Fei Wan（Comcast）] The scripts, just like the code we have in InnerSource,
+
+76
+00:04:49,960 --> 00:04:54,120
+[Fei Wan（Comcast）] this entire thing can be kept in GitHub or other version
+
+77
+00:04:54,120 --> 00:04:56,180
+[Fei Wan（Comcast）] control system to manage that.
+
+78
+00:04:56,880 --> 00:05:00,520
+[Fei Wan（Comcast）] We can, of course, also do pull requests, create issues,
+
+79
+00:05:00,840 --> 00:05:03,540
+[Fei Wan（Comcast）] just as how we do InnerSource management.
+
+80
+00:05:05,000 --> 00:05:07,020
+[Fei Wan（Comcast）] And because this has the optional folders,
+
+81
+00:05:07,200 --> 00:05:09,000
+[Fei Wan（Comcast）] so this is also very extensible.
+
+82
+00:05:09,380 --> 00:05:11,100
+[Fei Wan（Comcast）] You can add more examples.
+
+83
+00:05:11,500 --> 00:05:15,820
+[Fei Wan（Comcast）] You can have reference materials to help the users or the user's
+
+84
+00:05:15,820 --> 00:05:17,460
+[Fei Wan（Comcast）] agent to know how to use this.
+
+85
+00:05:21,800 --> 00:05:24,780
+[Fei Wan（Comcast）] Let's use one specific example.
+
+86
+00:05:25,100 --> 00:05:27,440
+[Fei Wan（Comcast）] Again, I will use the architecture discovery.
+
+87
+00:05:28,520 --> 00:05:31,660
+[Fei Wan（Comcast）] So now imagine you got this agent skills that's
+
+88
+00:05:31,660 --> 00:05:34,100
+[Fei Wan（Comcast）] being shared with the teams in the company.
+
+89
+00:05:35,100 --> 00:05:39,380
+[Fei Wan（Comcast）] So you run into a code base that you
+
+90
+00:05:39,380 --> 00:05:40,720
+[Fei Wan（Comcast）] have to maintain for others.
+
+91
+00:05:41,860 --> 00:05:44,060
+[Fei Wan（Comcast）] The previous author has left the company.
+
+92
+00:05:44,800 --> 00:05:47,540
+[Fei Wan（Comcast）] Hundreds and thousands of lines.
+
+93
+00:05:47,880 --> 00:05:49,880
+[Fei Wan（Comcast）] How do you make sense of that code base?
+
+94
+00:05:51,420 --> 00:05:54,500
+[Fei Wan（Comcast）] Even the documentation in a code base is out of data.
+
+95
+00:05:55,640 --> 00:05:56,520
+[Fei Wan（Comcast）] Now what do you do?
+
+96
+00:05:56,980 --> 00:05:59,540
+[Fei Wan（Comcast）] Spend weeks, months digging through that?
+
+97
+00:06:00,600 --> 00:06:03,600
+[Fei Wan（Comcast）] Or if you have an architecture discovery skill,
+
+98
+00:06:04,700 --> 00:06:07,000
+[Fei Wan（Comcast）] using that in your agent harness,
+
+99
+00:06:07,000 --> 00:06:09,540
+[Fei Wan（Comcast）] Cloud, Codex, GitHub Copilot.
+
+100
+00:06:10,400 --> 00:06:14,720
+[Fei Wan（Comcast）] and send this repo as an input, ask the agent
+
+101
+00:06:14,720 --> 00:06:17,140
+[Fei Wan（Comcast）] to use the architecture discovery skill
+
+102
+00:06:17,140 --> 00:06:19,120
+[Fei Wan（Comcast）] to understand the code repo.
+
+103
+00:06:20,620 --> 00:06:24,140
+[Fei Wan（Comcast）] In just a few minutes, you could get an architecture overview
+
+104
+00:06:24,140 --> 00:06:29,060
+[Fei Wan（Comcast）] document that explains the code repository in details
+
+105
+00:06:29,060 --> 00:06:31,340
+[Fei Wan（Comcast）] from high-level architecture view.
+
+106
+00:06:32,200 --> 00:06:34,400
+[Fei Wan（Comcast）] It can tell you about what are the components.
+
+107
+00:06:34,800 --> 00:06:36,380
+[Fei Wan（Comcast）] how they interact with each other,
+
+108
+00:06:36,920 --> 00:06:40,020
+[Fei Wan（Comcast）] some nice architecture diagrams to visualize this,
+
+109
+00:06:40,440 --> 00:06:45,860
+[Fei Wan（Comcast）] all the technologies that's been used in this repository.
+
+110
+00:06:47,180 --> 00:06:50,820
+[Fei Wan（Comcast）] So that's much better if you have this kind of agent skills
+
+111
+00:06:50,820 --> 00:06:56,740
+[Fei Wan（Comcast）] that can turn complex expertise into something executable.
+
+112
+00:06:58,300 --> 00:07:02,880
+[Fei Wan（Comcast）] And really the product is not just the diagrams in the architecture document.
+
+113
+00:07:04,300 --> 00:07:11,480
+[Fei Wan（Comcast）] Treat this as more like a repeatable way of applying expertise. Very often we don't have
+
+114
+00:07:11,480 --> 00:07:17,340
+[Fei Wan（Comcast）] all the architect skills across the company, but if you have this kind of agent skills,
+
+115
+00:07:18,100 --> 00:07:21,140
+[Fei Wan（Comcast）] everyone can be an architect in just a few minutes,
+
+116
+00:07:21,380 --> 00:07:23,500
+[Fei Wan（Comcast）] understanding the code base at high level.
+
+117
+00:07:27,600 --> 00:07:29,420
+[Fei Wan（Comcast）] So this is a great skill.
+
+118
+00:07:29,600 --> 00:07:30,600
+[Fei Wan（Comcast）] Let's publish that.
+
+119
+00:07:31,040 --> 00:07:32,920
+[Fei Wan（Comcast）] Everyone will start using that, right?
+
+120
+00:07:33,860 --> 00:07:36,860
+[Fei Wan（Comcast）] Well, we've been practicing InnerSource for many years.
+
+121
+00:07:37,260 --> 00:07:40,220
+[Fei Wan（Comcast）] And we know publishing something as InnerSource
+
+122
+00:07:40,220 --> 00:07:42,540
+[Fei Wan（Comcast）] doesn't mean it will be reused.
+
+123
+00:07:43,440 --> 00:07:47,200
+[Fei Wan（Comcast）] It's the same kind of challenges of InnerSource code
+
+124
+00:07:47,200 --> 00:07:49,580
+[Fei Wan（Comcast）] reuse for agent skill reuse.
+
+125
+00:07:50,100 --> 00:07:51,720
+[Fei Wan（Comcast）] People will still build their own version.
+
+126
+00:07:52,000 --> 00:07:53,100
+[Fei Wan（Comcast）] We have fragmentation.
+
+127
+00:07:54,500 --> 00:07:56,880
+[Fei Wan（Comcast）] Sometimes people have no idea this even exists.
+
+128
+00:07:57,320 --> 00:08:00,000
+[Fei Wan（Comcast）] We need to solve the discoverability problem.
+
+129
+00:08:00,800 --> 00:08:02,040
+[Fei Wan（Comcast）] And of course, the trust.
+
+130
+00:08:02,840 --> 00:08:04,020
+[Fei Wan（Comcast）] Why would I use it?
+
+131
+00:08:04,120 --> 00:08:05,160
+[Fei Wan（Comcast）] How do I know it works?
+
+132
+00:08:05,480 --> 00:08:08,380
+[Fei Wan（Comcast）] How do I know if it works in my environment?
+
+133
+00:08:09,700 --> 00:08:11,600
+[Fei Wan（Comcast）] And of course, this sustainability.
+
+134
+00:08:12,140 --> 00:08:14,600
+[Fei Wan（Comcast）] Who's going to maintain this after its launch?
+
+135
+00:08:16,600 --> 00:08:20,280
+[Fei Wan（Comcast）] This is really the same problems that InnerSource practices
+
+136
+00:08:20,280 --> 00:08:23,440
+[Fei Wan（Comcast）] have been solving, and we can use the same method.
+
+137
+00:08:24,220 --> 00:08:27,520
+[Fei Wan（Comcast）] Without that, we would just have lots of duplicate agents
+
+138
+00:08:27,520 --> 00:08:28,500
+[Fei Wan（Comcast）] across the company.
+
+139
+00:08:32,700 --> 00:08:35,120
+[Fei Wan（Comcast）] How do we scale this kind of agent skills?
+
+140
+00:08:36,340 --> 00:08:37,740
+[Fei Wan（Comcast）] Let's see how it got started.
+
+141
+00:08:38,620 --> 00:08:42,620
+[Fei Wan（Comcast）] It actually just started from a local laptop.
+
+142
+00:08:43,840 --> 00:08:47,500
+[Fei Wan（Comcast）] An expert was able to solve a problem repeatedly
+
+143
+00:08:47,500 --> 00:08:48,840
+[Fei Wan（Comcast）] with the expertise.
+
+144
+00:08:49,980 --> 00:08:55,000
+[Fei Wan（Comcast）] And the expert could codify that as a repeatable task.
+
+145
+00:08:55,300 --> 00:08:56,740
+[Fei Wan（Comcast）] and turn that into agent skill.
+
+146
+00:08:57,700 --> 00:09:01,400
+[Fei Wan（Comcast）] So the agent skill starts from a local agent skill.
+
+147
+00:09:02,380 --> 00:09:04,960
+[Fei Wan（Comcast）] Once it's been published for others to use,
+
+148
+00:09:05,580 --> 00:09:07,600
+[Fei Wan（Comcast）] it becomes shared agent skill.
+
+149
+00:09:09,020 --> 00:09:11,980
+[Fei Wan（Comcast）] Other users in the company can discover it,
+
+150
+00:09:12,460 --> 00:09:16,040
+[Fei Wan（Comcast）] get it working on their machine, and contribute back
+
+151
+00:09:16,040 --> 00:09:18,900
+[Fei Wan（Comcast）] if there's additional use cases to cover.
+
+152
+00:09:21,000 --> 00:09:25,020
+[Fei Wan（Comcast）] And with the community contributing and using
+
+153
+00:09:25,020 --> 00:09:28,180
+[Fei Wan（Comcast）] and sharing those, this becomes more trusted.
+
+154
+00:09:29,200 --> 00:09:32,640
+[Fei Wan（Comcast）] And just as when we do InnerSource code reuse,
+
+155
+00:09:33,280 --> 00:09:36,140
+[Fei Wan（Comcast）] we know automated test is important for us
+
+156
+00:09:36,140 --> 00:09:40,500
+[Fei Wan（Comcast）] to test the contribution before we can accept it.
+
+157
+00:09:41,500 --> 00:09:44,280
+[Fei Wan（Comcast）] In the agent world, there's a similar concept.
+
+158
+00:09:44,600 --> 00:09:46,040
+[Fei Wan（Comcast）] We call those as evals.
+
+159
+00:09:47,460 --> 00:09:49,380
+[Fei Wan（Comcast）] So that's the additional thing we
+
+160
+00:09:49,380 --> 00:09:53,320
+[Fei Wan（Comcast）] need to do to add the evals to those agent skills
+
+161
+00:09:54,200 --> 00:09:58,980
+[Fei Wan（Comcast）] to build a confidence and also test all those agent skills
+
+162
+00:09:58,980 --> 00:10:01,040
+[Fei Wan（Comcast）] when we port it across different.
+
+163
+00:10:01,400 --> 00:10:03,540
+[Fei Wan（Comcast）] Agent Karnas, does it work in Codex?
+
+164
+00:10:03,740 --> 00:10:05,260
+[Fei Wan（Comcast）] Does it work in Cloud Code?
+
+165
+00:10:05,300 --> 00:10:06,600
+[Fei Wan（Comcast）] Do we get the same quality?
+
+166
+00:10:07,280 --> 00:10:11,700
+[Fei Wan（Comcast）] Or when we changed models, maybe from a more expensive model
+
+167
+00:10:11,700 --> 00:10:15,100
+[Fei Wan（Comcast）] to a cheaper model, do we still get the same results?
+
+168
+00:10:16,080 --> 00:10:18,320
+[Fei Wan（Comcast）] That's where the evals comes to play.
+
+169
+00:10:19,900 --> 00:10:23,360
+[Fei Wan（Comcast）] Once this gets really tested with all
+
+170
+00:10:23,360 --> 00:10:25,880
+[Fei Wan（Comcast）] the different scenario, team scroll even.
+
+171
+00:10:26,300 --> 00:10:28,900
+[Fei Wan（Comcast）] more confident in this agent skill.
+
+172
+00:10:29,460 --> 00:10:32,500
+[Fei Wan（Comcast）] And they start composing this in their workflows.
+
+173
+00:10:33,060 --> 00:10:35,560
+[Fei Wan（Comcast）] So this becomes composable and could even
+
+174
+00:10:35,560 --> 00:10:39,500
+[Fei Wan（Comcast）] become a critical path for the bigger organization.
+
+175
+00:10:44,500 --> 00:10:47,300
+[Fei Wan（Comcast）] We talk about agent skill as open format.
+
+176
+00:10:48,180 --> 00:10:50,440
+[Fei Wan（Comcast）] It's great for the portability.
+
+177
+00:10:51,260 --> 00:10:55,540
+[Fei Wan（Comcast）] However, we know it takes us, the humans, to execute.
+
+178
+00:10:56,000 --> 00:10:58,120
+[Fei Wan（Comcast）] It doesn't mean this is an operating model.
+
+179
+00:10:59,380 --> 00:11:01,680
+[Fei Wan（Comcast）] An InnerSource is the critical piece
+
+180
+00:11:02,200 --> 00:11:05,820
+[Fei Wan（Comcast）] to bring the social and the technical practices
+
+181
+00:11:05,820 --> 00:11:07,380
+[Fei Wan（Comcast）] around the agent skill.
+
+182
+00:11:09,200 --> 00:11:13,500
+[Fei Wan（Comcast）] So that, for example, we have this InnerSource marketplace.
+
+183
+00:11:14,360 --> 00:11:16,940
+[Fei Wan（Comcast）] We could get the InnerSource agent skill
+
+184
+00:11:16,940 --> 00:11:18,780
+[Fei Wan（Comcast）] marketplace for discovery.
+
+185
+00:11:19,580 --> 00:11:22,340
+[Fei Wan（Comcast）] This is where we can catalog those agent skills
+
+186
+00:11:22,340 --> 00:11:25,160
+[Fei Wan（Comcast）] and also invite people to contribute.
+
+187
+00:11:26,840 --> 00:11:30,320
+[Fei Wan（Comcast）] This is where we also maintain the same stewardship.
+
+188
+00:11:30,660 --> 00:11:32,020
+[Fei Wan（Comcast）] We have the maintainers.
+
+189
+00:11:32,500 --> 00:11:36,960
+[Fei Wan（Comcast）] to maintain the agent skill just as any code reuse.
+
+190
+00:11:37,620 --> 00:11:38,480
+[Fei Wan（Comcast）] Review those.
+
+191
+00:11:39,560 --> 00:11:42,380
+[Fei Wan（Comcast）] And with the eval and adoption feedback,
+
+192
+00:11:43,080 --> 00:11:46,200
+[Fei Wan（Comcast）] the users can create issues for any problem they run into.
+
+193
+00:11:47,160 --> 00:11:50,960
+[Fei Wan（Comcast）] This is where we grow the confidence with the agent skill
+
+194
+00:11:50,960 --> 00:11:52,400
+[Fei Wan（Comcast）] when it gets adopted.
+
+195
+00:11:53,400 --> 00:11:55,820
+[Fei Wan（Comcast）] All those InnerSource practices helps
+
+196
+00:11:55,820 --> 00:11:56,320
+[Fei Wan（Comcast）] to make.
+
+197
+00:11:56,800 --> 00:12:00,020
+[Fei Wan（Comcast）] a powerful agent skill to be more sustainable.
+
+198
+00:12:00,800 --> 00:12:02,740
+[Fei Wan（Comcast）] And with the community coming together,
+
+199
+00:12:03,180 --> 00:12:05,060
+[Fei Wan（Comcast）] that makes everyone's life easier.
+
+200
+00:12:08,900 --> 00:12:11,340
+[Fei Wan（Comcast）] I've talked about eval multiple times.
+
+201
+00:12:11,980 --> 00:12:12,480
+[Fei Wan（Comcast）] What is this?
+
+202
+00:12:12,660 --> 00:12:14,820
+[Fei Wan（Comcast）] We know it's something that helps build a trust.
+
+203
+00:12:15,520 --> 00:12:18,080
+[Fei Wan（Comcast）] But technically, what exactly is this?
+
+204
+00:12:19,300 --> 00:12:21,820
+[Fei Wan（Comcast）] So if you think about automated tests,
+
+205
+00:12:22,420 --> 00:12:25,960
+[Fei Wan（Comcast）] you have different test cases that needs to run.
+
+206
+00:12:26,520 --> 00:12:28,380
+[Fei Wan（Comcast）] And all those test cases, they need to run.
+
+207
+00:12:30,600 --> 00:12:33,900
+[Fei Wan（Comcast）] All those test cases must pass before you consider
+
+208
+00:12:33,900 --> 00:12:35,780
+[Fei Wan（Comcast）] the change is working properly.
+
+209
+00:12:36,600 --> 00:12:38,880
+[Fei Wan（Comcast）] This is a similar concept in the agent world.
+
+210
+00:12:40,100 --> 00:12:44,520
+[Fei Wan（Comcast）] So this is a repeatable test of the agent skills
+
+211
+00:12:44,520 --> 00:12:49,040
+[Fei Wan（Comcast）] with the harness, with the model, and a set of use cases.
+
+212
+00:12:50,120 --> 00:12:52,840
+[Fei Wan（Comcast）] Let's say if we're testing the architecture discovery,
+
+213
+00:12:53,600 --> 00:12:55,460
+[Fei Wan（Comcast）] you could have a set of repos.
+
+214
+00:12:55,900 --> 00:12:58,940
+[Fei Wan（Comcast）] that have different languages being the input,
+
+215
+00:12:59,640 --> 00:13:02,160
+[Fei Wan（Comcast）] run the agent skills with different combination
+
+216
+00:13:02,160 --> 00:13:05,580
+[Fei Wan（Comcast）] of models, harness, and you get output.
+
+217
+00:13:06,840 --> 00:13:12,140
+[Fei Wan（Comcast）] So you can grade this result. Is that accurate?
+
+218
+00:13:12,920 --> 00:13:13,820
+[Fei Wan（Comcast）] Is that complete?
+
+219
+00:13:14,660 --> 00:13:18,760
+[Fei Wan（Comcast）] What kind of evidences does it use to get to this conclusion?
+
+220
+00:13:19,900 --> 00:13:22,420
+[Fei Wan（Comcast）] And of course, run that many, many times.
+
+221
+00:13:23,320 --> 00:13:27,100
+[Fei Wan（Comcast）] Because the agentic world, it's non-deterministic.
+
+222
+00:13:27,540 --> 00:13:29,780
+[Fei Wan（Comcast）] So we need to run that many times
+
+223
+00:13:29,780 --> 00:13:33,340
+[Fei Wan（Comcast）] to make sure it's still reliable across the runs.
+
+224
+00:13:34,420 --> 00:13:37,940
+[Fei Wan（Comcast）] So repeat this across when there's a change to the skills
+
+225
+00:13:38,580 --> 00:13:41,060
+[Fei Wan（Comcast）] or when we are changing this to a different harness
+
+226
+00:13:41,660 --> 00:13:43,120
+[Fei Wan（Comcast）] or change to a different model.
+
+227
+00:13:43,500 --> 00:13:47,880
+[Fei Wan（Comcast）] to make sure we're not introducing failures or regressions
+
+228
+00:13:47,880 --> 00:13:53,020
+[Fei Wan（Comcast）] and make sure all those changes are still not hurting
+
+229
+00:13:53,020 --> 00:13:54,540
+[Fei Wan（Comcast）] the quality of the result.
+
+230
+00:13:59,600 --> 00:14:02,600
+[Fei Wan（Comcast）] This also means there's a new way for the community
+
+231
+00:14:02,600 --> 00:14:07,480
+[Fei Wan（Comcast）] to contribute, not just on bug fixes and the features.
+
+232
+00:14:08,840 --> 00:14:10,980
+[Fei Wan（Comcast）] Because if we don't have InnerSource
+
+233
+00:14:10,980 --> 00:14:13,980
+[Fei Wan（Comcast）] and something just doesn't work for a user,
+
+234
+00:14:14,740 --> 00:14:16,740
+[Fei Wan（Comcast）] the user would just walk away quietly
+
+235
+00:14:16,740 --> 00:14:20,660
+[Fei Wan（Comcast）] without letting you know because, hey, it's not working.
+
+236
+00:14:21,240 --> 00:14:22,820
+[Fei Wan（Comcast）] So that's it.
+
+237
+00:14:23,600 --> 00:14:25,340
+[Fei Wan（Comcast）] But then with the InnerSource community,
+
+238
+00:14:25,980 --> 00:14:28,580
+[Fei Wan（Comcast）] the users could become a contributor to say,
+
+239
+00:14:28,600 --> 00:14:30,060
+[Fei Wan（Comcast）] hey, I will create an issue.
+
+240
+00:14:30,760 --> 00:14:33,360
+[Fei Wan（Comcast）] I will tell you what happened, why
+
+241
+00:14:34,000 --> 00:14:37,540
+[Fei Wan（Comcast）] this is not working on my use case or my environment.
+
+242
+00:14:38,740 --> 00:14:41,680
+[Fei Wan（Comcast）] And then this can be turned into an evil case.
+
+243
+00:14:42,560 --> 00:14:46,620
+[Fei Wan（Comcast）] It might be there is one situation the agent skill did
+
+244
+00:14:46,620 --> 00:14:47,100
+[Fei Wan（Comcast）] not cover.
+
+245
+00:14:48,400 --> 00:14:50,380
+[Fei Wan（Comcast）] Another contributor from the community
+
+246
+00:14:50,380 --> 00:14:55,240
+[Fei Wan（Comcast）] might be able to improve the skill and pass that eval case
+
+247
+00:14:55,960 --> 00:14:59,260
+[Fei Wan（Comcast）] so that the agent skill becomes more powerful,
+
+248
+00:15:00,300 --> 00:15:02,960
+[Fei Wan（Comcast）] and the whole community benefits from that.
+
+249
+00:15:04,880 --> 00:15:07,620
+[Fei Wan（Comcast）] With this kind of InnerSource collaboration,
+
+250
+00:15:08,840 --> 00:15:12,920
+[Fei Wan（Comcast）] users using this issue to tell us about a failure.
+
+251
+00:15:13,500 --> 00:15:16,020
+[Fei Wan（Comcast）] and turning that into a eval case.
+
+252
+00:15:16,540 --> 00:15:21,840
+[Fei Wan（Comcast）] And someone else fixed the issue and make the eval case
+
+253
+00:15:21,840 --> 00:15:23,500
+[Fei Wan（Comcast）] to be part of a regression test.
+
+254
+00:15:23,820 --> 00:15:27,220
+[Fei Wan（Comcast）] So we have confidence all of those future changes
+
+255
+00:15:27,220 --> 00:15:29,740
+[Fei Wan（Comcast）] still work with this use case.
+
+256
+00:15:30,780 --> 00:15:35,160
+[Fei Wan（Comcast）] This brings us better accuracy, more completeness
+
+257
+00:15:35,160 --> 00:15:36,820
+[Fei Wan（Comcast）] for the different use cases.
+
+258
+00:15:36,820 --> 00:15:37,940
+[Fei Wan（Comcast）] and
+
+259
+00:15:38,400 --> 00:15:42,660
+[Fei Wan（Comcast）] more reliability across different harnesses and models.
+
+260
+00:15:47,400 --> 00:15:50,080
+[Fei Wan（Comcast）] We talked about how agent skills is
+
+261
+00:15:50,080 --> 00:15:54,520
+[Fei Wan（Comcast）] a way to make the expertise to be executable
+
+262
+00:15:55,200 --> 00:15:58,040
+[Fei Wan（Comcast）] and how the InnerSource community can come together
+
+263
+00:15:58,040 --> 00:16:01,040
+[Fei Wan（Comcast）] to not just use that, but also contribute
+
+264
+00:16:01,040 --> 00:16:04,840
+[Fei Wan（Comcast）] with different use cases and also the eval
+
+265
+00:16:04,840 --> 00:16:07,280
+[Fei Wan（Comcast）] and make it more comprehensive.
+
+266
+00:16:07,880 --> 00:16:08,780
+[Fei Wan（Comcast）] What can you do?
+
+267
+00:16:09,760 --> 00:16:10,480
+[Fei Wan（Comcast）] Think about.
+
+268
+00:16:12,000 --> 00:16:16,140
+[Fei Wan（Comcast）] Maybe one problem that's tough to solve,
+
+269
+00:16:16,660 --> 00:16:20,380
+[Fei Wan（Comcast）] but we have some experts who know how to solve it.
+
+270
+00:16:20,740 --> 00:16:24,300
+[Fei Wan（Comcast）] Make that repeatable expert intensive task,
+
+271
+00:16:24,740 --> 00:16:28,900
+[Fei Wan（Comcast）] capture that solution, and ask the agent
+
+272
+00:16:29,640 --> 00:16:31,920
+[Fei Wan（Comcast）] to package that as agent skill.
+
+273
+00:16:33,040 --> 00:16:35,620
+[Fei Wan（Comcast）] Once you got that packaged as agent skills,
+
+274
+00:16:36,400 --> 00:16:38,560
+[Fei Wan（Comcast）] You can publish that for others to use.
+
+275
+00:16:39,180 --> 00:16:42,860
+[Fei Wan（Comcast）] People can take that agent skill to different agent corners.
+
+276
+00:16:43,800 --> 00:16:46,200
+[Fei Wan（Comcast）] Cloud Code, Codecs, GitHub, Copilot,
+
+277
+00:16:46,420 --> 00:16:47,760
+[Fei Wan（Comcast）] the list goes on and on.
+
+278
+00:16:48,640 --> 00:16:50,520
+[Fei Wan（Comcast）] And when you publish, you can also, of course,
+
+279
+00:16:50,940 --> 00:16:53,440
+[Fei Wan（Comcast）] document what's the usage, what's the limitation,
+
+280
+00:16:54,120 --> 00:16:55,840
+[Fei Wan（Comcast）] and contributions are welcome.
+
+281
+00:16:57,640 --> 00:17:00,280
+[Fei Wan（Comcast）] Once people start using that, you'll get more feedback.
+
+282
+00:17:00,900 --> 00:17:03,560
+[Fei Wan（Comcast）] If you haven't introduced the eval for the agent skill,
+
+283
+00:17:04,300 --> 00:17:07,800
+[Fei Wan（Comcast）] this is a time to start thinking about it and doing it.
+
+284
+00:17:08,480 --> 00:17:11,740
+[Fei Wan（Comcast）] Define what's a success when this agent skill runs,
+
+285
+00:17:12,480 --> 00:17:16,100
+[Fei Wan（Comcast）] and make sure their representative output are
+
+286
+00:17:16,100 --> 00:17:21,140
+[Fei Wan（Comcast）] being tested, and run that across different harness,
+
+287
+00:17:21,540 --> 00:17:23,340
+[Fei Wan（Comcast）] different models, different use cases.
+
+288
+00:17:24,900 --> 00:17:29,480
+[Fei Wan（Comcast）] With this keep accumulating, we can improve this agent skill,
+
+289
+00:17:30,100 --> 00:17:32,740
+[Fei Wan（Comcast）] invite users to provide more test cases,
+
+290
+00:17:33,420 --> 00:17:34,760
+[Fei Wan（Comcast）] and get those fixed.
+
+291
+00:17:35,660 --> 00:17:37,540
+[Fei Wan（Comcast）] And more importantly, we always talk
+
+292
+00:17:37,540 --> 00:17:40,040
+[Fei Wan（Comcast）] about ROI for the InnerSource.
+
+293
+00:17:40,440 --> 00:17:42,360
+[Fei Wan（Comcast）] Think about how to do the measurement.
+
+294
+00:17:43,720 --> 00:17:45,520
+[Fei Wan（Comcast）] These could be the success for reuse.
+
+295
+00:17:46,560 --> 00:17:49,620
+[Fei Wan（Comcast）] If we use the architecture discovery as an example.
+
+296
+00:17:51,300 --> 00:17:53,600
+[Fei Wan（Comcast）] Understanding hundreds of thousands of lines of code
+
+297
+00:17:53,600 --> 00:17:56,240
+[Fei Wan（Comcast）] and create an architecture artifact
+
+298
+00:17:56,920 --> 00:17:59,300
+[Fei Wan（Comcast）] usually is a weeks of effort
+
+299
+00:17:59,300 --> 00:18:01,700
+[Fei Wan（Comcast）] if you can find an architect who can do that.
+
+300
+00:18:02,240 --> 00:18:03,740
+[Fei Wan（Comcast）] And now this turns into a minute.
+
+301
+00:18:04,760 --> 00:18:08,600
+[Fei Wan（Comcast）] If 100 people doing that times that,
+
+302
+00:18:08,940 --> 00:18:11,040
+[Fei Wan（Comcast）] you're saving years of effort over there.
+
+303
+00:18:15,200 --> 00:18:18,740
+[Fei Wan（Comcast）] So the next wave of InnerSource is really starting with us.
+
+304
+00:18:19,500 --> 00:18:22,820
+[Fei Wan（Comcast）] I think we are moving from not just code reuse,
+
+305
+00:18:23,360 --> 00:18:26,160
+[Fei Wan（Comcast）] but also agent skills reuse.
+
+306
+00:18:27,200 --> 00:18:29,740
+[Fei Wan（Comcast）] That's the open standard.
+
+307
+00:18:30,200 --> 00:18:32,480
+[Fei Wan（Comcast）] Makes all these expertise portable
+
+308
+00:18:32,480 --> 00:18:34,600
+[Fei Wan（Comcast）] across different harness.
+
+309
+00:18:35,780 --> 00:18:38,340
+[Fei Wan（Comcast）] And InnerSource is where the community comes together.
+
+310
+00:18:39,700 --> 00:18:43,320
+[Fei Wan（Comcast）] bringing those use cases, bring the expertise
+
+311
+00:18:43,320 --> 00:18:46,400
+[Fei Wan（Comcast）] in different areas, make those collective.
+
+312
+00:18:47,280 --> 00:18:51,980
+[Fei Wan（Comcast）] That's how the next wave of InnerSource is turning into.
+
+313
+00:18:54,440 --> 00:18:55,180
+[Fei Wan（Comcast）] Thank you.
+

@@ -1,0 +1,2636 @@
+1
+00:00:04,700 --> 00:00:10,120
+[Addie Cobb（主持，按标题推断）] So let's jump right in because our time is short and we want to make the most of it. And if at all
+
+2
+00:00:10,120 --> 00:00:16,980
+[Addie Cobb（主持，按标题推断）] possible, get maybe a question or two from our audience. So, you know, how do we stop solving
+
+3
+00:00:16,980 --> 00:00:23,560
+[Addie Cobb（主持，按标题推断）] the same problem twice? I, you know, was reflecting on some of the things that you've said, and I want
+
+4
+00:00:23,560 --> 00:00:28,680
+[Addie Cobb（主持，按标题推断）] to kind of break this down from an individual level to a team level, and then go on looking at.
+
+5
+00:00:28,800 --> 00:00:35,320
+[Addie Cobb（主持，按标题推断）] the bill, and I think a really great place to start when we think about having a problem
+
+6
+00:00:35,320 --> 00:00:40,140
+[Addie Cobb（主持，按标题推断）] solved twice is an individual and the awareness of what an individual contributes.
+
+7
+00:00:40,860 --> 00:00:46,160
+[Addie Cobb（主持，按标题推断）] You tell a great story about James Turnbull knowing about your contributions to Puppet
+
+8
+00:00:46,160 --> 00:00:47,800
+[Addie Cobb（主持，按标题推断）] before your manager even does.
+
+9
+00:00:48,220 --> 00:00:51,460
+[Addie Cobb（主持，按标题推断）] And I think that that says something about reputation.
+
+10
+00:00:51,460 --> 00:00:52,780
+[Addie Cobb（主持，按标题推断）] What do you?
+
+11
+00:00:53,100 --> 00:00:55,640
+[Addie Cobb（主持，按标题推断）] What is, where does the reputation come from?
+
+12
+00:00:57,900 --> 00:00:59,580
+[Kelsey Hightower] I think if you work in a company,
+
+13
+00:01:00,000 --> 00:01:02,060
+[Kelsey Hightower] I think you said you want to start at the individual level.
+
+14
+00:01:02,260 --> 00:01:03,340
+[Kelsey Hightower] You know, you kind of get a reputation
+
+15
+00:01:03,340 --> 00:01:04,400
+[Kelsey Hightower] for getting things done.
+
+16
+00:01:04,400 --> 00:01:07,240
+[Kelsey Hightower] You know, depending on what your impact radius is,
+
+17
+00:01:07,380 --> 00:01:09,040
+[Kelsey Hightower] it could be someone to size your Jira ticket
+
+18
+00:01:09,640 --> 00:01:10,860
+[Kelsey Hightower] and you get it done on time.
+
+19
+00:01:11,040 --> 00:01:13,600
+[Kelsey Hightower] You update that ticket and that person is very happy.
+
+20
+00:01:14,000 --> 00:01:17,220
+[Kelsey Hightower] there's a chance that only that person may know the quality of your work and
+
+21
+00:01:17,220 --> 00:01:20,560
+[Kelsey Hightower] your reputation starts there. Then there's also like urgent issues
+
+22
+00:01:20,560 --> 00:01:23,980
+[Kelsey Hightower] right that come from maybe the org level like this really needs to get done this
+
+23
+00:01:23,980 --> 00:01:26,740
+[Kelsey Hightower] week or this quarter. A lot of people experience this I think
+
+24
+00:01:26,740 --> 00:01:30,520
+[Kelsey Hightower] when there's an outage right those scenarios where it's like
+
+25
+00:01:30,520 --> 00:01:33,220
+[Kelsey Hightower] nothing else is more important than dealing with this outage at this
+
+26
+00:01:33,220 --> 00:01:33,700
+[Kelsey Hightower] a moment.
+
+27
+00:01:34,300 --> 00:01:37,160
+[Kelsey Hightower] And so in those instances, anyone that's involved in an outage
+
+28
+00:01:37,160 --> 00:01:39,140
+[Kelsey Hightower] or impacted by the outage could be your customers,
+
+29
+00:01:39,300 --> 00:01:40,160
+[Kelsey Hightower] could be the whole company.
+
+30
+00:01:40,720 --> 00:01:41,920
+[Kelsey Hightower] And the people that are kind of brought in
+
+31
+00:01:41,920 --> 00:01:44,020
+[Kelsey Hightower] to solve those issues tend to build a reputation,
+
+32
+00:01:44,100 --> 00:01:46,180
+[Kelsey Hightower] like, wow, you really saved the company today.
+
+33
+00:01:46,580 --> 00:01:48,740
+[Kelsey Hightower] But look forward to doing this in a couple of weeks.
+
+34
+00:01:49,500 --> 00:01:50,740
+[Kelsey Hightower] And then there's the open source,
+
+35
+00:01:50,840 --> 00:01:53,400
+[Kelsey Hightower] which is like this magnifying glass on things.
+
+36
+00:01:54,040 --> 00:01:56,500
+[Kelsey Hightower] Because when you think about that particular impact radius,
+
+37
+00:01:57,100 --> 00:01:59,120
+[Kelsey Hightower] If you have a problem, it could just be a problem
+
+38
+00:01:59,120 --> 00:02:02,040
+[Kelsey Hightower] you observe on your laptop or doing that outage
+
+39
+00:02:02,040 --> 00:02:05,100
+[Kelsey Hightower] and you go solve it upstream in open source,
+
+40
+00:02:05,380 --> 00:02:07,280
+[Kelsey Hightower] that's probably at least my first time
+
+41
+00:02:07,280 --> 00:02:11,120
+[Kelsey Hightower] ever experiencing impact beyond the company's four walls,
+
+42
+00:02:11,360 --> 00:02:13,220
+[Kelsey Hightower] your hierarchy, your director, your manager.
+
+43
+00:02:14,020 --> 00:02:15,460
+[Kelsey Hightower] Now that lives upstream.
+
+44
+00:02:15,640 --> 00:02:17,140
+[Kelsey Hightower] And if lots of people around the world
+
+45
+00:02:17,140 --> 00:02:20,380
+[Kelsey Hightower] have had that problem, you immediately show up
+
+46
+00:02:20,380 --> 00:02:21,100
+[Kelsey Hightower] on their radar.
+
+47
+00:02:21,400 --> 00:02:23,540
+[Kelsey Hightower] you immediately show up in the release notes.
+
+48
+00:02:24,260 --> 00:02:26,480
+[Kelsey Hightower] And I think at that moment, you kind of realize that
+
+49
+00:02:26,480 --> 00:02:28,560
+[Kelsey Hightower] even small changes can have big impact.
+
+50
+00:02:28,940 --> 00:02:31,000
+[Kelsey Hightower] And I think that's how a lot of people get into this idea
+
+51
+00:02:31,000 --> 00:02:32,640
+[Kelsey Hightower] that, you know, change can come from anywhere,
+
+52
+00:02:33,020 --> 00:02:34,240
+[Kelsey Hightower] solutions can come from anywhere.
+
+53
+00:02:34,760 --> 00:02:36,820
+[Kelsey Hightower] And so that's like the first time I've ever transcended
+
+54
+00:02:36,820 --> 00:02:38,800
+[Kelsey Hightower] like, hey, my area of focus
+
+55
+00:02:38,800 --> 00:02:40,920
+[Kelsey Hightower] to something that could be expanded to the whole world.
+
+56
+00:02:41,320 --> 00:02:42,480
+[Kelsey Hightower] That's why I like to think about...
+
+57
+00:02:43,200 --> 00:02:44,940
+[Kelsey Hightower] you know, being able to make change that impacts
+
+58
+00:02:44,940 --> 00:02:46,460
+[Kelsey Hightower] and helps you build a reputation.
+
+59
+00:02:46,880 --> 00:02:49,000
+[Kelsey Hightower] And so then people start to know you by your GitHub handle
+
+60
+00:02:49,000 --> 00:02:50,080
+[Kelsey Hightower] or something like that.
+
+61
+00:02:50,420 --> 00:02:52,580
+[Kelsey Hightower] And so I think that's where we started to get this cycle
+
+62
+00:02:52,580 --> 00:02:55,700
+[Kelsey Hightower] of feedback of, I can do work and it can be respected
+
+63
+00:02:55,700 --> 00:02:57,340
+[Kelsey Hightower] even beyond my immediate team.
+
+64
+00:02:58,320 --> 00:02:58,620
+[Addie Cobb（主持，按标题推断）] Yeah.
+
+65
+00:02:59,180 --> 00:03:02,880
+[Addie Cobb（主持，按标题推断）] Do you think that an engineer can really take that?
+
+66
+00:03:03,300 --> 00:03:04,940
+[Addie Cobb（主持，按标题推断）] that open source practice, right?
+
+67
+00:03:04,940 --> 00:03:07,880
+[Addie Cobb（主持，按标题推断）] Open source gave you such agency over your career
+
+68
+00:03:07,880 --> 00:03:09,820
+[Addie Cobb（主持，按标题推断）] and opened up all kinds of possibilities.
+
+69
+00:03:10,900 --> 00:03:13,580
+[Addie Cobb（主持，按标题推断）] Do you think that that can be done inside an organization
+
+70
+00:03:13,580 --> 00:03:15,980
+[Addie Cobb（主持，按标题推断）] for an engineer and what would have to be true
+
+71
+00:03:15,980 --> 00:03:18,880
+[Addie Cobb（主持，按标题推断）] about how they show up within the organization
+
+72
+00:03:18,880 --> 00:03:21,080
+[Addie Cobb（主持，按标题推断）] for them to have that kind of benefit?
+
+73
+00:03:22,320 --> 00:03:25,820
+[Kelsey Hightower] It was funny when I first heard this term InnerSource.
+
+74
+00:03:26,900 --> 00:03:29,280
+[Kelsey Hightower] and that means that we're trying to solve a problem.
+
+75
+00:03:29,980 --> 00:03:31,400
+[Kelsey Hightower] And then what's the problem we're trying to
+
+76
+00:03:31,400 --> 00:03:33,380
+[Kelsey Hightower] solve and it's very unfortunate that a lot of companies
+
+77
+00:03:33,380 --> 00:03:36,180
+[Kelsey Hightower] have gotten to the point where we're on the same team,
+
+78
+00:03:36,520 --> 00:03:38,320
+[Kelsey Hightower] the same companies at the top of our paycheck.
+
+79
+00:03:38,740 --> 00:03:41,060
+[Kelsey Hightower] And it feels like we're isolated from each other,
+
+80
+00:03:41,140 --> 00:03:42,900
+[Kelsey Hightower] like we all work for three letter agencies
+
+81
+00:03:42,900 --> 00:03:45,680
+[Kelsey Hightower] at different countries and we shall share no information
+
+82
+00:03:45,680 --> 00:03:47,420
+[Kelsey Hightower] unless absolutely necessary.
+
+83
+00:03:47,980 --> 00:03:50,080
+[Kelsey Hightower] And so you're on the same time and it's almost like
+
+84
+00:03:50,080 --> 00:03:51,660
+[Kelsey Hightower] you're put in the adversarial position.
+
+85
+00:03:52,400 --> 00:03:53,960
+[Kelsey Hightower] everything is on a need to know basis.
+
+86
+00:03:54,100 --> 00:03:56,140
+[Kelsey Hightower] I'll talk to you if you show up with your lawyer.
+
+87
+00:03:56,680 --> 00:03:59,020
+[Addie Cobb（主持，按标题推断）] It's like, I don't work in the same company.
+
+88
+00:03:59,660 --> 00:04:01,840
+[Kelsey Hightower] And I remember when things like microservices came out
+
+89
+00:04:01,840 --> 00:04:04,760
+[Kelsey Hightower] where I'm building a service that your team may depend on.
+
+90
+00:04:05,040 --> 00:04:06,740
+[Kelsey Hightower] So you literally need to interact with me
+
+91
+00:04:06,740 --> 00:04:08,120
+[Kelsey Hightower] but you can't see the source code.
+
+92
+00:04:08,760 --> 00:04:10,760
+[Kelsey Hightower] You can't see any of the things behind the scenes.
+
+93
+00:04:10,800 --> 00:04:12,440
+[Kelsey Hightower] So if there's any issues,
+
+94
+00:04:12,900 --> 00:04:14,600
+[Kelsey Hightower] you have to go through this formal process
+
+95
+00:04:14,600 --> 00:04:16,700
+[Kelsey Hightower] of like open a ticket, get approval.
+
+96
+00:04:17,100 --> 00:04:20,540
+[Kelsey Hightower] so I can see it, and then I can only interact with you
+
+97
+00:04:20,540 --> 00:04:21,660
+[Kelsey Hightower] through the ticketing system,
+
+98
+00:04:22,320 --> 00:04:24,060
+[Kelsey Hightower] even if our guests are right next to each other.
+
+99
+00:04:24,540 --> 00:04:26,640
+[Kelsey Hightower] And that's a really tough and challenging way to work.
+
+100
+00:04:27,240 --> 00:04:29,760
+[Kelsey Hightower] And so when you think about this concept of open source,
+
+101
+00:04:30,040 --> 00:04:31,060
+[Kelsey Hightower] even if you take open source out of it,
+
+102
+00:04:31,100 --> 00:04:32,120
+[Kelsey Hightower] you take all the words out of it,
+
+103
+00:04:32,440 --> 00:04:34,980
+[Kelsey Hightower] what is it like to contribute at the highest level
+
+104
+00:04:34,980 --> 00:04:36,320
+[Kelsey Hightower] that we know is possible?
+
+105
+00:04:37,000 --> 00:04:38,900
+[Kelsey Hightower] So if you've been in school before,
+
+106
+00:04:39,060 --> 00:04:39,860
+[Kelsey Hightower] you have a group project,
+
+107
+00:04:39,960 --> 00:04:41,620
+[Kelsey Hightower] you kind of work within proximity of each other,
+
+108
+00:04:41,740 --> 00:04:42,580
+[Kelsey Hightower] you share everything,
+
+109
+00:04:43,000 --> 00:04:44,960
+[Kelsey Hightower] and the more visibility, the more transparency,
+
+110
+00:04:45,520 --> 00:04:46,820
+[Kelsey Hightower] the better the group gets to work.
+
+111
+00:04:47,280 --> 00:04:49,660
+[Kelsey Hightower] And for some reason, depending on the organizations,
+
+112
+00:04:49,880 --> 00:04:51,280
+[Kelsey Hightower] all organizations are not the same.
+
+113
+00:04:51,840 --> 00:04:54,180
+[Kelsey Hightower] But depending on the organization, we strip all that away.
+
+114
+00:04:54,960 --> 00:04:57,620
+[Kelsey Hightower] Everything that makes humans have easy time collaborating
+
+115
+00:04:57,620 --> 00:04:58,300
+[Kelsey Hightower] with each other.
+
+116
+00:04:58,700 --> 00:05:03,160
+[Kelsey Hightower] throw away. It's like trying to make a movie where every actor, the director, are all working in
+
+117
+00:05:03,160 --> 00:05:08,020
+[Kelsey Hightower] isolation and we're going to splice the movie together later. That's not going to be very
+
+118
+00:05:08,020 --> 00:05:12,440
+[Kelsey Hightower] productive. I do think it's possible because we've seen it before and I think a lot of companies
+
+119
+00:05:12,440 --> 00:05:17,620
+[Kelsey Hightower] have come to realize that there is some value and at least showing people a read-only mode
+
+120
+00:05:17,620 --> 00:05:22,040
+[Kelsey Hightower] of what's happening or what their tools are doing to them even if you want to allow them to make
+
+121
+00:05:22,040 --> 00:05:22,440
+[Kelsey Hightower] changes.
+
+122
+00:05:23,500 --> 00:05:25,760
+[Kelsey Hightower] And I think we've been practicing that for a long time,
+
+123
+00:05:26,020 --> 00:05:27,700
+[Kelsey Hightower] but I think you want to get the very best out of people,
+
+124
+00:05:27,900 --> 00:05:31,080
+[Kelsey Hightower] giving them the ability to see a problem and solve a problem,
+
+125
+00:05:31,220 --> 00:05:32,420
+[Kelsey Hightower] like see something, say something.
+
+126
+00:05:32,760 --> 00:05:33,840
+[Kelsey Hightower] So an enterprise would be like,
+
+127
+00:05:33,880 --> 00:05:34,980
+[Kelsey Hightower] see something, code something,
+
+128
+00:05:35,100 --> 00:05:36,360
+[Kelsey Hightower] or see something, fix something.
+
+129
+00:05:36,840 --> 00:05:39,500
+[Kelsey Hightower] And the more access you give, the more trust you learn.
+
+130
+00:05:40,000 --> 00:05:41,000
+[Kelsey Hightower] I think you're gonna figure out
+
+131
+00:05:41,000 --> 00:05:42,720
+[Kelsey Hightower] that you can actually get people to move at the speed
+
+132
+00:05:42,720 --> 00:05:44,700
+[Kelsey Hightower] that's necessary for them to accomplish their goals.
+
+133
+00:05:45,200 --> 00:05:51,400
+[Kelsey Hightower] And somehow people in those modes, they tend to remove the bottom heads on their own because they have access to and I get it.
+
+134
+00:05:51,400 --> 00:05:52,780
+[Kelsey Hightower] Trust is the name of the game here.
+
+135
+00:05:53,340 --> 00:05:57,160
+[Kelsey Hightower] If you do that, there's a chance or may do something they're not supposed to do.
+
+136
+00:05:57,580 --> 00:06:06,040
+[Kelsey Hightower] But ideally, this system then corrects for that limited situation when it does arise versus preventing anyone from benefiting from a more transparent system.
+
+137
+00:06:06,040 --> 00:06:07,400
+[Addie Cobb（主持，按标题推断）] Yeah.
+
+138
+00:06:08,000 --> 00:06:12,720
+[Addie Cobb（主持，按标题推断）] Yeah, that's it's a it's a powerful thing when you can see what you're dealing with.
+
+139
+00:06:12,820 --> 00:06:20,160
+[Addie Cobb（主持，按标题推断）] Right. I think the first step to not doing the same thing over and over again or solving the same problem twice is to see it.
+
+140
+00:06:20,160 --> 00:06:23,600
+[Addie Cobb（主持，按标题推断）] It already exists. Excuse me.
+
+141
+00:06:23,600 --> 00:06:26,520
+[Addie Cobb（主持，按标题推断）] So when you, I appreciate that with,
+
+142
+00:06:27,500 --> 00:06:30,220
+[Addie Cobb（主持，按标题推断）] people having trust in the InnerSource community,
+
+143
+00:06:30,820 --> 00:06:33,860
+[Addie Cobb（主持，按标题推断）] we refer to maintainers typically in the open source community
+
+144
+00:06:33,860 --> 00:06:37,220
+[Addie Cobb（主持，按标题推断）] as Trusted Committers, which means that they know
+
+145
+00:06:37,220 --> 00:06:39,320
+[Addie Cobb（主持，按标题推断）] the technology up and down and everywhere.
+
+146
+00:06:39,700 --> 00:06:41,280
+[Addie Cobb（主持，按标题推断）] And they also have the capacity
+
+147
+00:06:41,280 --> 00:06:44,360
+[Addie Cobb（主持，按标题推断）] and are mentoring those around them to get better
+
+148
+00:06:44,360 --> 00:06:46,620
+[Addie Cobb（主持，按标题推断）] and to be able to interact with what they're working on.
+
+149
+00:06:47,100 --> 00:06:52,360
+[Addie Cobb（主持，按标题推断）] And being able to see that is a key piece to be able to move on.
+
+150
+00:06:52,600 --> 00:06:55,060
+[Addie Cobb（主持，按标题推断）] The human aspect of development is sometimes
+
+151
+00:06:55,060 --> 00:06:57,680
+[Addie Cobb（主持，按标题推断）] not in the focus point when we're
+
+152
+00:06:57,680 --> 00:07:00,460
+[Addie Cobb（主持，按标题推断）] talking about tooling or what you're working on.
+
+153
+00:07:00,720 --> 00:07:02,560
+[Addie Cobb（主持，按标题推断）] And the human aspect has huge impact.
+
+154
+00:07:05,120 --> 00:07:08,640
+[Addie Cobb（主持，按标题推断）] Let's move on to a larger setting, maybe a team.
+
+155
+00:07:10,300 --> 00:07:15,140
+[Addie Cobb（主持，按标题推断）] I think when you look at a team, it's why do people choose?
+
+156
+00:07:15,240 --> 00:07:17,220
+[Addie Cobb（主持，按标题推断）] Why is it chosen to solve the problem twice?
+
+157
+00:07:17,300 --> 00:07:18,360
+[Addie Cobb（主持，按标题推断）] Because sometimes that happens.
+
+158
+00:07:19,040 --> 00:07:20,000
+[Addie Cobb（主持，按标题推断）] Why is that happening?
+
+159
+00:07:20,080 --> 00:07:23,260
+[Addie Cobb（主持，按标题推断）] And how do we choose something differently in that light?
+
+160
+00:07:23,860 --> 00:07:27,220
+[Addie Cobb（主持，按标题推断）] I think looking back over your career
+
+161
+00:07:27,220 --> 00:07:32,200
+[Addie Cobb（主持，按标题推断）] and your place in the Kubernetes community, when
+
+162
+00:07:32,200 --> 00:07:32,280
+[Addie Cobb（主持，按标题推断）] it.
+
+163
+00:07:32,700 --> 00:07:36,500
+[Addie Cobb（主持，按标题推断）] Kubernetes started, or when Kubernetes won,
+
+164
+00:07:36,640 --> 00:07:38,600
+[Addie Cobb（主持，按标题推断）] you've said that Kubernetes won because of community
+
+165
+00:07:38,600 --> 00:07:40,020
+[Addie Cobb（主持，按标题推断）] and not because of the technology.
+
+166
+00:07:41,420 --> 00:07:43,920
+[Addie Cobb（主持，按标题推断）] And they didn't reinvent Docker,
+
+167
+00:07:44,460 --> 00:07:45,960
+[Addie Cobb（主持，按标题推断）] but there were competitors out there.
+
+168
+00:07:46,160 --> 00:07:47,640
+[Addie Cobb（主持，按标题推断）] MISOS had really great engineers.
+
+169
+00:07:47,820 --> 00:07:50,340
+[Addie Cobb（主持，按标题推断）] What do you think it is that Kubernetes did
+
+170
+00:07:50,340 --> 00:07:52,340
+[Addie Cobb（主持，按标题推断）] that made them win ultimately?
+
+171
+00:07:53,900 --> 00:08:00,980
+[Kelsey Hightower] I think that project was very successful mainly because number one, the stakeholders and motivations.
+
+172
+00:08:01,400 --> 00:08:03,240
+[Kelsey Hightower] If you think about it, Google is big enough.
+
+173
+00:08:03,780 --> 00:08:07,220
+[Kelsey Hightower] You don't need to win with an open source project, even we don't.
+
+174
+00:08:07,440 --> 00:08:11,460
+[Kelsey Hightower] So you've got a situation, a really good situation where Kubernetes is an open source project.
+
+175
+00:08:11,820 --> 00:08:14,760
+[Kelsey Hightower] Doesn't need to become a business on its own.
+
+176
+00:08:14,760 --> 00:08:16,720
+[Kelsey Hightower] It doesn't need to become a super profitable.
+
+177
+00:08:17,500 --> 00:08:19,120
+[Kelsey Hightower] and no center of focus.
+
+178
+00:08:19,400 --> 00:08:21,260
+[Kelsey Hightower] And so therefore it's okay if it plays the role
+
+179
+00:08:21,260 --> 00:08:22,600
+[Kelsey Hightower] of Switzerland in this analogy.
+
+180
+00:08:23,420 --> 00:08:24,420
+[Kelsey Hightower] And so if you think about Docker,
+
+181
+00:08:24,480 --> 00:08:25,680
+[Kelsey Hightower] Docker just sets the tone.
+
+182
+00:08:26,120 --> 00:08:27,580
+[Kelsey Hightower] The whole world is aware of it.
+
+183
+00:08:27,920 --> 00:08:30,760
+[Kelsey Hightower] There's no need to try to create your own container runtime.
+
+184
+00:08:30,920 --> 00:08:32,640
+[Kelsey Hightower] So we get consensus at one level.
+
+185
+00:08:33,160 --> 00:08:34,540
+[Kelsey Hightower] And it's very clear what the value is
+
+186
+00:08:34,540 --> 00:08:36,340
+[Kelsey Hightower] because we had a couple of years of people playing
+
+187
+00:08:36,340 --> 00:08:38,760
+[Kelsey Hightower] with Kubernetes, trying new ideas.
+
+188
+00:08:38,860 --> 00:08:40,000
+[Kelsey Hightower] And I think people forget that part.
+
+189
+00:08:40,700 --> 00:08:43,620
+[Kelsey Hightower] There was a gap between Docker being insanely popular
+
+190
+00:08:43,620 --> 00:08:45,080
+[Kelsey Hightower] and lots of experiment.
+
+191
+00:08:45,880 --> 00:08:47,940
+[Kelsey Hightower] Because before Kubernetes, we had all these like
+
+192
+00:08:47,940 --> 00:08:50,040
+[Kelsey Hightower] homegrown container runtimes.
+
+193
+00:08:50,420 --> 00:08:51,880
+[Kelsey Hightower] Lots of companies got to experience.
+
+194
+00:08:52,520 --> 00:08:54,660
+[Kelsey Hightower] And a lot of companies shared that experience in public.
+
+195
+00:08:54,820 --> 00:08:56,280
+[Kelsey Hightower] Like that's the other component of it.
+
+196
+00:08:56,800 --> 00:08:58,800
+[Kelsey Hightower] The fact that you had conferences like KubeCon
+
+197
+00:08:58,800 --> 00:09:00,660
+[Kelsey Hightower] and DockerCon and local meetups,
+
+198
+00:09:00,980 --> 00:09:02,840
+[Kelsey Hightower] people were like, hey, this is just Docker thing.
+
+199
+00:09:03,500 --> 00:09:05,900
+[Kelsey Hightower] Here's how we're building tooling around it to make it work.
+
+200
+00:09:06,060 --> 00:09:08,840
+[Kelsey Hightower] And you can just watch that video or speak to that person
+
+201
+00:09:08,840 --> 00:09:11,520
+[Kelsey Hightower] and figure out like, should we be building our own thing
+
+202
+00:09:11,520 --> 00:09:13,220
+[Kelsey Hightower] or should we join forces with them?
+
+203
+00:09:13,620 --> 00:09:15,280
+[Kelsey Hightower] And we have this constant conversation.
+
+204
+00:09:15,800 --> 00:09:17,160
+[Kelsey Hightower] If you take that to an enterprise,
+
+205
+00:09:17,980 --> 00:09:19,980
+[Kelsey Hightower] you might have one company that's negotiating
+
+206
+00:09:19,980 --> 00:09:21,720
+[Kelsey Hightower] the software contract with the vendor,
+
+207
+00:09:22,260 --> 00:09:23,600
+[Kelsey Hightower] but they almost do it in secrecy
+
+208
+00:09:23,600 --> 00:09:24,980
+[Kelsey Hightower] because they have their own budget.
+
+209
+00:09:25,500 --> 00:09:27,440
+[Kelsey Hightower] And another company right across the hall
+
+210
+00:09:27,440 --> 00:09:29,940
+[Kelsey Hightower] is doing the exact same thing with the same vendor
+
+211
+00:09:29,940 --> 00:09:33,260
+[Kelsey Hightower] and negotiating different terms, different licensing packages,
+
+212
+00:09:33,320 --> 00:09:34,960
+[Kelsey Hightower] and they're all doing it on their own budget.
+
+213
+00:09:35,440 --> 00:09:36,980
+[Kelsey Hightower] They're implementing it at the same time.
+
+214
+00:09:37,240 --> 00:09:38,680
+[Kelsey Hightower] They may have different use cases,
+
+215
+00:09:39,080 --> 00:09:40,460
+[Kelsey Hightower] but they may not have found the time
+
+216
+00:09:40,460 --> 00:09:41,460
+[Kelsey Hightower] to collaborate with each other.
+
+217
+00:09:41,540 --> 00:09:43,220
+[Kelsey Hightower] It's like, oh, you have the same problem we have.
+
+218
+00:09:43,480 --> 00:09:45,400
+[Kelsey Hightower] Are you going to buy versus build in this situation?
+
+219
+00:09:45,560 --> 00:09:46,680
+[Kelsey Hightower] No, we're considering this vendor.
+
+220
+00:09:47,140 --> 00:09:48,600
+[Kelsey Hightower] How about we just do that project together?
+
+221
+00:09:49,300 --> 00:09:51,160
+[Kelsey Hightower] And sometimes you don't do that because of trust.
+
+222
+00:09:51,280 --> 00:09:53,060
+[Kelsey Hightower] Maybe this team tends to move a little slower.
+
+223
+00:09:53,500 --> 00:09:54,760
+[Kelsey Hightower] Maybe they're more security minded
+
+224
+00:09:54,760 --> 00:09:56,340
+[Kelsey Hightower] and they want to make sure it's well integrated,
+
+225
+00:09:56,560 --> 00:09:58,420
+[Kelsey Hightower] well understood before they launch into production.
+
+226
+00:09:58,920 --> 00:10:00,060
+[Kelsey Hightower] And your team is a little bit faster.
+
+227
+00:10:00,220 --> 00:10:02,600
+[Kelsey Hightower] Like, hey, we're going to go from POC to production
+
+228
+00:10:02,600 --> 00:10:04,520
+[Kelsey Hightower] and then we'll patch it up as we go.
+
+229
+00:10:05,520 --> 00:10:06,760
+[Kelsey Hightower] In the Kubernetes case,
+
+230
+00:10:07,240 --> 00:10:09,660
+[Kelsey Hightower] given the fact that we all had common vocabulary,
+
+231
+00:10:10,780 --> 00:10:13,460
+[Kelsey Hightower] we are trying to solve the problem of containers.
+
+232
+00:10:14,000 --> 00:10:16,500
+[Kelsey Hightower] running across cloud or multiple services,
+
+233
+00:10:16,960 --> 00:10:19,320
+[Kelsey Hightower] networking and service discovery is a thing.
+
+234
+00:10:19,880 --> 00:10:21,320
+[Kelsey Hightower] And so when it became time,
+
+235
+00:10:21,500 --> 00:10:23,900
+[Kelsey Hightower] I do think there was a bit of a leadership thing.
+
+236
+00:10:24,360 --> 00:10:26,080
+[Kelsey Hightower] We didn't try to necessarily do it by committee.
+
+237
+00:10:26,380 --> 00:10:28,380
+[Kelsey Hightower] I know a lot of people believe that all open source projects
+
+238
+00:10:28,380 --> 00:10:30,740
+[Kelsey Hightower] are this huge democracy where we vote on everything.
+
+239
+00:10:31,360 --> 00:10:32,140
+[Kelsey Hightower] Not quite true.
+
+240
+00:10:32,900 --> 00:10:35,220
+[Kelsey Hightower] We took one of the most experienced companies at the time.
+
+241
+00:10:35,240 --> 00:10:36,700
+[Kelsey Hightower] I was working at a startup called CoreOS.
+
+242
+00:10:37,200 --> 00:10:40,140
+[Kelsey Hightower] And Google's like, hey, we've been working on this for like 10 years.
+
+243
+00:10:40,460 --> 00:10:42,280
+[Kelsey Hightower] We've been written white papers on this stuff.
+
+244
+00:10:42,980 --> 00:10:45,720
+[Kelsey Hightower] And so based on what everyone is doing, we'll realize that we're a
+
+245
+00:10:45,720 --> 00:10:47,760
+[Kelsey Hightower] little late to this game, right?
+
+246
+00:10:47,980 --> 00:10:49,500
+[Kelsey Hightower] Other people have solved various problems.
+
+247
+00:10:49,520 --> 00:10:53,260
+[Kelsey Hightower] So it looks like the only thing left to solve is this thing's on the edge,
+
+248
+00:10:53,520 --> 00:10:56,300
+[Kelsey Hightower] AKA Kubernetes that takes etcd for the data store.
+
+249
+00:10:56,660 --> 00:10:57,940
+[Kelsey Hightower] It takes Docker as a runtime.
+
+250
+00:10:58,440 --> 00:11:01,100
+[Kelsey Hightower] We realized that the ecosystem is flourishing on its own.
+
+251
+00:11:01,600 --> 00:11:04,540
+[Kelsey Hightower] So let's just reuse that and just build from there.
+
+252
+00:11:05,060 --> 00:11:06,640
+[Kelsey Hightower] And there was an open invitation of,
+
+253
+00:11:06,820 --> 00:11:08,500
+[Kelsey Hightower] well, we don't know how to solve everything.
+
+254
+00:11:08,960 --> 00:11:10,080
+[Kelsey Hightower] She's gonna do this thing in public.
+
+255
+00:11:10,580 --> 00:11:14,340
+[Kelsey Hightower] So we're at not 1.0, we're at 0.0.1.
+
+256
+00:11:14,800 --> 00:11:16,240
+[Kelsey Hightower] This is what currently works.
+
+257
+00:11:16,900 --> 00:11:18,460
+[Kelsey Hightower] And the other parts of it, we need help.
+
+258
+00:11:18,940 --> 00:11:21,360
+[Kelsey Hightower] And one of the things that was most interesting to me was,
+
+259
+00:11:21,700 --> 00:11:22,180
+[Kelsey Hightower] out of the gate.
+
+260
+00:11:23,200 --> 00:11:24,540
+[Kelsey Hightower] Google understood as big as it was,
+
+261
+00:11:24,660 --> 00:11:26,120
+[Kelsey Hightower] as much engineering talent that it had,
+
+262
+00:11:26,340 --> 00:11:26,980
+[Kelsey Hightower] it needed a partner.
+
+263
+00:11:27,580 --> 00:11:29,220
+[Kelsey Hightower] And it went out and got a company like Red Hat
+
+264
+00:11:29,220 --> 00:11:31,620
+[Kelsey Hightower] and said, look, you're really good at open source.
+
+265
+00:11:31,960 --> 00:11:33,500
+[Kelsey Hightower] You also have been doing this a lot longer
+
+266
+00:11:33,500 --> 00:11:34,980
+[Kelsey Hightower] than that outside of the cloud.
+
+267
+00:11:35,440 --> 00:11:37,120
+[Kelsey Hightower] How about you partner with us on this thing?
+
+268
+00:11:37,660 --> 00:11:39,180
+[Kelsey Hightower] And even when that project was announced,
+
+269
+00:11:39,760 --> 00:11:41,320
+[Kelsey Hightower] this guy named Kelsey Hightower
+
+270
+00:11:41,320 --> 00:11:42,940
+[Kelsey Hightower] off in the corner at the small startup.
+
+271
+00:11:43,600 --> 00:11:45,200
+[Kelsey Hightower] gets visibility into that project.
+
+272
+00:11:45,280 --> 00:11:46,360
+[Kelsey Hightower] And I remember day one,
+
+273
+00:11:46,440 --> 00:11:48,280
+[Kelsey Hightower] as I was trying to download the project,
+
+274
+00:11:48,540 --> 00:11:49,400
+[Kelsey Hightower] I had visibility.
+
+275
+00:11:50,040 --> 00:11:51,860
+[Kelsey Hightower] And when I found little issues or bugs,
+
+276
+00:11:52,460 --> 00:11:53,840
+[Kelsey Hightower] they were very open to contributions.
+
+277
+00:11:54,040 --> 00:11:57,260
+[Kelsey Hightower] Even though I never met anyone on that project,
+
+278
+00:11:57,360 --> 00:11:59,300
+[Kelsey Hightower] they already had a process in place
+
+279
+00:11:59,300 --> 00:12:01,480
+[Kelsey Hightower] to take contributions for outsiders.
+
+280
+00:12:02,180 --> 00:12:04,760
+[Kelsey Hightower] You add in things like KubeCon and the community element,
+
+281
+00:12:04,900 --> 00:12:07,280
+[Kelsey Hightower] and we extend that invitation to everyone else.
+
+282
+00:12:07,800 --> 00:12:09,480
+[Kelsey Hightower] You just end up with this healthy project.
+
+283
+00:12:09,660 --> 00:12:11,140
+[Kelsey Hightower] And there's one last critical component.
+
+284
+00:12:12,580 --> 00:12:14,900
+[Kelsey Hightower] Kubernetes had a release valve for when
+
+285
+00:12:14,900 --> 00:12:16,080
+[Kelsey Hightower] it was time to say no.
+
+286
+00:12:16,840 --> 00:12:18,600
+[Kelsey Hightower] So the project has a very stable core.
+
+287
+00:12:18,760 --> 00:12:21,220
+[Kelsey Hightower] It's designed around deploying containers
+
+288
+00:12:21,220 --> 00:12:22,280
+[Kelsey Hightower] in a declarative way.
+
+289
+00:12:22,300 --> 00:12:23,420
+[Kelsey Hightower] That's the core of the project.
+
+290
+00:12:24,160 --> 00:12:26,120
+[Kelsey Hightower] But people have other visions for their workloads
+
+291
+00:12:26,120 --> 00:12:27,940
+[Kelsey Hightower] or other things they would like to do with Kubernetes.
+
+292
+00:12:28,660 --> 00:12:30,160
+[Kelsey Hightower] And we built an extension point.
+
+293
+00:12:30,400 --> 00:12:32,640
+[Kelsey Hightower] when we call them CRDs, custom resource definitions.
+
+294
+00:12:33,080 --> 00:12:35,360
+[Kelsey Hightower] But what it allows us to do is say no in the core,
+
+295
+00:12:35,800 --> 00:12:38,720
+[Kelsey Hightower] so it doesn't get too big, it doesn't get unmanageable,
+
+296
+00:12:39,020 --> 00:12:41,440
+[Kelsey Hightower] but it allows another company to move at a pace
+
+297
+00:12:41,820 --> 00:12:43,080
+[Kelsey Hightower] that makes sense for themselves.
+
+298
+00:12:43,140 --> 00:12:44,720
+[Kelsey Hightower] So maybe they want to come up with a,
+
+299
+00:12:44,720 --> 00:12:47,560
+[Kelsey Hightower] you know, new type of workload architecture.
+
+300
+00:12:47,900 --> 00:12:49,560
+[Kelsey Hightower] We can say, well, no, not in core,
+
+301
+00:12:49,980 --> 00:12:51,080
+[Kelsey Hightower] but you can do it on the outside.
+
+302
+00:12:51,240 --> 00:12:52,080
+[Kelsey Hightower] And if you do it.
+
+303
+00:12:52,500 --> 00:12:57,940
+[Kelsey Hightower] gonna make sense when you bring it back together. That's a key piece to extend maybe trust beyond
+
+304
+00:12:57,940 --> 00:13:07,180
+[Addie Cobb（主持，按标题推断）] your core boundaries. Wow, very nice. I know when I was looking through stories to talk about today,
+
+305
+00:13:07,760 --> 00:13:11,780
+[Addie Cobb（主持，按标题推断）] I crossed paths with one that I think is a good example, but please correct me if I'm wrong,
+
+306
+00:13:12,720 --> 00:13:16,880
+[Addie Cobb（主持，按标题推断）] of a team that decided to not duplicate the work. So
+
+307
+00:13:18,100 --> 00:13:19,920
+[Addie Cobb（主持，按标题推断）] Core OS retired fleet.
+
+308
+00:13:20,320 --> 00:13:22,520
+[Addie Cobb（主持，按标题推断）] And that was probably a really hard choice.
+
+309
+00:13:22,640 --> 00:13:25,240
+[Addie Cobb（主持，按标题推断）] I mean, they had built it, you know, it was theirs.
+
+310
+00:13:25,800 --> 00:13:27,540
+[Addie Cobb（主持，按标题推断）] You know, how did that decision get made?
+
+311
+00:13:27,660 --> 00:13:30,140
+[Addie Cobb（主持，按标题推断）] And what did that team, what did it cost the team
+
+312
+00:13:30,140 --> 00:13:31,420
+[Addie Cobb（主持，按标题推断）] to make that decision?
+
+313
+00:13:31,860 --> 00:13:33,900
+[Addie Cobb（主持，按标题推断）] To choose to not, you know, duplicate that work?
+
+314
+00:13:34,780 --> 00:13:36,480
+[Kelsey Hightower] I think that's a really critical component
+
+315
+00:13:37,440 --> 00:13:40,040
+[Kelsey Hightower] in building software and involving our products.
+
+316
+00:13:40,060 --> 00:13:42,140
+[Kelsey Hightower] Sometimes you're creating things and all of us know.
+
+317
+00:13:42,600 --> 00:13:45,260
+[Kelsey Hightower] software development is like, you're always creating,
+
+318
+00:13:45,580 --> 00:13:47,340
+[Kelsey Hightower] adding bug fixes, new features.
+
+319
+00:13:47,760 --> 00:13:50,580
+[Kelsey Hightower] But there's also a part where you're removing,
+
+320
+00:13:51,360 --> 00:13:54,300
+[Kelsey Hightower] taking away and making a conscious effort to say,
+
+321
+00:13:54,600 --> 00:13:56,860
+[Kelsey Hightower] the reason why we built what we built is no longer true.
+
+322
+00:13:57,300 --> 00:13:59,720
+[Kelsey Hightower] So in the case of fleet during the early Kubernetes
+
+323
+00:13:59,720 --> 00:14:01,900
+[Kelsey Hightower] or containers days of pre Kubernetes,
+
+324
+00:14:02,780 --> 00:14:04,840
+[Kelsey Hightower] there was this need to try to orchestrate containers
+
+325
+00:14:04,840 --> 00:14:06,160
+[Kelsey Hightower] across multiple machines.
+
+326
+00:14:06,700 --> 00:14:08,640
+[Kelsey Hightower] and co-rested the exact same thing,
+
+327
+00:14:08,820 --> 00:14:10,640
+[Kelsey Hightower] Docker's great at running on one machine.
+
+328
+00:14:11,120 --> 00:14:14,300
+[Kelsey Hightower] We need a tool that allows us to manage Docker
+
+329
+00:14:14,300 --> 00:14:16,740
+[Kelsey Hightower] across a fleet of machines, hence the name fleet.
+
+330
+00:14:17,200 --> 00:14:18,780
+[Kelsey Hightower] And of course, we did it in the open.
+
+331
+00:14:19,820 --> 00:14:21,580
+[Kelsey Hightower] And look, the project had a really good starting.
+
+332
+00:14:21,900 --> 00:14:22,940
+[Kelsey Hightower] People kind of liked the philosophy.
+
+333
+00:14:23,100 --> 00:14:24,860
+[Kelsey Hightower] We were using existing components.
+
+334
+00:14:24,900 --> 00:14:26,120
+[Kelsey Hightower] We did it in open source.
+
+335
+00:14:26,400 --> 00:14:29,020
+[Kelsey Hightower] And there were some people who became customers of that.
+
+336
+00:14:29,080 --> 00:14:29,480
+[Kelsey Hightower] So once...
+
+337
+00:14:29,700 --> 00:14:32,700
+[Kelsey Hightower] You go from users to customers, the whole game changes, right?
+
+338
+00:14:32,700 --> 00:14:34,400
+[Kelsey Hightower] Because now it's part of your product portfolio,
+
+339
+00:14:35,080 --> 00:14:36,480
+[Kelsey Hightower] and the expectations become high,
+
+340
+00:14:36,580 --> 00:14:37,680
+[Kelsey Hightower] and now it's in production.
+
+341
+00:14:38,600 --> 00:14:40,000
+[Kelsey Hightower] And so we're running on that roadmap.
+
+342
+00:14:40,240 --> 00:14:40,780
+[Kelsey Hightower] We have our roadmap.
+
+343
+00:14:40,840 --> 00:14:42,000
+[Kelsey Hightower] We probably have a vision for what
+
+344
+00:14:42,000 --> 00:14:43,420
+[Kelsey Hightower] it's going to be in a couple of years.
+
+345
+00:14:43,900 --> 00:14:46,140
+[Kelsey Hightower] And that's the trajectory the company's on.
+
+346
+00:14:46,320 --> 00:14:47,420
+[Kelsey Hightower] We have team leads.
+
+347
+00:14:47,820 --> 00:14:48,600
+[Kelsey Hightower] You have engineers.
+
+348
+00:14:48,700 --> 00:14:49,860
+[Kelsey Hightower] We have open issues.
+
+349
+00:14:50,140 --> 00:14:51,760
+[Kelsey Hightower] We have people counting on us, and we
+
+350
+00:14:51,760 --> 00:14:52,700
+[Kelsey Hightower] have outside contributors.
+
+351
+00:14:53,500 --> 00:14:56,580
+[Kelsey Hightower] When Kubernetes gets released, it's in its infancy.
+
+352
+00:14:57,540 --> 00:14:59,740
+[Kelsey Hightower] At that moment in time, there's no indication
+
+353
+00:14:59,740 --> 00:15:01,140
+[Kelsey Hightower] that this thing is going to be better
+
+354
+00:15:01,140 --> 00:15:02,360
+[Kelsey Hightower] than what we're working on.
+
+355
+00:15:03,120 --> 00:15:04,660
+[Kelsey Hightower] And so as a team, you look at it and say,
+
+356
+00:15:04,760 --> 00:15:06,040
+[Kelsey Hightower] hey, let's just wait and see.
+
+357
+00:15:06,780 --> 00:15:09,160
+[Kelsey Hightower] Right, we have our roadmap, now they have theirs.
+
+358
+00:15:09,640 --> 00:15:12,060
+[Kelsey Hightower] And we'll see, should we adopt their API
+
+359
+00:15:12,060 --> 00:15:13,020
+[Kelsey Hightower] or should we stay the course?
+
+360
+00:15:13,080 --> 00:15:13,960
+[Kelsey Hightower] Now it's competition.
+
+361
+00:15:14,500 --> 00:15:15,640
+[Kelsey Hightower] And even in an enterprise,
+
+362
+00:15:15,900 --> 00:15:18,880
+[Kelsey Hightower] you often have this kind of motive friendly competition.
+
+363
+00:15:19,280 --> 00:15:20,760
+[Kelsey Hightower] We have a thing that has been working.
+
+364
+00:15:21,160 --> 00:15:22,100
+[Kelsey Hightower] You're the new hire.
+
+365
+00:15:22,660 --> 00:15:23,100
+[Kelsey Hightower] That's great.
+
+366
+00:15:23,340 --> 00:15:24,200
+[Kelsey Hightower] You have new ideas,
+
+367
+00:15:24,360 --> 00:15:26,660
+[Kelsey Hightower] but it took a long time to get where we are.
+
+368
+00:15:27,700 --> 00:15:29,900
+[Kelsey Hightower] But maybe it's not even a welcome than ideas.
+
+369
+00:15:30,000 --> 00:15:31,500
+[Kelsey Hightower] New ideas just show up.
+
+370
+00:15:32,080 --> 00:15:34,100
+[Kelsey Hightower] And I remember contributing to Kubernetes
+
+371
+00:15:34,100 --> 00:15:35,600
+[Kelsey Hightower] like we can't ignore it.
+
+372
+00:15:35,620 --> 00:15:36,280
+[Kelsey Hightower] So that's step one.
+
+373
+00:15:36,400 --> 00:15:37,300
+[Kelsey Hightower] You can't ignore it
+
+374
+00:15:38,000 --> 00:15:42,900
+[Kelsey Hightower] And I think sometimes in the enterprise, it's easy to dismiss something as we already have
+
+375
+00:15:42,900 --> 00:15:45,840
+[Kelsey Hightower] a solution, there's no need to explore any further.
+
+376
+00:15:46,500 --> 00:15:48,820
+[Kelsey Hightower] And luckily for us, we didn't get to make that decision.
+
+377
+00:15:49,480 --> 00:15:53,720
+[Kelsey Hightower] The industry got to make that decision, and as Kubernetes started to take up steam, I
+
+378
+00:15:53,720 --> 00:15:57,140
+[Kelsey Hightower] was one of those early contributors, like, I got to see how this thing works.
+
+379
+00:15:57,140 --> 00:15:59,820
+[Kelsey Hightower] and going deep into the code base.
+
+380
+00:16:00,100 --> 00:16:01,840
+[Kelsey Hightower] I even did the work of trying to get it to run
+
+381
+00:16:01,840 --> 00:16:03,700
+[Kelsey Hightower] on top of CoreOS itself.
+
+382
+00:16:04,320 --> 00:16:06,500
+[Kelsey Hightower] So here I am, someone that works at CoreOS,
+
+383
+00:16:06,860 --> 00:16:08,520
+[Kelsey Hightower] doing this public deep dive,
+
+384
+00:16:08,780 --> 00:16:11,120
+[Kelsey Hightower] trying to make sure that that competing project
+
+385
+00:16:11,120 --> 00:16:12,640
+[Kelsey Hightower] runs well on our stack.
+
+386
+00:16:13,200 --> 00:16:14,640
+[Kelsey Hightower] And that allowed us to kind of really
+
+387
+00:16:14,640 --> 00:16:15,980
+[Kelsey Hightower] get a good relationship going
+
+388
+00:16:15,980 --> 00:16:17,900
+[Kelsey Hightower] in many ways if you want to think of it this way
+
+389
+00:16:17,900 --> 00:16:19,180
+[Kelsey Hightower] as with one of our competitors.
+
+390
+00:16:20,180 --> 00:16:22,120
+[Kelsey Hightower] After a while, it became very clear
+
+391
+00:16:22,500 --> 00:16:23,720
+[Kelsey Hightower] that that ecosystem
+
+392
+00:16:24,200 --> 00:16:26,760
+[Kelsey Hightower] and their area of expertise was much broader than ours.
+
+393
+00:16:27,380 --> 00:16:29,940
+[Kelsey Hightower] There was no way a team of five was ever gonna compete
+
+394
+00:16:29,940 --> 00:16:31,540
+[Kelsey Hightower] with a community of thousands.
+
+395
+00:16:32,460 --> 00:16:33,440
+[Kelsey Hightower] So we make the decision.
+
+396
+00:16:33,600 --> 00:16:35,940
+[Kelsey Hightower] I remember going into the office and saying,
+
+397
+00:16:36,040 --> 00:16:37,240
+[Kelsey Hightower] hey, we gotta make a tough decision.
+
+398
+00:16:37,820 --> 00:16:41,200
+[Kelsey Hightower] It's not a fleet and Kubernetes, that's not sustainable.
+
+399
+00:16:41,500 --> 00:16:43,280
+[Kelsey Hightower] We can't maintain both of those projects.
+
+400
+00:16:43,900 --> 00:16:45,340
+[Kelsey Hightower] We gotta make a conscious decision.
+
+401
+00:16:46,100 --> 00:16:47,840
+[Kelsey Hightower] not to just quietly stop development.
+
+402
+00:16:47,980 --> 00:16:50,140
+[Kelsey Hightower] A lot of companies tend to abandon software.
+
+403
+00:16:50,880 --> 00:16:53,540
+[Kelsey Hightower] So there's no clarity if I should keep using it or not.
+
+404
+00:16:53,840 --> 00:16:55,660
+[Kelsey Hightower] And then you staff it with a minimal team.
+
+405
+00:16:55,820 --> 00:16:56,920
+[Kelsey Hightower] And I think that kills morale.
+
+406
+00:16:57,540 --> 00:16:59,200
+[Kelsey Hightower] This team knows that they're never gonna grow,
+
+407
+00:16:59,360 --> 00:17:00,340
+[Kelsey Hightower] they're never gonna get bigger,
+
+408
+00:17:00,700 --> 00:17:02,500
+[Kelsey Hightower] and they're never gonna to get the same amount of attention
+
+409
+00:17:02,500 --> 00:17:04,560
+[Kelsey Hightower] as a shining new thing off in the corner.
+
+410
+00:17:05,040 --> 00:17:06,420
+[Kelsey Hightower] And then that creates that fragmentation.
+
+411
+00:17:06,740 --> 00:17:07,960
+[Kelsey Hightower] This group lives on an island.
+
+412
+00:17:08,300 --> 00:17:10,400
+[Kelsey Hightower] while everyone else is chasing after the thing
+
+413
+00:17:10,400 --> 00:17:11,660
+[Kelsey Hightower] that's probably gonna get them promoted.
+
+414
+00:17:12,340 --> 00:17:14,140
+[Kelsey Hightower] So we did the conscious decision to say,
+
+415
+00:17:14,840 --> 00:17:16,780
+[Kelsey Hightower] not only we need to turn our focus to Kubernetes,
+
+416
+00:17:17,660 --> 00:17:20,020
+[Kelsey Hightower] we also need to communicate to everyone else
+
+417
+00:17:20,020 --> 00:17:24,060
+[Kelsey Hightower] that fleet has to stop, it has to be deprecated
+
+418
+00:17:24,060 --> 00:17:27,000
+[Kelsey Hightower] and it has to go away over a short amount of time.
+
+419
+00:17:27,460 --> 00:17:29,220
+[Kelsey Hightower] So all the people who worked on it,
+
+420
+00:17:29,660 --> 00:17:30,880
+[Kelsey Hightower] there's a conversation to be had
+
+421
+00:17:30,880 --> 00:17:32,140
+[Kelsey Hightower] because you're breaking this news to them.
+
+422
+00:17:32,500 --> 00:17:33,960
+[Kelsey Hightower] and you have to have a plan for what's next.
+
+423
+00:17:34,540 --> 00:17:36,100
+[Kelsey Hightower] And the plan for what's the next was,
+
+424
+00:17:36,380 --> 00:17:38,220
+[Kelsey Hightower] can Kubernetes do all the things that Fleet does,
+
+425
+00:17:38,360 --> 00:17:41,000
+[Kelsey Hightower] and if it doesn't, can we contribute the difference?
+
+426
+00:17:41,920 --> 00:17:42,940
+[Kelsey Hightower] And the answer was yes.
+
+427
+00:17:43,380 --> 00:17:45,620
+[Kelsey Hightower] And so we turned down that project, we go to GitHub,
+
+428
+00:17:46,100 --> 00:17:49,160
+[Kelsey Hightower] we update that README, and we announce to people that,
+
+429
+00:17:49,320 --> 00:17:50,540
+[Kelsey Hightower] look, we're all in on Kubernetes,
+
+430
+00:17:50,980 --> 00:17:52,460
+[Kelsey Hightower] and then here's how you can participate,
+
+431
+00:17:52,800 --> 00:17:54,980
+[Kelsey Hightower] and maybe here's how you think about migration
+
+432
+00:17:54,980 --> 00:17:56,360
+[Kelsey Hightower] until you turn that thing off.
+
+433
+00:17:58,700 --> 00:18:05,380
+[Addie Cobb（主持，按标题推断）] the, you know, on the flip side, when Ingress Engine was deprecated, right, nobody stepped
+
+434
+00:18:05,380 --> 00:18:11,620
+[Addie Cobb（主持，按标题推断）] up to maintain it. Why, why was that? And what do you think that that tells leaders
+
+435
+00:18:11,620 --> 00:18:15,200
+[Addie Cobb（主持，按标题推断）] inside companies about the code that's living inside their walls?
+
+436
+00:18:16,160 --> 00:18:20,700
+[Kelsey Hightower] I think this is probably the biggest Achilles heels of open source. If everyone's being
+
+437
+00:18:21,260 --> 00:18:22,360
+[Kelsey Hightower] honest, at least.
+
+438
+00:18:22,800 --> 00:18:24,940
+[Kelsey Hightower] the couple of decades I've been in the tech industry.
+
+439
+00:18:26,020 --> 00:18:29,220
+[Kelsey Hightower] We celebrate this idea of transparency and democracy,
+
+440
+00:18:29,880 --> 00:18:32,460
+[Kelsey Hightower] but democracy doesn't work if people don't participate.
+
+441
+00:18:33,540 --> 00:18:36,260
+[Kelsey Hightower] And so an open source is real easy to sit on the sidelines
+
+442
+00:18:36,260 --> 00:18:38,560
+[Kelsey Hightower] and download things for free,
+
+443
+00:18:39,540 --> 00:18:41,460
+[Kelsey Hightower] especially from a committed group of people
+
+444
+00:18:41,460 --> 00:18:44,220
+[Kelsey Hightower] who wanna see high quality, they pour their expertise.
+
+445
+00:18:44,900 --> 00:18:47,740
+[Kelsey Hightower] They pour night and day and weekends into these projects.
+
+446
+00:18:48,360 --> 00:18:49,880
+[Kelsey Hightower] And then we get that feedback loop
+
+447
+00:18:49,880 --> 00:18:51,360
+[Kelsey Hightower] of what we talked about earlier.
+
+448
+00:18:51,780 --> 00:18:53,400
+[Kelsey Hightower] I'm making global impact.
+
+449
+00:18:53,660 --> 00:18:56,040
+[Kelsey Hightower] Now the world relies on me, not just my team.
+
+450
+00:18:56,440 --> 00:18:57,560
+[Kelsey Hightower] And that can be addictive.
+
+451
+00:18:58,340 --> 00:19:00,660
+[Kelsey Hightower] And then sometimes that addiction turns into exploitation
+
+452
+00:19:00,660 --> 00:19:02,080
+[Kelsey Hightower] by the people around them.
+
+453
+00:19:02,560 --> 00:19:04,140
+[Kelsey Hightower] If I see the same four or five people
+
+454
+00:19:04,140 --> 00:19:05,880
+[Kelsey Hightower] contributing all the bug fixes and code,
+
+455
+00:19:06,600 --> 00:19:08,880
+[Kelsey Hightower] then we tend to step back and let them do all the work.
+
+456
+00:19:09,900 --> 00:19:12,920
+[Kelsey Hightower] and we can just open issues and then it becomes this thing of,
+
+457
+00:19:13,340 --> 00:19:15,520
+[Kelsey Hightower] even though you're practicing open source or InnerSource,
+
+458
+00:19:16,000 --> 00:19:18,120
+[Kelsey Hightower] sometimes that transparency just results in more work.
+
+459
+00:19:18,160 --> 00:19:20,100
+[Kelsey Hightower] Oh, look at this really cool project.
+
+460
+00:19:20,220 --> 00:19:22,540
+[Kelsey Hightower] Hey, now that I have access to this thing,
+
+461
+00:19:23,080 --> 00:19:24,860
+[Kelsey Hightower] I have a bunch of feature requests.
+
+462
+00:19:24,920 --> 00:19:26,380
+[Kelsey Hightower] And you're like, oh, what did we do?
+
+463
+00:19:26,600 --> 00:19:29,340
+[Kelsey Hightower] We've opened ourselves up to the entire organization
+
+464
+00:19:29,340 --> 00:19:32,000
+[Kelsey Hightower] and now everyone's bringing their laundry list to us
+
+465
+00:19:32,000 --> 00:19:33,580
+[Kelsey Hightower] and we are not staffed.
+
+466
+00:19:34,300 --> 00:19:37,800
+[Kelsey Hightower] to support everyone's desires, maybe one team,
+
+467
+00:19:37,940 --> 00:19:40,300
+[Kelsey Hightower] maybe one org, but not the whole company.
+
+468
+00:19:40,780 --> 00:19:42,800
+[Kelsey Hightower] And so I can see where that starts to put a lot of pressure
+
+469
+00:19:42,800 --> 00:19:44,180
+[Kelsey Hightower] on the maintainers, right?
+
+470
+00:19:44,500 --> 00:19:45,860
+[Kelsey Hightower] Even in an end-of-source deployment,
+
+471
+00:19:45,980 --> 00:19:47,840
+[Kelsey Hightower] you tend to have like an owner's file, right?
+
+472
+00:19:47,880 --> 00:19:49,820
+[Kelsey Hightower] The experts around this part of the code base
+
+473
+00:19:49,820 --> 00:19:51,080
+[Kelsey Hightower] are these five people.
+
+474
+00:19:51,460 --> 00:19:52,760
+[Kelsey Hightower] And when you open it up to the whole company,
+
+475
+00:19:52,880 --> 00:19:55,360
+[Kelsey Hightower] now those five people are trying to support something huge.
+
+476
+00:19:55,400 --> 00:19:58,280
+[Kelsey Hightower] So if you take this ingress controller.
+
+477
+00:19:59,100 --> 00:20:02,440
+[Kelsey Hightower] So when Kubernetes comes out to make it really integrate well
+
+478
+00:20:02,440 --> 00:20:04,580
+[Kelsey Hightower] with the rest of the world, we started doing things
+
+479
+00:20:04,580 --> 00:20:05,520
+[Kelsey Hightower] like these integrations.
+
+480
+00:20:05,800 --> 00:20:08,180
+[Kelsey Hightower] So Nginx is a very popular open source project
+
+481
+00:20:08,180 --> 00:20:09,620
+[Kelsey Hightower] for routing HTTP traffic.
+
+482
+00:20:10,220 --> 00:20:12,780
+[Kelsey Hightower] We built an adapter, what we call the ingress controller,
+
+483
+00:20:12,900 --> 00:20:16,020
+[Kelsey Hightower] which takes Nginx and makes it play nice with Kubernetes.
+
+484
+00:20:16,900 --> 00:20:19,480
+[Kelsey Hightower] Man, did that see a lot of community adoption.
+
+485
+00:20:20,000 --> 00:20:23,020
+[Kelsey Hightower] And so a lot of people just thought about it as a default free option.
+
+486
+00:20:23,160 --> 00:20:24,260
+[Kelsey Hightower] This is just what you do.
+
+487
+00:20:24,980 --> 00:20:28,800
+[Kelsey Hightower] And then over time, the maintainers did such a good job.
+
+488
+00:20:29,000 --> 00:20:32,320
+[Kelsey Hightower] You almost felt that they'd never needed any help, right?
+
+489
+00:20:32,640 --> 00:20:34,760
+[Kelsey Hightower] To the point where you don't even know who's maintaining it.
+
+490
+00:20:34,860 --> 00:20:36,320
+[Kelsey Hightower] There's just constant releases.
+
+491
+00:20:36,820 --> 00:20:40,800
+[Kelsey Hightower] And when things are running so smooth, the attention goes away.
+
+492
+00:20:41,960 --> 00:20:44,880
+[Kelsey Hightower] And so over time, it becomes very clear that.
+
+493
+00:20:45,500 --> 00:20:48,940
+[Kelsey Hightower] Number one, this abstraction we call ingress
+
+494
+00:20:48,940 --> 00:20:51,200
+[Kelsey Hightower] is no longer sustainable to expose
+
+495
+00:20:51,200 --> 00:20:53,320
+[Kelsey Hightower] all the functionality of every load balancer.
+
+496
+00:20:53,780 --> 00:20:55,140
+[Kelsey Hightower] The world isn't just NGINX.
+
+497
+00:20:56,480 --> 00:20:58,800
+[Kelsey Hightower] There's Apache, there's HA proxy,
+
+498
+00:20:58,960 --> 00:21:00,720
+[Kelsey Hightower] there's the cloud provider specific ones.
+
+499
+00:21:01,380 --> 00:21:03,320
+[Kelsey Hightower] And we start to realize that Kubernetes itself
+
+500
+00:21:03,320 --> 00:21:04,440
+[Kelsey Hightower] needs a new abstraction.
+
+501
+00:21:05,380 --> 00:21:07,720
+[Kelsey Hightower] And now we're at this crossroads where the maintainers is like,
+
+502
+00:21:07,720 --> 00:21:09,320
+[Kelsey Hightower] look, this is not sustainable.
+
+503
+00:21:10,400 --> 00:21:14,740
+[Kelsey Hightower] number of feature requests, the directions different people want to take this in. We can't
+
+504
+00:21:14,740 --> 00:21:20,780
+[Kelsey Hightower] do this. So how about this? Let's go look for help. Let's go try to find some new maintainers
+
+505
+00:21:20,780 --> 00:21:27,140
+[Kelsey Hightower] to pass the baton to. Turns out this stuff is not a marathon, it's a relay race. You're supposed to
+
+506
+00:21:27,140 --> 00:21:32,640
+[Kelsey Hightower] be handing the baton off at your peak. If you hand the baton off your peak, then you'll have
+
+507
+00:21:32,640 --> 00:21:34,320
+[Kelsey Hightower] enough energy to make a clean handoff.
+
+508
+00:21:34,700 --> 00:21:37,060
+[Kelsey Hightower] they'll have enough energy to get a clean head start.
+
+509
+00:21:37,560 --> 00:21:40,320
+[Kelsey Hightower] But a marathon, you're extremely exhausted
+
+510
+00:21:40,320 --> 00:21:41,620
+[Kelsey Hightower] at the end of that thing,
+
+511
+00:21:42,100 --> 00:21:43,960
+[Kelsey Hightower] where the only thing you want to do is get some rest
+
+512
+00:21:43,960 --> 00:21:45,400
+[Kelsey Hightower] and maybe not even talk to anyone.
+
+513
+00:21:45,760 --> 00:21:47,120
+[Kelsey Hightower] And the race is now over.
+
+514
+00:21:47,580 --> 00:21:49,600
+[Kelsey Hightower] And I think what it came to for Ingress was
+
+515
+00:21:49,600 --> 00:21:51,840
+[Kelsey Hightower] they ran a really strong marathon.
+
+516
+00:21:52,660 --> 00:21:55,320
+[Kelsey Hightower] Even if they finish in first place, the race is over.
+
+517
+00:21:56,400 --> 00:21:58,680
+[Kelsey Hightower] and it takes a lot of energy to build it back up.
+
+518
+00:21:58,700 --> 00:22:02,980
+[Kelsey Hightower] So they decided to, can't find anyone to step up to do this.
+
+519
+00:22:03,160 --> 00:22:04,960
+[Kelsey Hightower] And look, maybe it made sense
+
+520
+00:22:05,520 --> 00:22:07,380
+[Kelsey Hightower] that we don't necessarily need that product
+
+521
+00:22:07,380 --> 00:22:09,000
+[Kelsey Hightower] to exist in that form anymore.
+
+522
+00:22:09,620 --> 00:22:13,620
+[Kelsey Hightower] And maybe we need to let new projects replace it over time.
+
+523
+00:22:14,360 --> 00:22:16,380
+[Kelsey Hightower] The blowback from that though, is if you're an enterprise,
+
+524
+00:22:16,660 --> 00:22:17,960
+[Kelsey Hightower] you're used to vendor support
+
+525
+00:22:17,960 --> 00:22:19,440
+[Kelsey Hightower] where you get seven year notice.
+
+526
+00:22:20,100 --> 00:22:25,980
+[Kelsey Hightower] 10 year contracts. But in this case, there's no one to pay. The people working on this are done.
+
+527
+00:22:26,460 --> 00:22:30,060
+[Kelsey Hightower] And there's nothing you really can do about it this late in the game. And you got to make a
+
+528
+00:22:30,060 --> 00:22:34,440
+[Kelsey Hightower] different decision. And I think that's the classic thing you see in most enterprises. We call that
+
+529
+00:22:34,440 --> 00:22:40,380
+[Kelsey Hightower] stuff legacy software. We still need it. But no one wants to work on it. And even if you made it
+
+530
+00:22:40,380 --> 00:22:41,340
+[Kelsey Hightower] open and transparent.
+
+531
+00:22:41,800 --> 00:22:43,780
+[Kelsey Hightower] There's nothing that's pulling people to go work
+
+532
+00:22:43,780 --> 00:22:45,460
+[Kelsey Hightower] in that dark corner of the code base
+
+533
+00:22:45,460 --> 00:22:46,780
+[Kelsey Hightower] because there's no incentives.
+
+534
+00:22:47,260 --> 00:22:49,040
+[Kelsey Hightower] And I think that's kind of manifested
+
+535
+00:22:49,040 --> 00:22:50,160
+[Kelsey Hightower] in so many regards.
+
+536
+00:22:51,500 --> 00:22:55,080
+[Addie Cobb（主持，按标题推断）] Yeah, when you're looking at CVEs coming out, right?
+
+537
+00:22:55,260 --> 00:22:57,780
+[Addie Cobb（主持，按标题推断）] It's usually, you know, there's a handful of people,
+
+538
+00:22:57,900 --> 00:22:59,760
+[Addie Cobb（主持，按标题推断）] maybe that one person who's been there 12 years
+
+539
+00:22:59,760 --> 00:23:01,580
+[Addie Cobb（主持，按标题推断）] who knows exactly how to solve it.
+
+540
+00:23:01,740 --> 00:23:03,840
+[Addie Cobb（主持，按标题推断）] And then, you know, that person leaves.
+
+541
+00:23:03,920 --> 00:23:05,240
+[Addie Cobb（主持，按标题推断）] What happens when that person leaves?
+
+542
+00:23:05,480 --> 00:23:06,380
+[Addie Cobb（主持，按标题推断）] Now we're...
+
+543
+00:23:06,600 --> 00:23:08,400
+[Addie Cobb（主持，按标题推断）] We're trying to solve it for the third time.
+
+544
+00:23:08,680 --> 00:23:11,060
+[Addie Cobb（主持，按标题推断）] And it just continues to be an issue.
+
+545
+00:23:11,520 --> 00:23:13,440
+[Addie Cobb（主持，按标题推断）] And now in the era of AI,
+
+546
+00:23:13,740 --> 00:23:16,780
+[Addie Cobb（主持，按标题推断）] we're seeing astronomical costs associated with it.
+
+547
+00:23:16,940 --> 00:23:19,020
+[Addie Cobb（主持，按标题推断）] I mean, I think we started off this year
+
+548
+00:23:19,020 --> 00:23:21,020
+[Addie Cobb（主持，按标题推断）] or maybe late last year,
+
+549
+00:23:21,500 --> 00:23:24,700
+[Addie Cobb（主持，按标题推断）] use as many tokens as you can, get out there and spend,
+
+550
+00:23:24,940 --> 00:23:26,380
+[Addie Cobb（主持，按标题推断）] and then four months, everything's gone.
+
+551
+00:23:26,620 --> 00:23:29,480
+[Addie Cobb（主持，按标题推断）] All the CEOs are saying, no more spend, we can't do this.
+
+552
+00:23:30,000 --> 00:23:32,580
+[Addie Cobb（主持，按标题推断）] You know, and there's duplication, right?
+
+553
+00:23:32,660 --> 00:23:35,980
+[Addie Cobb（主持，按标题推断）] People are just duplicating the work all over the place.
+
+554
+00:23:36,720 --> 00:23:39,160
+[Addie Cobb（主持，按标题推断）] You know, the agent doesn't know that two floors over
+
+555
+00:23:39,160 --> 00:23:41,480
+[Addie Cobb（主持，按标题推断）] somebody has created the same agent that they have
+
+556
+00:23:41,480 --> 00:23:43,040
+[Addie Cobb（主持，按标题推断）] and the documentation.
+
+557
+00:23:43,560 --> 00:23:48,200
+[Addie Cobb（主持，按标题推断）] And so I wanna give a moment of thinking about the AI bill
+
+558
+00:23:48,200 --> 00:23:51,200
+[Addie Cobb（主持，按标题推断）] because I think that really illuminates the value
+
+559
+00:23:51,200 --> 00:23:52,880
+[Addie Cobb（主持，按标题推断）] of InnerSource, which one of our...
+
+560
+00:23:53,200 --> 00:23:58,320
+[Addie Cobb（主持，按标题推断）] big pieces is reuse, right? There's a lot of things that are reusable within organizations.
+
+561
+00:23:59,020 --> 00:24:06,780
+[Addie Cobb（主持，按标题推断）] You don't need to create the new wheel. But when, when you look at, when you look
+
+562
+00:24:06,780 --> 00:24:12,340
+[Addie Cobb（主持，按标题推断）] at how quickly it is for an agent to rebuild something, why is it important for it to be
+
+563
+00:24:12,340 --> 00:24:15,020
+[Addie Cobb（主持，按标题推断）] human-read, right, to be human-readable.
+
+564
+00:24:15,300 --> 00:24:20,920
+[Addie Cobb（主持，按标题推断）] and for that documentation to continue to exist and live in this era that we're facing
+
+565
+00:24:20,920 --> 00:24:21,520
+[Addie Cobb（主持，按标题推断）] now.
+
+566
+00:24:22,900 --> 00:24:24,640
+[Kelsey Hightower] I mean, this is the crux of this discussion now.
+
+567
+00:24:24,800 --> 00:24:28,320
+[Kelsey Hightower] So all of this buildup, we think about what happens when there's no transparency.
+
+568
+00:24:29,040 --> 00:24:34,500
+[Kelsey Hightower] Everyone has probably experienced a company buying the same software multiple times, running
+
+569
+00:24:34,500 --> 00:24:36,620
+[Kelsey Hightower] different versions of the same libraries.
+
+570
+00:24:37,900 --> 00:24:44,780
+[Kelsey Hightower] and also having two teams at the same company building a custom implementation of the same
+
+571
+00:24:44,780 --> 00:24:46,440
+[Kelsey Hightower] thing used in different places.
+
+572
+00:24:47,300 --> 00:24:53,020
+[Kelsey Hightower] And the cost for that I think was typically minimal before AI because the cost to do that
+
+573
+00:24:53,020 --> 00:24:54,960
+[Kelsey Hightower] kind of work could take weeks or months.
+
+574
+00:24:55,520 --> 00:25:00,400
+[Kelsey Hightower] And so like you just can't make that mistake fast enough for it to be like the number one
+
+575
+00:25:00,400 --> 00:25:01,300
+[Kelsey Hightower] that you're having.
+
+576
+00:25:01,800 --> 00:25:03,860
+[Kelsey Hightower] but it sucks when the problem does show up.
+
+577
+00:25:04,260 --> 00:25:07,060
+[Kelsey Hightower] And now you bring in this thing that can just generate code.
+
+578
+00:25:07,260 --> 00:25:08,540
+[Kelsey Hightower] Now, for the sake of this conversation,
+
+579
+00:25:09,060 --> 00:25:11,440
+[Kelsey Hightower] I won't argue whether it's good at doing it or not.
+
+580
+00:25:11,820 --> 00:25:14,720
+[Kelsey Hightower] Probably not as important to think about a situation
+
+581
+00:25:14,720 --> 00:25:17,560
+[Kelsey Hightower] where you can ask a thing a question,
+
+582
+00:25:18,480 --> 00:25:20,720
+[Kelsey Hightower] and depending on the level of context you've given it.
+
+583
+00:25:20,720 --> 00:25:22,560
+[Kelsey Hightower] So I think this is a case where context matters.
+
+584
+00:25:23,080 --> 00:25:25,740
+[Kelsey Hightower] So if you're kind of running solo on your laptop,
+
+585
+00:25:26,200 --> 00:25:29,160
+[Kelsey Hightower] You've installed the latest and greatest LLM.
+
+586
+00:25:29,240 --> 00:25:30,660
+[Kelsey Hightower] You have the best harness in the world.
+
+587
+00:25:31,060 --> 00:25:32,460
+[Kelsey Hightower] You don't have to talk to anyone.
+
+588
+00:25:33,000 --> 00:25:34,140
+[Kelsey Hightower] You don't even need access
+
+589
+00:25:34,140 --> 00:25:35,860
+[Kelsey Hightower] to all the other code repositories.
+
+590
+00:25:36,160 --> 00:25:36,700
+[Kelsey Hightower] You know what?
+
+591
+00:25:36,920 --> 00:25:38,140
+[Kelsey Hightower] We can even ignore GitHub.
+
+592
+00:25:38,380 --> 00:25:39,740
+[Kelsey Hightower] We don't even have to look at prior art.
+
+593
+00:25:40,240 --> 00:25:41,620
+[Kelsey Hightower] You can just ask for something.
+
+594
+00:25:42,180 --> 00:25:45,540
+[Kelsey Hightower] And if you restrict your model or your agent
+
+595
+00:25:45,540 --> 00:25:48,740
+[Kelsey Hightower] or your harness from using additional context
+
+596
+00:25:48,740 --> 00:25:49,980
+[Kelsey Hightower] outside of what you've given it.
+
+597
+00:25:50,400 --> 00:25:54,220
+[Kelsey Hightower] it will probably just recreate those libraries from scratch.
+
+598
+00:25:54,640 --> 00:25:55,080
+[Kelsey Hightower] Why?
+
+599
+00:25:55,240 --> 00:25:56,760
+[Kelsey Hightower] Because you didn't tell it to do otherwise.
+
+600
+00:25:57,340 --> 00:25:59,380
+[Kelsey Hightower] And yes, you've totally solved the problem.
+
+601
+00:25:59,480 --> 00:26:02,400
+[Kelsey Hightower] So now a team of 10 that had a lot of friction
+
+602
+00:26:02,400 --> 00:26:03,380
+[Kelsey Hightower] with working together,
+
+603
+00:26:03,780 --> 00:26:05,080
+[Kelsey Hightower] because they had to build consensus.
+
+604
+00:26:05,520 --> 00:26:06,720
+[Kelsey Hightower] They had to talk to each other.
+
+605
+00:26:07,020 --> 00:26:08,060
+[Kelsey Hightower] Who's doing what?
+
+606
+00:26:08,540 --> 00:26:09,200
+[Kelsey Hightower] What are we doing?
+
+607
+00:26:09,920 --> 00:26:11,300
+[Kelsey Hightower] All right, now that we're clear.
+
+608
+00:26:11,700 --> 00:26:12,840
+[Kelsey Hightower] Let's try to do that.
+
+609
+00:26:12,920 --> 00:26:15,580
+[Kelsey Hightower] And then we have to merge our code together,
+
+610
+00:26:15,580 --> 00:26:17,840
+[Kelsey Hightower] and we have to resolve the conflicts.
+
+611
+00:26:18,580 --> 00:26:20,620
+[Kelsey Hightower] And it seems like a high price to pay.
+
+612
+00:26:21,100 --> 00:26:23,600
+[Kelsey Hightower] But if you do it right, you might remove some of the things
+
+613
+00:26:23,600 --> 00:26:25,580
+[Kelsey Hightower] we're talking about downstream or later.
+
+614
+00:26:26,120 --> 00:26:27,100
+[Kelsey Hightower] But now we're in this world where
+
+615
+00:26:27,100 --> 00:26:30,100
+[Kelsey Hightower] people seem to be really excited about going solo.
+
+616
+00:26:30,860 --> 00:26:32,000
+[Kelsey Hightower] Don't even look at the code.
+
+617
+00:26:32,280 --> 00:26:34,240
+[Kelsey Hightower] Hell, let the agent review the pull request.
+
+618
+00:26:34,900 --> 00:26:38,780
+[Kelsey Hightower] I'm not saying that it can't do a good job of it, but the job that you've asked it to
+
+619
+00:26:38,780 --> 00:26:45,440
+[Kelsey Hightower] do is not one that may say, do not duplicate existing things, unless you're smart enough
+
+620
+00:26:45,440 --> 00:26:50,300
+[Kelsey Hightower] to know, or you have the foresight to know, hey, don't generate new code if a library
+
+621
+00:26:50,300 --> 00:26:50,920
+[Kelsey Hightower] is available.
+
+622
+00:26:50,920 --> 00:26:54,980
+[Kelsey Hightower] Matter of fact, if we didn't do InnerSource before...
+
+623
+00:26:56,480 --> 00:26:59,260
+[Kelsey Hightower] It's in our best interest to do it in a source now,
+
+624
+00:26:59,460 --> 00:27:02,880
+[Kelsey Hightower] because if I give this agent more content or more context,
+
+625
+00:27:03,360 --> 00:27:05,040
+[Kelsey Hightower] access to more code bases,
+
+626
+00:27:05,640 --> 00:27:07,380
+[Kelsey Hightower] maybe access to more of the knowledge bases
+
+627
+00:27:07,380 --> 00:27:08,760
+[Kelsey Hightower] that we tend to keep private,
+
+628
+00:27:09,480 --> 00:27:11,000
+[Kelsey Hightower] and you give it those instructions,
+
+629
+00:27:11,680 --> 00:27:15,900
+[Kelsey Hightower] first check if something exists before you generate it again.
+
+630
+00:27:16,560 --> 00:27:18,980
+[Kelsey Hightower] And then if you do generate something that doesn't exist,
+
+631
+00:27:19,300 --> 00:27:23,520
+[Kelsey Hightower] please turn it into a library so that other agents and people
+
+632
+00:27:23,520 --> 00:27:24,860
+[Kelsey Hightower] can reuse it.
+
+633
+00:27:25,100 --> 00:27:27,080
+[Kelsey Hightower] And I think that's part of the curation process
+
+634
+00:27:27,080 --> 00:27:28,060
+[Kelsey Hightower] that's going to be necessary.
+
+635
+00:27:28,160 --> 00:27:30,620
+[Kelsey Hightower] So if you thought InnerSource wasn't necessary before,
+
+636
+00:27:31,320 --> 00:27:33,660
+[Kelsey Hightower] moving at this speed is probably going
+
+637
+00:27:33,660 --> 00:27:35,900
+[Kelsey Hightower] to be in your best interest to figure out
+
+638
+00:27:35,900 --> 00:27:38,640
+[Kelsey Hightower] how to make sure not only people but their agents have
+
+639
+00:27:38,640 --> 00:27:39,700
+[Kelsey Hightower] all the context they need.
+
+640
+00:27:41,400 --> 00:28:01,340
+[Addie Cobb（主持，按标题推断）] That's great. I realize we are coming up rapidly at time, and I feel like we could go on for quite a bit longer. So I will end with maybe two rapid questions, right? A little bit of a lightning round. So what is one thing a leader, leaders in the industry should stop doing right now?
+
+641
+00:28:04,200 --> 00:28:04,920
+[Kelsey Hightower] I'll stop doing
+
+642
+00:28:05,600 --> 00:28:10,440
+[Kelsey Hightower] Stop guessing with authority. I think when people put up all those token burning leaderboards
+
+643
+00:28:10,440 --> 00:28:13,720
+[Kelsey Hightower] You thought that was a real real thing that provided value
+
+644
+00:28:13,720 --> 00:28:18,620
+[Kelsey Hightower] You were just guessing turns out people woken up to that they stopped doing it. Don't guess with authority
+
+645
+00:28:18,620 --> 00:28:21,540
+[Kelsey Hightower] It's okay to experiment and say you don't know
+
+646
+00:28:21,540 --> 00:28:28,120
+[Addie Cobb（主持，按标题推断）] All right. I like that. Okay, so finish the sentence. We'll stop solving the same problem twice when
+
+647
+00:28:28,120 --> 00:28:29,680
+[Kelsey Hightower] We're paid to do so
+
+648
+00:28:32,400 --> 00:28:34,080
+[Addie Cobb（主持，按标题推断）] Okay, good answer.
+
+649
+00:28:35,060 --> 00:28:37,220
+[Addie Cobb（主持，按标题推断）] Well, to wrap up our time,
+
+650
+00:28:37,420 --> 00:28:39,540
+[Addie Cobb（主持，按标题推断）] I know we've got to keep on schedule.
+
+651
+00:28:39,680 --> 00:28:42,240
+[Addie Cobb（主持，按标题推断）] I really appreciate you being with us, Kelsey.
+
+652
+00:28:42,560 --> 00:28:43,800
+[Addie Cobb（主持，按标题推断）] I know you're a busy man,
+
+653
+00:28:43,840 --> 00:28:45,100
+[Addie Cobb（主持，按标题推断）] so thank you so much for making the time
+
+654
+00:28:45,100 --> 00:28:46,200
+[Addie Cobb（主持，按标题推断）] to joining us at this summit.
+
+655
+00:28:46,800 --> 00:28:48,840
+[Addie Cobb（主持，按标题推断）] And you guys heard it from Kelsey.
+
+656
+00:28:49,280 --> 00:28:51,720
+[Addie Cobb（主持，按标题推断）] Let's make our work transparent.
+
+657
+00:28:52,440 --> 00:28:54,840
+[Addie Cobb（主持，按标题推断）] Let's document so people can find it
+
+658
+00:28:54,840 --> 00:28:57,380
+[Addie Cobb（主持，按标题推断）] and let's incentivize them to reuse it.
+
+659
+00:28:58,900 --> 00:28:59,700
+[Addie Cobb（主持，按标题推断）] Thanks so much.
+

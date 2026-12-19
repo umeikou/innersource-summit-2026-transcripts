@@ -1,0 +1,632 @@
+1
+00:00:05,200 --> 00:00:11,400
+[Isabel Drost-Fromm] I'm going to talk about metrics, because I'm coming from a big data analytics background,
+
+2
+00:00:12,160 --> 00:00:13,740
+[Isabel Drost-Fromm] but also going beyond metrics.
+
+3
+00:00:15,220 --> 00:00:20,120
+[Isabel Drost-Fromm] So to start, I'm one of the co-founding board members of InnerSource Commons, but also a member
+
+4
+00:00:20,120 --> 00:00:21,500
+[Isabel Drost-Fromm] of the Apache Software Foundation.
+
+5
+00:00:23,400 --> 00:00:29,080
+[Isabel Drost-Fromm] I'm a member of the EU Open Source Academy and also open source strategist at Orgelpeace.
+
+6
+00:00:29,500 --> 00:00:35,280
+[Isabel Drost-Fromm] So some of the metrics my colleagues had to suffer from, or hopefully benefit from,
+
+7
+00:00:35,700 --> 00:00:38,160
+[Isabel Drost-Fromm] so we will go through some of these experiences.
+
+8
+00:00:40,320 --> 00:00:46,860
+[Isabel Drost-Fromm] This talk will be a little bit more interactive so I would like to ask you to scan the code over there.
+
+9
+00:00:47,300 --> 00:00:52,860
+[Isabel Drost-Fromm] or to go to menti.com if you're using your laptop to follow the conference and enter the code below
+
+10
+00:00:53,400 --> 00:00:56,060
+[Isabel Drost-Fromm] and then we can go through that together.
+
+11
+00:01:01,300 --> 00:01:04,920
+[Isabel Drost-Fromm] Now, please tell me, what is your opinion?
+
+12
+00:01:05,120 --> 00:01:07,340
+[Isabel Drost-Fromm] Do you agree or strongly disagree
+
+13
+00:01:07,340 --> 00:01:11,220
+[Isabel Drost-Fromm] whether an innocence initiative must be metrics driven
+
+14
+00:01:11,220 --> 00:01:13,020
+[Isabel Drost-Fromm] in order to be successful?
+
+15
+00:01:14,920 --> 00:01:16,960
+[Isabel Drost-Fromm] Whether that is only true
+
+16
+00:01:16,960 --> 00:01:22,100
+[Isabel Drost-Fromm] when you go beyond a certain size?
+
+17
+00:01:23,800 --> 00:01:28,160
+[Isabel Drost-Fromm] or whether the conversation with colleagues is invaluable to uncover issues.
+
+18
+00:01:29,900 --> 00:01:34,380
+[Isabel Drost-Fromm] Now, I wonder, I don't want to hide responses. I want to see them.
+
+19
+00:01:48,460 --> 00:01:49,260
+[Isabel Drost-Fromm] And so more coming.
+
+20
+00:02:10,100 --> 00:02:15,380
+[Isabel Drost-Fromm] good to see people agree that we do need metrics but we also need conversations and that also goes
+
+21
+00:02:15,380 --> 00:02:22,500
+[Isabel Drost-Fromm] back to what Claire mentioned earlier is that we do need connections between people. So here's your
+
+22
+00:02:23,560 --> 00:02:27,860
+[Isabel Drost-Fromm] employer, your boss or your team telling you that we need some metrics.
+
+23
+00:02:29,600 --> 00:02:33,280
+[Isabel Drost-Fromm] How about we use time to use emerge how how
+
+24
+00:02:33,600 --> 00:02:36,080
+[Isabel Drost-Fromm] Time to merge a pull request that way.
+
+25
+00:02:37,520 --> 00:02:41,380
+[Isabel Drost-Fromm] Let's say we reduce that and minimize it.
+
+26
+00:02:42,360 --> 00:02:44,140
+[Isabel Drost-Fromm] What's the worst outcomes that can happen?
+
+27
+00:02:45,360 --> 00:02:48,140
+[Isabel Drost-Fromm] Well, it's your colleague going to AI, making a change,
+
+28
+00:02:48,660 --> 00:02:52,160
+[Isabel Drost-Fromm] and rubber stamping that change, pulling it into your code base
+
+29
+00:02:52,160 --> 00:02:54,900
+[Isabel Drost-Fromm] without any review and without any understanding.
+
+30
+00:02:55,520 --> 00:02:57,480
+[Isabel Drost-Fromm] And we've heard about the.
+
+31
+00:02:58,700 --> 00:03:03,920
+[Isabel Drost-Fromm] um, trouble that that can bring in the future in our opening
+
+32
+00:03:03,920 --> 00:03:08,200
+[Isabel Drost-Fromm] keynote, where people stop understanding their code page
+
+33
+00:03:08,200 --> 00:03:11,880
+[Isabel Drost-Fromm] code base and need to untangle that in the future. So minimizing
+
+34
+00:03:11,880 --> 00:03:16,640
+[Isabel Drost-Fromm] time to merge pull request may not be the ideal thing to do.
+
+35
+00:03:19,560 --> 00:03:21,740
+[Isabel Drost-Fromm] How about when measures a number of connect teams?
+
+36
+00:03:23,800 --> 00:03:27,440
+[Isabel Drost-Fromm] OK, how about we maximize the number of connected teams?
+
+37
+00:03:28,980 --> 00:03:32,080
+[Isabel Drost-Fromm] In front of my inner eye, I see something
+
+38
+00:03:32,080 --> 00:03:34,780
+[Isabel Drost-Fromm] like a spider web that is very chaotic.
+
+39
+00:03:35,660 --> 00:03:38,320
+[Isabel Drost-Fromm] And I would like to quote one colleague of mine
+
+40
+00:03:38,320 --> 00:03:42,680
+[Isabel Drost-Fromm] who came up with the comment, said,
+
+41
+00:03:42,940 --> 00:03:45,560
+[Isabel Drost-Fromm] if all of the teams have to work with all of the other teams,
+
+42
+00:03:45,700 --> 00:03:48,200
+[Isabel Drost-Fromm] then something is utterly wrong with your.
+
+43
+00:03:49,380 --> 00:03:50,760
+[Isabel Drost-Fromm] architecture with a team architecture.
+
+44
+00:03:54,300 --> 00:03:57,120
+[Isabel Drost-Fromm] How about we count the number of cross-team pull requests?
+
+45
+00:03:59,320 --> 00:04:00,440
+[Isabel Drost-Fromm] We can count them.
+
+46
+00:04:00,460 --> 00:04:01,380
+[Isabel Drost-Fromm] We can monitor them.
+
+47
+00:04:01,420 --> 00:04:04,720
+[Isabel Drost-Fromm] If we maximize them, we are back to the previous slide.
+
+48
+00:04:06,000 --> 00:04:09,060
+[Isabel Drost-Fromm] So I would like to have you share,
+
+49
+00:04:09,220 --> 00:04:11,240
+[Isabel Drost-Fromm] what are your most destructive metrics,
+
+50
+00:04:11,420 --> 00:04:12,940
+[Isabel Drost-Fromm] either that you've seen in the wild
+
+51
+00:04:12,940 --> 00:04:15,020
+[Isabel Drost-Fromm] or that you can think of?
+
+52
+00:04:16,100 --> 00:04:19,080
+[Isabel Drost-Fromm] And if you've seen something destructive, just
+
+53
+00:04:19,400 --> 00:04:27,140
+[Isabel Drost-Fromm] you know, pretend that you've only seen them proposed, if you wouldn't want to share them otherwise.
+
+54
+00:04:40,400 --> 00:04:41,820
+[Isabel Drost-Fromm] Well, that's a classic lines of code.
+
+55
+00:04:46,400 --> 00:04:50,560
+[Isabel Drost-Fromm] And in the age of AI, I would assume number of tokens used, right?
+
+56
+00:05:22,300 --> 00:05:26,640
+[Isabel Drost-Fromm] So we all know that when a measure becomes a target,
+
+57
+00:05:26,800 --> 00:05:28,140
+[Isabel Drost-Fromm] it ceases to be a good measure.
+
+58
+00:05:29,220 --> 00:05:32,100
+[Isabel Drost-Fromm] So what we need now is to look at which measures
+
+59
+00:05:32,100 --> 00:05:34,500
+[Isabel Drost-Fromm] we actually wanna roll out and how we wanna do that.
+
+60
+00:05:36,300 --> 00:05:40,980
+[Isabel Drost-Fromm] What I used for that is an approach that I first heard about
+
+61
+00:05:40,980 --> 00:05:43,740
+[Isabel Drost-Fromm] at the Chaos Project at Linus Foundation,
+
+62
+00:05:43,980 --> 00:05:46,040
+[Isabel Drost-Fromm] which looks at open source community metrics,
+
+63
+00:05:46,340 --> 00:05:47,300
+[Isabel Drost-Fromm] community health metrics,
+
+64
+00:05:47,780 --> 00:05:50,180
+[Isabel Drost-Fromm] which is called the goal question metric approach.
+
+65
+00:05:51,020 --> 00:05:53,300
+[Isabel Drost-Fromm] And here's the idea is to first look
+
+66
+00:05:53,300 --> 00:05:55,200
+[Isabel Drost-Fromm] at your business question.
+
+67
+00:05:56,400 --> 00:06:02,820
+[Isabel Drost-Fromm] business goal then formulate a question that helps you answer whether you're reaching that goal or not
+
+68
+00:06:02,820 --> 00:06:09,200
+[Isabel Drost-Fromm] and then only then come up with a metric. So let's say my goal with InnerSource is to reduce the
+
+69
+00:06:09,200 --> 00:06:18,700
+[Isabel Drost-Fromm] time spent creating workarounds. Now my question could be do InnerSource contributions take less time
+
+70
+00:06:19,100 --> 00:06:21,600
+[Isabel Drost-Fromm] then the work around and wait for the team.
+
+71
+00:06:23,900 --> 00:06:26,100
+[Isabel Drost-Fromm] Now, ultimately, the metric would be time
+
+72
+00:06:26,100 --> 00:06:29,720
+[Isabel Drost-Fromm] to resolve a feature touching a cross-team code base
+
+73
+00:06:30,300 --> 00:06:32,640
+[Isabel Drost-Fromm] and compare contribution versus older branch
+
+74
+00:06:32,640 --> 00:06:34,700
+[Isabel Drost-Fromm] and measure that end to end.
+
+75
+00:06:35,020 --> 00:06:39,080
+[Isabel Drost-Fromm] Like don't only look at GitHub pull request merge times,
+
+76
+00:06:39,660 --> 00:06:42,880
+[Isabel Drost-Fromm] but look at as early as you can.
+
+77
+00:06:43,400 --> 00:06:45,320
+[Isabel Drost-Fromm] where the feature request comes in
+
+78
+00:06:45,320 --> 00:06:49,000
+[Isabel Drost-Fromm] or where the team starts thinking about fixing this issue.
+
+79
+00:06:52,020 --> 00:06:54,700
+[Isabel Drost-Fromm] This metric in our case had a few side effects.
+
+80
+00:06:54,780 --> 00:06:56,060
+[Isabel Drost-Fromm] It was a conversation starter
+
+81
+00:06:56,060 --> 00:06:58,640
+[Isabel Drost-Fromm] because people suddenly needed to think about
+
+82
+00:06:58,640 --> 00:07:01,200
+[Isabel Drost-Fromm] what is an in-house contribution after all?
+
+83
+00:07:01,680 --> 00:07:06,320
+[Isabel Drost-Fromm] Is that just a configuration change that I make?
+
+84
+00:07:06,900 --> 00:07:09,840
+[Isabel Drost-Fromm] Or is that something where a feature request
+
+85
+00:07:09,840 --> 00:07:11,200
+[Isabel Drost-Fromm] comes in from my customer?
+
+86
+00:07:13,680 --> 00:07:15,780
+[Isabel Drost-Fromm] Monitoring this contribution time
+
+87
+00:07:16,300 --> 00:07:20,000
+[Isabel Drost-Fromm] tends to find trends and tends to identify issues.
+
+88
+00:07:20,040 --> 00:07:22,720
+[Isabel Drost-Fromm] So it's not about maximizing or minimizing it,
+
+89
+00:07:22,920 --> 00:07:25,060
+[Isabel Drost-Fromm] but just look at the trend over time.
+
+90
+00:07:25,060 --> 00:07:29,000
+[Isabel Drost-Fromm] And then the.
+
+91
+00:07:29,700 --> 00:07:36,460
+[Isabel Drost-Fromm] One of the side effects also was it's some of our teams, especially if you go cross-unit or
+
+92
+00:07:36,460 --> 00:07:41,540
+[Isabel Drost-Fromm] cross-business unit, some of the teams use different tooling.
+
+93
+00:07:41,940 --> 00:07:45,920
+[Isabel Drost-Fromm] So the question comes of where do we actually measure that thing?
+
+94
+00:07:48,880 --> 00:07:52,140
+[Isabel Drost-Fromm] So do you have any metrics that work well for your organization?
+
+95
+00:08:02,000 --> 00:08:04,220
+[Isabel Drost-Fromm] I don't see any, no metrics.
+
+96
+00:08:04,520 --> 00:08:08,640
+[Isabel Drost-Fromm] I see a conversation about a pattern coming up.
+
+97
+00:08:09,740 --> 00:08:12,060
+[Isabel Drost-Fromm] Ah, there's a few coming.
+
+98
+00:08:12,200 --> 00:08:12,380
+[Isabel Drost-Fromm] Nice.
+
+99
+00:08:19,800 --> 00:08:24,600
+[Isabel Drost-Fromm] Another goal could be, given the Cyber Resilience Act,
+
+100
+00:08:24,720 --> 00:08:26,700
+[Isabel Drost-Fromm] we want to become more active upstream.
+
+101
+00:08:26,960 --> 00:08:28,140
+[Isabel Drost-Fromm] Does InnerSource help us?
+
+102
+00:08:29,340 --> 00:08:33,100
+[Isabel Drost-Fromm] Now, the question could be, does InnerSource
+
+103
+00:08:33,100 --> 00:08:36,080
+[Isabel Drost-Fromm] help us lower the barrier for upstream contributions?
+
+104
+00:08:37,120 --> 00:08:38,900
+[Isabel Drost-Fromm] Another metric is very obvious.
+
+105
+00:08:39,100 --> 00:08:42,000
+[Isabel Drost-Fromm] Monitor upstream contributions, including non-code changes,
+
+106
+00:08:42,260 --> 00:08:43,540
+[Isabel Drost-Fromm] as we heard earlier that.
+
+107
+00:08:44,000 --> 00:08:48,540
+[Isabel Drost-Fromm] Coding changes are just the last step, not the first one,
+
+108
+00:08:49,060 --> 00:08:52,160
+[Isabel Drost-Fromm] and plot that based on the majority of the team.
+
+109
+00:08:54,980 --> 00:08:58,400
+[Isabel Drost-Fromm] Now, a lot of things remain invisible in metrics.
+
+110
+00:09:01,900 --> 00:09:06,480
+[Isabel Drost-Fromm] Now please, now I know that at least one of our speakers has been running internal surveys.
+
+111
+00:09:06,640 --> 00:09:14,940
+[Isabel Drost-Fromm] I would like to hear from you if you have been running internal surveys where you asked your colleagues about their experience with InnerSource
+
+112
+00:09:15,800 --> 00:09:20,500
+[Isabel Drost-Fromm] and whether those surveys uncovered surprising findings.
+
+113
+00:09:29,300 --> 00:09:31,520
+[Isabel Drost-Fromm] Oh nice, quite a few people running service.
+
+114
+00:09:34,800 --> 00:09:38,060
+[Isabel Drost-Fromm] So a little bit of background from my experience,
+
+115
+00:09:38,080 --> 00:09:43,120
+[Isabel Drost-Fromm] we did run surveys as well also on multiple years in a row.
+
+116
+00:09:43,860 --> 00:09:46,120
+[Isabel Drost-Fromm] We did find quite a few things
+
+117
+00:09:46,120 --> 00:09:47,900
+[Isabel Drost-Fromm] that were not visible in the metrics.
+
+118
+00:09:48,100 --> 00:09:54,960
+[Isabel Drost-Fromm] We found some things that we thought could be blockers,
+
+119
+00:09:55,120 --> 00:09:56,800
+[Isabel Drost-Fromm] but were easier to address
+
+120
+00:09:56,800 --> 00:09:59,220
+[Isabel Drost-Fromm] when we had numbers to back that up.
+
+121
+00:10:04,300 --> 00:10:10,580
+[Isabel Drost-Fromm] Another thing that I do in my organization actually is to stay in touch personally because there are
+
+122
+00:10:10,580 --> 00:10:19,180
+[Isabel Drost-Fromm] some things you see neither in metrics nor in surveys nor anywhere that's being tracked
+
+123
+00:10:19,180 --> 00:10:23,580
+[Isabel Drost-Fromm] obviously. So what I try to do is to run a
+
+124
+00:10:23,900 --> 00:10:27,060
+[Isabel Drost-Fromm] monthly meetup where people can communicate with each other
+
+125
+00:10:27,060 --> 00:10:28,620
+[Isabel Drost-Fromm] about their industrial experience.
+
+126
+00:10:29,020 --> 00:10:32,120
+[Isabel Drost-Fromm] But I also try to stay in touch with,
+
+127
+00:10:33,640 --> 00:10:37,180
+[Isabel Drost-Fromm] in my case, it's teams because we are below 200 people
+
+128
+00:10:37,180 --> 00:10:38,300
+[Isabel Drost-Fromm] in our organization.
+
+129
+00:10:38,820 --> 00:10:40,980
+[Isabel Drost-Fromm] Otherwise it would likely be business units.
+
+130
+00:10:42,300 --> 00:10:45,500
+[Isabel Drost-Fromm] And it doesn't have to be the head of the unit.
+
+131
+00:10:45,760 --> 00:10:47,540
+[Isabel Drost-Fromm] It doesn't have to any people lead.
+
+132
+00:10:47,860 --> 00:10:52,300
+[Isabel Drost-Fromm] It just needs to be one person per sub-organizations
+
+133
+00:10:52,300 --> 00:10:53,760
+[Isabel Drost-Fromm] that's interested in InnerSource.
+
+134
+00:10:54,500 --> 00:10:57,400
+[Isabel Drost-Fromm] Because oftentimes you can catch issues.
+
+135
+00:10:58,100 --> 00:11:02,520
+[Isabel Drost-Fromm] by communicating with these people before they bubble up and explode.
+
+136
+00:11:02,860 --> 00:11:10,260
+[Isabel Drost-Fromm] So it helps to put that on the table and to talk about that in kinds of retrospectives.
+
+137
+00:11:11,880 --> 00:11:16,740
+[Isabel Drost-Fromm] So the monthly meeting we use as a space for people to learn from each other,
+
+138
+00:11:16,880 --> 00:11:19,940
+[Isabel Drost-Fromm] to voice concerns and to raise issues early and safely.
+
+139
+00:11:20,800 --> 00:11:22,620
+[Isabel Drost-Fromm] Like, oftentimes in an organization,
+
+140
+00:11:23,000 --> 00:11:25,840
+[Isabel Drost-Fromm] you have teams that are ahead of the curve,
+
+141
+00:11:25,980 --> 00:11:31,320
+[Isabel Drost-Fromm] that are trying stuff out and that find blockers early on.
+
+142
+00:11:32,020 --> 00:11:36,060
+[Isabel Drost-Fromm] So whoever comes after them should know the people
+
+143
+00:11:36,060 --> 00:11:39,600
+[Isabel Drost-Fromm] to talk to, to figure out what the issues were,
+
+144
+00:11:39,760 --> 00:11:40,900
+[Isabel Drost-Fromm] and to avoid them.
+
+145
+00:11:42,080 --> 00:11:44,380
+[Isabel Drost-Fromm] And for that, it needs a bit of safety, too.
+
+146
+00:11:44,500 --> 00:11:50,200
+[Isabel Drost-Fromm] to discuss what what happened and what went well but also what didn't go quite so well.
+
+147
+00:11:51,980 --> 00:11:55,820
+[Isabel Drost-Fromm] So to summarize that, the idea is to create
+
+148
+00:11:55,820 --> 00:12:01,580
+[Isabel Drost-Fromm] metrics starting with the goal not just look at the data that I have and go from data to metrics,
+
+149
+00:12:01,680 --> 00:12:06,420
+[Isabel Drost-Fromm] but to look at what is it that you want to achieve for ZInnerSource in your organization
+
+150
+00:12:06,420 --> 00:12:08,680
+[Isabel Drost-Fromm] and to create the metrics from that.
+
+151
+00:12:09,200 --> 00:12:24,960
+[Isabel Drost-Fromm] And here's the warnings that may be pretty tricky to implement these metrics, but I would still advise you to stay away from the easy to implement metrics and to invest the time and effort it takes to create metrics that support your business goals.
+
+152
+00:12:26,640 --> 00:12:34,060
+[Isabel Drost-Fromm] However, also also make sure that you go beyond metrics, because oftentimes when issues bubble up in metrics.
+
+153
+00:12:34,700 --> 00:12:38,980
+[Isabel Drost-Fromm] something has been going wrong for a very long time and you can shorten that.
+
+154
+00:12:40,560 --> 00:12:45,820
+[Isabel Drost-Fromm] And as we've heard multiple times today already, especially in the time of AI where people
+
+155
+00:12:46,520 --> 00:12:53,620
+[Isabel Drost-Fromm] reduce time spent communicating with each other, make space and time for personal interaction,
+
+156
+00:12:53,620 --> 00:12:55,780
+[Isabel Drost-Fromm] not only to solve issues
+
+157
+00:12:56,600 --> 00:13:00,620
+[Isabel Drost-Fromm] but also to discuss and to figure out what others are doing.
+
+158
+00:13:02,020 --> 00:13:04,700
+[Isabel Drost-Fromm] And with that, I'm happy to take questions.
+

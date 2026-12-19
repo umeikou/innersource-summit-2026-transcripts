@@ -1,0 +1,1712 @@
+1
+00:00:04,700 --> 00:00:06,200
+[Nathen Harvey（DORA）] All right, and hello everyone.
+
+2
+00:00:06,380 --> 00:00:08,220
+[Nathen Harvey（DORA）] Thank you again so much for joining me.
+
+3
+00:00:08,360 --> 00:00:09,240
+[Nathen Harvey（DORA）] My name is Nathen Harvey.
+
+4
+00:00:09,400 --> 00:00:11,360
+[Nathen Harvey（DORA）] I lead up the DORA program.
+
+5
+00:00:11,840 --> 00:00:13,200
+[Nathen Harvey（DORA）] So if you've not heard of DORA,
+
+6
+00:00:13,240 --> 00:00:15,240
+[Nathen Harvey（DORA）] I'll give you a really quick background on it.
+
+7
+00:00:15,500 --> 00:00:17,400
+[Nathen Harvey（DORA）] DORA is a research program
+
+8
+00:00:17,400 --> 00:00:20,460
+[Nathen Harvey（DORA）] that looks into what makes technology teams
+
+9
+00:00:20,460 --> 00:00:22,080
+[Nathen Harvey（DORA）] really, really effective.
+
+10
+00:00:22,700 --> 00:00:28,400
+[Nathen Harvey（DORA）] DORA itself has been around for over a decade now and has a center of gravity, I would say,
+
+11
+00:00:28,600 --> 00:00:33,280
+[Nathen Harvey（DORA）] around software delivery performance. Now, a research program that's over a decade old,
+
+12
+00:00:33,540 --> 00:00:39,700
+[Nathen Harvey（DORA）] as you may imagine, has recently taken a very hard turn into the world of AI.
+
+13
+00:00:40,200 --> 00:00:46,200
+[Nathen Harvey（DORA）] We really want to understand how is AI impacting technology teams around the world.
+
+14
+00:00:46,800 --> 00:00:49,360
+[Nathen Harvey（DORA）] And so I wanted to share some of our findings
+
+15
+00:00:49,360 --> 00:00:52,780
+[Nathen Harvey（DORA）] and I wanna talk about how these findings
+
+16
+00:00:52,780 --> 00:00:55,500
+[Nathen Harvey（DORA）] and the advice that we have from within DORA
+
+17
+00:00:55,500 --> 00:00:58,440
+[Nathen Harvey（DORA）] might help you as you're creating your own community
+
+18
+00:00:58,440 --> 00:00:59,560
+[Nathen Harvey（DORA）] of collaboration,
+
+19
+00:00:59,920 --> 00:01:02,680
+[Nathen Harvey（DORA）] intersourcing within your own organization.
+
+20
+00:01:03,580 --> 00:01:04,980
+[Nathen Harvey（DORA）] But before we get there,
+
+21
+00:01:05,620 --> 00:01:08,240
+[Nathen Harvey（DORA）] I just want you to pause and imagine.
+
+22
+00:01:09,100 --> 00:01:12,880
+[Nathen Harvey（DORA）] The next contributor that's coming along to give you code
+
+23
+00:01:12,880 --> 00:01:16,780
+[Nathen Harvey（DORA）] into your repository, they have no context.
+
+24
+00:01:17,300 --> 00:01:19,280
+[Nathen Harvey（DORA）] They weren't there for the meeting
+
+25
+00:01:19,280 --> 00:01:22,820
+[Nathen Harvey（DORA）] where you discussed why you don't do things this way
+
+26
+00:01:22,820 --> 00:01:25,900
+[Nathen Harvey（DORA）] or where you discussed what the goal is
+
+27
+00:01:25,900 --> 00:01:27,640
+[Nathen Harvey（DORA）] for this particular application.
+
+28
+00:01:28,620 --> 00:01:30,640
+[Nathen Harvey（DORA）] So this happens all the time.
+
+29
+00:01:30,980 --> 00:01:33,280
+[Nathen Harvey（DORA）] We have folks that want to help us.
+
+30
+00:01:33,600 --> 00:01:37,140
+[Nathen Harvey（DORA）] They maybe want to change how our application works,
+
+31
+00:01:37,540 --> 00:01:39,620
+[Nathen Harvey（DORA）] but they really don't have the context.
+
+32
+00:01:40,720 --> 00:01:42,500
+[Nathen Harvey（DORA）] Now imagine that that person,
+
+33
+00:01:42,900 --> 00:01:44,440
+[Nathen Harvey（DORA）] that contributor is not a person,
+
+34
+00:01:44,840 --> 00:01:46,460
+[Nathen Harvey（DORA）] but in fact, it's an AI agent.
+
+35
+00:01:46,940 --> 00:01:48,740
+[Nathen Harvey（DORA）] And that agent shows up
+
+36
+00:01:48,740 --> 00:01:51,320
+[Nathen Harvey（DORA）] and is missing the exact same content,
+
+37
+00:01:52,020 --> 00:01:53,300
+[Nathen Harvey（DORA）] the exact same context.
+
+38
+00:01:53,360 --> 00:01:54,420
+[Nathen Harvey（DORA）] They don't have it.
+
+39
+00:01:54,700 --> 00:01:56,760
+[Nathen Harvey（DORA）] And everything that we as a community.
+
+40
+00:01:57,100 --> 00:01:59,300
+[Nathen Harvey（DORA）] of InnerSource practitioners have learned
+
+41
+00:01:59,300 --> 00:02:01,740
+[Nathen Harvey（DORA）] about welcoming that first human contributor
+
+42
+00:02:02,480 --> 00:02:06,640
+[Nathen Harvey（DORA）] is now going to become the playbook for what we do with AI.
+
+43
+00:02:07,260 --> 00:02:08,880
+[Nathen Harvey（DORA）] Maybe it will be amplified.
+
+44
+00:02:09,640 --> 00:02:13,520
+[Nathen Harvey（DORA）] So last year we ran a survey and we wanted to understand
+
+45
+00:02:14,140 --> 00:02:16,920
+[Nathen Harvey（DORA）] how many people are using AI at work.
+
+46
+00:02:17,580 --> 00:02:20,740
+[Nathen Harvey（DORA）] What we found, and this, as I mentioned, was last year.
+
+47
+00:02:22,400 --> 00:02:24,660
+[Nathen Harvey（DORA）] professionals are already using AI at work.
+
+48
+00:02:28,900 --> 00:02:31,640
+[Nathen Harvey（DORA）] That would be like asking, do you use a computer
+
+49
+00:02:31,640 --> 00:02:32,540
+[Nathen Harvey（DORA）] to get your work done?
+
+50
+00:02:33,100 --> 00:02:37,260
+[Nathen Harvey（DORA）] I'm pretty sure the answer is a solid, 100%, absolutely.
+
+51
+00:02:38,360 --> 00:02:41,760
+[Nathen Harvey（DORA）] And when we look at this, we also find a lot
+
+52
+00:02:41,760 --> 00:02:43,620
+[Nathen Harvey（DORA）] of other really interesting facts
+
+53
+00:02:43,620 --> 00:02:46,380
+[Nathen Harvey（DORA）] about how AI is impacting the work.
+
+54
+00:02:46,800 --> 00:02:51,020
+[Nathen Harvey（DORA）] For example, we find that people who are using AI
+
+55
+00:02:51,020 --> 00:02:53,600
+[Nathen Harvey（DORA）] report feeling more productive.
+
+56
+00:02:53,980 --> 00:02:56,980
+[Nathen Harvey（DORA）] Their individual effectiveness has really improved.
+
+57
+00:02:57,680 --> 00:03:01,440
+[Nathen Harvey（DORA）] But when we look broader at sort of the system level,
+
+58
+00:03:01,940 --> 00:03:03,960
+[Nathen Harvey（DORA）] we see a couple of really interesting things
+
+59
+00:03:03,960 --> 00:03:06,460
+[Nathen Harvey（DORA）] specifically about software delivery performance.
+
+60
+00:03:07,040 --> 00:03:09,460
+[Nathen Harvey（DORA）] One thing that we see is throughput of code.
+
+61
+00:03:09,800 --> 00:03:11,660
+[Nathen Harvey（DORA）] throughput of changes is increasing.
+
+62
+00:03:11,880 --> 00:03:13,280
+[Nathen Harvey（DORA）] So there's more pull requests.
+
+63
+00:03:13,680 --> 00:03:15,340
+[Nathen Harvey（DORA）] There might even be more deployments.
+
+64
+00:03:15,880 --> 00:03:17,800
+[Nathen Harvey（DORA）] But the other thing that's increasing,
+
+65
+00:03:18,100 --> 00:03:19,380
+[Nathen Harvey（DORA）] and this is not so great,
+
+66
+00:03:19,620 --> 00:03:21,980
+[Nathen Harvey（DORA）] is software delivery instability.
+
+67
+00:03:22,520 --> 00:03:25,480
+[Nathen Harvey（DORA）] What that means is that teams tend to be rolling back
+
+68
+00:03:25,480 --> 00:03:27,440
+[Nathen Harvey（DORA）] more changes that they're pushing to production
+
+69
+00:03:27,440 --> 00:03:30,520
+[Nathen Harvey（DORA）] or reworking some of those changes,
+
+70
+00:03:30,880 --> 00:03:32,300
+[Nathen Harvey（DORA）] reworking a bunch of deployments.
+
+71
+00:03:32,900 --> 00:03:34,700
+[Nathen Harvey（DORA）] So this really leaves this question,
+
+72
+00:03:34,780 --> 00:03:37,240
+[Nathen Harvey（DORA）] why do some teams get good results
+
+73
+00:03:37,240 --> 00:03:39,200
+[Nathen Harvey（DORA）] as they incorporate more AI
+
+74
+00:03:39,200 --> 00:03:44,040
+[Nathen Harvey（DORA）] and other teams actually see a degradation in performance?
+
+75
+00:03:44,860 --> 00:03:46,860
+[Nathen Harvey（DORA）] Well, the primary lesson,
+
+76
+00:03:47,100 --> 00:03:49,940
+[Nathen Harvey（DORA）] the central finding of our most recent research
+
+77
+00:03:49,940 --> 00:03:53,260
+[Nathen Harvey（DORA）] is that AI magnifies the strengths
+
+78
+00:03:53,260 --> 00:03:55,220
+[Nathen Harvey（DORA）] of high performing organizations.
+
+79
+00:03:55,900 --> 00:03:58,780
+[Nathen Harvey（DORA）] and the dysfunctions of struggling ones.
+
+80
+00:03:59,280 --> 00:04:01,640
+[Nathen Harvey（DORA）] AI truly acts as an amplifier.
+
+81
+00:04:02,220 --> 00:04:04,560
+[Nathen Harvey（DORA）] And as we think about how this works,
+
+82
+00:04:05,360 --> 00:04:09,700
+[Nathen Harvey（DORA）] we really need to have a view of the entire system.
+
+83
+00:04:10,200 --> 00:04:13,160
+[Nathen Harvey（DORA）] It's not about making an individual more productive,
+
+84
+00:04:13,440 --> 00:04:16,800
+[Nathen Harvey（DORA）] but rather our whole system needs to be more productive.
+
+85
+00:04:17,200 --> 00:04:20,180
+[Nathen Harvey（DORA）] Individual gains, we're writing twice as much code,
+
+86
+00:04:20,280 --> 00:04:22,860
+[Nathen Harvey（DORA）] 10 times as much, 100 times as much code,
+
+87
+00:04:23,340 --> 00:04:26,260
+[Nathen Harvey（DORA）] but it takes us longer to get feedback on that code
+
+88
+00:04:26,260 --> 00:04:27,920
+[Nathen Harvey（DORA）] for a code review to happen.
+
+89
+00:04:28,800 --> 00:04:32,660
+[Nathen Harvey（DORA）] We're just not addressing potentially the right bottleneck.
+
+90
+00:04:32,840 --> 00:04:35,360
+[Nathen Harvey（DORA）] Writing code is rarely that bottleneck.
+
+91
+00:04:35,480 --> 00:04:37,240
+[Nathen Harvey（DORA）] It's getting that code accepted.
+
+92
+00:04:37,920 --> 00:04:39,280
+[Nathen Harvey（DORA）] And when it comes to the InnerSource,
+
+93
+00:04:39,660 --> 00:04:42,060
+[Nathen Harvey（DORA）] who's writing the code could be anyone.
+
+94
+00:04:42,500 --> 00:04:46,040
+[Nathen Harvey（DORA）] So we have to understand how much should we trust this code,
+
+95
+00:04:46,360 --> 00:04:49,420
+[Nathen Harvey（DORA）] and we need to have good mechanisms in place
+
+96
+00:04:49,420 --> 00:04:50,440
+[Nathen Harvey（DORA）] to provide feedback.
+
+97
+00:04:50,780 --> 00:04:53,360
+[Nathen Harvey（DORA）] And of course, we want to have all of that
+
+98
+00:04:53,360 --> 00:04:55,460
+[Nathen Harvey（DORA）] for agents that come along to contribute
+
+99
+00:04:55,460 --> 00:04:57,860
+[Nathen Harvey（DORA）] to our code repositories as well.
+
+100
+00:04:58,660 --> 00:05:02,100
+[Nathen Harvey（DORA）] And so I want to take you through a little case study here.
+
+101
+00:05:02,520 --> 00:05:05,060
+[Nathen Harvey（DORA）] So this case study draws on the experience
+
+102
+00:05:05,060 --> 00:05:06,860
+[Nathen Harvey（DORA）] of a UK travel company.
+
+103
+00:05:07,500 --> 00:05:13,860
+[Nathen Harvey（DORA）] They set out to become AI first, and it was non-negotiable that AI had to improve delivery
+
+104
+00:05:13,860 --> 00:05:15,360
+[Nathen Harvey（DORA）] and quality.
+
+105
+00:05:16,040 --> 00:05:19,480
+[Nathen Harvey（DORA）] And that improvement had to be measured, not assumed.
+
+106
+00:05:19,640 --> 00:05:20,840
+[Nathen Harvey（DORA）] It didn't have to feel good.
+
+107
+00:05:21,140 --> 00:05:24,220
+[Nathen Harvey（DORA）] They had to have real data that showed that it was improving.
+
+108
+00:05:24,980 --> 00:05:26,760
+[Nathen Harvey（DORA）] And they started where most of us start.
+
+109
+00:05:27,440 --> 00:05:28,000
+[Nathen Harvey（DORA）] It's easy.
+
+110
+00:05:28,000 --> 00:05:30,920
+[Nathen Harvey（DORA）] We'll write some instructions in agent files.
+
+111
+00:05:31,400 --> 00:05:33,640
+[Nathen Harvey（DORA）] your Agent.md or your Claw.md,
+
+112
+00:05:33,640 --> 00:05:35,940
+[Nathen Harvey（DORA）] let's make sure that any repository
+
+113
+00:05:35,940 --> 00:05:38,040
+[Nathen Harvey（DORA）] that's open to contribution from others
+
+114
+00:05:38,040 --> 00:05:42,760
+[Nathen Harvey（DORA）] across the organization has that markdown file,
+
+115
+00:05:43,060 --> 00:05:46,160
+[Nathen Harvey（DORA）] those instructions for the agents right in the repository.
+
+116
+00:05:46,600 --> 00:05:50,400
+[Nathen Harvey（DORA）] This is a good way for us to get those repositories ready
+
+117
+00:05:50,400 --> 00:05:51,880
+[Nathen Harvey（DORA）] for external contributors.
+
+118
+00:05:52,900 --> 00:05:53,780
+[Nathen Harvey（DORA）] But here's the thing.
+
+119
+00:05:54,300 --> 00:05:59,780
+[Nathen Harvey（DORA）] writing that guidance alone didn't actually change behavior or improve the contributions
+
+120
+00:05:59,780 --> 00:06:06,880
+[Nathen Harvey（DORA）] that were coming through. A contributing.md that nobody enforces is essentially the same thing.
+
+121
+00:06:07,480 --> 00:06:14,880
+[Nathen Harvey（DORA）] So what changed was they didn't change to create a better prompt. In fact, they had to make the
+
+122
+00:06:14,880 --> 00:06:18,780
+[Nathen Harvey（DORA）] expectations become explicit, measurable, and
+
+123
+00:06:19,100 --> 00:06:25,380
+[Nathen Harvey（DORA）] enforced by the system, providing that real-time feedback to the agents while they worked on
+
+124
+00:06:25,380 --> 00:06:32,300
+[Nathen Harvey（DORA）] submitting code. And the results kind of speak for themselves. They see 80% of commits are agent
+
+125
+00:06:32,300 --> 00:06:39,700
+[Nathen Harvey（DORA）] assisted with a very low change failure rate in the one to two percentage range, and annual
+
+126
+00:06:39,700 --> 00:06:43,400
+[Nathen Harvey（DORA）] for their applications are up 20 to 30 percent.
+
+127
+00:06:44,100 --> 00:06:46,340
+[Nathen Harvey（DORA）] So this is all with healthier code
+
+128
+00:06:46,340 --> 00:06:48,620
+[Nathen Harvey（DORA）] and AI contributing to that code.
+
+129
+00:06:49,100 --> 00:06:50,960
+[Nathen Harvey（DORA）] That AI could be part of the team
+
+130
+00:06:50,960 --> 00:06:52,880
+[Nathen Harvey（DORA）] or it could be coming from another team.
+
+131
+00:06:53,480 --> 00:06:55,740
+[Nathen Harvey（DORA）] So this is a really incredible story.
+
+132
+00:06:55,880 --> 00:06:57,320
+[Nathen Harvey（DORA）] And I wanna reflect on, again,
+
+133
+00:06:57,460 --> 00:06:58,720
+[Nathen Harvey（DORA）] some of the DORA research
+
+134
+00:06:58,720 --> 00:07:01,820
+[Nathen Harvey（DORA）] and how it sort of feeds into this story.
+
+135
+00:07:02,700 --> 00:07:06,660
+[Nathen Harvey（DORA）] So I mentioned that we in DORA have done a ton of research
+
+136
+00:07:06,660 --> 00:07:09,480
+[Nathen Harvey（DORA）] around what makes technology teams successful.
+
+137
+00:07:10,260 --> 00:07:12,140
+[Nathen Harvey（DORA）] And in fact, what we are finding
+
+138
+00:07:12,140 --> 00:07:14,320
+[Nathen Harvey（DORA）] is this amplification effect.
+
+139
+00:07:14,660 --> 00:07:17,440
+[Nathen Harvey（DORA）] So those high-performing teams, when you add AI,
+
+140
+00:07:17,760 --> 00:07:18,840
+[Nathen Harvey（DORA）] things tend to get better.
+
+141
+00:07:19,300 --> 00:07:22,240
+[Nathen Harvey（DORA）] On those lower-performing teams when you add in some AI,
+
+142
+00:07:22,740 --> 00:07:24,740
+[Nathen Harvey（DORA）] ooh, things get a little bit more difficult.
+
+143
+00:07:25,260 --> 00:07:25,580
+[Nathen Harvey（DORA）] So...
+
+144
+00:07:25,800 --> 00:07:29,800
+[Nathen Harvey（DORA）] because of the great variance that we see
+
+145
+00:07:29,800 --> 00:07:33,020
+[Nathen Harvey（DORA）] in how teams are getting improvements from AI,
+
+146
+00:07:33,580 --> 00:07:35,300
+[Nathen Harvey（DORA）] we really started to believe
+
+147
+00:07:35,300 --> 00:07:38,080
+[Nathen Harvey（DORA）] that maybe it's not that you're using AI,
+
+148
+00:07:38,540 --> 00:07:41,040
+[Nathen Harvey（DORA）] but rather how you're using AI.
+
+149
+00:07:41,520 --> 00:07:43,300
+[Nathen Harvey（DORA）] So we tested that theory.
+
+150
+00:07:43,800 --> 00:07:45,980
+[Nathen Harvey（DORA）] And what we did was we actually identified
+
+151
+00:07:45,980 --> 00:07:47,920
+[Nathen Harvey（DORA）] seven different capabilities
+
+152
+00:07:47,920 --> 00:07:51,280
+[Nathen Harvey（DORA）] that when you combine these capabilities together
+
+153
+00:07:51,280 --> 00:07:55,240
+[Nathen Harvey（DORA）] with strong AI adoption, you get the best outcomes.
+
+154
+00:07:55,900 --> 00:08:00,180
+[Nathen Harvey（DORA）] Now, from an InnerSource perspective, I think it's really important that we think about
+
+155
+00:08:00,180 --> 00:08:07,400
+[Nathen Harvey（DORA）] each one of these capabilities as well and have a sort of a rational understanding or
+
+156
+00:08:07,400 --> 00:08:14,600
+[Nathen Harvey（DORA）] inquisition of, are we making it easy for external contributors to be successful when
+
+157
+00:08:14,600 --> 00:08:18,980
+[Nathen Harvey（DORA）] they come along and they want to change something about how our application works?
+
+158
+00:08:19,400 --> 00:08:23,000
+[Nathen Harvey（DORA）] So I want to walk you through these seven capabilities very quickly here.
+
+159
+00:08:23,360 --> 00:08:26,480
+[Nathen Harvey（DORA）] First up, we have a clear and communicated AI stance.
+
+160
+00:08:26,960 --> 00:08:29,680
+[Nathen Harvey（DORA）] The teams and the organizations where it's very clear
+
+161
+00:08:29,680 --> 00:08:33,780
+[Nathen Harvey（DORA）] what AI is accepted, where AI is not accepted,
+
+162
+00:08:33,960 --> 00:08:36,500
+[Nathen Harvey（DORA）] what tools can you use, what data can you share,
+
+163
+00:08:36,980 --> 00:08:38,840
+[Nathen Harvey（DORA）] what sort of contributions can AI make,
+
+164
+00:08:39,000 --> 00:08:41,820
+[Nathen Harvey（DORA）] where this is clear and communicated that really, really helps.
+
+165
+00:08:42,300 --> 00:08:47,700
+[Nathen Harvey（DORA）] Next up, we have two that kind of go hand in hand, having a healthy data ecosystem and
+
+166
+00:08:47,700 --> 00:08:50,940
+[Nathen Harvey（DORA）] making sure that AI has access to that internal data.
+
+167
+00:08:51,540 --> 00:08:56,820
+[Nathen Harvey（DORA）] You know, when you use something like a frontier model, like, I don't know, Claude, it's trained
+
+168
+00:08:56,820 --> 00:08:59,640
+[Nathen Harvey（DORA）] on a huge corpus of information.
+
+169
+00:09:00,200 --> 00:09:03,420
+[Nathen Harvey（DORA）] But what it's not trained on is your own internal policies,
+
+170
+00:09:03,780 --> 00:09:05,320
+[Nathen Harvey（DORA）] your own internal guidelines.
+
+171
+00:09:05,760 --> 00:09:07,480
+[Nathen Harvey（DORA）] And so if it doesn't know about that,
+
+172
+00:09:07,540 --> 00:09:09,460
+[Nathen Harvey（DORA）] if it doesn't have that context,
+
+173
+00:09:09,800 --> 00:09:13,700
+[Nathen Harvey（DORA）] it's very difficult for it to make good solid recommendations
+
+174
+00:09:13,700 --> 00:09:16,380
+[Nathen Harvey（DORA）] or contributions to your code base.
+
+175
+00:09:16,800 --> 00:09:19,500
+[Nathen Harvey（DORA）] It may be good, but they don't follow your policies
+
+176
+00:09:19,500 --> 00:09:23,200
+[Nathen Harvey（DORA）] or they don't follow specific guidelines
+
+177
+00:09:23,200 --> 00:09:24,780
+[Nathen Harvey（DORA）] that you have for your repository.
+
+178
+00:09:25,400 --> 00:09:27,420
+[Nathen Harvey（DORA）] They might not even have the right context.
+
+179
+00:09:27,520 --> 00:09:29,500
+[Nathen Harvey（DORA）] Maybe it's doing something for your customers
+
+180
+00:09:29,500 --> 00:09:32,120
+[Nathen Harvey（DORA）] and it doesn't have any access or understanding
+
+181
+00:09:32,120 --> 00:09:34,540
+[Nathen Harvey（DORA）] of who your customers are, what their goals are.
+
+182
+00:09:34,940 --> 00:09:36,300
+[Nathen Harvey（DORA）] So this is where we really need
+
+183
+00:09:36,300 --> 00:09:38,000
+[Nathen Harvey（DORA）] to have a healthy data ecosystem
+
+184
+00:09:38,000 --> 00:09:41,380
+[Nathen Harvey（DORA）] and make sure that AI has access to that internal data.
+
+185
+00:09:41,820 --> 00:09:44,540
+[Nathen Harvey（DORA）] You know the old saying, garbage in, garbage out.
+
+186
+00:09:44,700 --> 00:09:47,140
+[Nathen Harvey（DORA）] If we've got garbage data that we're feeding to the AI,
+
+187
+00:09:47,460 --> 00:09:49,120
+[Nathen Harvey（DORA）] we should expect garbage results.
+
+188
+00:09:50,100 --> 00:09:53,000
+[Nathen Harvey（DORA）] Next up, we have strong version control practices.
+
+189
+00:09:53,800 --> 00:09:56,060
+[Nathen Harvey（DORA）] Now, version control has always been important
+
+190
+00:09:56,060 --> 00:09:57,500
+[Nathen Harvey（DORA）] as we're doing software development.
+
+191
+00:09:57,880 --> 00:09:59,920
+[Nathen Harvey（DORA）] With AI, it becomes even more so.
+
+192
+00:10:00,120 --> 00:10:02,660
+[Nathen Harvey（DORA）] We're seeing so many contributions coming in.
+
+193
+00:10:02,840 --> 00:10:04,740
+[Nathen Harvey（DORA）] AI is generating code so quickly.
+
+194
+00:10:05,180 --> 00:10:08,360
+[Nathen Harvey（DORA）] Strong version control practices give us that easy rollback,
+
+195
+00:10:08,540 --> 00:10:09,980
+[Nathen Harvey（DORA）] that easy safety net.
+
+196
+00:10:10,300 --> 00:10:11,400
+[Nathen Harvey（DORA）] where we can always, you know,
+
+197
+00:10:11,500 --> 00:10:13,100
+[Nathen Harvey（DORA）] as the AI heads down the wrong path,
+
+198
+00:10:13,280 --> 00:10:16,220
+[Nathen Harvey（DORA）] we can roll it back and send it down the right path instead.
+
+199
+00:10:16,560 --> 00:10:17,740
+[Nathen Harvey（DORA）] So that's super important.
+
+200
+00:10:18,560 --> 00:10:20,620
+[Nathen Harvey（DORA）] Next up, we have working in small batches.
+
+201
+00:10:20,860 --> 00:10:22,860
+[Nathen Harvey（DORA）] This is so critical.
+
+202
+00:10:23,040 --> 00:10:25,440
+[Nathen Harvey（DORA）] And in fact, I think the AI fights this.
+
+203
+00:10:25,860 --> 00:10:27,760
+[Nathen Harvey（DORA）] You know, what we found in our research
+
+204
+00:10:27,760 --> 00:10:29,160
+[Nathen Harvey（DORA）] is that one of the best ways
+
+205
+00:10:29,160 --> 00:10:31,080
+[Nathen Harvey（DORA）] to improve software delivery performance,
+
+206
+00:10:31,300 --> 00:10:33,040
+[Nathen Harvey（DORA）] how much change can you ship?
+
+207
+00:10:33,200 --> 00:10:35,520
+[Nathen Harvey（DORA）] to your customers, put into production.
+
+208
+00:10:35,960 --> 00:10:37,740
+[Nathen Harvey（DORA）] One of the best ways to improve that
+
+209
+00:10:37,740 --> 00:10:39,580
+[Nathen Harvey（DORA）] is to ship in small batches
+
+210
+00:10:39,580 --> 00:10:42,020
+[Nathen Harvey（DORA）] and constantly be having those small batches
+
+211
+00:10:42,020 --> 00:10:43,540
+[Nathen Harvey（DORA）] moving through your system.
+
+212
+00:10:44,300 --> 00:10:45,800
+[Nathen Harvey（DORA）] AI fights us here, I think,
+
+213
+00:10:46,040 --> 00:10:47,880
+[Nathen Harvey（DORA）] because you know, with a single prompt, you can,
+
+214
+00:10:48,080 --> 00:10:49,520
+[Nathen Harvey（DORA）] well, with a single product,
+
+215
+00:10:49,660 --> 00:10:51,880
+[Nathen Harvey（DORA）] you can basically launch an entire business
+
+216
+00:10:51,880 --> 00:10:53,440
+[Nathen Harvey（DORA）] that's not a small batch.
+
+217
+00:10:53,840 --> 00:10:55,940
+[Nathen Harvey（DORA）] It's much easier for us as humans
+
+218
+00:10:55,940 --> 00:10:57,680
+[Nathen Harvey（DORA）] to understand small batches.
+
+219
+00:10:58,000 --> 00:11:00,700
+[Nathen Harvey（DORA）] And actually, I think it's better for the AI
+
+220
+00:11:00,700 --> 00:11:03,000
+[Nathen Harvey（DORA）] if we give them smaller problems to solve.
+
+221
+00:11:03,560 --> 00:11:06,600
+[Nathen Harvey（DORA）] In fact, you might even argue that the role of engineering
+
+222
+00:11:06,600 --> 00:11:09,900
+[Nathen Harvey（DORA）] is to take a big problem and break it down
+
+223
+00:11:09,900 --> 00:11:12,220
+[Nathen Harvey（DORA）] into smaller problems that we can understand
+
+224
+00:11:12,220 --> 00:11:15,380
+[Nathen Harvey（DORA）] and reason about and deliver incrementally.
+
+225
+00:11:16,320 --> 00:11:18,260
+[Nathen Harvey（DORA）] Next up, we have a user-centric focus.
+
+226
+00:11:18,760 --> 00:11:19,800
+[Nathen Harvey（DORA）] You know, AI is awesome,
+
+227
+00:11:19,980 --> 00:11:22,860
+[Nathen Harvey（DORA）] and we're all using more and more AI, but why?
+
+228
+00:11:23,500 --> 00:11:24,600
+[Nathen Harvey（DORA）] Why are we using this AI?
+
+229
+00:11:25,120 --> 00:11:29,360
+[Nathen Harvey（DORA）] It's easy sometimes to forget with AI or any new technology
+
+230
+00:11:29,360 --> 00:11:32,140
+[Nathen Harvey（DORA）] that there's a user on the other side of this.
+
+231
+00:11:32,380 --> 00:11:35,160
+[Nathen Harvey（DORA）] And it's the user that really drives what we're
+
+232
+00:11:35,160 --> 00:11:36,500
+[Nathen Harvey（DORA）] trying to accomplish here.
+
+233
+00:11:36,880 --> 00:11:40,240
+[Nathen Harvey（DORA）] And we find that teams with the best user-centric focus
+
+234
+00:11:40,240 --> 00:11:43,060
+[Nathen Harvey（DORA）] tend to get better outcomes from AI.
+
+235
+00:11:43,680 --> 00:11:46,400
+[Nathen Harvey（DORA）] And finally, we have a quality internal platform.
+
+236
+00:11:47,000 --> 00:11:48,460
+[Nathen Harvey（DORA）] You know, as AI has come along,
+
+237
+00:11:48,920 --> 00:11:51,280
+[Nathen Harvey（DORA）] we're welcoming more and more people
+
+238
+00:11:51,280 --> 00:11:53,620
+[Nathen Harvey（DORA）] into the role of builder.
+
+239
+00:11:54,080 --> 00:11:56,780
+[Nathen Harvey（DORA）] You know, we've got InnerSource where we've got teams,
+
+240
+00:11:57,300 --> 00:12:01,080
+[Nathen Harvey（DORA）] probably engineering teams, contributing to our code bases.
+
+241
+00:12:01,560 --> 00:12:03,960
+[Nathen Harvey（DORA）] But with AI, just about anyone can build.
+
+242
+00:12:04,300 --> 00:12:07,180
+[Nathen Harvey（DORA）] We might have someone from marketing or finance or sales
+
+243
+00:12:07,180 --> 00:12:08,420
+[Nathen Harvey（DORA）] or a go-to-market team.
+
+244
+00:12:08,800 --> 00:12:12,780
+[Nathen Harvey（DORA）] deciding that they want to help enhance the applications
+
+245
+00:12:12,780 --> 00:12:14,860
+[Nathen Harvey（DORA）] that we're responsible for.
+
+246
+00:12:15,420 --> 00:12:18,700
+[Nathen Harvey（DORA）] A quality internal platform is the thing that enables them
+
+247
+00:12:18,700 --> 00:12:21,620
+[Nathen Harvey（DORA）] to do so safely and effectively.
+
+248
+00:12:22,360 --> 00:12:25,120
+[Nathen Harvey（DORA）] So when we take all of these seven capabilities
+
+249
+00:12:25,120 --> 00:12:28,300
+[Nathen Harvey（DORA）] and put them together on a model, it looks like this.
+
+250
+00:12:28,900 --> 00:12:31,540
+[Nathen Harvey（DORA）] And I'm just going to help you read this model really quickly
+
+251
+00:12:31,540 --> 00:12:31,880
+[Nathen Harvey（DORA）] here.
+
+252
+00:12:32,200 --> 00:12:34,400
+[Nathen Harvey（DORA）] So if you look all the way over on the right-hand side,
+
+253
+00:12:34,680 --> 00:12:36,380
+[Nathen Harvey（DORA）] we have some goals or some outcomes
+
+254
+00:12:36,380 --> 00:12:37,960
+[Nathen Harvey（DORA）] that we really care about, things
+
+255
+00:12:37,960 --> 00:12:41,240
+[Nathen Harvey（DORA）] like team performance, improving code quality, and so forth.
+
+256
+00:12:41,740 --> 00:12:44,360
+[Nathen Harvey（DORA）] Well, as we're adopting AI, we want
+
+257
+00:12:44,360 --> 00:12:46,580
+[Nathen Harvey（DORA）] to put these capabilities in place.
+
+258
+00:12:46,900 --> 00:12:49,460
+[Nathen Harvey（DORA）] to drive these particular outcomes.
+
+259
+00:12:49,960 --> 00:12:51,140
+[Nathen Harvey（DORA）] And in fact, on your team,
+
+260
+00:12:51,240 --> 00:12:53,140
+[Nathen Harvey（DORA）] you might pick a particular outcome
+
+261
+00:12:53,140 --> 00:12:55,300
+[Nathen Harvey（DORA）] and follow the arrows backwards
+
+262
+00:12:55,300 --> 00:12:58,120
+[Nathen Harvey（DORA）] to see which capabilities really matter.
+
+263
+00:12:58,860 --> 00:13:00,220
+[Nathen Harvey（DORA）] So a great example here
+
+264
+00:13:00,220 --> 00:13:02,020
+[Nathen Harvey（DORA）] when we're thinking about InnerSource
+
+265
+00:13:02,020 --> 00:13:06,480
+[Nathen Harvey（DORA）] is the friction that teams outside of your team
+
+266
+00:13:06,480 --> 00:13:08,140
+[Nathen Harvey（DORA）] might have when contributing.
+
+267
+00:13:08,620 --> 00:13:10,780
+[Nathen Harvey（DORA）] So maybe we've decided our goal.
+
+268
+00:13:11,100 --> 00:13:15,040
+[Nathen Harvey（DORA）] is to reduce that friction that external teams have.
+
+269
+00:13:15,540 --> 00:13:17,780
+[Nathen Harvey（DORA）] And let's just walk through a couple of examples
+
+270
+00:13:17,780 --> 00:13:22,000
+[Nathen Harvey（DORA）] of how that team, that travel agency that I talked about,
+
+271
+00:13:22,060 --> 00:13:24,180
+[Nathen Harvey（DORA）] how they did that in practice.
+
+272
+00:13:24,520 --> 00:13:26,660
+[Nathen Harvey（DORA）] And this might give you some great advice
+
+273
+00:13:26,660 --> 00:13:27,640
+[Nathen Harvey（DORA）] for your own teams.
+
+274
+00:13:28,680 --> 00:13:29,320
+[Nathen Harvey（DORA）] So first,
+
+275
+00:13:29,900 --> 00:13:32,860
+[Nathen Harvey（DORA）] We start with these three capabilities.
+
+276
+00:13:33,300 --> 00:13:35,080
+[Nathen Harvey（DORA）] We're gonna invite, we're going to shape,
+
+277
+00:13:35,260 --> 00:13:36,280
+[Nathen Harvey（DORA）] and we're going to guard.
+
+278
+00:13:36,680 --> 00:13:38,840
+[Nathen Harvey（DORA）] With that clear and communicated stance,
+
+279
+00:13:39,340 --> 00:13:41,220
+[Nathen Harvey（DORA）] we wanna make sure that it is very clear.
+
+280
+00:13:41,500 --> 00:13:45,820
+[Nathen Harvey（DORA）] what we expect when you come and contribute to our code base.
+
+281
+00:13:46,240 --> 00:13:49,080
+[Nathen Harvey（DORA）] We want to help you shape what you're giving us,
+
+282
+00:13:49,240 --> 00:13:51,420
+[Nathen Harvey（DORA）] give us small batches, not big changes.
+
+283
+00:13:51,920 --> 00:13:54,820
+[Nathen Harvey（DORA）] And we want to put the right guards in place
+
+284
+00:13:54,820 --> 00:13:58,160
+[Nathen Harvey（DORA）] so that we get good quality outcomes.
+
+285
+00:13:58,880 --> 00:14:02,200
+[Nathen Harvey（DORA）] So first, let's talk about this clear and communicated stance.
+
+286
+00:14:02,560 --> 00:14:04,280
+[Nathen Harvey（DORA）] Look, ambiguity hurts.
+
+287
+00:14:04,700 --> 00:14:07,120
+[Nathen Harvey（DORA）] Ambiguity hurts contributors that want to come along.
+
+288
+00:14:07,540 --> 00:14:12,380
+[Nathen Harvey（DORA）] In fact, DORA found that a clear and communicated stance is
+
+289
+00:14:12,380 --> 00:14:15,920
+[Nathen Harvey（DORA）] one that amplifies AI's benefits and reduces friction.
+
+290
+00:14:16,920 --> 00:14:21,160
+[Nathen Harvey（DORA）] And it's not even about whether the stance is
+
+291
+00:14:21,160 --> 00:14:22,720
+[Nathen Harvey（DORA）] permissive or restrictive.
+
+292
+00:14:23,260 --> 00:14:27,060
+[Nathen Harvey（DORA）] What it is is that it's clear, not ambiguous.
+
+293
+00:14:27,400 --> 00:14:29,360
+[Nathen Harvey（DORA）] This is what's so important.
+
+294
+00:14:29,820 --> 00:14:31,360
+[Nathen Harvey（DORA）] So think about those contributors
+
+295
+00:14:31,360 --> 00:14:33,460
+[Nathen Harvey（DORA）] that are coming to give you code,
+
+296
+00:14:33,820 --> 00:14:35,400
+[Nathen Harvey（DORA）] that want to change the application
+
+297
+00:14:35,400 --> 00:14:36,440
+[Nathen Harvey（DORA）] that you're working with.
+
+298
+00:14:36,880 --> 00:14:40,540
+[Nathen Harvey（DORA）] Does your AI repo say whether AI assisted PRs are welcome?
+
+299
+00:14:41,040 --> 00:14:42,940
+[Nathen Harvey（DORA）] Whether disclosure is required?
+
+300
+00:14:43,860 --> 00:14:45,800
+[Nathen Harvey（DORA）] Maybe they do, maybe they don't.
+
+301
+00:14:45,980 --> 00:14:49,000
+[Nathen Harvey（DORA）] But the important thing is you want to be very clear
+
+302
+00:14:49,000 --> 00:14:50,680
+[Nathen Harvey（DORA）] about what you expect.
+
+303
+00:14:51,000 --> 00:14:54,320
+[Nathen Harvey（DORA）] So put that stance right in your contributing.md
+
+304
+00:14:54,320 --> 00:14:57,120
+[Nathen Harvey（DORA）] or somewhere else within the documentation
+
+305
+00:14:57,120 --> 00:14:59,260
+[Nathen Harvey（DORA）] within your repository.
+
+306
+00:14:59,940 --> 00:15:03,400
+[Nathen Harvey（DORA）] You want to clarify all of your policies.
+
+307
+00:15:03,640 --> 00:15:04,740
+[Nathen Harvey（DORA）] Where is AI?
+
+308
+00:15:05,000 --> 00:15:05,640
+[Nathen Harvey（DORA）] Where are other tools?
+
+309
+00:15:05,760 --> 00:15:06,600
+[Nathen Harvey（DORA）] Where are they expected?
+
+310
+00:15:06,760 --> 00:15:07,460
+[Nathen Harvey（DORA）] Where are they supported?
+
+311
+00:15:07,580 --> 00:15:08,280
+[Nathen Harvey（DORA）] Where are they permitted?
+
+312
+00:15:08,740 --> 00:15:09,700
+[Nathen Harvey（DORA）] Where are they forbidden?
+
+313
+00:15:09,900 --> 00:15:10,960
+[Nathen Harvey（DORA）] What's allowed here?
+
+314
+00:15:11,460 --> 00:15:14,100
+[Nathen Harvey（DORA）] And remember that this is a living document.
+
+315
+00:15:14,400 --> 00:15:16,540
+[Nathen Harvey（DORA）] and can act as a feedback loop.
+
+316
+00:15:17,000 --> 00:15:19,140
+[Nathen Harvey（DORA）] This policy will change over time.
+
+317
+00:15:19,420 --> 00:15:22,260
+[Nathen Harvey（DORA）] Make sure that you're keeping it right with your code base
+
+318
+00:15:22,260 --> 00:15:24,680
+[Nathen Harvey（DORA）] so that it's always up to date.
+
+319
+00:15:25,800 --> 00:15:29,240
+[Nathen Harvey（DORA）] And you know, there's another really interesting thing here
+
+320
+00:15:29,240 --> 00:15:32,020
+[Nathen Harvey（DORA）] that I find we sometimes struggle with with our teams.
+
+321
+00:15:32,560 --> 00:15:35,700
+[Nathen Harvey（DORA）] We wanna make sure that if we welcome AI,
+
+322
+00:15:36,220 --> 00:15:36,380
+[Nathen Harvey（DORA）] that
+
+323
+00:15:36,600 --> 00:15:43,460
+[Nathen Harvey（DORA）] we truly welcome it. I've talked with so many people who have said, you know, I mean, AI wrote
+
+324
+00:15:43,460 --> 00:15:48,580
+[Nathen Harvey（DORA）] this change. I could have written it myself, but you know, it was just faster to use AI.
+
+325
+00:15:49,920 --> 00:15:56,080
+[Nathen Harvey（DORA）] I hear in those words, shame, shame in using AI. I think we need to welcome it,
+
+326
+00:15:56,220 --> 00:16:00,880
+[Nathen Harvey（DORA）] or at least decide as a team, what is our clear stance and be very
+
+327
+00:16:01,200 --> 00:16:08,020
+[Nathen Harvey（DORA）] uh very open with that next up working in small batches how many of you have seen this before
+
+328
+00:16:08,020 --> 00:16:14,300
+[Nathen Harvey（DORA）] you get a 4 000 line pr from a stranger that stranger might be someone that you know but
+
+329
+00:16:14,300 --> 00:16:20,000
+[Nathen Harvey（DORA）] well obviously it's not someone you know it's a stranger so what happens here well
+
+330
+00:16:20,600 --> 00:16:21,880
+[Nathen Harvey（DORA）] Maybe we think about what happens
+
+331
+00:16:21,880 --> 00:16:25,280
+[Nathen Harvey（DORA）] when someone you do know gives you a PR with 4,000 lines
+
+332
+00:16:25,280 --> 00:16:26,800
+[Nathen Harvey（DORA）] and asks you to review it.
+
+333
+00:16:27,100 --> 00:16:30,000
+[Nathen Harvey（DORA）] Well, I'll tell you what happens when I get a 4,000 line PR.
+
+334
+00:16:31,160 --> 00:16:33,020
+[Nathen Harvey（DORA）] LGTM, looks good to me.
+
+335
+00:16:33,620 --> 00:16:37,060
+[Nathen Harvey（DORA）] I have no time to review a 4,000-line PR.
+
+336
+00:16:37,640 --> 00:16:40,620
+[Nathen Harvey（DORA）] It's too big, I don't understand what's happening here.
+
+337
+00:16:41,060 --> 00:16:41,380
+[Nathen Harvey（DORA）] So...
+
+338
+00:16:41,500 --> 00:16:46,160
+[Nathen Harvey（DORA）] Here's the thing, we really need to encourage teams to work in small batches.
+
+339
+00:16:46,460 --> 00:16:49,840
+[Nathen Harvey（DORA）] A small batch, a small code change is easier to reason about.
+
+340
+00:16:50,000 --> 00:16:52,200
+[Nathen Harvey（DORA）] It's easier to review and understand.
+
+341
+00:16:52,820 --> 00:16:59,520
+[Nathen Harvey（DORA）] So we need to optimize that and help our contributors, contributors to our platforms, contributors
+
+342
+00:16:59,520 --> 00:17:02,060
+[Nathen Harvey（DORA）] to our products, actually help with that.
+
+343
+00:17:02,420 --> 00:17:06,000
+[Nathen Harvey（DORA）] And this means that we need to encourage those small batches.
+
+344
+00:17:06,700 --> 00:17:10,320
+[Nathen Harvey（DORA）] And then finally, that quality internal platform.
+
+345
+00:17:10,820 --> 00:17:12,940
+[Nathen Harvey（DORA）] When you have a low quality platform,
+
+346
+00:17:13,640 --> 00:17:17,380
+[Nathen Harvey（DORA）] as you introduce more and more AI into your organization,
+
+347
+00:17:17,840 --> 00:17:21,160
+[Nathen Harvey（DORA）] it's likely that performance overall is going to go down.
+
+348
+00:17:21,500 --> 00:17:24,180
+[Nathen Harvey（DORA）] But with a good high quality platform
+
+349
+00:17:24,180 --> 00:17:26,540
+[Nathen Harvey（DORA）] and good shared tools and services
+
+350
+00:17:26,540 --> 00:17:29,920
+[Nathen Harvey（DORA）] and documentation and paved roads, all of this.
+
+351
+00:17:30,200 --> 00:17:32,800
+[Nathen Harvey（DORA）] helps reduce friction and drive
+
+352
+00:17:32,800 --> 00:17:35,180
+[Nathen Harvey（DORA）] much better organizational performance.
+
+353
+00:17:35,740 --> 00:17:37,560
+[Nathen Harvey（DORA）] You don't need that tribal knowledge
+
+354
+00:17:37,560 --> 00:17:40,740
+[Nathen Harvey（DORA）] because the tribal knowledge is actually enforced
+
+355
+00:17:40,740 --> 00:17:43,700
+[Nathen Harvey（DORA）] by the system, by the platform that's there.
+
+356
+00:17:44,600 --> 00:17:46,740
+[Nathen Harvey（DORA）] So how do you welcome a newcomer?
+
+357
+00:17:47,060 --> 00:17:48,180
+[Nathen Harvey（DORA）] Well, the first thing,
+
+358
+00:17:48,280 --> 00:17:50,600
+[Nathen Harvey（DORA）] make sure you have a measurable quality bar.
+
+359
+00:17:51,200 --> 00:17:54,520
+[Nathen Harvey（DORA）] At that UK travel agency or travel company
+
+360
+00:17:54,520 --> 00:17:55,280
+[Nathen Harvey（DORA）] that I talked about,
+
+361
+00:17:55,460 --> 00:17:58,520
+[Nathen Harvey（DORA）] they treated unhealthy existing code as garbage.
+
+362
+00:17:58,940 --> 00:18:01,080
+[Nathen Harvey（DORA）] They only handed healthy code to AI.
+
+363
+00:18:01,200 --> 00:18:04,440
+[Nathen Harvey（DORA）] They only started welcoming outside contributors
+
+364
+00:18:04,440 --> 00:18:08,940
+[Nathen Harvey（DORA）] as they got their own house in order, if you will.
+
+365
+00:18:09,580 --> 00:18:11,720
+[Nathen Harvey（DORA）] Enforcement came automatically.
+
+366
+00:18:12,300 --> 00:18:13,920
+[Nathen Harvey（DORA）] So if you weren't following our guidelines.
+
+367
+00:18:14,800 --> 00:18:20,820
+[Nathen Harvey（DORA）] that was actually tested and that feedback went right back to the agents that were making changes.
+
+368
+00:18:21,460 --> 00:18:24,940
+[Nathen Harvey（DORA）] So there's a lot of really important steps here that you can follow.
+
+369
+00:18:25,880 --> 00:18:32,160
+[Nathen Harvey（DORA）] But I want to just come back to one final thought here. You know, as we introduce more AI
+
+370
+00:18:32,160 --> 00:18:38,300
+[Nathen Harvey（DORA）] into our own software development processes, we should expect the J-curve.
+
+371
+00:18:38,800 --> 00:18:42,340
+[Nathen Harvey（DORA）] The J-curve is something that happens nearly all the time
+
+372
+00:18:42,340 --> 00:18:45,080
+[Nathen Harvey（DORA）] when we introduce new tools, new technologies,
+
+373
+00:18:45,340 --> 00:18:46,240
+[Nathen Harvey（DORA）] or new processes.
+
+374
+00:18:46,920 --> 00:18:49,220
+[Nathen Harvey（DORA）] Our goal is to improve performance,
+
+375
+00:18:49,660 --> 00:18:52,400
+[Nathen Harvey（DORA）] but the reality is that performance or productivity
+
+376
+00:18:52,400 --> 00:18:56,140
+[Nathen Harvey（DORA）] usually dips at first before it can recover
+
+377
+00:18:56,140 --> 00:19:00,040
+[Nathen Harvey（DORA）] and we can actually get to that phase of exponential growth
+
+378
+00:19:00,040 --> 00:19:01,120
+[Nathen Harvey（DORA）] that we all expect.
+
+379
+00:19:01,700 --> 00:19:04,000
+[Nathen Harvey（DORA）] Today, what we're seeing with AI,
+
+380
+00:19:04,240 --> 00:19:06,820
+[Nathen Harvey（DORA）] there are a couple of things that are driving that dip.
+
+381
+00:19:07,460 --> 00:19:09,480
+[Nathen Harvey（DORA）] The first is simply the learning curve.
+
+382
+00:19:09,760 --> 00:19:13,520
+[Nathen Harvey（DORA）] We have to expect that it's going to take teams time
+
+383
+00:19:13,520 --> 00:19:15,820
+[Nathen Harvey（DORA）] to learn how to use these new tools.
+
+384
+00:19:16,420 --> 00:19:18,660
+[Nathen Harvey（DORA）] Next up, we have the verification tax.
+
+385
+00:19:19,460 --> 00:19:22,220
+[Nathen Harvey（DORA）] A lot of software engineers are feeling this today.
+
+386
+00:19:22,540 --> 00:19:24,940
+[Nathen Harvey（DORA）] We've moved from writing a lot of code
+
+387
+00:19:25,200 --> 00:19:27,640
+[Nathen Harvey（DORA）] to reading and reviewing a lot of code,
+
+388
+00:19:27,980 --> 00:19:29,380
+[Nathen Harvey（DORA）] verifying that it's correct.
+
+389
+00:19:30,020 --> 00:19:32,860
+[Nathen Harvey（DORA）] And so code reviews have become a real bottleneck
+
+390
+00:19:32,860 --> 00:19:33,980
+[Nathen Harvey（DORA）] for many, many teams.
+
+391
+00:19:34,520 --> 00:19:38,480
+[Nathen Harvey（DORA）] It's really important that we invest in automated feedback,
+
+392
+00:19:38,880 --> 00:19:41,080
+[Nathen Harvey（DORA）] automated reviews, automated tests
+
+393
+00:19:41,080 --> 00:19:44,340
+[Nathen Harvey（DORA）] that can help reduce this verification tax.
+
+394
+00:19:45,200 --> 00:19:46,980
+[Nathen Harvey（DORA）] And then of course, the other thing is just,
+
+395
+00:19:47,160 --> 00:19:49,340
+[Nathen Harvey（DORA）] how do we incorporate all of this new AI
+
+396
+00:19:49,340 --> 00:19:52,580
+[Nathen Harvey（DORA）] and these new capabilities into what we're doing today?
+
+397
+00:19:53,420 --> 00:19:57,080
+[Nathen Harvey（DORA）] So expect the dip, but push through it
+
+398
+00:19:57,080 --> 00:20:00,620
+[Nathen Harvey（DORA）] and use this dip as a great opportunity to learn.
+
+399
+00:20:01,340 --> 00:20:03,820
+[Nathen Harvey（DORA）] For what DORA tells us more than anything else.
+
+400
+00:20:04,300 --> 00:20:06,780
+[Nathen Harvey（DORA）] is that the teams that get the best performance
+
+401
+00:20:06,780 --> 00:20:09,820
+[Nathen Harvey（DORA）] are the teams that focus on getting better
+
+402
+00:20:09,820 --> 00:20:10,800
+[Nathen Harvey（DORA）] at getting better.
+
+403
+00:20:11,340 --> 00:20:13,860
+[Nathen Harvey（DORA）] This is an opportunity for all of us
+
+404
+00:20:13,860 --> 00:20:15,760
+[Nathen Harvey（DORA）] to learn and try new things,
+
+405
+00:20:15,820 --> 00:20:19,140
+[Nathen Harvey（DORA）] and it really is about continuous improvement.
+
+406
+00:20:19,640 --> 00:20:21,280
+[Nathen Harvey（DORA）] We're gonna get a little bit better tomorrow
+
+407
+00:20:21,280 --> 00:20:22,320
+[Nathen Harvey（DORA）] than we were today,
+
+408
+00:20:22,500 --> 00:20:25,160
+[Nathen Harvey（DORA）] and a little bit better than that the following day.
+
+409
+00:20:25,560 --> 00:20:26,960
+[Nathen Harvey（DORA）] This is what really matters.
+
+410
+00:20:27,400 --> 00:20:31,080
+[Nathen Harvey（DORA）] And when we have all of these capabilities in place
+
+411
+00:20:31,080 --> 00:20:33,260
+[Nathen Harvey（DORA）] and we continually improve them,
+
+412
+00:20:33,620 --> 00:20:35,960
+[Nathen Harvey（DORA）] it makes it much easier for us to open up
+
+413
+00:20:35,960 --> 00:20:38,360
+[Nathen Harvey（DORA）] what we're doing to external contributors,
+
+414
+00:20:38,980 --> 00:20:40,740
+[Nathen Harvey（DORA）] people from around our organization
+
+415
+00:20:40,740 --> 00:20:44,360
+[Nathen Harvey（DORA）] that want to contribute to our own code bases.
+
+416
+00:20:44,700 --> 00:20:45,080
+[Nathen Harvey（DORA）] So...
+
+417
+00:20:45,500 --> 00:20:47,420
+[Nathen Harvey（DORA）] How can you learn a little bit more about this?
+
+418
+00:20:48,000 --> 00:20:50,080
+[Nathen Harvey（DORA）] I've got three reports from DORA
+
+419
+00:20:50,080 --> 00:20:52,860
+[Nathen Harvey（DORA）] that have come out recently within the last year or so.
+
+420
+00:20:53,380 --> 00:20:55,340
+[Nathen Harvey（DORA）] The State of AI Assisted Software Development,
+
+421
+00:20:55,840 --> 00:20:58,000
+[Nathen Harvey（DORA）] a full report on the AI Capabilities Model
+
+422
+00:20:58,000 --> 00:20:59,180
+[Nathen Harvey（DORA）] and a bonus report,
+
+423
+00:20:59,500 --> 00:21:02,840
+[Nathen Harvey（DORA）] the ROI of AI Assisted software development.
+
+424
+00:21:03,320 --> 00:21:05,820
+[Nathen Harvey（DORA）] So I encourage you to head over to dora.dev
+
+425
+00:21:05,820 --> 00:21:07,820
+[Nathen Harvey（DORA）] where you can download all three of those reports.
+
+426
+00:21:07,900 --> 00:21:10,440
+[Nathen Harvey（DORA）] Of course, you can scan those QR codes as well.
+
+427
+00:21:10,500 --> 00:21:13,440
+[Nathen Harvey（DORA）] And with that, I want to thank you so much for having me.
+
+428
+00:21:13,520 --> 00:21:15,500
+[Nathen Harvey（DORA）] I hope that this was informative.
+

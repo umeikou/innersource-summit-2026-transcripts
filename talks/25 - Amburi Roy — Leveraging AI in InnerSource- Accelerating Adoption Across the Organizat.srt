@@ -1,0 +1,1152 @@
+1
+00:00:04,500 --> 00:00:10,160
+[Amburi Roy（eBay）] Imagine a village cut off from the next town by a creek.
+
+2
+00:00:11,060 --> 00:00:13,780
+[Amburi Roy（eBay）] In the rainy season, crossing stops.
+
+3
+00:00:15,260 --> 00:00:18,440
+[Amburi Roy（eBay）] One day, a villager built a wooden bridge
+
+4
+00:00:18,440 --> 00:00:21,160
+[Amburi Roy（eBay）] because she needed it.
+
+5
+00:00:21,500 --> 00:00:27,080
+[Amburi Roy（eBay）] Soon, everyone used it, so others improved it.
+
+6
+00:00:27,300 --> 00:00:30,600
+[Amburi Roy（eBay）] added better plank, veiling, lamppost.
+
+7
+00:00:31,880 --> 00:00:36,460
+[Amburi Roy（eBay）] No one owned the bridge, and yet every contribution
+
+8
+00:00:36,460 --> 00:00:41,420
+[Amburi Roy（eBay）] made it better for everyone, and that is open source.
+
+9
+00:00:42,640 --> 00:00:46,220
+[Amburi Roy（eBay）] Now put these people inside our organization.
+
+10
+00:00:47,060 --> 00:00:48,800
+[Amburi Roy（eBay）] The bridge becomes shared code.
+
+11
+00:00:49,020 --> 00:00:49,820
+[Amburi Roy（eBay）] The villagers.
+
+12
+00:00:50,400 --> 00:00:57,080
+[Amburi Roy（eBay）] become the engineers on a different team and that is InnerSource.
+
+13
+00:00:57,480 --> 00:01:04,020
+[Amburi Roy（eBay）] Teams stop rebuilding the same team and anyone can improve what they depend on.
+
+14
+00:01:05,720 --> 00:01:07,300
+[Amburi Roy（eBay）] Now the village has grown.
+
+15
+00:01:08,100 --> 00:01:11,120
+[Amburi Roy（eBay）] Every creek is a problem.
+
+16
+00:01:11,600 --> 00:01:12,660
+[Amburi Roy（eBay）] Many teams share.
+
+17
+00:01:12,660 --> 00:01:14,960
+[Amburi Roy（eBay）] There are dozens of creeks.
+
+18
+00:01:15,200 --> 00:01:23,060
+[Amburi Roy（eBay）] and still one bridge. The villagers who built the bridge was not special because
+
+19
+00:01:23,060 --> 00:01:31,440
+[Amburi Roy（eBay）] she could use a hammer. She was special because she decided to build. Most people never do.
+
+20
+00:01:32,340 --> 00:01:39,980
+[Amburi Roy（eBay）] Some do not know whether they are allowed to do so. Some do not know where the wood is kept.
+
+21
+00:01:40,300 --> 00:01:46,520
+[Amburi Roy（eBay）] Some have a supervisor asking why you are building a bridge which is not part of your job.
+
+22
+00:01:47,520 --> 00:01:53,000
+[Amburi Roy（eBay）] The village council has never once said that the bridges matters.
+
+23
+00:01:54,300 --> 00:02:01,520
+[Amburi Roy（eBay）] One bridge is a project. A village where people build bridges is a culture.
+
+24
+00:02:02,200 --> 00:02:05,800
+[Amburi Roy（eBay）] The distance between them is an adoption problem.
+
+25
+00:02:07,900 --> 00:02:10,440
+[Amburi Roy（eBay）] The InnerSource community has already
+
+26
+00:02:10,440 --> 00:02:14,280
+[Amburi Roy（eBay）] published several patterns to support the adoption.
+
+27
+00:02:15,080 --> 00:02:17,520
+[Amburi Roy（eBay）] This pattern solves the right problems.
+
+28
+00:02:18,320 --> 00:02:20,900
+[Amburi Roy（eBay）] But they work at human speed.
+
+29
+00:02:20,900 --> 00:02:25,420
+[Amburi Roy（eBay）] AI tools can now help.
+
+30
+00:02:25,900 --> 00:02:28,960
+[Amburi Roy（eBay）] now help carrying the repetitive task.
+
+31
+00:02:29,580 --> 00:02:35,200
+[Amburi Roy（eBay）] The question is no longer whether to use AI in InnerSource.
+
+32
+00:02:35,600 --> 00:02:39,160
+[Amburi Roy（eBay）] The question is how to use it correctly,
+
+33
+00:02:39,940 --> 00:02:41,660
+[Amburi Roy（eBay）] effectively and efficiently.
+
+34
+00:02:43,440 --> 00:02:46,260
+[Amburi Roy（eBay）] Dear wonderful people of InnerSource community,
+
+35
+00:02:46,740 --> 00:02:49,480
+[Amburi Roy（eBay）] my name is Amburi Roy and I'm from eBay.
+
+36
+00:02:50,000 --> 00:02:53,640
+[Amburi Roy（eBay）] Today I'm presenting Leveraging AI in InnerSource.
+
+37
+00:03:05,400 --> 00:03:10,540
+[Amburi Roy（eBay）] Today, I follow one person, the InnerSource champion,
+
+38
+00:03:11,320 --> 00:03:14,920
+[Amburi Roy（eBay）] the person who turns InnerSource from an idea
+
+39
+00:03:14,920 --> 00:03:18,940
+[Amburi Roy（eBay）] into everyday practice across the champions,
+
+40
+00:03:19,660 --> 00:03:21,000
+[Amburi Roy（eBay）] across the organization.
+
+41
+00:03:22,020 --> 00:03:28,580
+[Amburi Roy（eBay）] The champion's journey has three stages, strategy,
+
+42
+00:03:29,500 --> 00:03:32,060
+[Amburi Roy（eBay）] Enablement and Adoption.
+
+43
+00:03:34,760 --> 00:03:38,660
+[Amburi Roy（eBay）] The strategies builds the foundation.
+
+44
+00:03:39,000 --> 00:03:43,340
+[Amburi Roy（eBay）] Enablement makes the InnerSource easy to practice
+
+45
+00:03:43,860 --> 00:03:47,180
+[Amburi Roy（eBay）] and adoption turn the practice into culture.
+
+46
+00:03:49,580 --> 00:03:52,460
+[Amburi Roy（eBay）] The champions limit is time.
+
+47
+00:03:52,800 --> 00:03:55,980
+[Amburi Roy（eBay）] one person coaching hundreds of teams,
+
+48
+00:03:56,580 --> 00:03:59,020
+[Amburi Roy（eBay）] answering the same questions every week.
+
+49
+00:03:59,960 --> 00:04:02,120
+[Amburi Roy（eBay）] Now, AI changed this equation.
+
+50
+00:04:03,200 --> 00:04:06,320
+[Amburi Roy（eBay）] An agent harness built around the model
+
+51
+00:04:06,320 --> 00:04:10,180
+[Amburi Roy（eBay）] can carry the repeated work, the weekly questions,
+
+52
+00:04:10,420 --> 00:04:14,400
+[Amburi Roy（eBay）] the leadership updates, and the first draft of missing pages.
+
+53
+00:04:15,680 --> 00:04:17,360
+[Amburi Roy（eBay）] Every draft is grounded.
+
+54
+00:04:17,700 --> 00:04:24,240
+[Amburi Roy（eBay）] in the organization's data, and it approves decisions.
+
+55
+00:04:25,460 --> 00:04:28,340
+[Amburi Roy（eBay）] The work no longer wait for one person.
+
+56
+00:04:29,060 --> 00:04:31,660
+[Amburi Roy（eBay）] The decisions still do.
+
+57
+00:04:32,380 --> 00:04:34,820
+[Amburi Roy（eBay）] InnerSource scale collaboration.
+
+58
+00:04:35,580 --> 00:04:40,900
+[Amburi Roy（eBay）] Champions scales InnerSource, and harness scales the champion.
+
+59
+00:04:41,600 --> 00:04:46,820
+[Amburi Roy（eBay）] Together they have the potential to scale software development itself.
+
+60
+00:04:57,100 --> 00:05:01,340
+[Amburi Roy（eBay）] Now let's walk the three stages, starting with strategy.
+
+61
+00:05:02,280 --> 00:05:04,980
+[Amburi Roy（eBay）] Every program starts with leadership asking,
+
+62
+00:05:05,700 --> 00:05:07,060
+[Amburi Roy（eBay）] why should we invest?
+
+63
+00:05:08,280 --> 00:05:12,520
+[Amburi Roy（eBay）] The pattern here is the start as experiment.
+
+64
+00:05:13,640 --> 00:05:17,080
+[Amburi Roy（eBay）] Ask for a quarter, not for a transformation.
+
+65
+00:05:17,680 --> 00:05:19,280
+[Amburi Roy（eBay）] But which project?
+
+66
+00:05:20,200 --> 00:05:21,720
+[Amburi Roy（eBay）] One, nobody depends on.
+
+67
+00:05:21,900 --> 00:05:30,560
+[Amburi Roy（eBay）] proves nothing. One with no willing maintainer fails. The harnesses first skill is opportunity
+
+68
+00:05:30,560 --> 00:05:42,820
+[Amburi Roy（eBay）] scan. This skill retrieves from three sources. A knowledge graph shows which repositories
+
+69
+00:05:42,820 --> 00:05:44,520
+[Amburi Roy（eBay）] The most team relies on
+
+70
+00:05:45,200 --> 00:05:52,700
+[Amburi Roy（eBay）] The repository analytics shows where the pull request already crossed teams,
+
+71
+00:05:54,220 --> 00:06:02,900
+[Amburi Roy（eBay）] which means informal InnerSource waiting to be named. A vector store finds the near identical
+
+72
+00:06:02,900 --> 00:06:09,900
+[Amburi Roy（eBay）] code maintained by different teams. The scan proposed the first project and
+
+73
+00:06:10,400 --> 00:06:12,640
+[Amburi Roy（eBay）] Leadership picks it.
+
+74
+00:06:13,280 --> 00:06:16,260
+[Amburi Roy（eBay）] A vision drafted by Harness tells the scan
+
+75
+00:06:16,260 --> 00:06:18,260
+[Amburi Roy（eBay）] which platform are strategic.
+
+76
+00:06:21,700 --> 00:06:25,400
+[Amburi Roy（eBay）] With the first project chosen,
+
+77
+00:06:25,980 --> 00:06:28,380
+[Amburi Roy（eBay）] the champion needs room to run it.
+
+78
+00:06:29,020 --> 00:06:33,860
+[Amburi Roy（eBay）] The review committee gives the senior manager oversight
+
+79
+00:06:34,840 --> 00:06:36,520
+[Amburi Roy（eBay）] without micromanagement.
+
+80
+00:06:37,140 --> 00:06:39,840
+[Amburi Roy（eBay）] The cross team project evaluation
+
+81
+00:06:40,500 --> 00:06:43,120
+[Amburi Roy（eBay）] shows the value of the shared work.
+
+82
+00:06:43,620 --> 00:06:44,900
+[Amburi Roy（eBay）] Before each meeting,
+
+83
+00:06:45,200 --> 00:06:49,200
+[Amburi Roy（eBay）] The harnesses second skill, the leadership brief,
+
+84
+00:06:50,340 --> 00:06:55,440
+[Amburi Roy（eBay）] drops one page from the matrix leadership agrees on.
+
+85
+00:06:56,100 --> 00:06:59,640
+[Amburi Roy（eBay）] The repository analytics supplies the cross-team pull
+
+86
+00:06:59,640 --> 00:07:01,260
+[Amburi Roy（eBay）] request and review time.
+
+87
+00:07:02,060 --> 00:07:04,600
+[Amburi Roy（eBay）] The knowledge graph supplies how many teams
+
+88
+00:07:04,600 --> 00:07:09,880
+[Amburi Roy（eBay）] consume each project, every claim linked to its source.
+
+89
+00:07:11,200 --> 00:07:16,080
+[Amburi Roy（eBay）] If it cannot cite it, it does not go on the page.
+
+90
+00:07:17,420 --> 00:07:23,020
+[Amburi Roy（eBay）] The last is write down what success means here.
+
+91
+00:07:23,540 --> 00:07:27,540
+[Amburi Roy（eBay）] Guiding principles and explicit governance levels,
+
+92
+00:07:28,260 --> 00:07:31,380
+[Amburi Roy（eBay）] these patterns count the real contribution
+
+93
+00:07:32,080 --> 00:07:35,180
+[Amburi Roy（eBay）] and which number you refuse to celebrate.
+
+94
+00:07:37,500 --> 00:07:42,220
+[Amburi Roy（eBay）] The harnesses third skill, the success baseline,
+
+95
+00:07:42,860 --> 00:07:44,300
+[Amburi Roy（eBay）] helps choose those numbers.
+
+96
+00:07:45,260 --> 00:07:48,120
+[Amburi Roy（eBay）] It reads the same metrics and shows
+
+97
+00:07:48,120 --> 00:07:53,260
+[Amburi Roy（eBay）] where each one stands today and which way it is moving.
+
+98
+00:07:54,240 --> 00:07:57,740
+[Amburi Roy（eBay）] The leadership picks the few that define success.
+
+99
+00:07:58,160 --> 00:08:01,480
+[Amburi Roy（eBay）] Once approved, this page becomes the harnesses context
+
+100
+00:08:01,700 --> 00:08:03,700
+[Amburi Roy（eBay）] for every stage that follows.
+
+101
+00:08:04,800 --> 00:08:07,900
+[Amburi Roy（eBay）] Now, let's watch for the first failure mode,
+
+102
+00:08:08,400 --> 00:08:09,420
+[Amburi Roy（eBay）] the vanity matrix.
+
+103
+00:08:10,440 --> 00:08:12,740
+[Amburi Roy（eBay）] Across the themes, pull requests rises,
+
+104
+00:08:13,440 --> 00:08:16,540
+[Amburi Roy（eBay）] but they are just dependency bumps.
+
+105
+00:08:16,940 --> 00:08:20,360
+[Amburi Roy（eBay）] The matrix is healthy, but the culture is unchanged.
+
+106
+00:08:21,600 --> 00:08:25,320
+[Amburi Roy（eBay）] That is why leadership, not model.
+
+107
+00:08:25,700 --> 00:08:26,720
+[Amburi Roy（eBay）] picks the number.
+
+108
+00:08:27,380 --> 00:08:29,340
+[Amburi Roy（eBay）] The harness can fail too.
+
+109
+00:08:30,400 --> 00:08:31,880
+[Amburi Roy（eBay）] The skills sprawl.
+
+110
+00:08:32,220 --> 00:08:35,380
+[Amburi Roy（eBay）] The leadership brief and the success baseline
+
+111
+00:08:35,380 --> 00:08:36,800
+[Amburi Roy（eBay）] these the same numbers.
+
+112
+00:08:37,640 --> 00:08:39,880
+[Amburi Roy（eBay）] If they counted them differently,
+
+113
+00:08:40,120 --> 00:08:41,840
+[Amburi Roy（eBay）] nobody knows which to trust.
+
+114
+00:08:42,280 --> 00:08:44,760
+[Amburi Roy（eBay）] The solution, one job per skill,
+
+115
+00:08:45,200 --> 00:08:46,780
+[Amburi Roy（eBay）] one definition per matrix.
+
+116
+00:08:48,520 --> 00:08:50,080
+[Amburi Roy（eBay）] In strategy stage,
+
+117
+00:08:50,600 --> 00:08:53,760
+[Amburi Roy（eBay）] The hardness informs and leadership decides.
+
+118
+00:09:10,400 --> 00:09:12,460
+[Amburi Roy（eBay）] The strategy is the why.
+
+119
+00:09:13,060 --> 00:09:15,360
+[Amburi Roy（eBay）] The second stage is enablement.
+
+120
+00:09:16,080 --> 00:09:17,860
+[Amburi Roy（eBay）] And this is how.
+
+121
+00:09:18,440 --> 00:09:21,160
+[Amburi Roy（eBay）] Showing people where the wood is kept.
+
+122
+00:09:21,800 --> 00:09:23,800
+[Amburi Roy（eBay）] This is where the most programs stop.
+
+123
+00:09:24,640 --> 00:09:28,160
+[Amburi Roy（eBay）] The champions receive the same questions repeatedly.
+
+124
+00:09:29,260 --> 00:09:31,340
+[Amburi Roy（eBay）] What is a Trusted Committer?
+
+125
+00:09:31,520 --> 00:09:33,440
+[Amburi Roy（eBay）] Who approves my pull request?
+
+126
+00:09:34,500 --> 00:09:44,500
+[Amburi Roy（eBay）] The dedicated community leader and the communication tooling says someone must answer where people
+
+127
+00:09:44,500 --> 00:09:46,020
+[Amburi Roy（eBay）] can search it.
+
+128
+00:09:46,220 --> 00:09:51,400
+[Amburi Roy（eBay）] The harnesses fourth skill is coaching, answer in chat.
+
+129
+00:09:51,400 --> 00:09:56,240
+[Amburi Roy（eBay）] It reads the approved principal governance layer and the playbooks.
+
+130
+00:09:56,700 --> 00:09:59,720
+[Amburi Roy（eBay）] and every answer cites its source.
+
+131
+00:10:00,360 --> 00:10:04,900
+[Amburi Roy（eBay）] Every question it cannot answer is the missing page.
+
+132
+00:10:05,960 --> 00:10:09,280
+[Amburi Roy（eBay）] The harness takes the question you have answered
+
+133
+00:10:09,280 --> 00:10:14,720
+[Amburi Roy（eBay）] a hundred times and it keeps the case that has no page yet.
+
+134
+00:10:16,840 --> 00:10:20,160
+[Amburi Roy（eBay）] The fifth skill is Playbook Refresh.
+
+135
+00:10:21,800 --> 00:10:24,280
+[Amburi Roy（eBay）] This skill keeps the pages alive.
+
+136
+00:10:24,920 --> 00:10:28,680
+[Amburi Roy（eBay）] It collects the questions that coaching could not answer,
+
+137
+00:10:29,240 --> 00:10:32,300
+[Amburi Roy（eBay）] spot the pages that have fallen out of date,
+
+138
+00:10:32,740 --> 00:10:35,580
+[Amburi Roy（eBay）] and open a pull request to fix them.
+
+139
+00:10:36,140 --> 00:10:40,880
+[Amburi Roy（eBay）] The champions and or the maintainer reviews and merge it.
+
+140
+00:10:43,140 --> 00:10:45,560
+[Amburi Roy（eBay）] The answers help the contributors.
+
+141
+00:10:46,300 --> 00:10:50,380
+[Amburi Roy（eBay）] The host now the hosting needs to weigh in too.
+
+142
+00:10:54,400 --> 00:10:59,000
+[Amburi Roy（eBay）] The standard-based document says every repository needs
+
+143
+00:10:59,000 --> 00:11:02,800
+[Amburi Roy（eBay）] a readme, a contributing guide, a communication file.
+
+144
+00:11:03,640 --> 00:11:08,260
+[Amburi Roy（eBay）] And AI code generation context says it also needs
+
+145
+00:11:08,260 --> 00:11:11,740
+[Amburi Roy（eBay）] repository-specific context files
+
+146
+00:11:11,740 --> 00:11:15,860
+[Amburi Roy（eBay）] describing architecture, convention, agreements,
+
+147
+00:11:16,100 --> 00:11:18,980
+[Amburi Roy（eBay）] so that AI tool works from the...
+
+148
+00:11:19,200 --> 00:11:29,420
+[Amburi Roy（eBay）] the repository's own truth. Here, the sixth skill is readiness. It reads each repository's
+
+149
+00:11:29,420 --> 00:11:36,500
+[Amburi Roy（eBay）] source code and check it against the both and drop what's missing as a pull request.
+
+150
+00:11:36,500 --> 00:11:39,580
+[Amburi Roy（eBay）] The maintainer reviews and merge it.
+
+151
+00:11:41,800 --> 00:11:44,580
+[Amburi Roy（eBay）] What took a sprint takes an afternoon.
+
+152
+00:11:45,180 --> 00:11:47,000
+[Amburi Roy（eBay）] The team owns the context.
+
+153
+00:11:47,360 --> 00:11:49,080
+[Amburi Roy（eBay）] The harness only reads it.
+
+154
+00:11:52,500 --> 00:11:55,880
+[Amburi Roy（eBay）] Now, remember the supervisor in the village?
+
+155
+00:11:56,540 --> 00:11:59,040
+[Amburi Roy（eBay）] The hardest barriers are organizational
+
+156
+00:11:59,660 --> 00:12:04,960
+[Amburi Roy（eBay）] and engineers want to help and their manager asks, why?
+
+157
+00:12:06,240 --> 00:12:13,180
+[Amburi Roy（eBay）] The gig marketplace turns the need into bounded gig.
+
+158
+00:12:13,960 --> 00:12:16,080
+[Amburi Roy（eBay）] The seventh skill is gig.
+
+159
+00:12:17,100 --> 00:12:26,060
+[Amburi Roy（eBay）] It reads open issues from issue trackers, scope them into gigs, and then use the repository analytics to suggest engineer
+
+160
+00:12:26,860 --> 00:12:37,540
+[Amburi Roy（eBay）] who already worked in that code or has the expertise to work in it. And since the gigs are approved, the manager says yes.
+
+161
+00:12:39,800 --> 00:12:43,720
+[Amburi Roy（eBay）] But the largest barrier sits on the other side
+
+162
+00:12:43,720 --> 00:12:44,900
+[Amburi Roy（eBay）] of the pull request.
+
+163
+00:12:45,980 --> 00:12:47,860
+[Amburi Roy（eBay）] Two words, my code.
+
+164
+00:12:49,040 --> 00:12:52,420
+[Amburi Roy（eBay）] Usually, this is an accountability problem.
+
+165
+00:12:52,800 --> 00:12:54,480
+[Amburi Roy（eBay）] It hides three fears.
+
+166
+00:12:55,440 --> 00:12:57,700
+[Amburi Roy（eBay）] Will that, will them break it?
+
+167
+00:12:58,140 --> 00:12:59,480
+[Amburi Roy（eBay）] Who will maintain it?
+
+168
+00:12:59,860 --> 00:13:01,400
+[Amburi Roy（eBay）] And will I lose control?
+
+169
+00:13:02,620 --> 00:13:04,260
+[Amburi Roy（eBay）] The Trusted Committer stays.
+
+170
+00:13:04,900 --> 00:13:12,200
+[Amburi Roy（eBay）] the guardian. 30 days warranty keeps the contributor accountable. The explicit governance level
+
+171
+00:13:12,200 --> 00:13:22,140
+[Amburi Roy（eBay）] settle the control before anyone writes the code. AI makes each answer stronger. I walked
+
+172
+00:13:22,140 --> 00:13:27,400
+[Amburi Roy（eBay）] that contribution journey from discovery, comprehension and execution in my previous
+
+173
+00:13:27,400 --> 00:13:29,540
+[Amburi Roy（eBay）] So you can find it on.
+
+174
+00:13:29,900 --> 00:13:32,340
+[Amburi Roy（eBay）] InnerSource common YouTube channel.
+
+175
+00:13:34,000 --> 00:13:36,360
+[Amburi Roy（eBay）] Answer these three fears,
+
+176
+00:13:36,900 --> 00:13:41,280
+[Amburi Roy（eBay）] and my code become our code and my responsibility.
+
+177
+00:13:41,980 --> 00:13:44,520
+[Amburi Roy（eBay）] Owning the code means standing behind it.
+
+178
+00:13:44,840 --> 00:13:47,320
+[Amburi Roy（eBay）] Other people can be its author.
+
+179
+00:13:49,160 --> 00:13:53,180
+[Amburi Roy（eBay）] There are some failure modes in enablement as well.
+
+180
+00:13:53,500 --> 00:13:56,440
+[Amburi Roy（eBay）] The first one is hollow compliance.
+
+181
+00:13:57,420 --> 00:14:01,180
+[Amburi Roy（eBay）] A model acts just to tick off the criteria on paper.
+
+182
+00:14:01,900 --> 00:14:03,060
+[Amburi Roy（eBay）] The check passes.
+
+183
+00:14:03,700 --> 00:14:06,780
+[Amburi Roy（eBay）] The first outside pull request wait for weeks
+
+184
+00:14:06,780 --> 00:14:11,520
+[Amburi Roy（eBay）] because nobody behind those files are ready.
+
+185
+00:14:12,320 --> 00:14:14,900
+[Amburi Roy（eBay）] The harness can fail here too.
+
+186
+00:14:17,100 --> 00:14:18,660
+[Amburi Roy（eBay）] silent drift.
+
+187
+00:14:19,320 --> 00:14:22,480
+[Amburi Roy（eBay）] The playbook changes and the coaching keeps,
+
+188
+00:14:23,040 --> 00:14:25,960
+[Amburi Roy（eBay）] coaching skills keeps coating the old pages
+
+189
+00:14:25,960 --> 00:14:27,160
+[Amburi Roy（eBay）] with full confidence.
+
+190
+00:14:27,800 --> 00:14:29,440
+[Amburi Roy（eBay）] The solution, feedback loop.
+
+191
+00:14:29,980 --> 00:14:31,580
+[Amburi Roy（eBay）] Found a gap, report it.
+
+192
+00:14:32,820 --> 00:14:35,540
+[Amburi Roy（eBay）] In enablement, the harness informs
+
+193
+00:14:35,540 --> 00:14:37,740
+[Amburi Roy（eBay）] and the Trusted Committer decides.
+
+194
+00:14:45,900 --> 00:14:50,060
+[Amburi Roy（eBay）] Now the door is open.
+
+195
+00:14:50,480 --> 00:14:56,860
+[Amburi Roy（eBay）] The third stage is adoption, and ask whether the people will
+
+196
+00:14:56,860 --> 00:15:01,600
+[Amburi Roy（eBay）] walk through it or whether they will come back.
+
+197
+00:15:02,140 --> 00:15:03,440
+[Amburi Roy（eBay）] To know, you measure.
+
+198
+00:15:03,980 --> 00:15:08,260
+[Amburi Roy（eBay）] The repository activity score and the InnerSource portal
+
+199
+00:15:08,900 --> 00:15:10,940
+[Amburi Roy（eBay）] shows which projects are alive.
+
+200
+00:15:11,660 --> 00:15:15,160
+[Amburi Roy（eBay）] A matrix can tell you when a project went quiet,
+
+201
+00:15:15,540 --> 00:15:17,560
+[Amburi Roy（eBay）] but it cannot tell you why.
+
+202
+00:15:18,240 --> 00:15:20,100
+[Amburi Roy（eBay）] The H skill is insight.
+
+203
+00:15:20,800 --> 00:15:22,240
+[Amburi Roy（eBay）] It finds the cause.
+
+204
+00:15:22,600 --> 00:15:26,600
+[Amburi Roy（eBay）] It joined the activity score with the repository analytics
+
+205
+00:15:26,600 --> 00:15:28,400
+[Amburi Roy（eBay）] and the organization directory.
+
+206
+00:15:29,500 --> 00:15:32,820
+[Amburi Roy（eBay）] The cost might be unTrusted Committer changed the team
+
+207
+00:15:32,820 --> 00:15:35,780
+[Amburi Roy（eBay）] or a reviewer reviews slowed.
+
+208
+00:15:37,220 --> 00:15:40,040
+[Amburi Roy（eBay）] Every lines cites its source,
+
+209
+00:15:40,400 --> 00:15:44,460
+[Amburi Roy（eBay）] the champion and then the champion acts on it.
+
+210
+00:15:46,280 --> 00:15:50,600
+[Amburi Roy（eBay）] The maturity model reads at three level,
+
+211
+00:15:51,320 --> 00:15:53,640
+[Amburi Roy（eBay）] organization, team and individual.
+
+212
+00:15:54,600 --> 00:15:59,300
+[Amburi Roy（eBay）] The moment it is a lead board, people optimize for the number.
+
+213
+00:16:00,900 --> 00:16:05,120
+[Amburi Roy（eBay）] Then you thank people, praise the participants.
+
+214
+00:16:05,980 --> 00:16:09,460
+[Amburi Roy（eBay）] Patterns says thanking people for their time
+
+215
+00:16:09,460 --> 00:16:11,580
+[Amburi Roy（eBay）] is what brings them back.
+
+216
+00:16:12,100 --> 00:16:14,660
+[Amburi Roy（eBay）] So the ninth skill is recognition.
+
+217
+00:16:14,660 --> 00:16:17,680
+[Amburi Roy（eBay）] It reads the...
+
+218
+00:16:17,800 --> 00:16:31,000
+[Amburi Roy（eBay）] Repository analytics to find the engineers quietly fixing bugs in the repository they do not own and draft note for their manager. Notice the word draft.
+
+219
+00:16:34,600 --> 00:16:38,560
+[Amburi Roy（eBay）] When one team finds a way through,
+
+220
+00:16:38,960 --> 00:16:41,960
+[Amburi Roy（eBay）] the harness proposes it as a pull request
+
+221
+00:16:41,960 --> 00:16:45,060
+[Amburi Roy（eBay）] against the harness itself with evidence.
+
+222
+00:16:46,260 --> 00:16:49,160
+[Amburi Roy（eBay）] The champions accept or reject it.
+
+223
+00:16:49,540 --> 00:16:52,940
+[Amburi Roy（eBay）] The program learns the way the repository does,
+
+224
+00:16:53,460 --> 00:16:55,600
+[Amburi Roy（eBay）] one review change at a time.
+
+225
+00:16:57,900 --> 00:17:01,820
+[Amburi Roy（eBay）] In adoption, the failure mode is automated gratitude.
+
+226
+00:17:02,500 --> 00:17:07,300
+[Amburi Roy（eBay）] A bot thanks every March pull request.
+
+227
+00:17:08,000 --> 00:17:09,880
+[Amburi Roy（eBay）] Soon, nobody reads it.
+
+228
+00:17:11,400 --> 00:17:15,540
+[Amburi Roy（eBay）] Recognition works because a person choose to notice.
+
+229
+00:17:16,420 --> 00:17:18,840
+[Amburi Roy（eBay）] The harness can fail here too.
+
+230
+00:17:19,160 --> 00:17:19,920
+[Amburi Roy（eBay）] Autopilot.
+
+231
+00:17:20,780 --> 00:17:22,500
+[Amburi Roy（eBay）] The learnings proposal gets.
+
+232
+00:17:22,900 --> 00:17:28,180
+[Amburi Roy（eBay）] to get so good that you stop reading them and just merge it.
+
+233
+00:17:28,580 --> 00:17:32,060
+[Amburi Roy（eBay）] The harness quietly filled with the rules nobody choose.
+
+234
+00:17:32,660 --> 00:17:37,220
+[Amburi Roy（eBay）] The solution is HumanGate, along with Harness Rule Evaluation.
+
+235
+00:17:38,900 --> 00:17:43,220
+[Amburi Roy（eBay）] In adoption, the harness informed, the champion decides.
+
+236
+00:17:45,400 --> 00:17:46,860
+[Amburi Roy（eBay）] Which brings us back.
+
+237
+00:17:47,500 --> 00:17:48,400
+[Amburi Roy（eBay）] to the people.
+
+238
+00:17:50,740 --> 00:17:58,080
+[Amburi Roy（eBay）] The culture is what people choose to do again and again when nobody is making them.
+
+239
+00:17:58,080 --> 00:18:05,580
+[Amburi Roy（eBay）] The four groups own that choice and none can hand it to a model.
+
+240
+00:18:06,900 --> 00:18:13,860
+[Amburi Roy（eBay）] Leadership decides what gets rewarded and whether to say out loud that InnerSource
+
+241
+00:18:13,860 --> 00:18:21,700
+[Amburi Roy（eBay）] matters. Champions decide what leaves the desk and still hold the hard conversation.
+
+242
+00:18:21,700 --> 00:18:26,100
+[Amburi Roy（eBay）] Trust it committed decides whether to open the door.
+
+243
+00:18:26,860 --> 00:18:29,420
+[Amburi Roy（eBay）] Trust is granted not generated.
+
+244
+00:18:31,300 --> 00:18:34,940
+[Amburi Roy（eBay）] Contributors decide whether to show up
+
+245
+00:18:34,940 --> 00:18:37,280
+[Amburi Roy（eBay）] and whether to come back.
+
+246
+00:18:37,960 --> 00:18:42,140
+[Amburi Roy（eBay）] AI accelerate the work, the culture stays human.
+
+247
+00:18:51,200 --> 00:18:54,040
+[Amburi Roy（eBay）] Now let's pause and look back.
+
+248
+00:18:54,480 --> 00:18:58,480
+[Amburi Roy（eBay）] Nine skills across three stages, six failure modes,
+
+249
+00:18:58,820 --> 00:19:02,060
+[Amburi Roy（eBay）] and at every step, a person who decides.
+
+250
+00:19:03,620 --> 00:19:06,260
+[Amburi Roy（eBay）] All of this runs on one harness.
+
+251
+00:19:06,800 --> 00:19:08,720
+[Amburi Roy（eBay）] And this is the whole picture.
+
+252
+00:19:09,300 --> 00:19:11,760
+[Amburi Roy（eBay）] Every map you saw come together here.
+
+253
+00:19:12,520 --> 00:19:13,200
+[Amburi Roy（eBay）] The source.
+
+254
+00:19:15,800 --> 00:19:19,320
+[Amburi Roy（eBay）] are what organization already has.
+
+255
+00:19:19,700 --> 00:19:23,420
+[Amburi Roy（eBay）] Source code with a repository-specific context,
+
+256
+00:19:23,840 --> 00:19:27,160
+[Amburi Roy（eBay）] issue tracker, the organization directory, chats.
+
+257
+00:19:28,160 --> 00:19:32,260
+[Amburi Roy（eBay）] The connector turns them into the knowledge graph,
+
+258
+00:19:32,640 --> 00:19:36,000
+[Amburi Roy（eBay）] repository analytics, and a vector store.
+
+259
+00:19:36,700 --> 00:19:40,460
+[Amburi Roy（eBay）] Inside the harness sits the nine skills.
+
+260
+00:19:40,800 --> 00:19:43,700
+[Amburi Roy（eBay）] three from strategy, four from enablement,
+
+261
+00:19:43,780 --> 00:19:45,040
+[Amburi Roy（eBay）] and two from adoption.
+
+262
+00:19:45,640 --> 00:19:49,220
+[Amburi Roy（eBay）] Next to them is the context, the program decisions
+
+263
+00:19:49,220 --> 00:19:52,300
+[Amburi Roy（eBay）] that came from these two skills.
+
+264
+00:19:55,180 --> 00:19:58,560
+[Amburi Roy（eBay）] And besides that are the guardrail, when to stop.
+
+265
+00:20:01,800 --> 00:20:03,720
+[Amburi Roy（eBay）] And agent run time.
+
+266
+00:20:04,000 --> 00:20:13,580
+[Amburi Roy（eBay）] loads them and asked an LNM for a draft artifacts and every artifacts pass the human approval
+
+267
+00:20:13,580 --> 00:20:24,700
+[Amburi Roy（eBay）] before it reached at audience and a feedback loop that carries the learning as a pull request
+
+268
+00:20:24,700 --> 00:20:28,780
+[Amburi Roy（eBay）] which here the champions approved.
+
+269
+00:20:29,400 --> 00:20:31,540
+[Amburi Roy（eBay）] The model is replaceable.
+
+270
+00:20:32,000 --> 00:20:35,120
+[Amburi Roy（eBay）] The harness is where the champion's knowledge lives.
+
+271
+00:20:36,420 --> 00:20:39,320
+[Amburi Roy（eBay）] The harness informs people decides.
+
+272
+00:20:41,120 --> 00:20:42,140
+[Amburi Roy（eBay）] Remember the village?
+
+273
+00:20:42,900 --> 00:20:45,760
+[Amburi Roy（eBay）] The goal was never one bridge.
+
+274
+00:20:46,340 --> 00:20:50,540
+[Amburi Roy（eBay）] It was a village where a person who sees a creek
+
+275
+00:20:50,540 --> 00:20:53,920
+[Amburi Roy（eBay）] knows what they are allowed to build.
+
+276
+00:20:54,300 --> 00:20:58,640
+[Amburi Roy（eBay）] knows where the wood is kept, knows who will help,
+
+277
+00:20:58,920 --> 00:21:01,060
+[Amburi Roy（eBay）] and knows someone will notice.
+
+278
+00:21:01,720 --> 00:21:04,560
+[Amburi Roy（eBay）] The council alone cannot build a bridge,
+
+279
+00:21:05,020 --> 00:21:08,860
+[Amburi Roy（eBay）] and villagers alone cannot change what council will reward.
+
+280
+00:21:09,440 --> 00:21:12,260
+[Amburi Roy（eBay）] The village change when both moves.
+
+281
+00:21:13,400 --> 00:21:15,580
+[Amburi Roy（eBay）] AI does not build the culture.
+
+282
+00:21:15,820 --> 00:21:16,640
+[Amburi Roy（eBay）] People do.
+
+283
+00:21:17,320 --> 00:21:19,120
+[Amburi Roy（eBay）] The harness can show.
+
+284
+00:21:19,500 --> 00:21:22,720
+[Amburi Roy（eBay）] the harness can show where the wood is kept.
+
+285
+00:21:23,120 --> 00:21:25,220
+[Amburi Roy（eBay）] It cannot decide to build.
+
+286
+00:21:25,560 --> 00:21:30,460
+[Amburi Roy（eBay）] It was always the villagers choice and it still is.
+
+287
+00:21:31,440 --> 00:21:32,700
+[Amburi Roy（eBay）] Thank you for your attention
+
+288
+00:21:32,700 --> 00:21:34,880
+[Amburi Roy（eBay）] and I love to hear your thoughts on this.
+

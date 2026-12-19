@@ -1,0 +1,1392 @@
+1
+00:00:05,400 --> 00:00:14,920
+[Yoshitake Kobayashi（东芝）] Now I would like to start my presentation, which calls InnerSource in the Age of AI, Rediscovering the Source in InnerSource.
+
+2
+00:00:17,540 --> 00:00:26,840
+[Yoshitake Kobayashi（东芝）] I'm Yoshitake Kobayashi from Toshiba, and I have several hearts inside and outside our company, but the most important for today is the bottom one.
+
+3
+00:00:27,600 --> 00:00:30,120
+[Yoshitake Kobayashi（东芝）] So some of you may know the Japanese version
+
+4
+00:00:30,120 --> 00:00:31,760
+[Yoshitake Kobayashi（东芝）] of the InnerSource learning path.
+
+5
+00:00:32,120 --> 00:00:35,520
+[Yoshitake Kobayashi（东芝）] I translated it with friends in the community.
+
+6
+00:00:36,400 --> 00:00:39,580
+[Yoshitake Kobayashi（东芝）] So this is why I came here today here.
+
+7
+00:00:41,760 --> 00:00:44,200
+[Yoshitake Kobayashi（东芝）] So when we hear source,
+
+8
+00:00:44,840 --> 00:00:47,460
+[Yoshitake Kobayashi（东芝）] most of us think of the source code, I think.
+
+9
+00:00:47,940 --> 00:00:49,420
+[Yoshitake Kobayashi（东芝）] Depositories, full request.
+
+10
+00:00:50,420 --> 00:00:52,000
+[Yoshitake Kobayashi（东芝）] That is what we always share.
+
+11
+00:00:52,300 --> 00:00:55,200
+[Yoshitake Kobayashi（东芝）] And when people explain InnerSource,
+
+12
+00:00:55,840 --> 00:00:58,140
+[Yoshitake Kobayashi（东芝）] they usually start with source code, too.
+
+13
+00:00:58,760 --> 00:01:01,540
+[Yoshitake Kobayashi（东芝）] But I think there is a second meaning
+
+14
+00:01:01,540 --> 00:01:05,380
+[Yoshitake Kobayashi（东芝）] we should consider, the source of knowledge.
+
+15
+00:01:06,560 --> 00:01:08,500
+[Yoshitake Kobayashi（东芝）] What do we know about our systems?
+
+16
+00:01:09,400 --> 00:01:11,180
+[Yoshitake Kobayashi（东芝）] Why they work this way?
+
+17
+00:01:11,660 --> 00:01:12,560
+[Yoshitake Kobayashi（东芝）] Who to ask?
+
+18
+00:01:13,380 --> 00:01:14,760
+[Yoshitake Kobayashi（东芝）] In the age of AI,
+
+19
+00:01:15,400 --> 00:01:18,000
+[Yoshitake Kobayashi（东芝）] The second meaning becomes very important,
+
+20
+00:01:19,960 --> 00:01:25,200
+[Yoshitake Kobayashi（东芝）] because this is what AI needs to work for us in a company.
+
+21
+00:01:26,380 --> 00:01:31,400
+[Yoshitake Kobayashi（东芝）] AI can write a code, but AI can understand our systems
+
+22
+00:01:31,960 --> 00:01:34,080
+[Yoshitake Kobayashi（东芝）] only through the knowledge we share.
+
+23
+00:01:35,120 --> 00:01:37,580
+[Yoshitake Kobayashi（东芝）] So my question today is this.
+
+24
+00:01:38,380 --> 00:01:40,100
+[Yoshitake Kobayashi（东芝）] If source means knowledge,
+
+25
+00:01:40,700 --> 00:01:42,880
+[Yoshitake Kobayashi（东芝）] What changes in AI era?
+
+26
+00:01:43,800 --> 00:01:45,680
+[Yoshitake Kobayashi（东芝）] Let me start with a small story.
+
+27
+00:01:47,260 --> 00:01:49,320
+[Yoshitake Kobayashi（东芝）] It's about slide template.
+
+28
+00:01:50,640 --> 00:01:53,780
+[Yoshitake Kobayashi（东芝）] Some time ago, I made a map template.
+
+29
+00:01:54,660 --> 00:01:55,780
+[Yoshitake Kobayashi（东芝）] Map is a tool.
+
+30
+00:01:56,200 --> 00:01:58,240
+[Yoshitake Kobayashi（东芝）] It makes slides from markdown.
+
+31
+00:01:58,960 --> 00:02:01,560
+[Yoshitake Kobayashi（东芝）] Many engineers wanted to write slides
+
+32
+00:02:02,220 --> 00:02:04,760
+[Yoshitake Kobayashi（东芝）] as easy as possible as plain tickets.
+
+33
+00:02:05,700 --> 00:02:08,660
+[Yoshitake Kobayashi（东芝）] But they also had to use our company fault.
+
+34
+00:02:10,080 --> 00:02:14,420
+[Yoshitake Kobayashi（东芝）] That was a small pain, so I made a template in the company
+
+35
+00:02:14,420 --> 00:02:18,700
+[Yoshitake Kobayashi（东芝）] format and shared it inside the company.
+
+36
+00:02:19,540 --> 00:02:23,920
+[Yoshitake Kobayashi（东芝）] I even made a poster to introduce these solutions.
+
+37
+00:02:24,700 --> 00:02:28,080
+[Yoshitake Kobayashi（东芝）] I wanted to find users and get ideas.
+
+38
+00:02:29,100 --> 00:02:30,340
+[Yoshitake Kobayashi（东芝）] So feedback comes in.
+
+39
+00:02:30,900 --> 00:02:33,000
+[Yoshitake Kobayashi（东芝）] and the temperature goes better now.
+
+40
+00:02:34,600 --> 00:02:37,380
+[Yoshitake Kobayashi（东芝）] This is the kind of InnerSource working well.
+
+41
+00:02:38,560 --> 00:02:42,380
+[Yoshitake Kobayashi（东芝）] A simple answer to common pain spread by itself.
+
+42
+00:02:43,800 --> 00:02:46,360
+[Yoshitake Kobayashi（东芝）] After a while, it becomes very stable.
+
+43
+00:02:47,240 --> 00:02:49,260
+[Yoshitake Kobayashi（东芝）] And it need almost no maintenance.
+
+44
+00:02:50,300 --> 00:02:52,400
+[Yoshitake Kobayashi（东芝）] And it become quiet.
+
+45
+00:02:53,440 --> 00:02:55,420
+[Yoshitake Kobayashi（东芝）] I thought it has finished something.
+
+46
+00:02:57,100 --> 00:03:01,460
+[Yoshitake Kobayashi（东芝）] But then one day, I saw another team's slides by chance.
+
+47
+00:03:02,200 --> 00:03:04,020
+[Yoshitake Kobayashi（东芝）] And I saw my template.
+
+48
+00:03:05,300 --> 00:03:08,360
+[Yoshitake Kobayashi（东芝）] It was my template, but not exactly same.
+
+49
+00:03:09,260 --> 00:03:11,740
+[Yoshitake Kobayashi（东芝）] So they had added their own improvements.
+
+50
+00:03:12,700 --> 00:03:14,700
+[Yoshitake Kobayashi（东芝）] So I talked to the persons,
+
+51
+00:03:15,480 --> 00:03:16,780
+[Yoshitake Kobayashi（东芝）] are you using map template?
+
+52
+00:03:17,220 --> 00:03:18,520
+[Yoshitake Kobayashi（东芝）] And they said, yes.
+
+53
+00:03:19,660 --> 00:03:20,780
+[Yoshitake Kobayashi（东芝）] So that was very...
+
+54
+00:03:21,200 --> 00:03:27,140
+[Yoshitake Kobayashi（东芝）] happy to me, but then I learned the other teams also
+
+55
+00:03:27,140 --> 00:03:28,220
+[Yoshitake Kobayashi（东芝）] did the same things.
+
+56
+00:03:29,360 --> 00:03:34,760
+[Yoshitake Kobayashi（东芝）] Each team took a template and made it better in its own way.
+
+57
+00:03:35,540 --> 00:03:38,720
+[Yoshitake Kobayashi（东芝）] I didn't know about it until that day.
+
+58
+00:03:40,600 --> 00:03:42,700
+[Yoshitake Kobayashi（东芝）] So this is a picture.
+
+59
+00:03:43,640 --> 00:03:45,900
+[Yoshitake Kobayashi（东芝）] As a product, it was a success.
+
+60
+00:03:47,200 --> 00:03:49,340
+[Yoshitake Kobayashi（东芝）] but the improvements never came back.
+
+61
+00:03:50,520 --> 00:03:51,980
+[Yoshitake Kobayashi（东芝）] The original didn't change.
+
+62
+00:03:52,840 --> 00:03:54,680
+[Yoshitake Kobayashi（东芝）] The source of knowledge didn't grow.
+
+63
+00:03:56,260 --> 00:03:58,100
+[Yoshitake Kobayashi（东芝）] And here is the important part.
+
+64
+00:03:58,720 --> 00:04:03,420
+[Yoshitake Kobayashi（东芝）] I asked the persons, they wanted to give the changes back.
+
+65
+00:04:04,700 --> 00:04:06,100
+[Yoshitake Kobayashi（东芝）] They had to motive,
+
+66
+00:04:07,020 --> 00:04:10,600
+[Yoshitake Kobayashi（东芝）] but cleaning up the changes for others takes time.
+
+67
+00:04:11,300 --> 00:04:14,720
+[Yoshitake Kobayashi（东芝）] even this AI era, and they had no time.
+
+68
+00:04:15,800 --> 00:04:19,420
+[Yoshitake Kobayashi（东芝）] So it was quiet, but it was not finished.
+
+69
+00:04:20,260 --> 00:04:23,140
+[Yoshitake Kobayashi（东芝）] And I found out only by chance.
+
+70
+00:04:24,000 --> 00:04:26,680
+[Yoshitake Kobayashi（东芝）] So why this kind of thing happens?
+
+71
+00:04:27,480 --> 00:04:29,440
+[Yoshitake Kobayashi（东芝）] And what changes with AI?
+
+72
+00:04:31,400 --> 00:04:36,240
+[Yoshitake Kobayashi（东芝）] Before I answer, let's look at what we really build
+
+73
+00:04:36,240 --> 00:04:37,340
+[Yoshitake Kobayashi（东芝）] with InnerSource.
+
+74
+00:04:39,180 --> 00:04:42,700
+[Yoshitake Kobayashi（东芝）] It is not only code, shared repositories,
+
+75
+00:04:43,060 --> 00:04:46,220
+[Yoshitake Kobayashi（东芝）] review histories, decision records, meeting notes,
+
+76
+00:04:46,800 --> 00:04:48,900
+[Yoshitake Kobayashi（东芝）] and transcripts, and something like that.
+
+77
+00:04:50,060 --> 00:04:52,680
+[Yoshitake Kobayashi（东芝）] This shows how we reach the decision.
+
+78
+00:04:54,200 --> 00:04:58,660
+[Yoshitake Kobayashi（东芝）] So the history shows what changed, and also why.
+
+79
+00:04:59,980 --> 00:05:02,280
+[Yoshitake Kobayashi（东芝）] That why is a key point today.
+
+80
+00:05:03,040 --> 00:05:06,500
+[Yoshitake Kobayashi（东芝）] All of this together gives us a source of knowledge.
+
+81
+00:05:08,580 --> 00:05:10,900
+[Yoshitake Kobayashi（东芝）] In software, reuse is normal.
+
+82
+00:05:11,760 --> 00:05:14,600
+[Yoshitake Kobayashi（东芝）] We copy a library, we fork a repository,
+
+83
+00:05:14,600 --> 00:05:16,340
+[Yoshitake Kobayashi（东芝）] but in hardware
+
+84
+00:05:17,100 --> 00:05:19,940
+[Yoshitake Kobayashi（东芝）] Many people think reuse is difficult.
+
+85
+00:05:21,160 --> 00:05:24,060
+[Yoshitake Kobayashi（东芝）] A board design depends on the specific parts.
+
+86
+00:05:25,520 --> 00:05:30,980
+[Yoshitake Kobayashi（东芝）] It's tested, certified, and then frozen for years and years.
+
+87
+00:05:32,980 --> 00:05:38,060
+[Yoshitake Kobayashi（东芝）] When they try to create next board, it uses different parts
+
+88
+00:05:38,060 --> 00:05:41,140
+[Yoshitake Kobayashi（东芝）] and has different specifications and limitations.
+
+89
+00:05:42,300 --> 00:05:45,900
+[Yoshitake Kobayashi（东芝）] So the old design usually doesn't fit for that.
+
+90
+00:05:47,080 --> 00:05:51,160
+[Yoshitake Kobayashi（东芝）] But let's look at the different way.
+
+91
+00:05:51,940 --> 00:05:57,440
+[Yoshitake Kobayashi（东芝）] When we designed that board, we made many decisions.
+
+92
+00:05:58,560 --> 00:05:59,540
+[Yoshitake Kobayashi（东芝）] Why this part?
+
+93
+00:06:00,340 --> 00:06:01,620
+[Yoshitake Kobayashi（东芝）] Why this margins?
+
+94
+00:06:02,440 --> 00:06:05,180
+[Yoshitake Kobayashi（东芝）] Why this choice and not another one?
+
+95
+00:06:06,800 --> 00:06:11,780
+[Yoshitake Kobayashi（东芝）] We can use these reasons even if we cannot re-use the design.
+
+96
+00:06:12,880 --> 00:06:17,580
+[Yoshitake Kobayashi（东芝）] So hardware is the same, I think, so that knowledge is able to travel.
+
+97
+00:06:19,040 --> 00:06:26,000
+[Yoshitake Kobayashi（东芝）] If we leave the reasons, the next team can re-use the thinking, even for a new board.
+
+98
+00:06:28,060 --> 00:06:30,620
+[Yoshitake Kobayashi（东芝）] So, how you can keep the Y?
+
+99
+00:06:31,800 --> 00:06:34,060
+[Yoshitake Kobayashi（东芝）] One simple way is the ADR.
+
+100
+00:06:35,360 --> 00:06:38,120
+[Yoshitake Kobayashi（东芝）] Here ADR means any decision record.
+
+101
+00:06:39,060 --> 00:06:41,060
+[Yoshitake Kobayashi（东芝）] It is not only the architecture.
+
+102
+00:06:42,480 --> 00:06:44,480
+[Yoshitake Kobayashi（东芝）] And it can be very right.
+
+103
+00:06:45,800 --> 00:06:47,440
+[Yoshitake Kobayashi（东芝）] And this is just my opinion.
+
+104
+00:06:47,920 --> 00:06:52,960
+[Yoshitake Kobayashi（东芝）] At the minimum, three items, maybe this is a beginning.
+
+105
+00:06:53,760 --> 00:06:56,580
+[Yoshitake Kobayashi（东芝）] So the decisions, the reasons, and the date.
+
+106
+00:06:57,700 --> 00:07:00,260
+[Yoshitake Kobayashi（东芝）] So this card is a real one I use.
+
+107
+00:07:00,840 --> 00:07:03,020
+[Yoshitake Kobayashi（东芝）] When I wrote this slide deck,
+
+108
+00:07:03,580 --> 00:07:05,940
+[Yoshitake Kobayashi（东芝）] I worked also with AI.
+
+109
+00:07:06,980 --> 00:07:12,040
+[Yoshitake Kobayashi（东芝）] And when I removed one slide to the appendix,
+
+110
+00:07:13,960 --> 00:07:17,040
+[Yoshitake Kobayashi（东芝）] that is recorded why I removed it.
+
+111
+00:07:18,500 --> 00:07:21,780
+[Yoshitake Kobayashi（东芝）] So this kind of things I can reuse.
+
+112
+00:07:22,300 --> 00:07:29,720
+[Yoshitake Kobayashi（东芝）] when I think, yeah, what I did and why I need these decisions.
+
+113
+00:07:31,340 --> 00:07:35,900
+[Yoshitake Kobayashi（东芝）] So in my work, I also ask AI to write other fields,
+
+114
+00:07:36,300 --> 00:07:37,900
+[Yoshitake Kobayashi（东芝）] such as alternative considerations,
+
+115
+00:07:38,860 --> 00:07:40,300
+[Yoshitake Kobayashi（东芝）] to make the decisions.
+
+116
+00:07:42,040 --> 00:07:46,780
+[Yoshitake Kobayashi（东芝）] So for example, for workflow, we built with AI agent.
+
+117
+00:07:47,500 --> 00:07:52,080
+[Yoshitake Kobayashi（东芝）] AI can write a draft quickly, but people check the why.
+
+118
+00:07:52,880 --> 00:07:54,380
+[Yoshitake Kobayashi（东芝）] Only people know it.
+
+119
+00:07:54,680 --> 00:07:58,160
+[Yoshitake Kobayashi（东芝）] To be honest, the first reader is myself.
+
+120
+00:07:59,760 --> 00:08:02,460
+[Yoshitake Kobayashi（东芝）] These records help my next decisions.
+
+121
+00:08:03,660 --> 00:08:10,760
+[Yoshitake Kobayashi（东芝）] And sometimes, when we open it, that maybe use the others later.
+
+122
+00:08:12,400 --> 00:08:15,140
+[Yoshitake Kobayashi（东芝）] So now, let's put it all together.
+
+123
+00:08:16,000 --> 00:08:18,140
+[Yoshitake Kobayashi（东芝）] When we work in the InnerSource way,
+
+124
+00:08:19,020 --> 00:08:20,740
+[Yoshitake Kobayashi（东芝）] we build a source of knowledge.
+
+125
+00:08:21,720 --> 00:08:23,260
+[Yoshitake Kobayashi（东芝）] AI can read this knowledge.
+
+126
+00:08:24,140 --> 00:08:27,380
+[Yoshitake Kobayashi（东芝）] And AI helps more people reach that source.
+
+127
+00:08:28,680 --> 00:08:31,740
+[Yoshitake Kobayashi（东芝）] AI makes it easier to read new code,
+
+128
+00:08:32,560 --> 00:08:36,980
+[Yoshitake Kobayashi（东芝）] find what already exists, and join other teams' projects.
+
+129
+00:08:38,500 --> 00:08:42,060
+[Yoshitake Kobayashi（东芝）] So each one makes the other stronger.
+
+130
+00:08:43,380 --> 00:08:45,600
+[Yoshitake Kobayashi（东芝）] And look at what is changing.
+
+131
+00:08:46,680 --> 00:08:49,140
+[Yoshitake Kobayashi（东芝）] Our main asset is not only called now,
+
+132
+00:08:49,860 --> 00:08:52,960
+[Yoshitake Kobayashi（东芝）] it is also decisions, rules, and intent.
+
+133
+00:08:54,020 --> 00:08:56,980
+[Yoshitake Kobayashi（东芝）] Our jobs moves from writing every line
+
+134
+00:08:57,500 --> 00:08:59,320
+[Yoshitake Kobayashi（东芝）] to checking and judging.
+
+135
+00:09:01,080 --> 00:09:03,020
+[Yoshitake Kobayashi（东芝）] Knowledge moves from people's heads.
+
+136
+00:09:03,700 --> 00:09:10,020
+[Yoshitake Kobayashi（东芝）] to place AI can reach, and AI can bring the right information
+
+137
+00:09:10,020 --> 00:09:14,860
+[Yoshitake Kobayashi（东芝）] to us, but only when the network is connected.
+
+138
+00:09:16,700 --> 00:09:19,160
+[Yoshitake Kobayashi（东芝）] So silence serves AI.
+
+139
+00:09:20,380 --> 00:09:21,860
+[Yoshitake Kobayashi（东芝）] Inertia feeds it.
+
+140
+00:09:24,060 --> 00:09:27,300
+[Yoshitake Kobayashi（东芝）] So why didn't the map changes come about?
+
+141
+00:09:29,200 --> 00:09:31,840
+[Yoshitake Kobayashi（东芝）] The loop doesn't always work.
+
+142
+00:09:33,280 --> 00:09:36,540
+[Yoshitake Kobayashi（东芝）] The same AI can take us in two directions.
+
+143
+00:09:38,220 --> 00:09:42,420
+[Yoshitake Kobayashi（东芝）] First one is AI can help us find other people's work
+
+144
+00:09:42,420 --> 00:09:43,800
+[Yoshitake Kobayashi（东芝）] and use it.
+
+145
+00:09:44,720 --> 00:09:48,000
+[Yoshitake Kobayashi（东芝）] And second one, AI can make it very easy
+
+146
+00:09:48,000 --> 00:09:50,380
+[Yoshitake Kobayashi（东芝）] to build our own versions.
+
+147
+00:09:51,280 --> 00:09:53,500
+[Yoshitake Kobayashi（东芝）] Then we don't even look.
+
+148
+00:09:54,400 --> 00:09:55,160
+[Yoshitake Kobayashi（东芝）] That is hard.
+
+149
+00:09:56,380 --> 00:09:58,960
+[Yoshitake Kobayashi（东芝）] So people don't mean to do it.
+
+150
+00:10:00,000 --> 00:10:02,700
+[Yoshitake Kobayashi（东芝）] It's just faster by using AI.
+
+151
+00:10:04,020 --> 00:10:05,500
+[Yoshitake Kobayashi（东芝）] Each person works faster.
+
+152
+00:10:06,680 --> 00:10:10,060
+[Yoshitake Kobayashi（东芝）] But together, we end up with many copies
+
+153
+00:10:10,060 --> 00:10:12,600
+[Yoshitake Kobayashi（东芝）] of almost the same things.
+
+154
+00:10:13,640 --> 00:10:16,080
+[Yoshitake Kobayashi（东芝）] AI do not choose that direction.
+
+155
+00:10:19,300 --> 00:10:21,300
+[Yoshitake Kobayashi（东芝）] The problem is not new.
+
+156
+00:10:22,020 --> 00:10:25,540
+[Yoshitake Kobayashi（东芝）] Before AI, when you use another team's code
+
+157
+00:10:25,540 --> 00:10:31,400
+[Yoshitake Kobayashi（东芝）] and got stuck sometimes, you might be asked to the owner.
+
+158
+00:10:32,480 --> 00:10:35,660
+[Yoshitake Kobayashi（东芝）] That question was more important than it looked.
+
+159
+00:10:37,340 --> 00:10:42,440
+[Yoshitake Kobayashi（东芝）] It told the owner that someone using just their work.
+
+160
+00:10:43,500 --> 00:10:48,040
+[Yoshitake Kobayashi（东芝）] So sometimes it comes with a bug report or a good idea.
+
+161
+00:10:48,740 --> 00:10:53,080
+[Yoshitake Kobayashi（东芝）] So it was a signal, but to the source.
+
+162
+00:10:55,340 --> 00:10:58,940
+[Yoshitake Kobayashi（东芝）] So with AI, you often don't get stuck.
+
+163
+00:10:59,740 --> 00:11:03,300
+[Yoshitake Kobayashi（东芝）] AI makes it for you or fix it for you.
+
+164
+00:11:04,040 --> 00:11:07,500
+[Yoshitake Kobayashi（东芝）] So there is no questions and no signal.
+
+165
+00:11:08,500 --> 00:11:11,440
+[Yoshitake Kobayashi（东芝）] My map story happened even without AI.
+
+166
+00:11:11,840 --> 00:11:14,200
+[Yoshitake Kobayashi（东芝）] Forks always live quite quietly.
+
+167
+00:11:14,960 --> 00:11:20,240
+[Yoshitake Kobayashi（东芝）] But with AI, it is easier than ever to make your own fork.
+
+168
+00:11:21,260 --> 00:11:24,960
+[Yoshitake Kobayashi（东芝）] You can copy something and change it in the midst.
+
+169
+00:11:26,080 --> 00:11:29,580
+[Yoshitake Kobayashi（东芝）] So forks happens much more often than before.
+
+170
+00:11:30,600 --> 00:11:32,980
+[Yoshitake Kobayashi（东芝）] And each one lives quietly.
+
+171
+00:11:34,700 --> 00:11:38,540
+[Yoshitake Kobayashi（东芝）] Folks that never come back are not new.
+
+172
+00:11:39,760 --> 00:11:42,980
+[Yoshitake Kobayashi（东芝）] What is new is how many there are
+
+173
+00:11:42,980 --> 00:11:46,740
+[Yoshitake Kobayashi（东芝）] and that we don't notice them anymore.
+
+174
+00:11:49,020 --> 00:11:51,300
+[Yoshitake Kobayashi（东芝）] So why don't the changes come back?
+
+175
+00:11:52,220 --> 00:11:53,180
+[Yoshitake Kobayashi（东芝）] There are three roles.
+
+176
+00:11:53,820 --> 00:11:54,720
+[Yoshitake Kobayashi（东芝）] First, no motive.
+
+177
+00:11:55,620 --> 00:11:56,840
+[Yoshitake Kobayashi（东芝）] It works for me.
+
+178
+00:11:57,360 --> 00:11:58,900
+[Yoshitake Kobayashi（东芝）] Why should I do more?
+
+179
+00:12:00,300 --> 00:12:02,140
+[Yoshitake Kobayashi（东芝）] And second is no time.
+
+180
+00:12:03,240 --> 00:12:04,560
+[Yoshitake Kobayashi（东芝）] So they are very busy.
+
+181
+00:12:05,340 --> 00:12:08,920
+[Yoshitake Kobayashi（东芝）] Cleaning up a chance for others takes a lot of work.
+
+182
+00:12:09,860 --> 00:12:11,700
+[Yoshitake Kobayashi（东芝）] Third, no way to explain.
+
+183
+00:12:12,760 --> 00:12:14,920
+[Yoshitake Kobayashi（东芝）] If they are like most of the changes,
+
+184
+00:12:15,680 --> 00:12:18,760
+[Yoshitake Kobayashi（东芝）] it may not know why it changed.
+
+185
+00:12:20,140 --> 00:12:24,240
+[Yoshitake Kobayashi（东芝）] Then it is hard to send a public request, because
+
+186
+00:12:24,600 --> 00:12:27,180
+[Yoshitake Kobayashi（东芝）] They are quite difficult to explain that.
+
+187
+00:12:28,140 --> 00:12:30,940
+[Yoshitake Kobayashi（东芝）] In the map case, the motive was there.
+
+188
+00:12:31,940 --> 00:12:33,040
+[Yoshitake Kobayashi（东芝）] The time was not.
+
+189
+00:12:34,180 --> 00:12:35,780
+[Yoshitake Kobayashi（东芝）] So please notice one thing.
+
+190
+00:12:36,540 --> 00:12:39,780
+[Yoshitake Kobayashi（东芝）] Only one of three is about people's feeling.
+
+191
+00:12:40,940 --> 00:12:42,960
+[Yoshitake Kobayashi（东芝）] The other two are about cost.
+
+192
+00:12:44,020 --> 00:12:47,340
+[Yoshitake Kobayashi（东芝）] So time to prepare and work to explain.
+
+193
+00:12:48,400 --> 00:12:49,920
+[Yoshitake Kobayashi（东芝）] So please remember this.
+
+194
+00:12:50,520 --> 00:12:52,060
+[Yoshitake Kobayashi（东芝）] I will come back with two.
+
+195
+00:12:53,500 --> 00:12:55,140
+[Yoshitake Kobayashi（东芝）] So let's think about friction.
+
+196
+00:12:56,380 --> 00:12:58,320
+[Yoshitake Kobayashi（东芝）] So some friction stops us.
+
+197
+00:12:59,120 --> 00:13:00,760
+[Yoshitake Kobayashi（东芝）] Code is hard to read.
+
+198
+00:13:01,420 --> 00:13:03,040
+[Yoshitake Kobayashi（东芝）] Things are hard to find.
+
+199
+00:13:04,440 --> 00:13:06,300
+[Yoshitake Kobayashi（东芝）] When we work across teams,
+
+200
+00:13:07,520 --> 00:13:10,820
+[Yoshitake Kobayashi（东芝）] the hard part has always been missing context.
+
+201
+00:13:12,300 --> 00:13:16,800
+[Yoshitake Kobayashi（东芝）] We are happy to use this kind of frictions by using AI.
+
+202
+00:13:17,780 --> 00:13:20,920
+[Yoshitake Kobayashi（东芝）] And AI is very good at removing it.
+
+203
+00:13:21,920 --> 00:13:23,800
+[Yoshitake Kobayashi（东芝）] But some friction is useful.
+
+204
+00:13:24,920 --> 00:13:27,760
+[Yoshitake Kobayashi（东芝）] We get stuck, so we ask.
+
+205
+00:13:29,000 --> 00:13:31,860
+[Yoshitake Kobayashi（东芝）] And asking starts conversations.
+
+206
+00:13:33,340 --> 00:13:36,140
+[Yoshitake Kobayashi（东芝）] And sometimes our relationship, sometimes
+
+207
+00:13:36,140 --> 00:13:36,260
+[Yoshitake Kobayashi（东芝）] So.
+
+208
+00:13:36,600 --> 00:13:37,480
+[Yoshitake Kobayashi（东芝）] contributions.
+
+209
+00:13:38,520 --> 00:13:41,380
+[Yoshitake Kobayashi（东芝）] These kind of frictions start collaboration.
+
+210
+00:13:43,360 --> 00:13:46,200
+[Yoshitake Kobayashi（东芝）] The problem is AI can't tell the difference.
+
+211
+00:13:47,200 --> 00:13:49,520
+[Yoshitake Kobayashi（东芝）] It removes both, unfortunately.
+
+212
+00:13:50,660 --> 00:13:55,520
+[Yoshitake Kobayashi（东芝）] When the friction disappears, the signal also disappears, too.
+
+213
+00:13:58,900 --> 00:14:03,120
+[Yoshitake Kobayashi（东芝）] But the same AI can also bring the signal back.
+
+214
+00:14:04,220 --> 00:14:05,520
+[Yoshitake Kobayashi（东芝）] This happens to me.
+
+215
+00:14:06,240 --> 00:14:07,720
+[Yoshitake Kobayashi（东芝）] It was stuck on a problem.
+
+216
+00:14:08,180 --> 00:14:12,780
+[Yoshitake Kobayashi（东芝）] So I asked our company's AI to find a document
+
+217
+00:14:12,780 --> 00:14:14,340
+[Yoshitake Kobayashi（东芝）] from another department.
+
+218
+00:14:15,480 --> 00:14:19,400
+[Yoshitake Kobayashi（东芝）] They wrote it to explain something to their own team.
+
+219
+00:14:20,320 --> 00:14:21,680
+[Yoshitake Kobayashi（东芝）] But it was reachable.
+
+220
+00:14:22,600 --> 00:14:24,240
+[Yoshitake Kobayashi（东芝）] and AI found it.
+
+221
+00:14:25,320 --> 00:14:29,640
+[Yoshitake Kobayashi（东芝）] The document solved my problem, and it connected me
+
+222
+00:14:29,640 --> 00:14:32,560
+[Yoshitake Kobayashi（东芝）] with the people who wrote it.
+
+223
+00:14:32,940 --> 00:14:37,700
+[Yoshitake Kobayashi（东芝）] And a connection from a document that nobody wrote for me,
+
+224
+00:14:38,280 --> 00:14:39,480
+[Yoshitake Kobayashi（东芝）] this is a real story.
+
+225
+00:14:40,840 --> 00:14:43,960
+[Yoshitake Kobayashi（东芝）] So let's look at the two stories side by side.
+
+226
+00:14:44,800 --> 00:14:46,580
+[Yoshitake Kobayashi（东芝）] The map template, I shared it.
+
+227
+00:14:46,900 --> 00:14:51,580
+[Yoshitake Kobayashi（东芝）] It grew in other places, and I found out later.
+
+228
+00:14:53,120 --> 00:14:56,880
+[Yoshitake Kobayashi（东芝）] The department document, they wrote it for themselves.
+
+229
+00:14:57,960 --> 00:15:01,380
+[Yoshitake Kobayashi（东芝）] It helps someone, and they found out later.
+
+230
+00:15:02,460 --> 00:15:05,440
+[Yoshitake Kobayashi（东芝）] In both stories, we found things by chance.
+
+231
+00:15:06,860 --> 00:15:11,020
+[Yoshitake Kobayashi（东芝）] In the first one, the knowledge went out and didn't come back.
+
+232
+00:15:12,100 --> 00:15:18,320
+[Yoshitake Kobayashi（东芝）] In the second one, knowledge that nobody planned to share started a connection.
+
+233
+00:15:19,820 --> 00:15:25,080
+[Yoshitake Kobayashi（东芝）] So chance opens the door, but we cannot rely on chance to find each other.
+
+234
+00:15:25,900 --> 00:15:32,880
+[Yoshitake Kobayashi（东芝）] If we leave knowledge on purpose, easy to read, and easy to find, the doors open wider
+
+235
+00:15:32,880 --> 00:15:34,480
+[Yoshitake Kobayashi（东芝）] and more often.
+
+236
+00:15:34,480 --> 00:15:34,580
+[Yoshitake Kobayashi（东芝）] So.
+
+237
+00:15:37,600 --> 00:15:39,080
+[Yoshitake Kobayashi（东芝）] Chance is not a strategy.
+
+238
+00:15:40,720 --> 00:15:41,760
+[Yoshitake Kobayashi（东芝）] We need a strategy.
+
+239
+00:15:42,540 --> 00:15:47,240
+[Yoshitake Kobayashi（东芝）] So from here, I will talk about what I have started to build.
+
+240
+00:15:48,560 --> 00:15:51,080
+[Yoshitake Kobayashi（东芝）] Some of it is already part of my work.
+
+241
+00:15:51,780 --> 00:15:53,540
+[Yoshitake Kobayashi（东芝）] Some of it is next step.
+
+242
+00:15:54,740 --> 00:15:56,620
+[Yoshitake Kobayashi（东芝）] Think about AI in two places.
+
+243
+00:15:57,760 --> 00:16:01,780
+[Yoshitake Kobayashi（东芝）] AI at the front is with each of us.
+
+244
+00:16:03,200 --> 00:16:07,480
+[Yoshitake Kobayashi（东芝）] In our editor, in our chat, it helps us a lot.
+
+245
+00:16:08,380 --> 00:16:11,200
+[Yoshitake Kobayashi（东芝）] But it also makes folks very easy.
+
+246
+00:16:12,640 --> 00:16:16,460
+[Yoshitake Kobayashi（东芝）] The AI at the back end is behind the shared source.
+
+247
+00:16:18,100 --> 00:16:21,580
+[Yoshitake Kobayashi（东芝）] It reads across teams and repositories.
+
+248
+00:16:21,580 --> 00:16:25,580
+[Yoshitake Kobayashi（东芝）] Air at the front makes each of us faster.
+
+249
+00:16:26,600 --> 00:16:28,300
+[Yoshitake Kobayashi（东芝）] There at the back end connectors.
+
+250
+00:16:30,740 --> 00:16:34,600
+[Yoshitake Kobayashi（东芝）] So that top row is already happens today, you ask,
+
+251
+00:16:35,000 --> 00:16:35,700
+[Yoshitake Kobayashi（东芝）] and there I find.
+
+252
+00:16:36,620 --> 00:16:39,100
+[Yoshitake Kobayashi（东芝）] So this is possible search.
+
+253
+00:16:40,240 --> 00:16:44,360
+[Yoshitake Kobayashi（东芝）] And it is already useful, like in my story.
+
+254
+00:16:45,740 --> 00:16:49,500
+[Yoshitake Kobayashi（东芝）] The bottom row is what I have started working towards.
+
+255
+00:16:51,700 --> 00:16:54,660
+[Yoshitake Kobayashi（东芝）] Back end noticed things by itself.
+
+256
+00:16:55,540 --> 00:16:59,260
+[Yoshitake Kobayashi（东芝）] It find the fork that moved away from the original.
+
+257
+00:17:00,300 --> 00:17:05,260
+[Yoshitake Kobayashi（东芝）] It summarized the changes and tried to explain why.
+
+258
+00:17:06,060 --> 00:17:10,260
+[Yoshitake Kobayashi（东芝）] And it makes a draft to bring the challenges back.
+
+259
+00:17:11,640 --> 00:17:14,460
+[Yoshitake Kobayashi（东芝）] So the original team can review it.
+
+260
+00:17:15,600 --> 00:17:18,840
+[Yoshitake Kobayashi（东芝）] This is a move from passive search to active connections.
+
+261
+00:17:20,600 --> 00:17:25,620
+[Yoshitake Kobayashi（东芝）] In AI agents, the harness is everything around the model,
+
+262
+00:17:26,460 --> 00:17:29,580
+[Yoshitake Kobayashi（东芝）] its tools, its context, and its rules.
+
+263
+00:17:30,680 --> 00:17:34,440
+[Yoshitake Kobayashi（东芝）] I'm starting to build a harness for the whole company
+
+264
+00:17:34,440 --> 00:17:39,120
+[Yoshitake Kobayashi（东芝）] that default setting that every AI in the company uses.
+
+265
+00:17:40,200 --> 00:17:42,760
+[Yoshitake Kobayashi（东芝）] Let me show four of them.
+
+266
+00:17:43,300 --> 00:17:45,480
+[Yoshitake Kobayashi（东芝）] First, connect to knowledge.
+
+267
+00:17:46,320 --> 00:17:48,680
+[Yoshitake Kobayashi（东芝）] We decide what AI can read.
+
+268
+00:17:49,840 --> 00:17:53,420
+[Yoshitake Kobayashi（东芝）] We need to protect real secrets strictly, something
+
+269
+00:17:53,420 --> 00:17:54,860
+[Yoshitake Kobayashi（东芝）] like our private informations.
+
+270
+00:17:55,940 --> 00:17:58,960
+[Yoshitake Kobayashi（东芝）] But think about the know-how people build.
+
+271
+00:17:59,780 --> 00:18:02,380
+[Yoshitake Kobayashi（东芝）] It is internal, but it can be shared.
+
+272
+00:18:02,380 --> 00:18:03,300
+[Yoshitake Kobayashi（东芝）] Thank you very much.
+
+273
+00:18:04,200 --> 00:18:06,880
+[Yoshitake Kobayashi（东芝）] It should be open inside the company by default.
+
+274
+00:18:07,860 --> 00:18:09,060
+[Yoshitake Kobayashi（东芝）] Second, reads first.
+
+275
+00:18:10,020 --> 00:18:12,600
+[Yoshitake Kobayashi（东芝）] Before AI makes something new, it
+
+276
+00:18:12,600 --> 00:18:16,040
+[Yoshitake Kobayashi（东芝）] looks for what already exists.
+
+277
+00:18:17,240 --> 00:18:19,820
+[Yoshitake Kobayashi（东芝）] Third, a path back to the source.
+
+278
+00:18:21,280 --> 00:18:24,940
+[Yoshitake Kobayashi（东芝）] When something move away, the way back is ready.
+
+279
+00:18:26,160 --> 00:18:28,860
+[Yoshitake Kobayashi（东芝）] Fourth, the truss signals.
+
+280
+00:18:29,700 --> 00:18:31,080
+[Yoshitake Kobayashi（东芝）] So who reviewed it?
+
+281
+00:18:31,180 --> 00:18:32,640
+[Yoshitake Kobayashi（东芝）] Where did it come from?
+
+282
+00:18:33,220 --> 00:18:34,200
+[Yoshitake Kobayashi（东芝）] Is this still valid?
+
+283
+00:18:36,060 --> 00:18:39,180
+[Yoshitake Kobayashi（东芝）] So many teams already shared instructions for AI.
+
+284
+00:18:40,100 --> 00:18:41,160
+[Yoshitake Kobayashi（东芝）] It is not new.
+
+285
+00:18:42,360 --> 00:18:46,540
+[Yoshitake Kobayashi（东芝）] We are still missing, is a third one.
+
+286
+00:18:47,820 --> 00:18:48,560
+[Yoshitake Kobayashi（东芝）] The way back.
+
+287
+00:18:50,600 --> 00:18:53,740
+[Yoshitake Kobayashi（东芝）] That is center of what I would like to build.
+
+288
+00:18:55,200 --> 00:19:02,420
+[Yoshitake Kobayashi（东芝）] The harness does not replace culture, it sets the default so culture can work.
+
+289
+00:19:06,200 --> 00:19:07,560
+[Yoshitake Kobayashi（东芝）] So let's go back to the map.
+
+290
+00:19:08,300 --> 00:19:10,620
+[Yoshitake Kobayashi（东芝）] This is the same picture as before.
+
+291
+00:19:11,140 --> 00:19:13,640
+[Yoshitake Kobayashi（东芝）] This time, the harness finds the work
+
+292
+00:19:14,440 --> 00:19:17,160
+[Yoshitake Kobayashi（东芝）] and summarizes the changes and makes a draft,
+
+293
+00:19:17,440 --> 00:19:18,300
+[Yoshitake Kobayashi（东芝）] brings them back.
+
+294
+00:19:19,000 --> 00:19:23,480
+[Yoshitake Kobayashi（东芝）] So remember, this is three words.
+
+295
+00:19:23,940 --> 00:19:26,740
+[Yoshitake Kobayashi（东芝）] No motive, no time, no way to explain.
+
+296
+00:19:27,300 --> 00:19:28,680
+[Yoshitake Kobayashi（东芝）] So two of them were costs.
+
+297
+00:19:29,540 --> 00:19:29,880
+[Yoshitake Kobayashi（东芝）] And...
+
+298
+00:19:30,000 --> 00:19:33,760
+[Yoshitake Kobayashi（东芝）] This is exactly what the harness takes care of.
+
+299
+00:19:34,020 --> 00:19:36,040
+[Yoshitake Kobayashi（东芝）] It does preparations.
+
+300
+00:19:36,180 --> 00:19:38,320
+[Yoshitake Kobayashi（东芝）] It helps with explanations.
+
+301
+00:19:39,040 --> 00:19:43,840
+[Yoshitake Kobayashi（东芝）] So changes, it's a chance, helped us once only.
+
+302
+00:19:44,840 --> 00:19:46,620
+[Yoshitake Kobayashi（东芝）] The harness can help every time.
+
+303
+00:19:47,020 --> 00:19:50,440
+[Yoshitake Kobayashi（东芝）] So people can act on the motive they already have.
+
+304
+00:19:51,120 --> 00:19:54,180
+[Yoshitake Kobayashi（东芝）] And this time, the source of knowledge keeps growing.
+
+305
+00:19:55,800 --> 00:19:58,480
+[Yoshitake Kobayashi（东芝）] And harness itself is a part of source.
+
+306
+00:19:59,360 --> 00:20:03,060
+[Yoshitake Kobayashi（东芝）] So it can be also using InnerSource way.
+
+307
+00:20:04,180 --> 00:20:07,440
+[Yoshitake Kobayashi（东芝）] So if you share this harness, it's grow.
+
+308
+00:20:08,100 --> 00:20:11,160
+[Yoshitake Kobayashi（东芝）] This is a kind of source of knowledge too.
+
+309
+00:20:13,480 --> 00:20:15,200
+[Yoshitake Kobayashi（东芝）] A harness can save the time.
+
+310
+00:20:15,640 --> 00:20:19,520
+[Yoshitake Kobayashi（东芝）] It can help explain a change, change, no sorry.
+
+311
+00:20:20,000 --> 00:20:21,840
+[Yoshitake Kobayashi（东芝）] It can help explain a change.
+
+312
+00:20:22,680 --> 00:20:26,000
+[Yoshitake Kobayashi（东芝）] But there is one thing I can't give, the motive.
+
+313
+00:20:26,840 --> 00:20:28,680
+[Yoshitake Kobayashi（东芝）] The motive belongs to people.
+
+314
+00:20:29,240 --> 00:20:31,260
+[Yoshitake Kobayashi（东芝）] Source used to mean code.
+
+315
+00:20:33,180 --> 00:20:34,780
+[Yoshitake Kobayashi（东芝）] Now, it also means knowledge.
+
+316
+00:20:36,520 --> 00:20:38,180
+[Yoshitake Kobayashi（东芝）] And knowledge connects people.
+
+317
+00:20:38,960 --> 00:20:39,860
+[Yoshitake Kobayashi（东芝）] Look at this picture.
+
+318
+00:20:40,400 --> 00:20:42,700
+[Yoshitake Kobayashi（东芝）] There is a people in both sides.
+
+319
+00:20:42,700 --> 00:20:44,460
+[Yoshitake Kobayashi（东芝）] and the source of knowledge.
+
+320
+00:20:45,000 --> 00:20:45,860
+[Yoshitake Kobayashi（东芝）] is in the middle.
+
+321
+00:20:46,780 --> 00:20:50,400
+[Yoshitake Kobayashi（东芝）] AI is on top, AI speed up, our intent to connect.
+
+322
+00:20:52,020 --> 00:20:54,400
+[Yoshitake Kobayashi（东芝）] But the intent is ours.
+
+323
+00:20:54,840 --> 00:20:57,560
+[Yoshitake Kobayashi（东芝）] So AI can make the way back short,
+
+324
+00:20:58,140 --> 00:21:01,680
+[Yoshitake Kobayashi（东芝）] but we need to decide if we take it.
+
+325
+00:21:02,200 --> 00:21:03,660
+[Yoshitake Kobayashi（东芝）] So here is the small steps.
+
+326
+00:21:04,560 --> 00:21:05,620
+[Yoshitake Kobayashi（东芝）] You should do that.
+
+327
+00:21:07,420 --> 00:21:08,140
+[Yoshitake Kobayashi（东芝）] And recently,
+
+328
+00:21:08,900 --> 00:21:12,420
+[Yoshitake Kobayashi（东芝）] Have you been talking only to AI at work?
+
+329
+00:21:13,680 --> 00:21:14,560
+[Yoshitake Kobayashi（东芝）] Be honest, I was.
+
+330
+00:21:15,360 --> 00:21:17,880
+[Yoshitake Kobayashi（东芝）] So I set up my own harnesses.
+
+331
+00:21:18,080 --> 00:21:20,800
+[Yoshitake Kobayashi（东芝）] It records just for me who I worked with
+
+332
+00:21:20,800 --> 00:21:23,220
+[Yoshitake Kobayashi（东芝）] and what we worked on.
+
+333
+00:21:24,100 --> 00:21:27,780
+[Yoshitake Kobayashi（东芝）] AI makes our work faster, and AI agents
+
+334
+00:21:27,780 --> 00:21:30,580
+[Yoshitake Kobayashi（东芝）] are starting to work with each other, too.
+
+335
+00:21:30,980 --> 00:21:32,140
+[Yoshitake Kobayashi（东芝）] So this is exciting.
+
+336
+00:21:32,700 --> 00:21:35,080
+[Yoshitake Kobayashi（东芝）] But I don't want to forget one thing.
+
+337
+00:21:35,720 --> 00:21:38,340
+[Yoshitake Kobayashi（东芝）] The value of people working openly together,
+
+338
+00:21:38,700 --> 00:21:42,720
+[Yoshitake Kobayashi（东芝）] connecting, and create value that no one can create alone.
+
+339
+00:21:43,420 --> 00:21:44,960
+[Yoshitake Kobayashi（东芝）] So here is my interest.
+
+340
+00:21:47,140 --> 00:21:48,500
+[Yoshitake Kobayashi（东芝）] Here is my request.
+
+341
+00:21:49,260 --> 00:21:52,800
+[Yoshitake Kobayashi（东芝）] Not only with AI, let AI bring us together, too.
+
+342
+00:21:54,060 --> 00:21:54,360
+[Yoshitake Kobayashi（东芝）] So.
+
+343
+00:21:54,800 --> 00:21:58,400
+[Yoshitake Kobayashi（东芝）] ThinkOpen is a starting point of everything I do.
+
+344
+00:21:59,020 --> 00:22:02,440
+[Yoshitake Kobayashi（东芝）] So open what you write, open yourself to people.
+
+345
+00:22:02,940 --> 00:22:07,720
+[Yoshitake Kobayashi（东芝）] Every time I did, I met people and I also get new staffs.
+
+346
+00:22:07,960 --> 00:22:09,460
+[Yoshitake Kobayashi（东芝）] So this is a very good thing.
+
+347
+00:22:09,960 --> 00:22:12,080
+[Yoshitake Kobayashi（东芝）] This is what I mean by ThinkOpen.
+
+348
+00:22:12,780 --> 00:22:14,260
+[Yoshitake Kobayashi（东芝）] Thank you very much for listening.
+

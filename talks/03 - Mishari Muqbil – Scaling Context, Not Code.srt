@@ -1,0 +1,1052 @@
+1
+00:00:05,100 --> 00:00:27,460
+[Mishari Muqbil] My name is Mishari Muqbil. I am a fractional CTO based in Bangkok, Thailand, and I have been, I get called in for interesting projects where organizations have, let's say, sometimes unique challenges that they can't resolve in house.
+
+2
+00:00:28,100 --> 00:00:33,860
+[Mishari Muqbil] or they need an extra CTO level support for projects,
+
+3
+00:00:34,300 --> 00:00:35,920
+[Mishari Muqbil] I get called in.
+
+4
+00:00:37,140 --> 00:00:43,360
+[Mishari Muqbil] So what has happened is that I got called in recently
+
+5
+00:00:43,360 --> 00:00:46,340
+[Mishari Muqbil] into an interesting project.
+
+6
+00:00:47,860 --> 00:00:52,560
+[Mishari Muqbil] So some of you may find this name to be familiar, Brent.
+
+7
+00:00:53,500 --> 00:00:56,220
+[Mishari Muqbil] Brent is one of the characters from the book,
+
+8
+00:00:56,480 --> 00:01:01,160
+[Mishari Muqbil] The Phoenix Project, which is a book by Gene Kim
+
+9
+00:01:01,160 --> 00:01:04,440
+[Mishari Muqbil] about DevOps, it's a novel.
+
+10
+00:01:05,380 --> 00:01:08,080
+[Mishari Muqbil] And Brent is a bit of a bottleneck.
+
+11
+00:01:08,160 --> 00:01:13,040
+[Mishari Muqbil] He knows everything about every part of the system
+
+12
+00:01:13,980 --> 00:01:16,880
+[Mishari Muqbil] and everyone comes to him for help.
+
+13
+00:01:18,100 --> 00:01:24,720
+[Mishari Muqbil] And at some point it is realized that he is both an asset as well as a liability
+
+14
+00:01:26,680 --> 00:01:34,440
+[Mishari Muqbil] because of it. And so much of the book revolves around how they deal with a situation like this.
+
+15
+00:01:35,640 --> 00:01:39,740
+[Mishari Muqbil] So here we had a similar situation.
+
+16
+00:01:41,000 --> 00:01:50,820
+[Mishari Muqbil] In this case, Brent is an absolute genius.
+
+17
+00:01:51,940 --> 00:01:54,160
+[Mishari Muqbil] There's no other way to put it.
+
+18
+00:01:54,820 --> 00:02:00,960
+[Mishari Muqbil] He started up this product, and he started the code base.
+
+19
+00:02:01,180 --> 00:02:04,920
+[Mishari Muqbil] And he is very, very knowledgeable.
+
+20
+00:02:05,700 --> 00:02:11,040
+[Mishari Muqbil] about his product, all the way from the low level,
+
+21
+00:02:11,060 --> 00:02:13,100
+[Mishari Muqbil] let's say close to the hardware,
+
+22
+00:02:14,460 --> 00:02:17,300
+[Mishari Muqbil] up to the user facing side, right?
+
+23
+00:02:17,660 --> 00:02:22,680
+[Mishari Muqbil] And this product has been developed over almost 20 years.
+
+24
+00:02:23,160 --> 00:02:25,860
+[Mishari Muqbil] So Brent has been with this product.
+
+25
+00:02:26,700 --> 00:02:28,980
+[Mishari Muqbil] basically for forever.
+
+26
+00:02:29,320 --> 00:02:33,600
+[Mishari Muqbil] There is no one else on earth who knows as much about it
+
+27
+00:02:33,600 --> 00:02:34,720
+[Mishari Muqbil] as Brent does.
+
+28
+00:02:36,160 --> 00:02:38,280
+[Mishari Muqbil] And over 20 years, as you can imagine,
+
+29
+00:02:38,420 --> 00:02:40,740
+[Mishari Muqbil] the technology has evolved, right?
+
+30
+00:02:41,020 --> 00:02:42,300
+[Mishari Muqbil] The tooling has evolved.
+
+31
+00:02:43,760 --> 00:02:45,660
+[Mishari Muqbil] So Brent had evolved with the tooling
+
+32
+00:02:45,660 --> 00:02:48,900
+[Mishari Muqbil] and the tooling has evolved with Brent.
+
+33
+00:02:49,200 --> 00:02:51,380
+[Mishari Muqbil] The two are practically...
+
+34
+00:02:51,900 --> 00:02:53,600
+[Mishari Muqbil] at this stage, inseparable.
+
+35
+00:02:56,360 --> 00:03:02,080
+[Mishari Muqbil] But then, sadly, what has happened is that
+
+36
+00:03:02,080 --> 00:03:06,580
+[Mishari Muqbil] due to personal reasons, Brent here had to retire.
+
+37
+00:03:07,100 --> 00:03:11,080
+[Mishari Muqbil] So after spending, let's say, almost 20 years, right,
+
+38
+00:03:11,100 --> 00:03:16,140
+[Mishari Muqbil] on this product, it has come to a stage where Brent...
+
+39
+00:03:16,400 --> 00:03:27,260
+[Mishari Muqbil] has to leave the company. And he has four short months in order to do it. And of course the
+
+40
+00:03:27,260 --> 00:03:33,060
+[Mishari Muqbil] organization is a bit nervous, right, because Brent has always known everything. He's been the
+
+41
+00:03:33,060 --> 00:03:38,980
+[Mishari Muqbil] go-to guy. He's been very reliable. And the question is, what do we do?
+
+42
+00:03:39,400 --> 00:03:46,900
+[Mishari Muqbil] We have almost 20 years of know-how encompassed in Brent.
+
+43
+00:03:47,620 --> 00:03:51,160
+[Mishari Muqbil] And we have basically four short months
+
+44
+00:03:51,160 --> 00:03:57,920
+[Mishari Muqbil] in order for Brent to hand over everything that he knows
+
+45
+00:03:58,620 --> 00:04:00,720
+[Mishari Muqbil] into other team members.
+
+46
+00:04:01,700 --> 00:04:06,160
+[Mishari Muqbil] And this is where I got called in in order to help.
+
+47
+00:04:07,000 --> 00:04:13,360
+[Mishari Muqbil] Now this was approximately at the beginning of the year
+
+48
+00:04:15,100 --> 00:04:17,260
+[Mishari Muqbil] and in debugging the situation,
+
+49
+00:04:17,560 --> 00:04:19,940
+[Mishari Muqbil] this is basically what I found, right?
+
+50
+00:04:20,420 --> 00:04:23,120
+[Mishari Muqbil] That all roads lead to Brent.
+
+51
+00:04:27,760 --> 00:04:35,840
+[Mishari Muqbil] I tried to see about the other team members and how they were handling the situation,
+
+52
+00:04:36,700 --> 00:04:46,900
+[Mishari Muqbil] but it seems that ultimately, whether you have the code, the bug reports, documentation inquiries
+
+53
+00:04:48,300 --> 00:04:52,160
+[Mishari Muqbil] almost everything ultimately depended on Brent
+
+54
+00:04:52,160 --> 00:04:56,500
+[Mishari Muqbil] because he was very, very good at his job
+
+55
+00:04:56,500 --> 00:05:01,100
+[Mishari Muqbil] and it was the easy thing for the team members to do.
+
+56
+00:05:02,620 --> 00:05:08,600
+[Mishari Muqbil] So, upon seeing this, I made some recommendations
+
+57
+00:05:08,600 --> 00:05:11,800
+[Mishari Muqbil] and we set up some systems.
+
+58
+00:05:13,500 --> 00:05:18,280
+[Mishari Muqbil] So we formalized the support around Brent.
+
+59
+00:05:18,960 --> 00:05:21,940
+[Mishari Muqbil] We put together the tier two support,
+
+60
+00:05:22,840 --> 00:05:25,880
+[Mishari Muqbil] who are the people who were working most closely
+
+61
+00:05:25,880 --> 00:05:27,700
+[Mishari Muqbil] with Brent at the time.
+
+62
+00:05:28,280 --> 00:05:32,000
+[Mishari Muqbil] And then we put another layer of support,
+
+63
+00:05:32,180 --> 00:05:35,220
+[Mishari Muqbil] which is the tier one support.
+
+64
+00:05:36,400 --> 00:05:39,300
+[Mishari Muqbil] And for those who are not aware,
+
+65
+00:05:39,900 --> 00:05:42,180
+[Mishari Muqbil] the reason for this is basically
+
+66
+00:05:42,180 --> 00:05:46,040
+[Mishari Muqbil] so that we can have a prioritization of tasks
+
+67
+00:05:46,040 --> 00:05:47,460
+[Mishari Muqbil] and we can de-risk.
+
+68
+00:05:48,380 --> 00:05:56,400
+[Mishari Muqbil] So tier one starts supporting all the easy issues, right?
+
+69
+00:05:56,800 --> 00:06:00,800
+[Mishari Muqbil] what is remaining from that that Tier 1 cannot support.
+
+70
+00:06:00,980 --> 00:06:04,100
+[Mishari Muqbil] It goes to Tier 2, and Tier 2 will start handling
+
+71
+00:06:05,500 --> 00:06:09,520
+[Mishari Muqbil] what Tier 1 cannot support, and over and above that,
+
+72
+00:06:10,460 --> 00:06:14,580
+[Mishari Muqbil] the questions will continue to go to Brent.
+
+73
+00:06:16,500 --> 00:06:23,640
+[Mishari Muqbil] And this seems to work, right, because in doing so,
+
+74
+00:06:25,260 --> 00:06:29,360
+[Mishari Muqbil] the expertise of the team gets built.
+
+75
+00:06:29,880 --> 00:06:32,940
+[Mishari Muqbil] And the idea is that slowly, slowly,
+
+76
+00:06:33,380 --> 00:06:37,900
+[Mishari Muqbil] much of the knowledge from Brent will be
+
+77
+00:06:39,100 --> 00:06:43,040
+[Mishari Muqbil] distributed through tier two and then ultimately to tier one.
+
+78
+00:06:44,320 --> 00:06:48,660
+[Mishari Muqbil] But here is the other thing that happened
+
+79
+00:06:48,660 --> 00:06:52,540
+[Mishari Muqbil] where we were really lucky in this case
+
+80
+00:06:52,540 --> 00:06:56,700
+[Mishari Muqbil] is that I got pulled into the project
+
+81
+00:06:56,700 --> 00:06:58,220
+[Mishari Muqbil] around the beginning of the year.
+
+82
+00:06:58,240 --> 00:07:03,200
+[Mishari Muqbil] And that is where AI was becoming
+
+83
+00:07:03,900 --> 00:07:15,480
+[Mishari Muqbil] are really very good. So on top of the tier one and tier two, we also added AI into the mix.
+
+84
+00:07:17,020 --> 00:07:23,780
+[Mishari Muqbil] And AI will start consolidating all the information that it could get its hands on
+
+85
+00:07:24,620 --> 00:07:27,900
+[Mishari Muqbil] everything that we had for the last 20 years, right?
+
+86
+00:07:28,300 --> 00:07:32,220
+[Mishari Muqbil] We had issues, we had chats, we had answers, right?
+
+87
+00:07:32,280 --> 00:07:36,780
+[Mishari Muqbil] We had pairing insights, we had code, yeah?
+
+88
+00:07:37,820 --> 00:07:42,400
+[Mishari Muqbil] And of course, when the team works,
+
+89
+00:07:42,480 --> 00:07:45,760
+[Mishari Muqbil] and this is normal with many closed-knit teams
+
+90
+00:07:45,760 --> 00:07:46,420
+[Mishari Muqbil] that have...
+
+91
+00:07:47,300 --> 00:07:54,760
+[Mishari Muqbil] small, close-knit teams that have been operating by themselves independently for
+
+92
+00:07:54,760 --> 00:08:00,760
+[Mishari Muqbil] a long period of time. They develop jargon, they develop shorthands in how they work.
+
+93
+00:08:01,620 --> 00:08:10,900
+[Mishari Muqbil] So a lot of this was elaborated to the AI and we provided
+
+94
+00:08:11,600 --> 00:08:18,100
+[Mishari Muqbil] in, well, Brent provided information to the AI about, you know, what these short hands mean,
+
+95
+00:08:18,540 --> 00:08:29,160
+[Mishari Muqbil] so that it can create some context that could then be documentation that can
+
+96
+00:08:29,160 --> 00:08:34,040
+[Mishari Muqbil] feed into the people, but also further into AI.
+
+97
+00:08:37,800 --> 00:08:42,680
+[Mishari Muqbil] And so we had these examples, right,
+
+98
+00:08:42,680 --> 00:08:44,320
+[Mishari Muqbil] where we have questions.
+
+99
+00:08:45,000 --> 00:08:48,240
+[Mishari Muqbil] Like for example, a piece of code might say,
+
+100
+00:08:48,240 --> 00:08:51,660
+[Mishari Muqbil] initialize flux capacitors equals true, right?
+
+101
+00:08:53,120 --> 00:08:57,840
+[Mishari Muqbil] And if you are an outsider and you're new to the team
+
+102
+00:08:57,840 --> 00:08:58,860
+[Mishari Muqbil] and you're reading this,
+
+103
+00:08:59,060 --> 00:09:01,940
+[Mishari Muqbil] you would be quite confused about what...
+
+104
+00:09:02,500 --> 00:09:03,640
+[Mishari Muqbil] what it means.
+
+105
+00:09:04,760 --> 00:09:07,820
+[Mishari Muqbil] And then Brent would reply something like,
+
+106
+00:09:07,940 --> 00:09:12,780
+[Mishari Muqbil] okay, these switches enabled old customer hot fixes, right?
+
+107
+00:09:14,080 --> 00:09:18,460
+[Mishari Muqbil] And then the code is broken up into the default case,
+
+108
+00:09:18,680 --> 00:09:20,320
+[Mishari Muqbil] which is the default code.
+
+109
+00:09:20,420 --> 00:09:24,500
+[Mishari Muqbil] And then if it's true, then it will enable edge case code.
+
+110
+00:09:25,200 --> 00:09:32,000
+[Mishari Muqbil] for specific customers. And there are a whole, there are a lot of different combinations of this
+
+111
+00:09:32,000 --> 00:09:44,620
+[Mishari Muqbil] type of flags, again, that has built up, been built up over 20 years, right? Some are still
+
+112
+00:09:44,620 --> 00:09:46,120
+[Mishari Muqbil] Orphaned, right?
+
+113
+00:09:48,300 --> 00:09:49,320
+[Mishari Muqbil] And so.
+
+114
+00:09:50,700 --> 00:09:54,320
+[Mishari Muqbil] What has happened is that as Brent starts explaining
+
+115
+00:09:54,320 --> 00:09:56,660
+[Mishari Muqbil] this code and we build that knowledge,
+
+116
+00:09:56,840 --> 00:09:59,460
+[Mishari Muqbil] then the understanding in the team
+
+117
+00:10:02,680 --> 00:10:05,680
+[Mishari Muqbil] increases making it easier for them to work on the code.
+
+118
+00:10:08,720 --> 00:10:12,360
+[Mishari Muqbil] The other thing that, so as a follow up from that,
+
+119
+00:10:14,000 --> 00:10:19,780
+[Mishari Muqbil] when we have this legacy code with a lot of technical debt, right?
+
+120
+00:10:23,260 --> 00:10:29,820
+[Mishari Muqbil] As we build up and information about all these legacy code paths, we also realize that a lot of
+
+121
+00:10:29,820 --> 00:10:35,860
+[Mishari Muqbil] it can be refactored. Some of the orphan flags, some of the orphan code can be eliminated from
+
+122
+00:10:35,860 --> 00:10:38,140
+[Mishari Muqbil] the system, while others.
+
+123
+00:10:39,000 --> 00:10:47,300
+[Mishari Muqbil] a refactor. And after we have developed a context about how the code works,
+
+124
+00:10:48,420 --> 00:10:57,720
+[Mishari Muqbil] then we can start planning ahead to see what can be done in order to clean up the code base
+
+125
+00:10:57,720 --> 00:11:00,860
+[Mishari Muqbil] some more so that it can be easier.
+
+126
+00:11:01,400 --> 00:11:04,920
+[Mishari Muqbil] to understand and work with.
+
+127
+00:11:05,240 --> 00:11:08,140
+[Mishari Muqbil] And of course, this has been very, very helpful
+
+128
+00:11:08,760 --> 00:11:10,320
+[Mishari Muqbil] with the help of AI.
+
+129
+00:11:11,020 --> 00:11:14,980
+[Mishari Muqbil] And once it has been cleaned up and well-partitioned,
+
+130
+00:11:15,080 --> 00:11:19,300
+[Mishari Muqbil] well-modularized, then there is the opportunities
+
+131
+00:11:19,300 --> 00:11:23,740
+[Mishari Muqbil] for resharing some of the code throughout the organization
+
+132
+00:11:24,600 --> 00:11:25,180
+[Mishari Muqbil] as well.
+
+133
+00:11:25,800 --> 00:11:28,520
+[Mishari Muqbil] Well, the idea is to slowly build up
+
+134
+00:11:28,520 --> 00:11:31,040
+[Mishari Muqbil] the confidence in the team.
+
+135
+00:11:33,540 --> 00:11:38,880
+[Mishari Muqbil] So then after a while, this is what it looks like, right?
+
+136
+00:11:39,300 --> 00:11:40,880
+[Mishari Muqbil] Brent shares the information
+
+137
+00:11:40,880 --> 00:11:43,580
+[Mishari Muqbil] into the shared knowledge base, right?
+
+138
+00:11:45,100 --> 00:11:47,200
+[Mishari Muqbil] Brent teaches tier two.
+
+139
+00:11:47,600 --> 00:11:48,880
+[Mishari Muqbil] on knowledge of Tier 2.
+
+140
+00:11:49,180 --> 00:11:52,560
+[Mishari Muqbil] Tier 2 also works with AI, right?
+
+141
+00:11:52,940 --> 00:11:56,700
+[Mishari Muqbil] And the questions and answers between Tier 2 and Brent
+
+142
+00:11:57,300 --> 00:12:00,480
+[Mishari Muqbil] also adds to the shared knowledge base.
+
+143
+00:12:01,540 --> 00:12:05,920
+[Mishari Muqbil] Tier 1 never actually talks to Brent directly,
+
+144
+00:12:06,080 --> 00:12:07,220
+[Mishari Muqbil] that's all done with Tier 2,
+
+145
+00:12:07,320 --> 00:12:11,620
+[Mishari Muqbil] but Tier 1 also through their work,
+
+146
+00:12:12,300 --> 00:12:17,300
+[Mishari Muqbil] contribute indirectly to the shared knowledge base.
+
+147
+00:12:18,220 --> 00:12:23,100
+[Mishari Muqbil] And ultimately, after just a few short months,
+
+148
+00:12:24,160 --> 00:12:29,380
+[Mishari Muqbil] what happens is that the amount of confidence increases.
+
+149
+00:12:30,120 --> 00:12:32,160
+[Mishari Muqbil] And as you are probably aware,
+
+150
+00:12:33,000 --> 00:12:37,720
+[Mishari Muqbil] when people are more confident about editing their code,
+
+151
+00:12:38,840 --> 00:12:41,820
+[Mishari Muqbil] they then become more productive.
+
+152
+00:12:41,980 --> 00:12:48,100
+[Mishari Muqbil] And also it is an indicator that their risk has gone down.
+
+153
+00:12:48,160 --> 00:12:49,700
+[Mishari Muqbil] And if the risk has gone down,
+
+154
+00:12:49,920 --> 00:12:52,540
+[Mishari Muqbil] that indirectly means that the quality of the code
+
+155
+00:12:52,540 --> 00:12:56,440
+[Mishari Muqbil] has become better, the understanding has become better.
+
+156
+00:12:58,000 --> 00:13:10,140
+[Mishari Muqbil] And basically, the situation surrounding the editing of the code has improved significantly.
+
+157
+00:13:10,140 --> 00:13:16,140
+[Mishari Muqbil] So, what has happened then is that
+
+158
+00:13:16,600 --> 00:13:21,560
+[Mishari Muqbil] Brent needed to go on a personal break
+
+159
+00:13:21,560 --> 00:13:24,220
+[Mishari Muqbil] during this period of time, right?
+
+160
+00:13:24,360 --> 00:13:26,100
+[Mishari Muqbil] And this is the ultimate test.
+
+161
+00:13:26,660 --> 00:13:31,840
+[Mishari Muqbil] Do any of the support issues need to be escalated
+
+162
+00:13:31,840 --> 00:13:33,900
+[Mishari Muqbil] all the way up to Brent, right?
+
+163
+00:13:34,040 --> 00:13:39,220
+[Mishari Muqbil] Or did the system that we set up is sufficient enough?
+
+164
+00:13:39,900 --> 00:13:42,340
+[Mishari Muqbil] for tier two and tier one.
+
+165
+00:13:44,120 --> 00:13:50,640
+[Mishari Muqbil] And I am happy to say that the team did very, very well.
+
+166
+00:13:52,360 --> 00:13:55,480
+[Mishari Muqbil] They resolved practically...
+
+167
+00:13:55,600 --> 00:14:01,440
+[Mishari Muqbil] all of the issues. They struggled a little bit, but that was further information that we
+
+168
+00:14:02,280 --> 00:14:10,060
+[Mishari Muqbil] captured about where the gaps were in this entire system. But the remarkable thing here is that
+
+169
+00:14:10,060 --> 00:14:17,640
+[Mishari Muqbil] AI had really, really accelerated this process.
+
+170
+00:14:18,960 --> 00:14:20,040
+[Mishari Muqbil] And so
+
+171
+00:14:21,500 --> 00:14:27,220
+[Mishari Muqbil] On top of that, after about four months,
+
+172
+00:14:27,660 --> 00:14:31,980
+[Mishari Muqbil] the team became really confident, right?
+
+173
+00:14:32,160 --> 00:14:39,980
+[Mishari Muqbil] And then they felt that they could edit the code base
+
+174
+00:14:39,980 --> 00:14:42,300
+[Mishari Muqbil] with relative ease.
+
+175
+00:14:42,800 --> 00:14:46,120
+[Mishari Muqbil] there was enough shared context for the team to understand
+
+176
+00:14:46,120 --> 00:14:47,680
+[Mishari Muqbil] as well as the AI to understand.
+
+177
+00:14:47,860 --> 00:14:49,800
+[Mishari Muqbil] And AI was reading the shared context
+
+178
+00:14:49,800 --> 00:14:52,920
+[Mishari Muqbil] and explaining parts of the code to the team.
+
+179
+00:14:53,340 --> 00:14:56,020
+[Mishari Muqbil] So between the code base becoming cleaner,
+
+180
+00:14:57,340 --> 00:15:01,660
+[Mishari Muqbil] among all the shared context that had been built up
+
+181
+00:15:01,660 --> 00:15:03,580
+[Mishari Muqbil] over the last few months,
+
+182
+00:15:03,640 --> 00:15:07,300
+[Mishari Muqbil] as well as a better understanding in the team.
+
+183
+00:15:09,080 --> 00:15:13,240
+[Mishari Muqbil] Brent's knowledge, whereas Brent was previously,
+
+184
+00:15:13,320 --> 00:15:17,320
+[Mishari Muqbil] was the personification of this code base
+
+185
+00:15:17,320 --> 00:15:22,140
+[Mishari Muqbil] and this project, slowly Brent's personality,
+
+186
+00:15:22,720 --> 00:15:25,540
+[Mishari Muqbil] his knowledge, his know-how, his experience
+
+187
+00:15:25,540 --> 00:15:31,620
+[Mishari Muqbil] over the last 20 years was diffused, was distributed.
+
+188
+00:15:32,200 --> 00:15:35,800
+[Mishari Muqbil] throughout the AI and shared context and the team.
+
+189
+00:15:37,380 --> 00:15:41,940
+[Mishari Muqbil] And so it was a very, very interesting
+
+190
+00:15:41,940 --> 00:15:43,440
+[Mishari Muqbil] and humbling to see this,
+
+191
+00:15:43,680 --> 00:15:48,500
+[Mishari Muqbil] where we started with someone who was irreplaceable,
+
+192
+00:15:49,240 --> 00:15:52,980
+[Mishari Muqbil] who seemed to very much irreplaceable.
+
+193
+00:15:53,360 --> 00:15:54,760
+[Mishari Muqbil] And now,
+
+194
+00:15:56,700 --> 00:16:00,440
+[Mishari Muqbil] all their information, all their know-how has gotten into,
+
+195
+00:16:00,440 --> 00:16:01,680
+[Mishari Muqbil] gone into the team.
+
+196
+00:16:02,340 --> 00:16:07,460
+[Mishari Muqbil] So whereas Brent is still perhaps very important
+
+197
+00:16:07,460 --> 00:16:09,880
+[Mishari Muqbil] in taking the product forward,
+
+198
+00:16:10,360 --> 00:16:12,320
+[Mishari Muqbil] but in the very least we have established
+
+199
+00:16:12,320 --> 00:16:15,900
+[Mishari Muqbil] a strong foundation and baseline now
+
+200
+00:16:15,900 --> 00:16:19,520
+[Mishari Muqbil] for the team to build upon.
+
+201
+00:16:20,300 --> 00:16:24,400
+[Mishari Muqbil] And so going forward, it will be a matter of training
+
+202
+00:16:24,400 --> 00:16:27,180
+[Mishari Muqbil] of the team, putting in more know-how,
+
+203
+00:16:27,520 --> 00:16:30,320
+[Mishari Muqbil] getting perhaps a product manager on board,
+
+204
+00:16:30,820 --> 00:16:32,780
+[Mishari Muqbil] and trying to figure out, okay,
+
+205
+00:16:33,080 --> 00:16:37,980
+[Mishari Muqbil] how do we take the product forward after this?
+
+206
+00:16:41,700 --> 00:16:46,700
+[Mishari Muqbil] The next thing is that, well, the good news here
+
+207
+00:16:46,700 --> 00:16:50,500
+[Mishari Muqbil] is that actually it seemed that Brent
+
+208
+00:16:50,500 --> 00:16:53,500
+[Mishari Muqbil] did not need to retire after all.
+
+209
+00:16:55,680 --> 00:16:59,520
+[Mishari Muqbil] So because of the reduced workload, right,
+
+210
+00:17:00,240 --> 00:17:03,020
+[Mishari Muqbil] many of the personal issues that he faced got cleared up.
+
+211
+00:17:03,600 --> 00:17:08,780
+[Mishari Muqbil] So he was very happy to stay on with the organization
+
+212
+00:17:08,780 --> 00:17:12,440
+[Mishari Muqbil] and continue to share his knowledge
+
+213
+00:17:12,440 --> 00:17:14,220
+[Mishari Muqbil] and continue to build up the product.
+
+214
+00:17:14,720 --> 00:17:17,140
+[Mishari Muqbil] So that's one amazingly good news
+
+215
+00:17:17,140 --> 00:17:18,400
+[Mishari Muqbil] that came out of all this.
+
+216
+00:17:18,800 --> 00:17:21,600
+[Mishari Muqbil] The other good news that came out of this is that Brent,
+
+217
+00:17:22,500 --> 00:17:26,560
+[Mishari Muqbil] confided to me that actually now he uses AI
+
+218
+00:17:26,560 --> 00:17:28,740
+[Mishari Muqbil] pretty often as well because some of the code
+
+219
+00:17:28,740 --> 00:17:30,720
+[Mishari Muqbil] he wrote almost 20 years ago,
+
+220
+00:17:30,780 --> 00:17:33,220
+[Mishari Muqbil] he can't remember what he did, right?
+
+221
+00:17:33,560 --> 00:17:37,200
+[Mishari Muqbil] But he uses AI for analyzing all the...
+
+222
+00:17:37,900 --> 00:17:42,360
+[Mishari Muqbil] the old code, and he maps what he learns
+
+223
+00:17:42,360 --> 00:17:44,280
+[Mishari Muqbil] against AI's answers, right?
+
+224
+00:17:44,480 --> 00:17:46,960
+[Mishari Muqbil] And if the AI is wrong, again, we're back into the loop
+
+225
+00:17:46,960 --> 00:17:50,040
+[Mishari Muqbil] where the context is improved,
+
+226
+00:17:50,920 --> 00:17:53,640
+[Mishari Muqbil] but where AI is correct, he takes the answer
+
+227
+00:17:53,640 --> 00:17:55,920
+[Mishari Muqbil] and he moves forward with this.
+
+228
+00:17:58,000 --> 00:18:03,180
+[Mishari Muqbil] So I think that for me, the lesson here,
+
+229
+00:18:03,300 --> 00:18:06,860
+[Mishari Muqbil] and I think that we have seen this in many projects,
+
+230
+00:18:07,120 --> 00:18:08,700
+[Mishari Muqbil] especially when you're starting off
+
+231
+00:18:08,700 --> 00:18:10,560
+[Mishari Muqbil] in the InnerSource journey,
+
+232
+00:18:10,780 --> 00:18:13,780
+[Mishari Muqbil] where if a team has been working in a silo, right,
+
+233
+00:18:14,160 --> 00:18:15,680
+[Mishari Muqbil] they don't really...
+
+234
+00:18:16,600 --> 00:18:21,640
+[Mishari Muqbil] They're not that concerned about communicating with the outside world.
+
+235
+00:18:21,980 --> 00:18:25,800
+[Mishari Muqbil] They have developed shorthands to optimize their work to make it fast.
+
+236
+00:18:26,100 --> 00:18:31,240
+[Mishari Muqbil] But it does take away from the understanding of the codebase.
+
+237
+00:18:31,640 --> 00:18:37,340
+[Mishari Muqbil] So I think that what we are finding here is a very, very interesting pattern
+
+238
+00:18:37,340 --> 00:18:44,140
+[Mishari Muqbil] where the maintainers of an existing code gate can build up a history and reasoning
+
+239
+00:18:44,140 --> 00:18:46,360
+[Mishari Muqbil] and put that into the shared context.
+
+240
+00:18:46,360 --> 00:18:47,880
+[Mishari Muqbil] In our case...
+
+241
+00:18:48,100 --> 00:18:51,640
+[Mishari Muqbil] we were using markdown files, right?
+
+242
+00:18:52,200 --> 00:18:57,820
+[Mishari Muqbil] And then after that, the context is also enhanced
+
+243
+00:18:57,820 --> 00:19:03,840
+[Mishari Muqbil] by new contributors, their questions, their understanding,
+
+244
+00:19:04,040 --> 00:19:05,820
+[Mishari Muqbil] or their gaps in understanding,
+
+245
+00:19:06,340 --> 00:19:08,780
+[Mishari Muqbil] which also leads to the shared context.
+
+246
+00:19:09,200 --> 00:19:12,100
+[Mishari Muqbil] And then after that, we have a layer of AI,
+
+247
+00:19:12,300 --> 00:19:15,000
+[Mishari Muqbil] which helps scans through the information
+
+248
+00:19:15,560 --> 00:19:18,040
+[Mishari Muqbil] and synthesizes all this.
+
+249
+00:19:20,160 --> 00:19:23,120
+[Mishari Muqbil] Now, I am very much impressed
+
+250
+00:19:23,120 --> 00:19:30,160
+[Mishari Muqbil] by what AI has been able to do so far.
+
+251
+00:19:30,820 --> 00:19:31,920
+[Mishari Muqbil] Frankly, it...
+
+252
+00:19:33,100 --> 00:19:36,700
+[Mishari Muqbil] I am in awe, but also very much afraid
+
+253
+00:19:36,700 --> 00:19:41,480
+[Mishari Muqbil] because I also at the same time have seen some,
+
+254
+00:19:43,600 --> 00:19:45,180
+[Mishari Muqbil] for lack of a better expression,
+
+255
+00:19:45,480 --> 00:19:49,880
+[Mishari Muqbil] pretty bad quality code that has been submitted
+
+256
+00:19:49,880 --> 00:19:51,860
+[Mishari Muqbil] by the tier one folks.
+
+257
+00:19:52,240 --> 00:19:56,320
+[Mishari Muqbil] But I think that that is another talk and that will.
+
+258
+00:19:56,700 --> 00:20:06,900
+[Mishari Muqbil] require further work down the road as we try to deal with, we learn from, and develop all this
+
+259
+00:20:06,900 --> 00:20:16,000
+[Mishari Muqbil] technology. So with that, thank you very much. You're welcome. You can add me on LinkedIn and
+
+260
+00:20:16,000 --> 00:20:18,140
+[Mishari Muqbil] Otherwise, michari.net slash contact
+
+261
+00:20:18,140 --> 00:20:20,220
+[Mishari Muqbil] contains other contact details.
+
+262
+00:20:20,900 --> 00:20:23,860
+[Mishari Muqbil] I'm looking forward to staying in touch with all of you.
+
+263
+00:20:24,160 --> 00:20:24,720
+[Mishari Muqbil] Thank you so much.
+

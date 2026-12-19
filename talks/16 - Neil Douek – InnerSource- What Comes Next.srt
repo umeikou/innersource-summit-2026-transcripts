@@ -1,0 +1,1680 @@
+1
+00:00:05,400 --> 00:00:11,480
+[Neil Douek] So in a source, what comes next to engineer is to promise.
+
+2
+00:00:14,220 --> 00:00:15,920
+[Neil Douek] And when you build a bridge,
+
+3
+00:00:16,560 --> 00:00:19,160
+[Neil Douek] you are making a promise to somebody you may never meet.
+
+4
+00:00:19,720 --> 00:00:21,940
+[Neil Douek] Go ahead, cross my bridge, I've got you.
+
+5
+00:00:22,060 --> 00:00:23,340
+[Neil Douek] You won't fall in the water.
+
+6
+00:00:24,120 --> 00:00:25,280
+[Neil Douek] People might cross that bridge
+
+7
+00:00:25,280 --> 00:00:26,820
+[Neil Douek] on their way to work or school.
+
+8
+00:00:27,200 --> 00:00:28,500
+[Neil Douek] And the promise matters.
+
+9
+00:00:29,100 --> 00:00:31,580
+[Neil Douek] because they're about to put their weight on it, right?
+
+10
+00:00:33,280 --> 00:00:35,280
+[Neil Douek] So software makes promises too.
+
+11
+00:00:35,660 --> 00:00:39,180
+[Neil Douek] It says saved, you close your laptop and you go home.
+
+12
+00:00:40,140 --> 00:00:42,460
+[Neil Douek] So put your hand up or stick a note in the comment
+
+13
+00:00:42,460 --> 00:00:45,860
+[Neil Douek] if you've ever pressed save twice, right?
+
+14
+00:00:46,240 --> 00:00:49,260
+[Neil Douek] Two times or perhaps even three times.
+
+15
+00:00:49,760 --> 00:00:52,400
+[Neil Douek] Boy, that is some serious trust issues there
+
+16
+00:00:52,400 --> 00:00:54,000
+[Neil Douek] if you're pressing it three times to save.
+
+17
+00:00:54,700 --> 00:01:01,380
+[Neil Douek] And in a way, that's what I'm here to talk to you guys about today, trust and promises.
+
+18
+00:01:02,140 --> 00:01:08,700
+[Neil Douek] So my name's Neil Douek. I'm here representing Otra. We provide managed software engineering
+
+19
+00:01:08,700 --> 00:01:13,120
+[Neil Douek] platforms for humans and AI. We're also GitHub partners and anthropic partners.
+
+20
+00:01:14,140 --> 00:01:19,220
+[Neil Douek] And in my book, publishing later this month, a brief history of engineering and what comes next.
+
+21
+00:01:19,800 --> 00:01:23,100
+[Neil Douek] I look at what happens to our work when the tools change.
+
+22
+00:01:24,040 --> 00:01:26,620
+[Neil Douek] That's the bit that I mean by what comes next.
+
+23
+00:01:27,160 --> 00:01:30,320
+[Neil Douek] And the book explores a golden age of software engineering
+
+24
+00:01:30,320 --> 00:01:34,160
+[Neil Douek] from 1950 all the way through to 2050
+
+25
+00:01:34,160 --> 00:01:36,800
+[Neil Douek] from the trailblazers of space and mainframe,
+
+26
+00:01:37,420 --> 00:01:39,600
+[Neil Douek] the rock stars of the internet and cloud,
+
+27
+00:01:39,800 --> 00:01:41,840
+[Neil Douek] and of course the emerging engineers.
+
+28
+00:01:42,900 --> 00:01:47,980
+[Neil Douek] And since its inception, InnerSource has really helped teams improve, you know,
+
+29
+00:01:48,060 --> 00:01:54,200
+[Neil Douek] the software that we rely on and perhaps helps the processes of that as well,
+
+30
+00:01:54,320 --> 00:01:57,280
+[Neil Douek] even when someone else relies on the changes that we make.
+
+31
+00:01:57,760 --> 00:02:04,740
+[Neil Douek] And today I want to look at where collaboration goes in light of the AI shift we're all seeing.
+
+32
+00:02:05,600 --> 00:02:08,040
+[Neil Douek] And that's the sort of dotted bit of the timeline there
+
+33
+00:02:08,040 --> 00:02:13,060
+[Neil Douek] between 2050, sorry, 2025 and 2050.
+
+34
+00:02:13,520 --> 00:02:15,400
+[Neil Douek] So look, imagine it's 2050.
+
+35
+00:02:16,380 --> 00:02:18,020
+[Neil Douek] Let's take the optimistic version.
+
+36
+00:02:18,220 --> 00:02:20,400
+[Neil Douek] We've survived the AI apocalypse.
+
+37
+00:02:21,060 --> 00:02:22,400
+[Neil Douek] We now have AGI.
+
+38
+00:02:22,900 --> 00:02:25,260
+[Neil Douek] which is artificial general intelligence,
+
+39
+00:02:25,480 --> 00:02:27,960
+[Neil Douek] we have ASI, artificial super intelligence,
+
+40
+00:02:28,300 --> 00:02:32,320
+[Neil Douek] and everyone's got universal basic income for everyone
+
+41
+00:02:32,320 --> 00:02:34,180
+[Neil Douek] and everything is awesome.
+
+42
+00:02:35,020 --> 00:02:37,800
+[Neil Douek] So consequently, we've got a free afternoon
+
+43
+00:02:37,800 --> 00:02:39,240
+[Neil Douek] to take the kids somewhere.
+
+44
+00:02:39,800 --> 00:02:41,380
+[Neil Douek] Now they wanted to go to the water park,
+
+45
+00:02:41,440 --> 00:02:44,920
+[Neil Douek] but we had something more informative on our mind.
+
+46
+00:02:44,940 --> 00:02:47,100
+[Neil Douek] So we decided to take them to the museum.
+
+47
+00:02:47,500 --> 00:02:54,380
+[Neil Douek] the golden age of software engineering. And on the way in, one of the kids spots the official
+
+48
+00:02:54,380 --> 00:03:01,480
+[Neil Douek] portrait of the president in 2050. Taylor Swift, the singer? Well, we're all Swifties in 2050,
+
+49
+00:03:01,720 --> 00:03:08,440
+[Neil Douek] and it must be true because it rhymes. So onto the exhibits. As you can see, there are many
+
+50
+00:03:08,440 --> 00:03:10,300
+[Neil Douek] laid out in front of the family there.
+
+51
+00:03:10,700 --> 00:03:14,940
+[Neil Douek] Many are relics from a bygone era stretching out in front of them.
+
+52
+00:03:16,180 --> 00:03:18,040
+[Neil Douek] So let's move on to the first exhibit.
+
+53
+00:03:19,540 --> 00:03:21,000
+[Neil Douek] And first up, it's a punch card.
+
+54
+00:03:21,480 --> 00:03:22,800
+[Neil Douek] Obviously not to scale.
+
+55
+00:03:23,080 --> 00:03:24,480
+[Neil Douek] The kid asks, well, what the hell's that?
+
+56
+00:03:24,700 --> 00:03:27,360
+[Neil Douek] Well, I'd say it's part of a computer program.
+
+57
+00:03:27,460 --> 00:03:30,180
+[Neil Douek] You have to feed these cards in order into the computer.
+
+58
+00:03:30,780 --> 00:03:32,440
+[Neil Douek] The kid says, well, what happens if you drop them?
+
+59
+00:03:32,860 --> 00:03:35,000
+[Neil Douek] Well, of course, that's your evening ruined.
+
+60
+00:03:35,600 --> 00:03:36,580
+[Neil Douek] we've all been there, right?
+
+61
+00:03:36,660 --> 00:03:40,940
+[Neil Douek] And of course, that's the 1960s version of a save phone.
+
+62
+00:03:41,700 --> 00:03:44,100
+[Neil Douek] So on to the next exhibit, there's a keyboard
+
+63
+00:03:44,640 --> 00:03:46,700
+[Neil Douek] and kids say, well, yeah, I've seen one of those
+
+64
+00:03:46,700 --> 00:03:48,620
+[Neil Douek] in history class, they pay people
+
+65
+00:03:48,620 --> 00:03:50,140
+[Neil Douek] to press all those buttons, right?
+
+66
+00:03:50,760 --> 00:03:53,800
+[Neil Douek] Sometimes very well, maybe other times not so well.
+
+67
+00:03:54,360 --> 00:03:56,760
+[Neil Douek] And the kid asks, well, why is that return key
+
+68
+00:03:56,760 --> 00:03:58,580
+[Neil Douek] just so much bigger than all the others?
+
+69
+00:03:59,060 --> 00:03:59,380
+[Neil Douek] Well,
+
+70
+00:03:59,700 --> 00:04:05,000
+[Neil Douek] it's easier to hit harder after you've written a particularly exceptional command line.
+
+71
+00:04:06,180 --> 00:04:12,640
+[Neil Douek] So, right, on to the next exhibit. YAML or yet another markup language there is a relic of the
+
+72
+00:04:12,640 --> 00:04:18,160
+[Neil Douek] bygone age and the YAML display description says engineers must have really loved YAML
+
+73
+00:04:18,160 --> 00:04:21,300
+[Neil Douek] because its use was so widespread.
+
+74
+00:04:21,800 --> 00:04:27,880
+[Neil Douek] Apparently, engineers really enjoyed the strange indentation and hard-to-read script, so there's a lesson here, folks.
+
+75
+00:04:28,320 --> 00:04:38,500
+[Neil Douek] If it's important that you complain about tools and things that you don't like, otherwise they're going to be assigned to the history books.
+
+76
+00:04:39,220 --> 00:04:40,920
+[Neil Douek] Okay, moving swiftly on.
+
+77
+00:04:41,500 --> 00:04:45,780
+[Neil Douek] We come to the next exhibit, and it's...
+
+78
+00:04:46,000 --> 00:04:52,980
+[Neil Douek] a terminal running bash and the kid says well is that an exhibit too and and the
+
+79
+00:04:52,980 --> 00:04:57,240
+[Neil Douek] owners of the museum points out no that's actually still running the museum
+
+80
+00:04:58,340 --> 00:05:03,560
+[Neil Douek] so as you know bash command lines terminals underpin so many tools of the
+
+81
+00:05:03,560 --> 00:05:08,280
+[Neil Douek] software engineering experience on one hand incredibly useful on the other
+
+82
+00:05:08,280 --> 00:05:08,580
+[Neil Douek] hand
+
+83
+00:05:08,900 --> 00:05:11,840
+[Neil Douek] complicated and not the best user experience.
+
+84
+00:05:12,620 --> 00:05:14,880
+[Neil Douek] Apparently, some promises we make in tooling
+
+85
+00:05:14,880 --> 00:05:17,620
+[Neil Douek] are built to survive the AI apocalypse.
+
+86
+00:05:18,220 --> 00:05:21,540
+[Neil Douek] The cockroach of tooling, some people love that thing,
+
+87
+00:05:21,980 --> 00:05:24,260
+[Neil Douek] but joking aside, there is some learning there.
+
+88
+00:05:24,580 --> 00:05:26,180
+[Neil Douek] Not everyone has the same view
+
+89
+00:05:26,180 --> 00:05:28,540
+[Neil Douek] about what is good, bad, or ugly.
+
+90
+00:05:29,240 --> 00:05:29,400
+[Neil Douek] Right.
+
+91
+00:05:30,100 --> 00:05:35,060
+[Neil Douek] on to the next exhibit, which is very close to our hearts in Innosauce.
+
+92
+00:05:35,480 --> 00:05:40,220
+[Neil Douek] And there's a pull request in a glass case, also called a merge request.
+
+93
+00:05:40,760 --> 00:05:45,020
+[Neil Douek] And the kid asks, well, why pull? Why merge? What are they pulling and merging?
+
+94
+00:05:45,580 --> 00:05:52,680
+[Neil Douek] Well, for the uninitiated, a pull request was a chance to request a review of your hard work before releasing it.
+
+95
+00:05:52,800 --> 00:05:55,640
+[Neil Douek] reviewing it with the stakeholders of a product or repository.
+
+96
+00:05:56,400 --> 00:05:58,860
+[Neil Douek] So the stakeholders can then help improve it,
+
+97
+00:05:59,100 --> 00:06:01,660
+[Neil Douek] even when another team owns it.
+
+98
+00:06:02,020 --> 00:06:04,680
+[Neil Douek] This is a very important thing, right,
+
+99
+00:06:04,960 --> 00:06:07,360
+[Neil Douek] in in-source DevOps and so on.
+
+100
+00:06:08,140 --> 00:06:11,460
+[Neil Douek] So the museum guide then invites the family
+
+101
+00:06:11,460 --> 00:06:14,280
+[Neil Douek] and to see what...
+
+102
+00:06:14,800 --> 00:06:17,800
+[Neil Douek] that sort of collaboration looks like in 2050.
+
+103
+00:06:18,900 --> 00:06:21,520
+[Neil Douek] And the family are strangely allowed to look in
+
+104
+00:06:21,520 --> 00:06:23,120
+[Neil Douek] on the museum's operations room.
+
+105
+00:06:23,580 --> 00:06:25,460
+[Neil Douek] And that's the, if you can see on the table,
+
+106
+00:06:25,820 --> 00:06:28,080
+[Neil Douek] the InnerSource Commons handbook on the desk,
+
+107
+00:06:28,240 --> 00:06:29,560
+[Neil Douek] the 2050 version.
+
+108
+00:06:30,000 --> 00:06:32,860
+[Neil Douek] So I wonder how InnerSource will evolve
+
+109
+00:06:32,860 --> 00:06:34,040
+[Neil Douek] over the coming years.
+
+110
+00:06:34,780 --> 00:06:35,880
+[Neil Douek] So let's see.
+
+111
+00:06:38,100 --> 00:06:45,100
+[Neil Douek] Just a moment, small technical issue, there we go, okay, back to it.
+
+112
+00:06:48,500 --> 00:06:54,440
+[Neil Douek] So it looks like the operations team are working through a problem with the Commons as their guide.
+
+113
+00:06:54,680 --> 00:06:57,420
+[Neil Douek] Very cool, but it's still around in 2050.
+
+114
+00:06:58,100 --> 00:07:04,640
+[Neil Douek] So the assistant has put a school tour together in seconds, but the simulation goes ahead.
+
+115
+00:07:04,940 --> 00:07:07,520
+[Neil Douek] But unfortunately, the class heads off without a teacher.
+
+116
+00:07:07,800 --> 00:07:10,620
+[Neil Douek] So they'd better make sure that the teacher is present.
+
+117
+00:07:10,720 --> 00:07:13,820
+[Neil Douek] So they do that and they make a rule in their system
+
+118
+00:07:13,820 --> 00:07:17,200
+[Neil Douek] that for every school tour must follow in the future
+
+119
+00:07:17,200 --> 00:07:18,560
+[Neil Douek] that a teacher should be present.
+
+120
+00:07:18,920 --> 00:07:20,500
+[Neil Douek] So just remember that rule,
+
+121
+00:07:20,620 --> 00:07:23,220
+[Neil Douek] the way they're putting in this setting the intent there
+
+122
+00:07:23,220 --> 00:07:24,740
+[Neil Douek] because that's gonna come up again.
+
+123
+00:07:25,320 --> 00:07:30,820
+[Neil Douek] Okay, so let's step away from the museum and back to today.
+
+124
+00:07:31,400 --> 00:07:33,540
+[Neil Douek] So hopefully you don't have time sickness.
+
+125
+00:07:33,580 --> 00:07:38,100
+[Neil Douek] Now we're back in 2026 and the AI apocalypse
+
+126
+00:07:38,100 --> 00:07:39,900
+[Neil Douek] is still all to play for.
+
+127
+00:07:40,560 --> 00:07:41,940
+[Neil Douek] Meanwhile, in the real world,
+
+128
+00:07:42,240 --> 00:07:44,580
+[Neil Douek] I just want to take you through a story
+
+129
+00:07:44,580 --> 00:07:47,580
+[Neil Douek] for somebody who has a very practical problem
+
+130
+00:07:47,580 --> 00:07:49,840
+[Neil Douek] that their heating has backed up.
+
+131
+00:07:50,300 --> 00:07:52,560
+[Neil Douek] So this is Layla, she's a field engineer.
+
+132
+00:07:53,000 --> 00:07:54,740
+[Neil Douek] She has an appointment at nine o'clock
+
+133
+00:07:54,740 --> 00:07:56,980
+[Neil Douek] at the customer's office, as you can see there
+
+134
+00:07:56,980 --> 00:07:58,500
+[Neil Douek] on her instruction card.
+
+135
+00:07:58,860 --> 00:08:00,340
+[Neil Douek] She has to get the heating back on
+
+136
+00:08:00,340 --> 00:08:03,440
+[Neil Douek] and the job says use the main gate, simple enough.
+
+137
+00:08:04,500 --> 00:08:07,340
+[Neil Douek] So it's a wet morning and Layla arrives at the gate,
+
+138
+00:08:07,460 --> 00:08:09,300
+[Neil Douek] but of course it's padlocked.
+
+139
+00:08:09,760 --> 00:08:11,960
+[Neil Douek] Layla pulls off her glove and looks at her tablet,
+
+140
+00:08:12,200 --> 00:08:13,960
+[Neil Douek] but it says confirmed.
+
+141
+00:08:14,460 --> 00:08:16,020
+[Neil Douek] So the gate is disagreeing.
+
+142
+00:08:16,080 --> 00:08:17,520
+[Neil Douek] She's being told by the system.
+
+143
+00:08:18,300 --> 00:08:21,260
+[Neil Douek] So the note saying use the main gate is from two days ago.
+
+144
+00:08:21,560 --> 00:08:24,160
+[Neil Douek] Nobody checked who'd opened the gate for her on that day.
+
+145
+00:08:24,460 --> 00:08:27,700
+[Neil Douek] So she calls the customer, the site team has to keep.
+
+146
+00:08:28,320 --> 00:08:29,480
+[Neil Douek] But meanwhile, she has to wait.
+
+147
+00:08:29,540 --> 00:08:32,140
+[Neil Douek] So she goes back to the van, puts the heater on,
+
+148
+00:08:32,480 --> 00:08:35,020
+[Neil Douek] and she's got the booking, the site directory,
+
+149
+00:08:35,040 --> 00:08:35,960
+[Neil Douek] and her diary open.
+
+150
+00:08:36,040 --> 00:08:40,340
+[Neil Douek] So that's a CRM, her diary, and a few other tools.
+
+151
+00:08:41,020 --> 00:08:41,540
+[Neil Douek] Right now.
+
+152
+00:08:41,800 --> 00:08:44,540
+[Neil Douek] Layla is the person making all those three systems
+
+153
+00:08:44,540 --> 00:08:46,440
+[Neil Douek] work together with a bunch of click-ops,
+
+154
+00:08:46,700 --> 00:08:48,660
+[Neil Douek] clicking on a diary, clicking in the CRM,
+
+155
+00:08:48,720 --> 00:08:50,940
+[Neil Douek] and trying to understand how this works.
+
+156
+00:08:51,000 --> 00:08:53,600
+[Neil Douek] Very frustrating, and I'm sure we've all been there right
+
+157
+00:08:53,600 --> 00:08:55,660
+[Neil Douek] when we're trying to pull things together.
+
+158
+00:08:56,160 --> 00:08:59,500
+[Neil Douek] So what if you sort of multiply that frustration
+
+159
+00:09:00,080 --> 00:09:01,220
+[Neil Douek] by every tool?
+
+160
+00:09:01,500 --> 00:09:04,640
+[Neil Douek] we use in every team that depends on it.
+
+161
+00:09:04,980 --> 00:09:07,380
+[Neil Douek] And there's something that I sort of bring from the book here
+
+162
+00:09:07,380 --> 00:09:09,720
+[Neil Douek] that I call the cognitive wall.
+
+163
+00:09:12,440 --> 00:09:15,520
+[Neil Douek] And this is when we've got mortals' languages
+
+164
+00:09:15,520 --> 00:09:18,760
+[Neil Douek] and frameworks than any one person can hold in their head.
+
+165
+00:09:19,700 --> 00:09:29,040
+[Neil Douek] So this could be computer languages, it could be different agile frameworks, it could be all sorts of things, just so much right, we're completely surrounded by it.
+
+166
+00:09:30,140 --> 00:09:37,940
+[Neil Douek] And while we're trying to make sense of all these tools and frameworks and languages and versions, the work in the world keeps changing.
+
+167
+00:09:38,500 --> 00:09:41,000
+[Neil Douek] So I think this is a really important sidebar.
+
+168
+00:09:41,200 --> 00:09:47,260
+[Neil Douek] The socio-technical systems that we use today have really outgrown the human ability to maintain them.
+
+169
+00:09:47,700 --> 00:09:52,360
+[Neil Douek] Everything is quite difficult with so many moving parts.
+
+170
+00:09:53,700 --> 00:09:59,160
+[Neil Douek] As a result, I believe we see a lot of edge cases, just like Leila at the gate there.
+
+171
+00:09:59,400 --> 00:10:04,580
+[Neil Douek] If you think about all the times you've had to cut and paste and manually do something, I'm betting...
+
+172
+00:10:04,800 --> 00:10:06,880
+[Neil Douek] that's because of the complexity in our system.
+
+173
+00:10:07,640 --> 00:10:10,520
+[Neil Douek] Anyway, and this is why we're going to have to find a way
+
+174
+00:10:10,520 --> 00:10:13,180
+[Neil Douek] ultimately to trust AI to do our bidding.
+
+175
+00:10:13,820 --> 00:10:15,620
+[Neil Douek] So point made here in the sidebar,
+
+176
+00:10:15,680 --> 00:10:17,220
+[Neil Douek] but that is a whole other talk.
+
+177
+00:10:17,300 --> 00:10:18,980
+[Neil Douek] So let's get back to Leila.
+
+178
+00:10:19,480 --> 00:10:22,080
+[Neil Douek] The complexity and sheer scale of the systems
+
+179
+00:10:22,080 --> 00:10:26,820
+[Neil Douek] she was using is probably why she got stuck at the gate.
+
+180
+00:10:28,040 --> 00:10:28,520
+[Neil Douek] So.
+
+181
+00:10:29,000 --> 00:10:32,740
+[Neil Douek] And that, folks, is what is called the application economy
+
+182
+00:10:32,740 --> 00:10:34,180
+[Neil Douek] in 2026.
+
+183
+00:10:34,340 --> 00:10:36,500
+[Neil Douek] I'm sure you all recognise it, right?
+
+184
+00:10:36,620 --> 00:10:40,400
+[Neil Douek] The click-ops, the scale, the complexity, the open tabs,
+
+185
+00:10:40,920 --> 00:10:43,000
+[Neil Douek] the number of unread emails, that sort of stuff.
+
+186
+00:10:43,140 --> 00:10:45,060
+[Neil Douek] Even with the best systems and teams
+
+187
+00:10:45,060 --> 00:10:47,680
+[Neil Douek] and the processes in the world, these things still happen.
+
+188
+00:10:47,820 --> 00:10:51,740
+[Neil Douek] So in this case, the booking tells Layla when to go.
+
+189
+00:10:52,060 --> 00:10:53,640
+[Neil Douek] The directory tells her who to call.
+
+190
+00:10:54,000 --> 00:10:56,080
+[Neil Douek] A diary tells her how long she's got,
+
+191
+00:10:56,740 --> 00:10:58,740
+[Neil Douek] and someone has to keep all those applications
+
+192
+00:10:58,740 --> 00:11:01,060
+[Neil Douek] and apps and systems and services useful
+
+193
+00:11:01,060 --> 00:11:03,660
+[Neil Douek] for every team, for every kind of job.
+
+194
+00:11:04,020 --> 00:11:06,580
+[Neil Douek] So when you think about that, just in today's terms,
+
+195
+00:11:06,940 --> 00:11:09,140
+[Neil Douek] it's practically impossible to do that
+
+196
+00:11:09,140 --> 00:11:11,120
+[Neil Douek] for every team and every kind of job,
+
+197
+00:11:11,440 --> 00:11:13,500
+[Neil Douek] and obviously, you know, this is where InnerSource
+
+198
+00:11:13,500 --> 00:11:15,800
+[Neil Douek] and DevOps and all these wonderful practices
+
+199
+00:11:15,800 --> 00:11:17,620
+[Neil Douek] come into help, but still, it's tough.
+
+200
+00:11:18,300 --> 00:11:23,200
+[Neil Douek] So underneath the system services there, there might be SAS,
+
+201
+00:11:23,580 --> 00:11:26,140
+[Neil Douek] one big application or a set of services,
+
+202
+00:11:26,360 --> 00:11:30,780
+[Neil Douek] but Leila is the one still stuck in the van trying to open a gate.
+
+203
+00:11:31,680 --> 00:11:34,160
+[Neil Douek] So InnerSource already gives her team a way
+
+204
+00:11:34,160 --> 00:11:36,920
+[Neil Douek] to bring this case to the people who own the service.
+
+205
+00:11:37,780 --> 00:11:40,120
+[Neil Douek] But I don't really want to focus on
+
+206
+00:11:40,500 --> 00:11:48,240
+[Neil Douek] we do today within us or someone to focus on the future. So now let's imagine what changes when a
+
+207
+00:11:48,240 --> 00:11:57,180
+[Neil Douek] tool can be built while she waits. Here's a thought experiment from my book which is based on a real
+
+208
+00:11:57,180 --> 00:12:03,580
+[Neil Douek] world experiment. Now, I call this engineering at the speed of light. So think about...
+
+209
+00:12:03,800 --> 00:12:10,440
+[Neil Douek] a working candidate that costs say a thousand hours to build today so at 10 times the speed
+
+210
+00:12:10,440 --> 00:12:17,120
+[Neil Douek] that's you know 100 hours but if we can speed up engineering by huge orders of magnitude then
+
+211
+00:12:17,120 --> 00:12:25,780
+[Neil Douek] there's a real possibility we can make in one minute what took a thousand hours now i'm not
+
+212
+00:12:26,000 --> 00:12:35,580
+[Neil Douek] if you rolled that out to 2050, that's a real possibility. So at a thousand hours, you want to
+
+213
+00:12:35,580 --> 00:12:42,160
+[Neil Douek] know who might still use that tool next year. At an hour, a tool can earn its keep on one visit.
+
+214
+00:12:42,820 --> 00:12:46,640
+[Neil Douek] So this really does change the dynamics of what's worth engineering.
+
+215
+00:12:47,600 --> 00:12:56,220
+[Neil Douek] Obviously, there are huge considerations of security, alignment, data and usage and how all these, the AI and agents all work together.
+
+216
+00:12:56,540 --> 00:13:10,600
+[Neil Douek] But with that in mind, the signals are there for the direction of travel over the next 25 years. So look, keeping in mind that massive reduction in time to deliver a solution and the massive increase in the speed of engineering.
+
+217
+00:13:11,000 --> 00:13:14,440
+[Neil Douek] Let's jump back in the time machine to 2050.
+
+218
+00:13:15,440 --> 00:13:19,420
+[Neil Douek] OK, so we're here, same rain, same gate.
+
+219
+00:13:19,700 --> 00:13:21,780
+[Neil Douek] Well, albeit there's a force field now.
+
+220
+00:13:22,100 --> 00:13:24,900
+[Neil Douek] And rather strangely, Leila hasn't aged a bit.
+
+221
+00:13:26,300 --> 00:13:28,220
+[Neil Douek] So, yeah, the gate is still locked.
+
+222
+00:13:28,800 --> 00:13:32,600
+[Neil Douek] But let's see a 2050 version of the solution.
+
+223
+00:13:33,200 --> 00:13:36,160
+[Neil Douek] Layla asks her assistant to help her finish the visit
+
+224
+00:13:36,160 --> 00:13:37,780
+[Neil Douek] before her next appointment.
+
+225
+00:13:39,360 --> 00:13:41,380
+[Neil Douek] So Layla sees just one AI assistant.
+
+226
+00:13:41,760 --> 00:13:46,360
+[Neil Douek] Behind it, a swarm of AI agents and tools and service
+
+227
+00:13:47,900 --> 00:13:50,500
+[Neil Douek] MacGyver's a tool from the booking service,
+
+228
+00:13:50,840 --> 00:13:52,740
+[Neil Douek] the site directory and her diary
+
+229
+00:13:53,720 --> 00:13:56,480
+[Neil Douek] and pulls together a decision.
+
+230
+00:13:57,100 --> 00:13:58,600
+[Neil Douek] to help her solve her problem.
+
+231
+00:13:58,840 --> 00:14:02,340
+[Neil Douek] Now, this takes a few moments and it's only 2050.
+
+232
+00:14:02,420 --> 00:14:03,400
+[Neil Douek] We've got to be realistic,
+
+233
+00:14:03,780 --> 00:14:07,680
+[Neil Douek] but critically, not hours, not days, weeks or months,
+
+234
+00:14:08,080 --> 00:14:08,500
+[Neil Douek] moments.
+
+235
+00:14:09,140 --> 00:14:11,560
+[Neil Douek] So it finds the site contract,
+
+236
+00:14:12,080 --> 00:14:14,040
+[Neil Douek] checks Layla's diary and drafts the booking
+
+237
+00:14:14,820 --> 00:14:16,280
+[Neil Douek] and contact replies.
+
+238
+00:14:16,520 --> 00:14:19,360
+[Neil Douek] Yeah, I can meet you at the gate at 11
+
+239
+00:14:19,360 --> 00:14:20,320
+[Neil Douek] and I've got the key.
+
+240
+00:14:20,640 --> 00:14:20,960
+[Neil Douek] Super.
+
+241
+00:14:21,400 --> 00:14:25,220
+[Neil Douek] So, the booking service records the check and confirms the visit.
+
+242
+00:14:25,640 --> 00:14:28,900
+[Neil Douek] Okay, okay, I know there's some of you saying far-fetched, this is crazy,
+
+243
+00:14:29,260 --> 00:14:35,400
+[Neil Douek] but actually in DevOps and SRE, I already see how much easier it is to explore
+
+244
+00:14:35,400 --> 00:14:38,240
+[Neil Douek] an unfamiliar service or make sense of an incident
+
+245
+00:14:38,240 --> 00:14:42,660
+[Neil Douek] report and combine different contexts to understand the wider picture.
+
+246
+00:14:42,660 --> 00:14:46,280
+[Neil Douek] And of course, you wouldn't be able to do that as a human, and you would.
+
+247
+00:14:46,700 --> 00:14:51,880
+[Neil Douek] use an agent for that. And indeed at Otro we're building more of our managed services
+
+248
+00:14:51,880 --> 00:14:57,640
+[Neil Douek] into automation platforms that teams can use. So look that's the direction I recognise in
+
+249
+00:14:57,640 --> 00:15:05,620
+[Neil Douek] that thought experiment. So at 11 the gate opens, the sun comes out now, after all it's a thought
+
+250
+00:15:05,620 --> 00:15:08,300
+[Neil Douek] experiment and Leila can walk in.
+
+251
+00:15:08,700 --> 00:15:12,340
+[Neil Douek] So the tool enabled the site visit to continue in moments.
+
+252
+00:15:12,580 --> 00:15:14,640
+[Neil Douek] It was made for one visit.
+
+253
+00:15:15,140 --> 00:15:16,920
+[Neil Douek] Now that was ephemeral code,
+
+254
+00:15:17,420 --> 00:15:19,740
+[Neil Douek] solving problems with context and intent
+
+255
+00:15:19,740 --> 00:15:22,220
+[Neil Douek] in effectively near-middle time.
+
+256
+00:15:22,520 --> 00:15:24,120
+[Neil Douek] And of course that's a prediction,
+
+257
+00:15:24,580 --> 00:15:27,860
+[Neil Douek] but it's easy to see how that might happen.
+
+258
+00:15:28,660 --> 00:15:31,680
+[Neil Douek] So Leila gets inside and she gets the heating back on.
+
+259
+00:15:32,100 --> 00:15:34,940
+[Neil Douek] And because she's a super skilled engineer,
+
+260
+00:15:35,700 --> 00:15:37,180
+[Neil Douek] she's got the skills to know
+
+261
+00:15:37,180 --> 00:15:39,760
+[Neil Douek] that she should just turn it off and on again.
+
+262
+00:15:41,340 --> 00:15:43,480
+[Neil Douek] And the customer is able to take his coat off.
+
+263
+00:15:44,480 --> 00:15:46,440
+[Neil Douek] But Layla has her own comment to pass on.
+
+264
+00:15:46,520 --> 00:15:48,060
+[Neil Douek] Think back to the pull request
+
+265
+00:15:48,060 --> 00:15:49,820
+[Neil Douek] and the merge request and the feedback.
+
+266
+00:15:50,800 --> 00:15:53,040
+[Neil Douek] And she says, you know, before confirming your visit,
+
+267
+00:15:53,620 --> 00:15:54,920
+[Neil Douek] check or let the engineer in.
+
+268
+00:15:55,800 --> 00:15:57,800
+[Neil Douek] which seems pretty sensible to me.
+
+269
+00:15:58,320 --> 00:16:00,380
+[Neil Douek] So with a little help from our agent,
+
+270
+00:16:00,760 --> 00:16:03,380
+[Neil Douek] Layla puts a proposed change in front of the booking team,
+
+271
+00:16:03,740 --> 00:16:06,260
+[Neil Douek] which is effectively a bunch of AI services.
+
+272
+00:16:06,620 --> 00:16:09,600
+[Neil Douek] And the AI assistant puts in checks and balances
+
+273
+00:16:09,600 --> 00:16:12,240
+[Neil Douek] to assist other engineers in the future
+
+274
+00:16:12,240 --> 00:16:14,700
+[Neil Douek] to prevent another engineer from arriving
+
+275
+00:16:14,700 --> 00:16:17,520
+[Neil Douek] and standing outside a lock gate in the rain.
+
+276
+00:16:17,900 --> 00:16:18,160
+[Neil Douek] So.
+
+277
+00:16:19,600 --> 00:16:24,420
+[Neil Douek] Layla helps another team fix something her team depends on.
+
+278
+00:16:25,820 --> 00:16:29,000
+[Neil Douek] Now, 30 minutes later, just 30 minutes later,
+
+279
+00:16:29,320 --> 00:16:31,760
+[Neil Douek] a different engineer goes to a different site,
+
+280
+00:16:32,120 --> 00:16:34,580
+[Neil Douek] but Layla's fix is already live.
+
+281
+00:16:35,380 --> 00:16:38,640
+[Neil Douek] This time confirmed means someone at the site
+
+282
+00:16:38,640 --> 00:16:39,840
+[Neil Douek] has checked or let him in.
+
+283
+00:16:40,100 --> 00:16:40,820
+[Neil Douek] And you know what?
+
+284
+00:16:41,060 --> 00:16:43,100
+[Neil Douek] Our guy here, he can walk straight through.
+
+285
+00:16:43,500 --> 00:16:45,460
+[Neil Douek] He never even puts his toolbox down.
+
+286
+00:16:47,080 --> 00:16:49,980
+[Neil Douek] So that's what I value about InnerSource,
+
+287
+00:16:50,060 --> 00:16:53,800
+[Neil Douek] how one team could help themselves to help other people.
+
+288
+00:16:54,340 --> 00:16:56,620
+[Neil Douek] And Layla helped fix something for an engineer
+
+289
+00:16:56,620 --> 00:16:59,500
+[Neil Douek] she's never met or doesn't often see.
+
+290
+00:17:00,080 --> 00:17:03,240
+[Neil Douek] And the fix there is for the next one,
+
+291
+00:17:03,400 --> 00:17:04,820
+[Neil Douek] and the next, and the next,
+
+292
+00:17:05,000 --> 00:17:05,360
+[Neil Douek] and...
+
+293
+00:17:05,600 --> 00:17:08,140
+[Neil Douek] you could see that there is a chance for this to compound,
+
+294
+00:17:08,480 --> 00:17:11,680
+[Neil Douek] and suddenly our complex systems may improve.
+
+295
+00:17:12,280 --> 00:17:15,120
+[Neil Douek] And that's a vision for the, a hopeful vision for the future.
+
+296
+00:17:15,500 --> 00:17:18,800
+[Neil Douek] So look, there's a lot of complexity to deal with here,
+
+297
+00:17:19,140 --> 00:17:21,520
+[Neil Douek] plenty of bureaucracy and always pressure to deliver.
+
+298
+00:17:22,040 --> 00:17:26,640
+[Neil Douek] But my hope is that AI can spot where the same problem
+
+299
+00:17:26,640 --> 00:17:30,380
+[Neil Douek] keeps cropping up and share what worked and what didn't.
+
+300
+00:17:31,300 --> 00:17:34,380
+[Neil Douek] each team can start with a little further ahead
+
+301
+00:17:34,380 --> 00:17:37,700
+[Neil Douek] because nobody wants to be that educated, right?
+
+302
+00:17:38,400 --> 00:17:41,440
+[Neil Douek] Especially when you are standing in the rain.
+
+303
+00:17:42,460 --> 00:17:48,340
+[Neil Douek] So that's a very predicted future and a positive one,
+
+304
+00:17:48,720 --> 00:17:50,520
+[Neil Douek] but there are things to consider, right?
+
+305
+00:17:50,580 --> 00:17:52,000
+[Neil Douek] So I'm sure some of you are thinking,
+
+306
+00:17:52,300 --> 00:17:52,980
+[Neil Douek] well, hang on a minute.
+
+307
+00:17:53,200 --> 00:17:56,520
+[Neil Douek] if we can build a tool in an hour and retire it by lunch,
+
+308
+00:17:57,200 --> 00:17:59,200
+[Neil Douek] how do we mere mortals stay involved?
+
+309
+00:17:59,440 --> 00:18:02,020
+[Neil Douek] Are we going to lose our space at the table,
+
+310
+00:18:02,420 --> 00:18:04,640
+[Neil Douek] miss on collaborating and building these systems?
+
+311
+00:18:07,400 --> 00:18:10,100
+[Neil Douek] Maybe, but if a swarm can do the work,
+
+312
+00:18:10,220 --> 00:18:13,580
+[Neil Douek] is that the end of collaboration as we know it?
+
+313
+00:18:13,700 --> 00:18:14,380
+[Neil Douek] And all the...
+
+314
+00:18:14,600 --> 00:18:18,520
+[Neil Douek] that the things that we do wonderful things that we do with things like in a source and
+
+315
+00:18:18,520 --> 00:18:26,740
+[Neil Douek] DevOps and SRE. These things are no longer needed. Not really because of course the the
+
+316
+00:18:26,740 --> 00:18:31,860
+[Neil Douek] agents in AI will use those principles too. But what happens to us humans then? Well,
+
+317
+00:18:32,440 --> 00:18:38,180
+[Neil Douek] we move up the stack and ultimately become stewards of intent. So providing
+
+318
+00:18:38,700 --> 00:18:41,280
+[Neil Douek] pointed feedback and joining up the dots
+
+319
+00:18:41,280 --> 00:18:42,860
+[Neil Douek] in very complex scenarios.
+
+320
+00:18:43,260 --> 00:18:44,440
+[Neil Douek] Humans are great at that.
+
+321
+00:18:44,820 --> 00:18:47,840
+[Neil Douek] AIs are cool, but humans have this intuition,
+
+322
+00:18:48,180 --> 00:18:51,420
+[Neil Douek] at least at the moment, that beats out AI.
+
+323
+00:18:52,520 --> 00:18:56,660
+[Neil Douek] So, if you look at the temporary tools there
+
+324
+00:18:56,660 --> 00:18:58,640
+[Neil Douek] at the bottom of the stack is what enabled
+
+325
+00:18:58,640 --> 00:19:01,380
+[Neil Douek] the booking service to work and to...
+
+326
+00:19:01,700 --> 00:19:04,040
+[Neil Douek] to understand what confirmed means.
+
+327
+00:19:04,360 --> 00:19:05,780
+[Neil Douek] And that's now all in the system.
+
+328
+00:19:06,700 --> 00:19:08,820
+[Neil Douek] So at the bottom of the stack,
+
+329
+00:19:08,980 --> 00:19:10,360
+[Neil Douek] you've got a tool for this visit.
+
+330
+00:19:10,840 --> 00:19:13,000
+[Neil Douek] The next engineer can rely on that.
+
+331
+00:19:13,380 --> 00:19:14,820
+[Neil Douek] Both use the same service.
+
+332
+00:19:15,060 --> 00:19:15,820
+[Neil Douek] And at the top,
+
+333
+00:19:16,020 --> 00:19:19,480
+[Neil Douek] the teams agree what that service has to get right
+
+334
+00:19:19,480 --> 00:19:23,880
+[Neil Douek] rather than whether it was written in .NET or Java
+
+335
+00:19:23,880 --> 00:19:25,820
+[Neil Douek] or some other newfangled language.
+
+336
+00:19:26,200 --> 00:19:30,080
+[Neil Douek] So look, every new tool inherits that meaning now,
+
+337
+00:19:30,260 --> 00:19:33,320
+[Neil Douek] and I call that meaning a system of intent.
+
+338
+00:19:34,440 --> 00:19:37,460
+[Neil Douek] And InnerSource gives the teams who live with sort of
+
+339
+00:19:37,460 --> 00:19:42,020
+[Neil Douek] promises a way to improve the promises together.
+
+340
+00:19:43,320 --> 00:19:43,880
+[Neil Douek] So meanwhile,
+
+341
+00:19:45,200 --> 00:19:49,360
+[Neil Douek] the teammates can figure out why turning it off and on again is still a thing in a
+
+342
+00:19:49,360 --> 00:19:56,820
+[Neil Douek] 2050 it really shouldn't be but seriously moving up the stack means working on more important
+
+343
+00:19:56,820 --> 00:20:03,860
+[Neil Douek] things that improve system outcomes in a more meaningful way so rather than focusing on the
+
+344
+00:20:03,860 --> 00:20:09,760
+[Neil Douek] nuts and bolts we can focus on on the meaning and the outcomes and if you if you sort of apply this to
+
+345
+00:20:09,900 --> 00:20:18,320
+[Neil Douek] a more existential vertical than fixing heating. In cancer research it might mean working out
+
+346
+00:20:18,320 --> 00:20:24,140
+[Neil Douek] why one treatment helps some patients and fails to help another, or on the moon it might
+
+347
+00:20:24,140 --> 00:20:29,300
+[Neil Douek] mean working out how to keep our moon base warm throughout the lunar night. So you get
+
+348
+00:20:29,300 --> 00:20:32,460
+[Neil Douek] the idea that we can move from focusing on.
+
+349
+00:20:33,000 --> 00:20:35,020
+[Neil Douek] on the toil and the work and the mechanics
+
+350
+00:20:35,600 --> 00:20:37,460
+[Neil Douek] and actually focus more on outcomes.
+
+351
+00:20:38,360 --> 00:20:39,960
+[Neil Douek] And so does that mean we're not engineers
+
+352
+00:20:39,960 --> 00:20:40,980
+[Neil Douek] and no longer engineers?
+
+353
+00:20:41,440 --> 00:20:44,440
+[Neil Douek] No, we are stewards of that process still.
+
+354
+00:20:45,240 --> 00:20:47,640
+[Neil Douek] So that's what I want to,
+
+355
+00:20:47,740 --> 00:20:50,140
+[Neil Douek] that's why I want to move up the stack, right?
+
+356
+00:20:50,220 --> 00:20:51,880
+[Neil Douek] Because I get to spend more time
+
+357
+00:20:51,880 --> 00:20:54,200
+[Neil Douek] on bigger problems in the real world.
+
+358
+00:20:54,600 --> 00:20:56,640
+[Neil Douek] And ultimately, that's my.
+
+359
+00:20:56,900 --> 00:21:02,100
+[Neil Douek] rather optimistic hope for 2050. Everyone else is very pessimistic about AI and everything else,
+
+360
+00:21:02,240 --> 00:21:08,320
+[Neil Douek] but I thought for a moment what could happen if we were being positive. So
+
+361
+00:21:09,280 --> 00:21:16,580
+[Neil Douek] let's think about this. If a proposal arrives 1,000 times faster to your team,
+
+362
+00:21:16,580 --> 00:21:19,900
+[Neil Douek] Which changes deserves a maintainer's time?
+
+363
+00:21:20,500 --> 00:21:22,980
+[Neil Douek] which things are safe to delegate to AI
+
+364
+00:21:22,980 --> 00:21:25,580
+[Neil Douek] and which things really require human judgment.
+
+365
+00:21:26,100 --> 00:21:30,200
+[Neil Douek] You know, we might, as humans, spend a long time
+
+366
+00:21:30,200 --> 00:21:33,160
+[Neil Douek] thinking about what color a form might be to fill in.
+
+367
+00:21:33,540 --> 00:21:35,520
+[Neil Douek] Is this a really good use of human judgment?
+
+368
+00:21:35,940 --> 00:21:39,060
+[Neil Douek] Some may argue yes, some may argue no,
+
+369
+00:21:39,500 --> 00:21:43,240
+[Neil Douek] but the things that we really need to think about
+
+370
+00:21:43,240 --> 00:21:44,580
+[Neil Douek] are positive outcomes.
+
+371
+00:21:45,300 --> 00:21:48,860
+[Neil Douek] for our organisations, and dare I say it, humanity.
+
+372
+00:21:49,260 --> 00:21:51,520
+[Neil Douek] So which changes, and this is something to take away,
+
+373
+00:21:51,860 --> 00:21:53,580
+[Neil Douek] deserve a maintainer's time.
+
+374
+00:21:54,780 --> 00:21:56,120
+[Neil Douek] So think back to the bridge.
+
+375
+00:21:56,640 --> 00:21:59,680
+[Neil Douek] That child is thinking about what's on the other side.
+
+376
+00:22:00,020 --> 00:22:03,300
+[Neil Douek] Someone he never met did the work that made the bridge
+
+377
+00:22:03,300 --> 00:22:04,680
+[Neil Douek] that lets him cross safely.
+
+378
+00:22:05,700 --> 00:22:08,040
+[Neil Douek] And Layla shared what happened at the gate.
+
+379
+00:22:08,600 --> 00:22:11,560
+[Neil Douek] The next engineer got to start with what she learned.
+
+380
+00:22:12,200 --> 00:22:14,980
+[Neil Douek] The people waiting for him got the visit they were promised.
+
+381
+00:22:15,420 --> 00:22:17,440
+[Neil Douek] They may never know who made that possible,
+
+382
+00:22:17,740 --> 00:22:19,020
+[Neil Douek] but the promise was kept.
+
+383
+00:22:19,500 --> 00:22:22,680
+[Neil Douek] And that's what I'd like folks in this community
+
+384
+00:22:22,680 --> 00:22:24,340
+[Neil Douek] and other communities to think about
+
+385
+00:22:24,340 --> 00:22:26,860
+[Neil Douek] as engineering speeds up.
+
+386
+00:22:27,280 --> 00:22:30,800
+[Neil Douek] How can we pay it forward for the next team
+
+387
+00:22:30,800 --> 00:22:32,380
+[Neil Douek] and make a compounding?
+
+388
+00:22:32,700 --> 00:22:36,300
+[Neil Douek] result that will work for the next and the next.
+
+389
+00:22:38,240 --> 00:22:43,280
+[Neil Douek] So meanwhile back at the museum the family walks past that terminal
+
+390
+00:22:43,280 --> 00:22:48,300
+[Neil Douek] on the way out and the bascric is still wearing away or running the museum.
+
+391
+00:22:48,720 --> 00:22:51,520
+[Neil Douek] The kid says you know when are they retiring that?
+
+392
+00:22:51,520 --> 00:22:52,340
+[Neil Douek] Well.
+
+393
+00:22:52,900 --> 00:22:55,360
+[Neil Douek] We're told in about another 100 years
+
+394
+00:22:55,360 --> 00:22:58,040
+[Neil Douek] because they've nearly finished the migration.
+
+395
+00:22:59,240 --> 00:23:02,140
+[Neil Douek] So one more thing about Leila.
+
+396
+00:23:04,440 --> 00:23:06,720
+[Neil Douek] Back at the depot, Leila hangs up her jacket
+
+397
+00:23:06,720 --> 00:23:08,420
+[Neil Douek] and plugs herself in.
+
+398
+00:23:09,000 --> 00:23:11,060
+[Neil Douek] I did say she had an age, right?
+
+399
+00:23:11,220 --> 00:23:14,540
+[Neil Douek] So look, this isn't so much that...
+
+400
+00:23:15,600 --> 00:23:18,740
+[Neil Douek] Layla is a humanoid robot in artificial intelligence,
+
+401
+00:23:19,140 --> 00:23:22,900
+[Neil Douek] but in this story, intelligence can get in a van,
+
+402
+00:23:23,320 --> 00:23:25,440
+[Neil Douek] go through the gate and turn a spanner.
+
+403
+00:23:25,960 --> 00:23:29,260
+[Neil Douek] Layla can also come back and tell the booking team
+
+404
+00:23:29,260 --> 00:23:31,480
+[Neil Douek] what she found and how to improve things.
+
+405
+00:23:32,220 --> 00:23:34,560
+[Neil Douek] And another consideration is when we're thinking
+
+406
+00:23:34,560 --> 00:23:36,940
+[Neil Douek] about the future and how we collaborate is
+
+407
+00:23:36,940 --> 00:23:39,380
+[Neil Douek] when AI can sort of go out on the job.
+
+408
+00:23:40,000 --> 00:23:42,340
+[Neil Douek] there's more for those teams to agree on, right?
+
+409
+00:23:42,480 --> 00:23:44,080
+[Neil Douek] These people have moved up the stack.
+
+410
+00:23:44,340 --> 00:23:45,260
+[Neil Douek] Where can she go?
+
+411
+00:23:45,680 --> 00:23:47,420
+[Neil Douek] What can she do when she gets there?
+
+412
+00:23:48,220 --> 00:23:50,440
+[Neil Douek] And when does she stop and call for help?
+
+413
+00:23:50,780 --> 00:23:52,020
+[Neil Douek] And if something goes wrong,
+
+414
+00:23:52,240 --> 00:23:53,640
+[Neil Douek] well, who the hell puts it right?
+
+415
+00:23:54,280 --> 00:23:57,120
+[Neil Douek] So the people in that office are still waiting
+
+416
+00:23:57,120 --> 00:23:58,480
+[Neil Douek] for the heating to come back on,
+
+417
+00:23:58,760 --> 00:24:01,600
+[Neil Douek] and someone has to stand behind that promise
+
+418
+00:24:01,600 --> 00:24:02,500
+[Neil Douek] to make it happen.
+
+419
+00:24:04,500 --> 00:24:06,440
+[Neil Douek] To engineer is to promise.
+
+420
+00:24:07,340 --> 00:24:08,000
+[Neil Douek] Thank you very much.
+

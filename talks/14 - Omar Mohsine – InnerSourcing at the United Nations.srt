@@ -1,0 +1,840 @@
+1
+00:00:04,000 --> 00:00:11,340
+[Omar Mohsine（联合国）] So I work for the, I work at the United Nation, where I lead the open source team within the UN Office of Information Communication Technology.
+
+2
+00:00:12,140 --> 00:00:17,020
+[Omar Mohsine（联合国）] And I'm very happy here to talk to you about a project that was very close to our heart.
+
+3
+00:00:17,880 --> 00:00:25,800
+[Omar Mohsine（联合国）] From what I know, it's the first and only really global InnerSource project that took place at the UN.
+
+4
+00:00:26,400 --> 00:00:35,360
+[Omar Mohsine（联合国）] and it's called you went untapped and happy to share with you what we did, how it worked out,
+
+5
+00:00:35,580 --> 00:00:41,380
+[Omar Mohsine（联合国）] and then have a discussion at the end and hear your questions if you have and see how
+
+6
+00:00:41,380 --> 00:00:45,940
+[Omar Mohsine（联合国）] you can collaborate and please feel free after to share anything you want.
+
+7
+00:00:46,800 --> 00:00:49,180
+[Omar Mohsine（联合国）] You can see there's a big picture of peacekeeping.
+
+8
+00:00:49,480 --> 00:00:50,280
+[Omar Mohsine（联合国）] So we did it.
+
+9
+00:00:50,460 --> 00:00:52,780
+[Omar Mohsine（联合国）] The challenge was about peacekeeping.
+
+10
+00:00:54,280 --> 00:00:58,200
+[Omar Mohsine（联合国）] And it was part of a bigger initiative that we call Reboot.
+
+11
+00:00:58,400 --> 00:01:01,000
+[Omar Mohsine（联合国）] So Reboot is just basically where we ask people
+
+12
+00:01:01,000 --> 00:01:02,800
+[Omar Mohsine（联合国）] to do jobs for us.
+
+13
+00:01:03,760 --> 00:01:05,640
+[Omar Mohsine（联合国）] There's our famous Reboot.
+
+14
+00:01:05,760 --> 00:01:07,960
+[Omar Mohsine（联合国）] The first one that started was Reboot the Earth.
+
+15
+00:01:08,400 --> 00:01:10,880
+[Omar Mohsine（联合国）] that is now happening in six or seven countries
+
+16
+00:01:10,880 --> 00:01:13,020
+[Omar Mohsine（联合国）] around the world where we ask young people,
+
+17
+00:01:13,020 --> 00:01:14,300
+[Omar Mohsine（联合国）] it was mostly for young people,
+
+18
+00:01:14,460 --> 00:01:17,660
+[Omar Mohsine（联合国）] to help fix problem about climate and environment.
+
+19
+00:01:17,860 --> 00:01:20,740
+[Omar Mohsine（联合国）] So, reboot the earth, then we did reboot HIV-AIDS,
+
+20
+00:01:21,000 --> 00:01:24,760
+[Omar Mohsine（联合国）] reboot the oceans, we did reboot the health and well-being.
+
+21
+00:01:25,300 --> 00:01:29,080
+[Omar Mohsine（联合国）] And then we wanted to have a completely different type
+
+22
+00:01:29,080 --> 00:01:32,140
+[Omar Mohsine（联合国）] of reboot, we wanted a reboot that is only internal.
+
+23
+00:01:33,100 --> 00:01:42,920
+[Omar Mohsine（联合国）] how this time turn around and then the initiative around and only ask staff at the UN from everywhere
+
+24
+00:01:42,920 --> 00:01:48,440
+[Omar Mohsine（联合国）] to contribute. So this is where we come we came up with the name untapped because
+
+25
+00:01:49,620 --> 00:01:55,480
+[Omar Mohsine（联合国）] we have so many untapped potentials so it was organized by the office of ICT as well with the
+
+26
+00:01:55,600 --> 00:02:00,420
+[Omar Mohsine（联合国）] the business transformation accountability division, and we worked with the Department
+
+27
+00:02:00,420 --> 00:02:01,920
+[Omar Mohsine（联合国）] of Peace of Peace Operations.
+
+28
+00:02:02,380 --> 00:02:07,500
+[Omar Mohsine（联合国）] So here, basically, we came up with three challenges.
+
+29
+00:02:07,920 --> 00:02:13,780
+[Omar Mohsine（联合国）] There were three concrete real world problems coming from three UN peacekeeping missions.
+
+30
+00:02:14,520 --> 00:02:17,480
+[Omar Mohsine（联合国）] As you know, UN has these peacekeeping missions.
+
+31
+00:02:17,480 --> 00:02:18,240
+[Omar Mohsine（联合国）] I think they are.
+
+32
+00:02:18,700 --> 00:02:26,500
+[Omar Mohsine（联合国）] 11 or 12 now. These are the blue helmet that's probably the most visible part of the work of
+
+33
+00:02:26,500 --> 00:02:31,840
+[Omar Mohsine（联合国）] the of the UN around the world. They are in different countries and their job is to protect
+
+34
+00:02:32,460 --> 00:02:39,760
+[Omar Mohsine（联合国）] keep the peace and they had in this case we had concrete problems from colleagues.
+
+35
+00:02:40,300 --> 00:02:41,900
+[Omar Mohsine（联合国）] in three peacekeeping missions.
+
+36
+00:02:42,360 --> 00:02:45,040
+[Omar Mohsine（联合国）] So we took those challenges, we'll go through them,
+
+37
+00:02:45,240 --> 00:02:47,440
+[Omar Mohsine（联合国）] I will share with you the challenges in a moment,
+
+38
+00:02:47,560 --> 00:02:50,180
+[Omar Mohsine（联合国）] and we put it online and we say, hey, UN,
+
+39
+00:02:50,960 --> 00:02:53,840
+[Omar Mohsine（联合国）] we need you to dedicate some of your personal time,
+
+40
+00:02:54,020 --> 00:02:57,120
+[Omar Mohsine（联合国）] not your work time, you have to do extra hours on weekends
+
+41
+00:02:58,600 --> 00:03:02,720
+[Omar Mohsine（联合国）] on helping, working on these three problems
+
+42
+00:03:02,720 --> 00:03:04,680
+[Omar Mohsine（联合国）] from these teams that you have never met.
+
+43
+00:03:05,100 --> 00:03:09,300
+[Omar Mohsine（联合国）] And to do that, we're going to pair you in teams with people
+
+44
+00:03:09,300 --> 00:03:10,660
+[Omar Mohsine（联合国）] that you've never met.
+
+45
+00:03:11,960 --> 00:03:15,500
+[Omar Mohsine（联合国）] And honestly, we thought we're going to have 20, 30.
+
+46
+00:03:16,000 --> 00:03:18,680
+[Omar Mohsine（联合国）] If I remember correctly, we had over 300.
+
+47
+00:03:18,940 --> 00:03:20,080
+[Omar Mohsine（联合国）] So we had to eliminate.
+
+48
+00:03:20,240 --> 00:03:23,140
+[Omar Mohsine（联合国）] We had to like because we could only support 100 plus people.
+
+49
+00:03:23,580 --> 00:03:25,940
+[Omar Mohsine（联合国）] And these people that we ended up selecting,
+
+50
+00:03:26,000 --> 00:03:27,780
+[Omar Mohsine（联合国）] they came from 40 plus entities.
+
+51
+00:03:27,940 --> 00:03:29,820
+[Omar Mohsine（联合国）] And we give them eight weeks.
+
+52
+00:03:30,300 --> 00:03:32,580
+[Omar Mohsine（联合国）] So just eight weeks, we were there, we did mentoring,
+
+53
+00:03:32,680 --> 00:03:33,520
+[Omar Mohsine（联合国）] I will show you.
+
+54
+00:03:33,820 --> 00:03:37,080
+[Omar Mohsine（联合国）] And then at the end, we got 15 amazing solutions.
+
+55
+00:03:37,600 --> 00:03:41,860
+[Omar Mohsine（联合国）] So it was, to my knowledge, one of the biggest,
+
+56
+00:03:42,060 --> 00:03:44,940
+[Omar Mohsine（联合国）] one of the initiative, InnerSource initiative
+
+57
+00:03:44,940 --> 00:03:47,200
+[Omar Mohsine（联合国）] that's really happening at the largest scale.
+
+58
+00:03:47,460 --> 00:03:50,960
+[Omar Mohsine（联合国）] So for the challenges are three.
+
+59
+00:03:51,400 --> 00:03:54,620
+[Omar Mohsine（联合国）] So one come from UN mission in South Sudan.
+
+60
+00:03:55,600 --> 00:03:58,200
+[Omar Mohsine（联合国）] This is one of the biggest UN peacekeeping missions
+
+61
+00:03:58,920 --> 00:04:03,440
+[Omar Mohsine（联合国）] where there's a lot of the terrain there
+
+62
+00:04:03,440 --> 00:04:06,280
+[Omar Mohsine（联合国）] is very complicated for the UN patrols.
+
+63
+00:04:06,500 --> 00:04:09,460
+[Omar Mohsine（联合国）] So, and it's very dependent on climate when it rains,
+
+64
+00:04:10,120 --> 00:04:13,540
+[Omar Mohsine（联合国）] when it storms, they are areas we will not be able to reach.
+
+65
+00:04:13,600 --> 00:04:15,440
+[Omar Mohsine（联合国）] So we needed some kind of module
+
+66
+00:04:15,440 --> 00:04:17,860
+[Omar Mohsine（联合国）] to be able to track the climate.
+
+67
+00:04:19,520 --> 00:04:22,040
+[Omar Mohsine（联合国）] adaptation based on the work of the mission.
+
+68
+00:04:22,820 --> 00:04:26,540
+[Omar Mohsine（联合国）] The second challenge came from a peacekeeping mission
+
+69
+00:04:26,540 --> 00:04:29,280
+[Omar Mohsine（联合国）] in Cyprus, it's one of the oldest UN peacekeeping mission
+
+70
+00:04:29,280 --> 00:04:32,640
+[Omar Mohsine（联合国）] that is still there, where at the time we needed
+
+71
+00:04:32,640 --> 00:04:35,360
+[Omar Mohsine（联合国）] decision advantage tools for peacekeeping.
+
+72
+00:04:35,480 --> 00:04:39,160
+[Omar Mohsine（联合国）] We needed basically to be able to gather high number
+
+73
+00:04:39,160 --> 00:04:43,520
+[Omar Mohsine（联合国）] of information and then show them and be able to provide.
+
+74
+00:04:44,100 --> 00:04:49,860
+[Omar Mohsine（联合国）] different adaptable dashboard for the peacekeepers to be able to take a decision where they want
+
+75
+00:04:49,860 --> 00:04:50,260
+[Omar Mohsine（联合国）] to be.
+
+76
+00:04:50,760 --> 00:04:55,100
+[Omar Mohsine（联合国）] And the third one was that the peacekeeping and headquarters, there's a very important
+
+77
+00:04:55,100 --> 00:04:56,920
+[Omar Mohsine（联合国）] team that talks of protection of civilians.
+
+78
+00:04:57,020 --> 00:05:01,340
+[Omar Mohsine（联合国）] One of the biggest mandates when a peacekeeping mission exists is to go protect civilians.
+
+79
+00:05:01,760 --> 00:05:07,160
+[Omar Mohsine（联合国）] So they needed to have a way to get perception survey data.
+
+80
+00:05:07,200 --> 00:05:07,220
+[Omar Mohsine（联合国）] Bye.
+
+81
+00:05:07,600 --> 00:05:13,660
+[Omar Mohsine（联合国）] So from this population that we serve and they needed a tool quickly, very fast to do that.
+
+82
+00:05:14,920 --> 00:05:20,920
+[Omar Mohsine（联合国）] And so these are the three challenges we started with. We split the project into four phases.
+
+83
+00:05:21,020 --> 00:05:25,780
+[Omar Mohsine（联合国）] The first one where we had to go through the selection of the challenges. The three that
+
+84
+00:05:25,780 --> 00:05:29,880
+[Omar Mohsine（联合国）] you saw, we had many more. These are those that we have selected. And then
+
+85
+00:05:31,500 --> 00:05:33,740
+[Omar Mohsine（联合国）] Most important, we had to pair the teams.
+
+86
+00:05:34,220 --> 00:05:35,780
+[Omar Mohsine（联合国）] And here we did something very interesting.
+
+87
+00:05:35,940 --> 00:05:38,140
+[Omar Mohsine（联合国）] In the beginning, we say, hey, world, please, hey, UN.
+
+88
+00:05:38,660 --> 00:05:41,460
+[Omar Mohsine（联合国）] Not hey, world, hey, UN, 60,000 staff.
+
+89
+00:05:42,380 --> 00:05:44,560
+[Omar Mohsine（联合国）] Tell us if you're interested, if you want to join.
+
+90
+00:05:45,200 --> 00:05:47,780
+[Omar Mohsine（联合国）] And then we just collected everybody.
+
+91
+00:05:47,880 --> 00:05:50,680
+[Omar Mohsine（联合国）] And we got to ask them to say which mission they are,
+
+92
+00:05:50,840 --> 00:05:53,060
+[Omar Mohsine（联合国）] which level they are, what's their job.
+
+93
+00:05:53,600 --> 00:05:55,140
+[Omar Mohsine（联合国）] And then we did something interesting,
+
+94
+00:05:55,140 --> 00:05:55,980
+[Omar Mohsine（联合国）] is that we.
+
+95
+00:05:57,200 --> 00:05:59,620
+[Omar Mohsine（联合国）] created, we mixed and matched the teams.
+
+96
+00:05:59,700 --> 00:06:02,440
+[Omar Mohsine（联合国）] So we ensured that each team would have a person
+
+97
+00:06:02,440 --> 00:06:06,200
+[Omar Mohsine（联合国）] from a different country, from a different duty station.
+
+98
+00:06:07,660 --> 00:06:09,180
+[Omar Mohsine（联合国）] And then a person from
+
+99
+00:06:13,060 --> 00:06:13,580
+[Omar Mohsine（联合国）] different
+
+100
+00:06:17,800 --> 00:06:27,420
+[Omar Mohsine（联合国）] One, each of them, all five of, I think each higher level,
+
+101
+00:06:27,480 --> 00:06:29,080
+[Omar Mohsine（联合国）] some had to be lower level.
+
+102
+00:06:30,920 --> 00:06:33,220
+[Omar Mohsine（联合国）] And then also the expertise.
+
+103
+00:06:33,620 --> 00:06:36,400
+[Omar Mohsine（联合国）] So if we have, for instance, procurement officer,
+
+104
+00:06:36,880 --> 00:06:38,800
+[Omar Mohsine（联合国）] we cannot have a team just with the,
+
+105
+00:06:38,800 --> 00:06:41,020
+[Omar Mohsine（联合国）] or IT people or political affair people.
+
+106
+00:06:41,080 --> 00:06:42,740
+[Omar Mohsine（联合国）] So we also mix the job.
+
+107
+00:06:43,000 --> 00:06:48,520
+[Omar Mohsine（联合国）] expertise of the people. So we created this mismatch of colleagues from around the world that had
+
+108
+00:06:49,440 --> 00:06:55,600
+[Omar Mohsine（联合国）] nothing in common and that was the experiment. So that's phase one and then we started. So we
+
+109
+00:06:55,600 --> 00:07:01,920
+[Omar Mohsine（联合国）] started in January until March we gave the people eight weeks. So that was the where we were there
+
+110
+00:07:01,920 --> 00:07:07,380
+[Omar Mohsine（联合国）] mentoring them, getting the introductions, getting the work the job actually being done phase three.
+
+111
+00:07:07,600 --> 00:07:12,700
+[Omar Mohsine（联合国）] we wanted to make it like a competition. So at the end, we had to get them to pitch the solution.
+
+112
+00:07:12,940 --> 00:07:19,300
+[Omar Mohsine（联合国）] We had the jury of very high level senior people get to pick and then phase four, the winners,
+
+113
+00:07:20,280 --> 00:07:25,080
+[Omar Mohsine（联合国）] it took the whole quarter, the winners got to be mentored.
+
+114
+00:07:27,400 --> 00:07:29,820
+[Omar Mohsine（联合国）] like professional teams, either from peacekeeping
+
+115
+00:07:29,820 --> 00:07:32,640
+[Omar Mohsine（联合国）] or from the IT had to work with them
+
+116
+00:07:32,640 --> 00:07:36,700
+[Omar Mohsine（联合国）] to make that solution be scaled up.
+
+117
+00:07:39,800 --> 00:07:42,960
+[Omar Mohsine（联合国）] Here are the locations where our team made,
+
+118
+00:07:42,960 --> 00:07:44,420
+[Omar Mohsine（联合国）] team members came from.
+
+119
+00:07:44,960 --> 00:07:47,800
+[Omar Mohsine（联合国）] As you can see, we ensured a big diversity,
+
+120
+00:07:47,960 --> 00:07:49,820
+[Omar Mohsine（联合国）] a big geographic diversity.
+
+121
+00:07:50,660 --> 00:07:51,200
+[Omar Mohsine（联合国）] And then,
+
+122
+00:07:53,000 --> 00:07:56,540
+[Omar Mohsine（联合国）] Yeah, let me move quickly through this.
+
+123
+00:07:57,160 --> 00:07:59,240
+[Omar Mohsine（联合国）] So the eight weeks were very interesting.
+
+124
+00:07:59,520 --> 00:08:02,440
+[Omar Mohsine（联合国）] So the first week we get them to do,
+
+125
+00:08:03,240 --> 00:08:05,260
+[Omar Mohsine（联合国）] we explain what's innovation lifecycle.
+
+126
+00:08:05,420 --> 00:08:08,360
+[Omar Mohsine（联合国）] Again, these are people, most of them have never seen,
+
+127
+00:08:08,620 --> 00:08:09,800
+[Omar Mohsine（联合国）] they're not IT people.
+
+128
+00:08:10,580 --> 00:08:13,140
+[Omar Mohsine（联合国）] A lot of them have never have zero linkage.
+
+129
+00:08:13,380 --> 00:08:15,160
+[Omar Mohsine（联合国）] They have no idea what innovation is.
+
+130
+00:08:15,700 --> 00:08:22,200
+[Omar Mohsine（联合国）] or it's the life cycle. So first week was a lot of explaining what is the life cycle
+
+131
+00:08:22,200 --> 00:08:29,080
+[Omar Mohsine（联合国）] we want, how we want the solutions to be. So on week two was also an interesting one
+
+132
+00:08:29,080 --> 00:08:34,380
+[Omar Mohsine（联合国）] where we did a lot of mapping. So for each stakeholder, for each challenge, we said let's
+
+133
+00:08:34,380 --> 00:08:38,640
+[Omar Mohsine（联合国）] map the different stakeholders, let's have deep discussions with them, let's get to understand.
+
+134
+00:08:39,400 --> 00:08:44,460
+[Omar Mohsine（联合国）] for week four and week five,
+
+135
+00:08:45,500 --> 00:08:47,200
+[Omar Mohsine（联合国）] the solution has to be,
+
+136
+00:08:47,220 --> 00:08:49,540
+[Omar Mohsine（联合国）] we had to design what is the to-be process.
+
+137
+00:08:50,080 --> 00:08:53,160
+[Omar Mohsine（联合国）] So we knew the as is, and then we designed the process.
+
+138
+00:08:53,180 --> 00:08:53,700
+[Omar Mohsine（联合国）] So, and then.
+
+139
+00:08:54,000 --> 00:08:57,120
+[Omar Mohsine（联合国）] Week three is that we did a lot of validations.
+
+140
+00:08:57,400 --> 00:08:58,900
+[Omar Mohsine（联合国）] And then week seven and week eight
+
+141
+00:08:58,900 --> 00:09:01,480
+[Omar Mohsine（联合国）] is where they had to really frame their solution
+
+142
+00:09:01,480 --> 00:09:04,680
+[Omar Mohsine（联合国）] and then start building it and preparing their pitching.
+
+143
+00:09:05,980 --> 00:09:07,400
+[Omar Mohsine（联合国）] During this time, as you can see,
+
+144
+00:09:07,640 --> 00:09:10,580
+[Omar Mohsine（联合国）] they were a mixed multidisciplinary team
+
+145
+00:09:10,580 --> 00:09:12,680
+[Omar Mohsine（联合国）] from the IT, from the peacekeeping.
+
+146
+00:09:12,680 --> 00:09:13,020
+[Omar Mohsine（联合国）] Thank you very much.
+
+147
+00:09:13,040 --> 00:09:13,060
+[Omar Mohsine（联合国）] Bye.
+
+148
+00:09:13,300 --> 00:09:15,300
+[Omar Mohsine（联合国）] Again, keep in mind these people knew nothing
+
+149
+00:09:15,300 --> 00:09:17,580
+[Omar Mohsine（联合国）] about peacekeeping, knew nothing about anything
+
+150
+00:09:17,580 --> 00:09:19,320
+[Omar Mohsine（联合国）] that is related to these challenges.
+
+151
+00:09:20,020 --> 00:09:23,400
+[Omar Mohsine（联合国）] So we had to have the people who have the challenge
+
+152
+00:09:23,400 --> 00:09:24,640
+[Omar Mohsine（联合国）] available to support them.
+
+153
+00:09:24,660 --> 00:09:25,840
+[Omar Mohsine（联合国）] So there was a lot of mentoring,
+
+154
+00:09:26,080 --> 00:09:28,920
+[Omar Mohsine（联合国）] those are the great bars here.
+
+155
+00:09:29,440 --> 00:09:30,220
+[Omar Mohsine（联合国）] And then,
+
+156
+00:09:34,460 --> 00:09:36,580
+[Omar Mohsine（联合国）] this is the end.
+
+157
+00:09:39,000 --> 00:09:40,500
+[Omar Mohsine（联合国）] Yeah, sorry, this is the same slide.
+
+158
+00:09:40,680 --> 00:09:41,440
+[Omar Mohsine（联合国）] Let me go back.
+
+159
+00:09:42,420 --> 00:09:46,460
+[Omar Mohsine（联合国）] At the end, everybody enjoyed this so much
+
+160
+00:09:46,460 --> 00:09:50,160
+[Omar Mohsine（联合国）] that we had this, it was such an overwhelming experience
+
+161
+00:09:50,160 --> 00:09:53,460
+[Omar Mohsine（联合国）] for an overwhelming success for all of us,
+
+162
+00:09:53,780 --> 00:09:57,680
+[Omar Mohsine（联合国）] where created amazing connections, amazing friendship.
+
+163
+00:09:58,940 --> 00:10:03,880
+[Omar Mohsine（联合国）] Amazing a lot of people we get to discover a lot of talent like people were somewhere doing something
+
+164
+00:10:03,880 --> 00:10:08,320
+[Omar Mohsine（联合国）] But the actual talent was somewhere else to get to get people to notice that
+
+165
+00:10:08,320 --> 00:10:13,380
+[Omar Mohsine（联合国）] And then at the end we got actual solution. So here I just put five six
+
+166
+00:10:14,120 --> 00:10:19,500
+[Omar Mohsine（联合国）] Feedback from the teams and I just want to go through some of them because it was really overwhelming
+
+167
+00:10:20,860 --> 00:10:22,180
+[Omar Mohsine（联合国）] happiness that people can
+
+168
+00:10:22,800 --> 00:10:24,040
+[Omar Mohsine（联合国）] So thank you for the team.
+
+169
+00:10:24,100 --> 00:10:26,260
+[Omar Mohsine（联合国）] I'm so grateful to have participated in this program.
+
+170
+00:10:26,860 --> 00:10:28,220
+[Omar Mohsine（联合国）] The webinars, blah, blah, blah.
+
+171
+00:10:29,380 --> 00:10:31,680
+[Omar Mohsine（联合国）] They really appreciated the team support.
+
+172
+00:10:32,200 --> 00:10:34,120
+[Omar Mohsine（联合国）] Another one that was like good experience
+
+173
+00:10:34,120 --> 00:10:36,700
+[Omar Mohsine（联合国）] when people around the world meet and work in harmony.
+
+174
+00:10:37,920 --> 00:10:40,140
+[Omar Mohsine（联合国）] Third one is interesting, truly enriching experience
+
+175
+00:10:40,140 --> 00:10:41,780
+[Omar Mohsine（联合国）] that helped me grow personally and professionally.
+
+176
+00:10:42,920 --> 00:10:46,980
+[Omar Mohsine（联合国）] It was, I think at the end we asked for feedback.
+
+177
+00:10:48,000 --> 00:10:53,740
+[Omar Mohsine（联合国）] and overwhelming people enjoyed a lot the eight weeks.
+
+178
+00:10:54,240 --> 00:10:55,980
+[Omar Mohsine（联合国）] They get to meet new people,
+
+179
+00:10:56,000 --> 00:10:58,280
+[Omar Mohsine（联合国）] they get to work on something completely different
+
+180
+00:10:58,280 --> 00:11:03,460
+[Omar Mohsine（联合国）] than the day-to-day and big success.
+
+181
+00:11:04,860 --> 00:11:07,180
+[Omar Mohsine（联合国）] But the moment when now they had to pitch,
+
+182
+00:11:07,360 --> 00:11:10,100
+[Omar Mohsine（联合国）] we had the jury of high ups from the UN.
+
+183
+00:11:10,700 --> 00:11:14,320
+[Omar Mohsine（联合国）] We had to define different criteria, which we would select the winner.
+
+184
+00:11:14,700 --> 00:11:17,320
+[Omar Mohsine（联合国）] And then it was, is the solution feasible?
+
+185
+00:11:17,600 --> 00:11:18,800
+[Omar Mohsine（联合国）] Is it creative enough?
+
+186
+00:11:19,720 --> 00:11:20,920
+[Omar Mohsine（联合国）] Is it scalable?
+
+187
+00:11:21,140 --> 00:11:22,120
+[Omar Mohsine（联合国）] Is it sustainable?
+
+188
+00:11:22,860 --> 00:11:24,620
+[Omar Mohsine（联合国）] And there's our ability of the solution.
+
+189
+00:11:24,840 --> 00:11:27,120
+[Omar Mohsine（联合国）] Like would people be able to want to use it?
+
+190
+00:11:27,160 --> 00:11:28,580
+[Omar Mohsine（联合国）] So we use the platform.
+
+191
+00:11:28,700 --> 00:11:30,700
+[Omar Mohsine（联合国）] I'm just want to spend a minute promoting it.
+
+192
+00:11:30,820 --> 00:11:31,440
+[Omar Mohsine（联合国）] It's available.
+
+193
+00:11:32,000 --> 00:11:34,540
+[Omar Mohsine（联合国）] We're happy to reach out if you want to use it.
+
+194
+00:11:34,660 --> 00:11:35,740
+[Omar Mohsine（联合国）] It's called Unite Ideas.
+
+195
+00:11:35,780 --> 00:11:38,300
+[Omar Mohsine（联合国）] This is a platform that is run by the UN,
+
+196
+00:11:39,400 --> 00:11:43,580
+[Omar Mohsine（联合国）] where we use all our hackathons, anything we do,
+
+197
+00:11:43,660 --> 00:11:46,440
+[Omar Mohsine（联合国）] where we have multiple teams working together, we use it.
+
+198
+00:11:46,640 --> 00:11:49,120
+[Omar Mohsine（联合国）] And that allowed us to capture all the discussions,
+
+199
+00:11:49,380 --> 00:11:50,620
+[Omar Mohsine（联合国）] all the solutions that were there.
+
+200
+00:11:50,760 --> 00:11:51,780
+[Omar Mohsine（联合国）] Even when the teams...
+
+201
+00:11:52,300 --> 00:11:54,380
+[Omar Mohsine（联合国）] At the end, the teams, we collapsed all the teams
+
+202
+00:11:54,380 --> 00:11:56,300
+[Omar Mohsine（联合国）] and everybody went back to doing their day job.
+
+203
+00:11:56,520 --> 00:11:59,100
+[Omar Mohsine（联合国）] We kept here track of the solution, of the names.
+
+204
+00:11:59,540 --> 00:12:02,120
+[Omar Mohsine（联合国）] So it played the key role for the success.
+
+205
+00:12:03,520 --> 00:12:08,280
+[Omar Mohsine（联合国）] Here, please, if you have, get your phone, snapshot.
+
+206
+00:12:09,820 --> 00:12:11,560
+[Omar Mohsine（联合国）] Huge thanks to Daniel
+
+207
+00:12:12,100 --> 00:12:15,780
+[Omar Mohsine（联合国）] from the Inertia was coming foundations, because.
+
+208
+00:12:16,000 --> 00:12:22,560
+[Omar Mohsine（联合国）] they did a very very cool report on this specific project. They went into
+
+209
+00:12:24,320 --> 00:12:31,200
+[Omar Mohsine（联合国）] details of the successes, the failures, the best practice. So it's a super cool
+
+210
+00:12:31,200 --> 00:12:36,580
+[Omar Mohsine（联合国）] duper duper cool project report that we're very grateful for the colleagues to have worked on.
+

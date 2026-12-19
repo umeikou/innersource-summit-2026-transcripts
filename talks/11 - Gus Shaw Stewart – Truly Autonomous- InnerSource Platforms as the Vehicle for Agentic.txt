@@ -1,0 +1,410 @@
+Don't you hate it when every team
+has its own way of shipping software?
+Now, what we see in the community
+is software factories being created
+and popping up everywhere,
+and software factories are a set of steps,
+tools, and agents that take a change
+from ticket all the way through to production.
+Most organizations are running several of these,
+but nobody has the full picture, which
+is why today I want to talk about how
+to become truly autonomous using software factories,
+but why InnerSource platforms are absolutely
+essential to this.
+So how, as the title shows, how InnerSource platforms have
+become the vehicle.
+for agentic organizations.
+I am Gus Shaw-Stewart.
+I'm a strategic solution engineer at Port.
+And what we want to cover today is
+what is an in-source platform, and how can we build one,
+and why is it useful, and what problem does it solve?
+And then why is it hard to scale a software factory
+without an InnerSource platform?
+So we'll talk about what a software factory is
+and then why this symbiotic relationship
+is so important between these two things.
+And then do a demonstration of this
+and how we can build these software factories at Skype.
+So one of the problems that InnerSource has always faced is when we are trying to understand
+what is out there, sometimes it's just not clear. So we've got a ton of scattered resources,
+there's chaos, we don't know who owns which.
+service, which GitHub repository or which cloud resources patterns are undocumented.
+They're not maintained.
+They're left behind.
+If you're a large enterprise or any scaling company trying to keep on top of this, you
+want to make sure that.
+Everyone is singing from the same hymn sheet,
+but it's very difficult to do that, particularly
+as you're scaling and to keep things up to scratch.
+And this is something we've always faced
+when trying to InnerSource.
+And the same with governance, making sure
+that we're making everything discoverable,
+but governing in the right way, trying to remove these silos.
+So all of this we see when we're building out
+and truly inner sourcing.
+enterprise or in a sourcing company.
+And as I said, hard to maintain even when you're using AI.
+And there's a sense that currently it feels a bit like,
+and I had one large company say this,
+that it feels a bit we've given everybody in the company
+a power drill, and they're just drilling holes in walls.
+And that power drill, of course, is AI.
+So we want to be able to formalize this,
+control this, without reducing people's ability.
+And so this is why having an InnerSource platform
+is so important to doing that, and we'll
+talk more about that shortly.
+So what is an InnerSource Platform?
+So it is a place.
+that brings all your resources and makes the governance side
+of them visible and executable.
+So we can work on them.
+We know ownership.
+We can see architecture.
+They're easy to discover.
+We remove duplicates.
+We have an audit trail of everything that is run on it.
+So it's not just your GitHub organization
+with all your repositories.
+It is your entire estate.
+So it is your GitHub repositories.
+It's what cloud resources those use,
+what databases those use, the most recent deployments.
+So understanding the entire estate, your entire context
+there.
+And so once you have that information,
+we can then understand, we can create workflows on that.
+We've got visibility, discoverability,
+and it's a great place to start insourcing.
+We'll look at that shortly.
+Now, what is a software factory?
+A software factory is something that,
+it's a term that's coming up a lot at the moment.
+So it is a loop that takes a work item
+and uses agents at each step of the SDLC
+to plan, design, build, test, maintain,
+and obviously deploy, and keep this loop going and...
+learn all the time, but it's really hard to scale this.
+Now, this Software Factory is a new concept.
+This is the Software Factory from Anthropic,
+the diagram from Anthropic.
+Previously, when we were giving these AI tools,
+all the coding tools are so powerful,
+but they were just helping with this build phase in here.
+And these other steps were still taking a long time.
+So the Software Factory.
+allowed us to move much quicker in this loop.
+But the problem was scaling this,
+because, yes, we could get one team working at SoftwareFact
+in, that's fine, but how do we scale this
+across an entire organization?
+And this is why a software factory
+without an InnerSource platform is very chaotic at scale.
+It's very difficult to formalize it.
+It's difficult to stay in control.
+But an InnerSource platform with our software factory
+is a brilliant framework, but it's very hard to maintain.
+And we all have seen the graveyard of,
+we've got all these resources out there,
+but we aren't maintaining.
+We aren't keeping them up to the company standards.
+Maybe you've got a central engineer.
+So one bank, I'll give you an example.
+One bank have central engineering standards.
+They started their inner sourcing journey.
+They merged with another company,
+had thousands of repositories come through,
+and then they weren't able to get all of these
+up to standards.
+So they wanted to find an autonomous way
+to get these new repositories,
+these legacy repositories that they've just.
+ingested and get them up to the standards, but it was very difficult to to do.
+And so this is where bringing your InnerSource platform
+and your software factory together provides you with a scalable, autonomous
+way to maintain, build features, govern
+your resources.
+across your entire organization.
+And so that's what we're going to be looking at today
+in our demonstration.
+And what we want is a foundation.
+So we want to be able to have a place that
+has all of your resources.
+So yes, your GitHub, GitLab, Azure DevOps repositories,
+but also all of your.
+other resources from AWS, from Azure, from PagerDuty,
+from Argo CD.
+So having all of these in one place
+and any custom integrations
+and creating a central data lake
+which shows all my services,
+which shows all of their dependencies,
+all of their ownership.
+What databases are those using?
+Is it part of a microservice architecture?
+Is it part of, is that?
+and what incidents happened recently.
+And so we need to understand this full estate.
+And once we have that, that provides the foundation
+for this InnerSource platform.
+And we can run improved developer experience on that.
+So they can discover everything they want.
+They can create workflows on top of this platform.
+And they can see ownership.
+They can see enforce standards, make sure that, you know,
+across your estate, your, for example,
+your services are production ready
+or they are passing the security thresholds.
+We can measure all of this.
+And then the second thing,
+we can also use this foundation for your software factory.
+And so starting to build this loop
+at scale in a consistent way.
+And so that's what we're going to look at next.
+So the first thing I want to show you
+is I'm going to start with the InnerSource platform,
+and then we're going to move to the Software Factory.
+So I'm using port here to build this InnerSource platform.
+And you can see what we've built there
+and how you can understand your estate from there
+and then build on top of that.
+So this is port and this is a list of all of your services across your estate and it is dynamic.
+So if Tom, for example, came here, he would see a different list of services because he's in a
+team. So however you have your
+role-based access. However you do things in your company, we can map that to port and then show
+exactly how that is built. And what we can do is then see all of your services
+and all of the important metadata about that service. So the language, the type, the life cycle.
+the GitHub URL, the health of the repository,
+which team owns that service, and all of this information,
+any Slack channels if we need.
+So imagine I'm a developer.
+I'm working on this for the first time.
+I don't know any of this.
+I can then, because we're intersourcing properly,
+I can then find all this information straight away.
+And I can also see all
+of the related entities, so not only information about the service or repository, but also
+all of the wider information as well. So you can see here that this service is part of a micro
+service architecture, and we've got the wish list service here, and it's associated to the front end
+service, and also the order service and shipping service.
+And then we can see all of the associated cloud resources,
+the GitHub teams that related, any APIs,
+PagerDuty services.
+So we get the full understanding of your entire estate.
+And so you can extrapolate this across your entire organization,
+your entire business.
+So suddenly, we know what's out there.
+And so with Port, we can do this.
+in real time.
+And so I want to show you how we can build this.
+And then next, we'll move on to how we can then
+build a software factory on top of that.
+So we can build your estate.
+We can create things like scorecards
+to show what good looks like.
+So I can look at production readiness, for example.
+So we can see this is basic and not the gold tier.
+And we
+we can create different rules, dynamic rules,
+that are gonna represent what you want
+across your estate to achieve.
+Now, how do we build this?
+We can do this by, there's a couple of ways.
+So first of all, we need to ingest the metadata
+from all of your different resources.
+So whether that's from your GitHub, your Argo CD,
+your Azure, AWS, Terraform, PagerDuty,
+we can ingest the resource metadata from all of these
+into this single data lake
+and then build your custom data model,
+whatever that looks like.
+If you have any custom integrations,
+so for example, one company we work for is a well,
+or we work with is a well-known,
+Chicken chain in the chicken restaurant chain in the uk and you occasionally would have a cheeky one of those
+so you'll if you're from the uk, you'll know what I mean and the
+Chain ingests all of their chicken stock levels into port and that's part of their InnerSource
+So they just need to know absolutely everything and make it all discoverable all in one place
+And so they have that
+And then what they can do is build a custom data model
+that represents their estate.
+So for example, here, we have the service.
+And the service is related to your cloud resources.
+And maybe you have a concept of an application,
+and you can create that import as well.
+So you can build your custom data model.
+Every company.
+is slightly different, how they define a service,
+how they define an application, what their estate looks like.
+And so we need to be as flexible as that.
+And so Port can provide that custom data model,
+and then you just ingest the data
+and map the data to what we call Blueprints.
+So this is how we can build your InnerSource foundation.
+and how everything then becomes discoverable
+and you can build your and represent your estate import.
+So this is the InnerSource foundation.
+Once we have that, now what we want to be able to do
+is make the most of software factories
+and building your...
+AI SDLC. So how can we marry the two? Now, this foundation provides the, it's the, this is the
+foundation for your software factory. So the next thing I want to show you is how we can build
+a software factory on top of this. So if we go, let's look at what we want to achieve. So the end
+goal is we want to create a software factory line.
+So a feature delivery line that will take work items
+from each stage of the SDLC.
+So from the intake, the plan phase, the build phase,
+review the change and ship.
+And you can see under each column, we have work items.
+So these might be JIRA tickets.
+And at each stage, we have...
+a different workflow that a agentic workflow for each stage of our software factory.
+And so, for example, the intake phase here, or we can see we create an agentic workflow
+that then collects context from our context lake,
+uses an agent to classify the task.
+and then updates the work item.
+Similarly, the next step would be,
+if we go back to our factory line here,
+the next step would to run the plan phase.
+And again, if you want to build an effective plan
+in your factory line, really importantly,
+you need to have a understanding of your context.
+So if we're building a PRD, for example,
+I'll show you here, because this is a nice example.
+If I want to draft it autonomously at scale
+in a centralized way that all your teams can use,
+then we can create a factory line like this one.
+I'll show you in just a second here.
+It will collect the context from the context lake.
+So we've created this InnerSource context lake
+that tells us ownership, that tells us everything
+we need to know about that service,
+all of the related resources, gives us the full blast radius
+if we're remediating an incident, gives us
+all of that information so we can collect that context.
+We can then pass that to our agent that drafts our PRD.
+And maybe that's a code agent, maybe that's a class agent,
+wherever you're building your software factory.
+We then pass that to the next step of our workflow
+here, which is using an agent to draft the tech spec.
+And then we do a risk analysis.
+is that can this be fixed by a coding agent?
+And then we pass that to the developer.
+So this is how we can start to build our software factory
+on top of our InnerSource context.
+So this being able to understand your estate
+is absolutely essential to running
+an effective software factory at scale.
+So they rely on one another.
+Now, the final thing I want to show you
+is how we can then not only manage our resources
+like repositories and understand all of our cloud resources
+and how they all relate to one another, but also our agents.
+So we want to control.
+At the moment, it feels like the Wild West.
+And again, this.
+it feeds back into InnerSource principles.
+We don't know what keeps up CTOs and leaders at the moment,
+is we don't know what agents are out there.
+People are just creating agents.
+And I mentioned that having a power drill,
+they're just creating agents.
+We don't know they do.
+Are they important?
+How powerful are they?
+And we don't have oversight and control.
+Whereas what we can do, again, part of this InnerSource
+portal.
+is we can create an agent registry
+and have only approved agents in there.
+So for example, the test generator agent.
+You can see that this is a,
+which team owns this agent, the monthly cost,
+where it was created.
+So this is an Azure agent,
+but maybe you can bring in your Claude agents as well.
+We can see the risk tier.
+Has it been approved?
+What MCPs is it using?
+What tools is it using?
+What skills?
+So we're in a sourcing our agents as well,
+understanding what's out there.
+And then not only that,
+we are able to measure what good looks like as well.
+So what is a good agent?
+So we're in control of these agents.
+We're governing them.
+We're making sure that they're gold standard,
+that people aren't just creating agents
+and doing whatever they like.
+And then these agents, we're able to use them
+in our software factory.
+And they can dip into the context
+and enrich any workflows that they have.
+So we can build this agent control center.
+And if you want to create a new agent,
+you have to follow a golden path to be able to do that.
+So if I want to change log summarizer,
+can give the purpose.
+I have to give an owning team.
+I can only choose from an approved platform,
+centrally, data classification, and approve the budget
+and so on, and access as well what skills and tools
+MCPs can be used.
+So this, and we can do the same with skills in there as well.
+What this then leads to.
+is we have an understanding of all our agents.
+We have an understanding of our entire estate.
+We then can run our factory lines.
+We can create institutional knowledge after every run.
+We can bring that institutional knowledge
+and store that as in a source context.
+So for example, imagine I ran a factory line going back
+to this example of.
+a new feature, when we had a learning that we were working on a microservice architecture,
+and instead of every single time the agents having to re-understand the architecture and
+there's some strange legacy hiccups that they have to navigate, we store that after each
+run.
+or if every time we have a bug, we store the learning.
+that bug with institutional knowledge and save that in markdown files. So this is how we can start
+to build out your estate and do it at scale with the software factory. Now the final thing I want
+to show you before we move on to some questions is we can then start to govern.
+these agents in this software factory. So what agents are over budget?
+What risky agents do we have? What risky skills?
+What agents are out there that haven't been approved? Or
+show me the agents over budget. Show me outdated skills.
+We can then measure quality. So what is the change failure rate of
+software factory across our InnerSource estate.
+What is the percentage of PRDs approved?
+And we can see that it's pretty good.
+We've got a nice factory line.
+And because we're providing the context, and we've enriched it,
+and we've InnerSourced correctly,
+and we've brought all this information into one place,
+the PRD percentage is pretty good.
+But the percentage of code accepted isn't that great.
+And
+So why is that?
+And so how can we improve that?
+So we're getting an evaluation here
+that we can constantly improve our Software Factory workflows
+and, again, using that context that we have created
+on our InnerSource platform.
+And so for your leadership, for example, in the end,
+it's interesting for them how many autonomous features have been shipped by agents alone.
+And so if you've got a lot, if you've got an expansive estate and you're doing things
+like updating legacy tools, and we talked about InnerSource, how there's a graveyard
+of old tools that haven't been updated and no one's managing them and no one wants to
+Wouldn't it be nice if we could make a controlled AI SDLC
+software factory that, to the company standards,
+updated these, kept these relevant,
+made sure we weren't making duplications,
+and brought them under control?
+So this is why we need the InnerSource platform,
+and this is why we needed the.
+and the software factory on top of that.
+And we want them in one place, working together.

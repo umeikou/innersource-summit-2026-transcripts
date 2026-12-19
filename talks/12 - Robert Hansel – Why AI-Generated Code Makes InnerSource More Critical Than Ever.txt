@@ -1,0 +1,374 @@
+I'm Robert.
+As already explained, I'm going to talk a little bit
+about AI-generated code and the effects it has on InnerSource.
+Just in addition to what was already said,
+so I'm part of the open source and InnerSource program office
+at Bosch, mainly focusing on InnerSource together
+with Georg and a couple of other colleagues.
+and there I'm working on data engineering, data analytics, tasks and automations and these kind of
+things. So let's jump quickly into the topic already. So let's have a short look into the
+past, how it was done up until now or until like a couple of years ago. So what we had is like we
+had organizations, right?
+So we had...
+smaller organizations, and we had bigger organizations.
+Bosch was slightly on the bigger end of organizations.
+And everybody was part of this organization
+and happily sharing like this golden path
+in InnerSource, working together.
+And that was pretty awesome.
+But in reality, it really was not that easy.
+At least not for the bigger companies,
+because they are separated into different entities,
+sometimes legal entities,
+like for a multinational company like Bosch,
+it's pretty big,
+because we are operative in a lot of countries.
+And so we have, even within the same countries,
+we have a lot of different legal entities.
+And...
+working together is not as seamless as it might look
+from the outside.
+And you could think, okay,
+but if you have a shared goal, wouldn't it make sense?
+And, but what we would see in reality more often than not
+is that people just stick to their silos.
+So they have their things they're working on.
+many times they actually do it over and over and over again.
+So they don't know each other and what they're working on.
+And so like you have, I don't know,
+a hundred plus auth providers written in the same language
+for the same, essentially for the same company group.
+And everybody does it in isolation.
+And then you have maybe a couple of units
+which collaborate on one repository.
+And it is even further complicated than that,
+because those units are usually also further divided
+into smaller sub-pieces.
+And so they have their divisions, departments, teams,
+whatsoever.
+And if you look closer to that, they are also not all sharing,
+even within the same entity.
+So they have there three times the out-provider
+within this area, for example.
+But some of them are actually using InnerSource, and some of them are just using it to publish their work and show it,
+and then nobody else is contributing, and in other areas they already have some form of contribution across maybe even legal entities going on.
+And so you can see the overall picture was already quite complicated.
+So you had, like,
+all of these different units, you had in the units,
+you had dedicated teams for certain topics
+and then they are not all working perfectly together.
+But the question is in some areas,
+we actually see that there is collaboration going on
+that companies are doing in InnerSource, right?
+And then we also in the recent years,
+we have seen a huge number of companies
+picking up in InnerSource as well.
+So it gained importance and the question is, okay, but why is that?
+Even if it is complicated, why are people doing that?
+So why do they do InnerSource audit in the past?
+To put it super simply, you could say, okay, on the company side,
+you want to maximize your value by spending as less as possible.
+And then on the individual side, you could say, OK,
+maybe some of the developers are pretty lazy.
+So they want to achieve the maximum output with less effort
+they have to put in.
+But it's actually more nuanced than that.
+So if we look at the company side,
+the thing they want to do essentially
+is they want to reduce waste.
+And that is, so we have a.
+Dedicated budget or like a kept budget. So we have a maximum amount of hours people can spend on a project
+And if they all spend their timely budgets on their individual repository
+They they can't achieve
+So many things so they are really limited by that
+while they could also work together on the same thing and
+Save their time budget
+and work then on other things.
+Or they could spend the same amount,
+but just build bigger, make more happen.
+And that is one of the huge drivers behind that.
+With that comes also this idea of gaining speed.
+So we want to be faster into delivering products
+into the market from a company perspective.
+Same scenario here, if all of them doing that alone,
+that takes time, they have to reinvent the wheel
+many times and so, but if there's Innosauce
+and you can start using the stuff,
+you only have to go so far, right?
+So if you already have like all of your commodity components
+like...
+encryption stuff, authentication stuff, maybe a library which is like already brand compliant
+from the visuals of it for your UI and these kind of things. And you only have then to add
+the specific portion which is actually needed for your product, for your idea, for your internal
+service whatsoever. You essentially gain speed by just don't have to invest a lot of time of
+developing the whole thing from scratch.
+Then there's another aspect of it, which is quality.
+We want to deliver high-quality products from a company.
+So we don't, as a company, we don't like to be put in on,
+like, public display for having poor-quality products.
+And so if everybody is individually looking at their stuff...
+There's only so much you can spot, but if you do it together, there are more eyes on
+the code.
+It doesn't necessarily mean to actually have more reviewers.
+That is maybe not always the case in InnerSource, but if you have more exposure to the world,
+more people are using it, they figure out, okay, certain things are not working.
+They get feedback, these kinds of things.
+And so the broader your
+The area is where you are exposed to either internally your company or even outside products.
+If you think about open source, the higher the chances are that bugs are being reported,
+being seen, and then also hopefully being fixed.
+And of course, companies want to have innovation, right?
+So innovative products, that is what at the end of the day generates value.
+Thank you.
+for the company and innovation can happen with you being alone in your dark room and
+thinking about stuff, but usually it really like is sparked by connections, by talking
+to other people, by having a network you can work with and these kinds of things.
+and InnerSource gives you this possibility to...
+pretty much expand your network beyond your daily business.
+And this is like, for people like me,
+I have a huge network and that is only because of InnerSource
+inside of the company.
+I would have never achieved this level of networking
+if I wouldn't have been engaged in InnerSource.
+And then on the personal level, we also have some things.
+So people want to learn, right?
+So they want to.
+see especially if you're new to the company you want to see okay how are they doing things so
+there's always slightly something different different infrastructure different procedures
+different whatever so that is one motivation but you also maybe want to learn from people like how
+are they doing specific things in code so how did they design the algorithm how did they cover this
+things.
+And then once you reach a certain level of expertise and craftsmanship, you also want
+to share, right?
+So you want to show how good you are.
+Maybe you want to share because you want to make the life of the fellow colleague easier.
+Sometimes you want to share, because you are just annoyed because you got the third question
+in a row, the same question from another colleague, and it's just, yeah, instead of answering
+it, I can just point you there and you can go there and learn.
+Um
+many of us also want to reuse things. So I personally, I always look first, okay,
+how can I like, what is there in the open source area? What is there in InnerSource?
+So I don't have to write everything from scratch that is like doing the commodity stuff over and
+over again is not what brings me into the office in the morning. I want to do the fun parts of that.
+And obviously, we also want to ship products, right?
+So we want to get stuff out to our customers,
+either being that internal colleagues, other service units,
+whatever, or being external real products.
+But now, let's have a look at how that looks today,
+and we'll probably also look tomorrow.
+So we have a bunch of new colleagues.
+And they are called Claude, Gemini, GitHub Copilot.
+You know them.
+They are not humans.
+Nowadays, they are aliens.
+And they started to pop up in our organization.
+And you can already see there's quite some of them.
+It depends really on how the adoption is in the organization.
+And they are all belonging to different providers.
+So you rarely, I don't know, maybe if you're a smaller company, but in
+bigger companies, you see multiple of them.
+So you don't only use Anthropic.
+You don't only use OpenAI, you use both or you use also like Google services.
+So it really depends.
+And so you can see there's like
+Some users who are starting out with maybe one agent or one
+provider using.
+But then you also have the really early adopters
+who are already kind of surrounded by agents
+and really have a team of agents working for them,
+instead of in the past maybe a team of humans.
+And so they already started contributing to our code.
+Um, and in some cases also even to, to InnerSource code just by
+people using the technology.
+Um, and so the question is, okay, but, and then it's actually something
+which like I was also approached by, by certain people is kind of like this
+question, okay, but now if, if producing in quotes code is so cheap, um, I
+think we can discuss that if that really is the case, um, if we
+If that is so cheap, why should I share?
+Why should I go through all the hassle of like talking to people, like having
+aligned strategies and these kind of things, if I could just like build my
+150th house provider myself and I have it under full control and, but the
+still motivation, the same motivations are still there.
+So for example, you, you still from a company perspective, you want to reduce waste.
+And now all of a sudden, you don't only have like this time budget per developer.
+Now you have this token budget.
+And so the same rule applies here as well.
+So you could spend all your tokens individually on your small projects, but
+if you go and combine them together, you could save a bunch, right?
+So, so like have a hundred developers spending the tokens on the same thing
+again, or having like.
+all of them spending only a tiny fraction of their token
+on the thing.
+And then they could reuse the others for other work,
+or they could really save it.
+So that's already kind of like the same thing.
+If you look at speed, a thing an agent doesn't have to develop
+It's already faster than if.
+it has to develop it, right?
+So the same rule applies.
+The same for you, right?
+If you have to go through the thought process of, OK,
+how am I going to design that thing,
+how I'm going to tell my agent how to do that,
+how I'm going review that, that is already taken care of
+because there is this one library which
+could be used, quality assured, and everything else,
+you are still faster.
+Quality, quality is interesting.
+We've already heard that people are like overwhelmed
+with pull requests and these kinds of things.
+That is true.
+And within InnerSource,
+you don't necessarily get more reviewers.
+So it's really hard to get more people
+becoming into this maintainer role and helping you out.
+But what I've seen through all of my career also in Innosauce is that some of the most strict quality rules were applied to Innosauce projects.
+So when I started out, I got to know Georg and I was introduced to his Innosauce project and he introduced me to CI-CD and to unit tests, integration tests, system testing.
+uh, linting and, and all these kinds of things, which like was great, right.
+And then he explained essentially why you need that in such an open culture,
+because you essentially can't easily trust the code others are providing.
+And I mean, you still look through the code, but you want to make this, this
+way of, or like this, this period where you get the contribution.
+to where it's actually worth looking into,
+you want to make that like for the one who's contributing
+pretty seamless.
+And so the more tools and stuff you give them
+to actually check their work before it actually reaches you,
+that makes total sense.
+And that is really prominent in Innosauce projects,
+at least in the good ones.
+So you have proper testing, you have regression testing,
+you have CI, CD, you have...
+linting and whatnot, right, so different things and that is already kind of like
+the first step you need to go through and if you have that and the agent has
+to go through the same thing that means there's already a higher level of
+quality. So still true. Innovation, innovation is still necessary. That's an
+interesting part because
+that's a personal opinion. I don't think that, I mean, agents or like gen.ai coding enables you
+to quickly try out ideas rapidly, right, and figure out if that is working or if that is not
+working at all. So currently you see a lot of new services popping up and these kind of things,
+but in my view, that is not really groundbreaking.
+long-term innovation, I would call it,
+because it is lacking this essential human interconnection
+you need to have to really get into the nitty-gritty of it,
+think something through with your colleagues
+or like-minded people and these kinds of things.
+So that is still super critical,
+and I think we need to find ways to strengthen that.
+Yeah, learning, still.
+You might not want to read the code anymore
+of another project, how it was done,
+but you sure want to learn how they did manage, right?
+How do their MCP servers look like?
+How do...
+their skills and agent definitions look like.
+How is their setup working that they really can use
+Gen.ai for a product?
+So how do they ensure that the quality is there?
+Because the tools have gotten better over time,
+but it's not so that out of the box,
+you can easily say, yeah, that is right.
+I just like have my three lines prompt
+and I get the finished product by the end of the day.
+So learning these kind of things and then sharing these kind of things,
+that is still important, right?
+So speaking of sharing, you now start seeing that people are sharing their skills
+and agents and tools and whatever,
+or they are coming up with smaller command line applications,
+which makes it easy for an agent to interact with some proprietary systems
+and these kind of things.
+So that is still very essential.
+Reuse. Same thing. So if you don't have to spend your personal, right, so like many companies
+you have a limit on what you can spend on an AI. And if you don't
+have to spend all of that because you can reuse stuff, that is also helping you out.
+So there's a benefit in it for you as well.
+And at the end of the day, if you can, instead of like telling an agent for
+three or four times, how you want to have a certain thing and the quality
+is still not fitting, but if you already have a library you can take in, which
+is already proven, which has like 10 years record of being production quality
+and people taking care of it, and you might already be somewhat involved,
+that actually enables you to ship products.
+Um, but I mean, the, the toothpaste is out of the tube, right?
+So you can't go back and say, um, okay, maybe let's remove the agents again and
+go back to the old good old days, but not as good as I showed before, but how do
+we like deal with that and how do we move forward?
+So one of the first things I guess we need to do is like.
+in at least in larger organizations like Bosch, we have frameworks for InnerSource.
+So there's certain things you need to take care of from legal perspective, from certain other
+perspectives. And this needs to be in a format that the agents can read it and act on it, right?
+So they are essentially performing the InnerSource contributions for the people.
+So, there needs to be a way to have that accessible to them.
+We also, as Ospo, want to maybe provide specific skills for InnerSource.
+So, or making sure that the stuff you are doing is actually,
+you can actually put under an InnerSource license, for example, and then share with the company.
+or that's kind of like...
+you have certain things which are required in your repository,
+which make it an InnerSource repository,
+though these kind of things also need to be done.
+Then we might also be able to do a couple of things.
+thinking about, or should think about,
+how can we get all the wealth of knowledge, which is already
+there in our InnerSource communities
+inside our companies, into those agents so that they,
+like I'm typing down here, I want
+to have this auth provider in Go.
+And instead of happily saying, yeah,
+let me develop that for you, it would actually
+point me to the already existing one.
+in InnerSource and say, yeah, that is already taking you 89%
+there, and I could do the remaining 2% for you,
+and why aren't we contributing?
+And then we also might need to give them
+a slight, nice, forceful direction towards InnerSource.
+So that...
+And an agent can also suggest to make something in a source.
+So if, depending on the setup you have,
+but many companies have like central AI gateways,
+which is essentially kind of like this one tunnel
+where every request to all your LLM providers go through.
+And somebody could actually look at what is happening there.
+And that is a pretty fascinating and new time to be in
+because in the past, the developers...
+could just talk to each other and then just
+have it in their minds.
+And you would never figure out, OK,
+there's already 100 people working on the same thing again.
+But today you can, or you could if you make it right.
+And then you could act on that.
+So you could make sure that people would maybe
+do more in InnerSource.
+So
+And while we have a couple of people in there,
+which like the ones with the hoodies,
+which are like the engineers who are already
+pretty capable of using agents and stuff like that,
+we still need to look out for them
+because I would say engineers are pretty social creatures,
+but...
+they have a tendency to move into technology
+and maybe use it too much.
+And so we need to make sure
+that they still have the human connections.
+But at the same time, we also see all the others
+which are now being able to write code or produce code
+which they were not able before.
+And we need to see how can we integrate them,
+because they would also benefit from sharing
+via InnerSource, but they're not necessarily
+know about the intricacies of how code is done inside
+of the company, like what needs to be involved in sharing
+on these kind of things.
+So that's also, on our end, a huge opportunity
+to actually move them into the InnerSource community
+and let them participate.
+Yeah, so I'm closing in on the end.
+As I said, I'm a data engineer.
+I'm also a data analyst,
+so I have some fun stats for you at the end.
+If you would have counted in this presentation,
+you would have seen that I showed more than 10,000 humans
+on the single slides, so the small figures.
+89 repositories, out of which were 25 InnerSource,
+not a bad split, I would say.
+Three legal entities, 11 departments,
+and more than 150 agents.

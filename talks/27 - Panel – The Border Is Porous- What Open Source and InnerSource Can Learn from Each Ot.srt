@@ -1,0 +1,2816 @@
+1
+00:00:05,500 --> 00:00:06,320
+[Rob Moffat（FINOS）] My name's Rob Moffat.
+
+2
+00:00:06,760 --> 00:00:10,840
+[Rob Moffat（FINOS）] I work for FINOS, which is part of the Linux Foundation.
+
+3
+00:00:10,860 --> 00:00:13,500
+[Rob Moffat（FINOS）] We deal with financial or open source software.
+
+4
+00:00:15,340 --> 00:00:17,820
+[Rob Moffat（FINOS）] And so this is going to be a very finance.
+
+5
+00:00:18,700 --> 00:00:23,640
+[Rob Moffat（FINOS）] angled discussion about open source and InnerSource and everything else in between.
+
+6
+00:00:24,360 --> 00:00:29,240
+[Rob Moffat（FINOS）] So I'm going to leave it up to my colleagues here to give their own introductions.
+
+7
+00:00:29,480 --> 00:00:30,640
+[Rob Moffat（FINOS）] Mark, do you want to go first?
+
+8
+00:00:30,960 --> 00:00:31,280
+[未确认嘉宾（少量发言）] Say hello.
+
+9
+00:00:31,920 --> 00:00:32,180
+[Mark（TD Bank）] Sure.
+
+10
+00:00:32,180 --> 00:00:36,800
+[Mark（TD Bank）] So Mark, head up the open source program office here at TD Bank.
+
+11
+00:00:37,300 --> 00:00:42,800
+[Mark（TD Bank）] And I'd like to remind everyone, I think we're the fifth largest bank in North America now,
+
+12
+00:00:42,860 --> 00:00:48,460
+[Mark（TD Bank）] might be fifth or sixth, we go back and forth. And I've been in the role about two years.
+
+13
+00:00:49,260 --> 00:00:55,880
+[Mark（TD Bank）] And the way I describe my role is I help the bank get the most out of open source. And so we've
+
+14
+00:00:55,880 --> 00:00:58,780
+[Mark（TD Bank）] and very active in the past two years.
+
+15
+00:01:00,000 --> 00:01:17,980
+[Mark（TD Bank）] You know, I don't want to say starting from scratch, but, you know, really starting from like very small steps. So doing lots of contributions now able to, you know, take part in a lot of conferences, lots of memberships, even contributing.
+
+16
+00:01:19,600 --> 00:01:23,540
+[Mark（TD Bank）] to the open science world with regards to quantum computing and stuff like that.
+
+17
+00:01:23,780 --> 00:01:27,300
+[Mark（TD Bank）] So lots of cool things happening, but still, you know, very early on,
+
+18
+00:01:27,320 --> 00:01:30,880
+[Mark（TD Bank）] but we've been able to do a lot in the past year or two.
+
+19
+00:01:33,260 --> 00:01:34,820
+[Mark（TD Bank）] You know, pass it to Peter.
+
+20
+00:01:35,400 --> 00:01:37,300
+[Peter Smolich（Morgan Stanley）] Hey, my name is Peter Smolich.
+
+21
+00:01:37,440 --> 00:01:39,220
+[Peter Smolich（Morgan Stanley）] I'm a Distribution Engineer at Morgan Stanley,
+
+22
+00:01:39,280 --> 00:01:42,640
+[Peter Smolich（Morgan Stanley）] focusing on Microsoft.NET technologies,
+
+23
+00:01:42,960 --> 00:01:44,380
+[Peter Smolich（Morgan Stanley）] but also on quantum and
+
+24
+00:01:44,380 --> 00:01:46,640
+[Peter Smolich（Morgan Stanley）] spatial computing and other emerging technologies.
+
+25
+00:01:47,600 --> 00:01:50,360
+[Peter Smolich（Morgan Stanley）] But I'm also one of the ambassadors for FINOS.
+
+26
+00:01:50,360 --> 00:01:52,440
+[Peter Smolich（Morgan Stanley）] One of the...
+
+27
+00:01:52,600 --> 00:01:57,560
+[Peter Smolich（Morgan Stanley）] SIG leaders, I'm leading the open source readiness, the emerging technologies SIG,
+
+28
+00:01:57,640 --> 00:02:03,540
+[Peter Smolich（Morgan Stanley）] the InnerSource SIG, I'm co-leading and I am also co-leading the distinguished engineering
+
+29
+00:02:03,540 --> 00:02:09,720
+[Peter Smolich（Morgan Stanley）] SIG inside SIG stands for special interest groups, but I'm also the chair of the oversight
+
+30
+00:02:09,720 --> 00:02:14,820
+[Peter Smolich（Morgan Stanley）] committee for FINOS and I'm also on the board of FINOS. I'm a very FINOS SIG person.
+
+31
+00:02:16,000 --> 00:02:27,360
+[Peter Smolich（Morgan Stanley）] and I'm giving it to us but oh but so t-shirts and mugs and stickers yes yes yes yes I have my own
+
+32
+00:02:27,360 --> 00:02:33,120
+[Peter Smolich（Morgan Stanley）] clothing brands and my own clothing brand and everything yes if you search for it you will find
+
+33
+00:02:33,120 --> 00:02:35,540
+[Mark（TD Bank）] it sorry you forgot that I just want to mention that
+
+34
+00:02:35,900 --> 00:02:45,040
+[Elspeth Minty（RBC Capital Markets）] Next time we do a panel session, I'm not going after Peter because I always feel like
+
+35
+00:02:45,040 --> 00:02:49,380
+[Elspeth Minty（RBC Capital Markets）] a bit of an underachiever after listening to everything we have to say.
+
+36
+00:02:50,920 --> 00:02:56,280
+[Elspeth Minty（RBC Capital Markets）] So my name is Elspeth Minty, I'm a Managing Director at RBC Capital Markets.
+
+37
+00:02:57,600 --> 00:03:18,000
+[Elspeth Minty（RBC Capital Markets）] I have a number of different roles, but I think the relevant ones for this are part of the architecture group where we're looking to kind of encourage development of shared components and reuse and in InnerSource is absolutely at the core of this.
+
+38
+00:03:18,500 --> 00:03:26,500
+[Elspeth Minty（RBC Capital Markets）] I've also been involved in FINOS for a number of years and I'm part of the Technical Oversight Committee as well.
+
+39
+00:03:28,920 --> 00:03:32,780
+[Rob Moffat（FINOS）] Great introductions guys. Yes, and so...
+
+40
+00:03:33,100 --> 00:03:35,060
+[Rob Moffat（FINOS）] We have a fifth person, Mimi Flynn,
+
+41
+00:03:35,460 --> 00:03:37,940
+[Rob Moffat（FINOS）] who unfortunately is sick today and couldn't make it,
+
+42
+00:03:38,140 --> 00:03:42,100
+[Rob Moffat（FINOS）] but she works in the open source program office
+
+43
+00:03:42,100 --> 00:03:45,280
+[Rob Moffat（FINOS）] at Morgan Stanley, so she's a colleague of Peter's.
+
+44
+00:03:45,380 --> 00:03:47,160
+[Rob Moffat（FINOS）] Unfortunately, yes, she couldn't make it
+
+45
+00:03:47,160 --> 00:03:48,680
+[Rob Moffat（FINOS）] which is a bit of a shame.
+
+46
+00:03:49,840 --> 00:03:53,200
+[Rob Moffat（FINOS）] But yes, as my panel have been suggesting,
+
+47
+00:03:53,880 --> 00:03:54,480
+[未确认嘉宾（少量发言）] we are...
+
+48
+00:03:55,100 --> 00:03:58,620
+[Rob Moffat（FINOS）] We work on, you know, we meet fairly frequently
+
+49
+00:03:58,620 --> 00:04:01,100
+[Rob Moffat（FINOS）] for open source readiness at FINOS.
+
+50
+00:04:02,260 --> 00:04:03,900
+[Rob Moffat（FINOS）] This is our website.
+
+51
+00:04:04,680 --> 00:04:07,500
+[Rob Moffat（FINOS）] We spent quite some effort a few years ago
+
+52
+00:04:07,500 --> 00:04:08,840
+[Rob Moffat（FINOS）] putting this together,
+
+53
+00:04:09,220 --> 00:04:11,960
+[Rob Moffat（FINOS）] detailing really the issues around open source
+
+54
+00:04:11,960 --> 00:04:14,760
+[Rob Moffat（FINOS）] and InnerSource for the finance community,
+
+55
+00:04:14,980 --> 00:04:16,220
+[Rob Moffat（FINOS）] for regulated industries.
+
+56
+00:04:17,140 --> 00:04:18,020
+[Rob Moffat（FINOS）] And so,
+
+57
+00:04:18,400 --> 00:04:34,740
+[Rob Moffat（FINOS）] As a result of doing that, we've been sort of we've been going to the first conferences and talking about these issues over the last couple of years, and we got invited to come and do a similar thing within a source today so I hope this lands for people and I'm kind of interested in the comments to see.
+
+58
+00:04:35,500 --> 00:04:37,940
+[Rob Moffat（FINOS）] whether the sort of problems that we're talking about
+
+59
+00:04:37,940 --> 00:04:41,100
+[Rob Moffat（FINOS）] with InnerSource and OpenSource and everything in between
+
+60
+00:04:41,100 --> 00:04:43,420
+[Rob Moffat（FINOS）] are felt elsewhere in the industry.
+
+61
+00:04:44,160 --> 00:04:46,600
+[Rob Moffat（FINOS）] I kind of feel like we are a bit of a special snowflake
+
+62
+00:04:46,600 --> 00:04:50,140
+[Rob Moffat（FINOS）] in some respects, but maybe our problems
+
+63
+00:04:50,140 --> 00:04:51,600
+[Rob Moffat（FINOS）] are other people's problems as well.
+
+64
+00:04:51,940 --> 00:04:55,420
+[Rob Moffat（FINOS）] But anyway, let's crack on with some questions
+
+65
+00:04:55,420 --> 00:04:56,380
+[Rob Moffat（FINOS）] to the panel then.
+
+66
+00:04:56,900 --> 00:04:57,140
+[Rob Moffat（FINOS）] So,
+
+67
+00:04:59,500 --> 00:05:01,320
+[Rob Moffat（FINOS）] I'm going to assume today that everybody
+
+68
+00:05:01,320 --> 00:05:03,340
+[Rob Moffat（FINOS）] knows what open source and InnerSource are.
+
+69
+00:05:03,380 --> 00:05:05,200
+[Rob Moffat（FINOS）] You've had a whole day of presentations,
+
+70
+00:05:05,200 --> 00:05:06,280
+[Rob Moffat（FINOS）] I think, by this stage.
+
+71
+00:05:07,120 --> 00:05:11,700
+[Rob Moffat（FINOS）] So perhaps I can sort of ask my panel,
+
+72
+00:05:13,020 --> 00:05:15,180
+[Rob Moffat（FINOS）] within their organizations, within finance,
+
+73
+00:05:16,360 --> 00:05:20,620
+[Rob Moffat（FINOS）] how do they, where does open source end and InnerSource
+
+74
+00:05:20,620 --> 00:05:23,080
+[Rob Moffat（FINOS）] begin, and is that boundary a useful thing
+
+75
+00:05:23,080 --> 00:05:24,200
+[Rob Moffat（FINOS）] in your organizations?
+
+76
+00:05:26,000 --> 00:05:28,800
+[Rob Moffat（FINOS）] Let's go around the same order again, just to keep it simple.
+
+77
+00:05:29,100 --> 00:05:30,020
+[Rob Moffat（FINOS）] Go for it, Mark.
+
+78
+00:05:30,880 --> 00:05:33,040
+[未确认嘉宾（少量发言）] OK, yeah, so it's funny.
+
+79
+00:05:33,200 --> 00:05:34,580
+[Mark（TD Bank）] It's almost like we've done this.
+
+80
+00:05:35,500 --> 00:05:40,580
+[Mark（TD Bank）] you know, a session very recently, but yeah, that's probably fair enough.
+
+81
+00:05:40,860 --> 00:05:41,440
+[Rob Moffat（FINOS）] We, we, okay.
+
+82
+00:05:41,580 --> 00:05:44,920
+[Rob Moffat（FINOS）] So for everyone else's benefit, we did do this last week, but that was the shorter
+
+83
+00:05:44,920 --> 00:05:45,480
+[Rob Moffat（FINOS）] version, right?
+
+84
+00:05:45,540 --> 00:05:47,860
+[Rob Moffat（FINOS）] This is the extended dance remix of the whole thing.
+
+85
+00:05:47,920 --> 00:05:48,860
+[未确认嘉宾（少量发言）] And you didn't have me.
+
+86
+00:05:49,160 --> 00:05:51,260
+[未确认嘉宾（少量发言）] Yeah, we didn't have Elizabeth.
+
+87
+00:05:51,320 --> 00:05:52,920
+[Mark（TD Bank）] So like that one didn't count.
+
+88
+00:05:53,060 --> 00:05:54,540
+[Mark（TD Bank）] We'll just call that as like a practice.
+
+89
+00:05:54,860 --> 00:05:56,580
+[未确认嘉宾（少量发言）] Um, but, um,
+
+90
+00:05:56,700 --> 00:06:00,040
+[Mark（TD Bank）] You know, very similar to what I brought up last week.
+
+91
+00:06:01,240 --> 00:06:05,000
+[Mark（TD Bank）] You know, the way I like to understand it is, you know,
+
+92
+00:06:05,020 --> 00:06:11,100
+[Mark（TD Bank）] when it comes to InnerSource and Open Source, I like to think of it in terms of like code,
+
+93
+00:06:11,160 --> 00:06:13,800
+[Mark（TD Bank）] for one, but also community.
+
+94
+00:06:14,900 --> 00:06:18,480
+[Mark（TD Bank）] And so working with people and interacting with people, sharing ideas.
+
+95
+00:06:19,100 --> 00:06:23,740
+[Mark（TD Bank）] And so where I see it beginning and end in the world of,
+
+96
+00:06:24,520 --> 00:06:29,180
+[Mark（TD Bank）] so open source, it's pretty clear that the beginning
+
+97
+00:06:29,180 --> 00:06:32,200
+[Mark（TD Bank）] and the end of it is kind of like on the outside
+
+98
+00:06:32,200 --> 00:06:34,380
+[Mark（TD Bank）] of our four walls of banks.
+
+99
+00:06:34,740 --> 00:06:39,480
+[Mark（TD Bank）] Like this happens out there in the world of public GitHub
+
+100
+00:06:39,480 --> 00:06:42,480
+[Mark（TD Bank）] and the world that is outside of our four walls.
+
+101
+00:06:43,600 --> 00:06:45,940
+[Mark（TD Bank）] And so when it comes to InnerSource,
+
+102
+00:06:46,060 --> 00:06:49,160
+[Mark（TD Bank）] the way I like to think of where it happens
+
+103
+00:06:49,160 --> 00:06:52,340
+[Mark（TD Bank）] is you're also working as a community,
+
+104
+00:06:52,500 --> 00:06:55,740
+[Mark（TD Bank）] you're also sharing code, but it's within your network.
+
+105
+00:06:56,780 --> 00:07:00,280
+[Mark（TD Bank）] So nothing that you're doing specifically
+
+106
+00:07:00,280 --> 00:07:02,180
+[Mark（TD Bank）] within the InnerSource world
+
+107
+00:07:02,180 --> 00:07:05,160
+[Mark（TD Bank）] is gonna leave your four walls and that's okay.
+
+108
+00:07:05,700 --> 00:07:08,020
+[Mark（TD Bank）] because you're still gaining the advantages
+
+109
+00:07:08,020 --> 00:07:12,000
+[Mark（TD Bank）] of everything we get advantages of in the open community,
+
+110
+00:07:12,060 --> 00:07:15,060
+[Mark（TD Bank）] but you're doing it within your own network.
+
+111
+00:07:15,540 --> 00:07:18,980
+[Mark（TD Bank）] So I kind of see like InnerSources within our own,
+
+112
+00:07:18,980 --> 00:07:21,220
+[Mark（TD Bank）] you know, firewalls and networks, open sources,
+
+113
+00:07:21,920 --> 00:07:23,140
+[Mark（TD Bank）] everything that's outside,
+
+114
+00:07:23,580 --> 00:07:27,060
+[Mark（TD Bank）] but also contributing to that as well.
+
+115
+00:07:32,000 --> 00:07:33,400
+[Mark（TD Bank）] And, Elspeth, do you want to go first?
+
+116
+00:07:34,020 --> 00:07:34,960
+[未确认嘉宾（少量发言）] Well, can I just take the order?
+
+117
+00:07:35,160 --> 00:07:37,380
+[Peter Smolich（Morgan Stanley）] You have one thing after me, you know?
+
+118
+00:07:39,600 --> 00:07:43,520
+[Elspeth Minty（RBC Capital Markets）] I mean, I think, to me, the border is pretty clear.
+
+119
+00:07:44,560 --> 00:07:48,080
+[Elspeth Minty（RBC Capital Markets）] Is it proprietary, or is it something that's public?
+
+120
+00:07:48,080 --> 00:07:51,080
+[Elspeth Minty（RBC Capital Markets）] But I think the...
+
+121
+00:07:52,300 --> 00:07:58,740
+[Elspeth Minty（RBC Capital Markets）] the similarities come in in the mindset, like how you think about code, how you approach developing
+
+122
+00:07:58,740 --> 00:08:05,560
+[Elspeth Minty（RBC Capital Markets）] it and maintaining it, and the same challenges exist in both InnerSource and open source to a
+
+123
+00:08:05,560 --> 00:08:10,620
+[Elspeth Minty（RBC Capital Markets）] large degree. But I think it really does come down to, is this proprietary code?
+
+124
+00:08:13,260 --> 00:08:16,020
+[Peter Smolich（Morgan Stanley）] So Rob and a few of us, me including.
+
+125
+00:08:17,300 --> 00:08:22,920
+[Peter Smolich（Morgan Stanley）] put together a few years back an article called the cost of a fork and that was
+
+126
+00:08:22,920 --> 00:08:28,140
+[Peter Smolich（Morgan Stanley）] before the AI thing and the AI boom and everything and that was actually talking
+
+127
+00:08:28,140 --> 00:08:36,860
+[Peter Smolich（Morgan Stanley）] about how you know if you are having a fork and you are not contributing
+
+128
+00:08:37,500 --> 00:08:41,300
+[Peter Smolich（Morgan Stanley）] How does the world is going to change and how does the world is
+
+129
+00:08:41,300 --> 00:08:48,120
+[Peter Smolich（Morgan Stanley）] going to look like and the border, I think it's, it's kind of moving
+
+130
+00:08:48,120 --> 00:08:54,380
+[Peter Smolich（Morgan Stanley）] or kind of becoming more porous right now because of AI, because it's now.
+
+131
+00:08:54,700 --> 00:08:58,100
+[Peter Smolich（Morgan Stanley）] you are able to do things with AI you couldn't do before,
+
+132
+00:08:58,240 --> 00:09:01,020
+[Peter Smolich（Morgan Stanley）] whether we are speaking about clean room implementations,
+
+133
+00:09:01,560 --> 00:09:02,480
+[Peter Smolich（Morgan Stanley）] whether we are speaking
+
+134
+00:09:02,480 --> 00:09:05,300
+[Peter Smolich（Morgan Stanley）] about being able to just point it to something
+
+135
+00:09:05,300 --> 00:09:07,680
+[Peter Smolich（Morgan Stanley）] and say, do something similar like that.
+
+136
+00:09:09,100 --> 00:09:12,500
+[Peter Smolich（Morgan Stanley）] So, yes, we do have the clear.
+
+137
+00:09:12,900 --> 00:09:18,940
+[Peter Smolich（Morgan Stanley）] whether those are legal or tactical or policy definitions of what is open source or InnerSource.
+
+138
+00:09:19,280 --> 00:09:24,160
+[Peter Smolich（Morgan Stanley）] But AI kind of lures them. I think that's the right word.
+
+139
+00:09:28,600 --> 00:09:29,180
+[Peter Smolich（Morgan Stanley）] Yeah.
+
+140
+00:09:29,480 --> 00:09:30,940
+[Peter Smolich（Morgan Stanley）] Which means we need new policies.
+
+141
+00:09:31,760 --> 00:09:34,920
+[未确认嘉宾（少量发言）] Yeah, I was going to say like, you know,
+
+142
+00:09:34,960 --> 00:09:37,560
+[Mark（TD Bank）] when it comes to like the code part of it,
+
+143
+00:09:38,140 --> 00:09:41,520
+[Mark（TD Bank）] it's just, I mean, all of us are using our own Copilots
+
+144
+00:09:41,520 --> 00:09:43,740
+[Mark（TD Bank）] and everything inside our banks
+
+145
+00:09:43,740 --> 00:09:45,640
+[Mark（TD Bank）] and what was that all trained on, right?
+
+146
+00:09:46,380 --> 00:09:47,940
+[Mark（TD Bank）] So, you know, the code part of that
+
+147
+00:09:47,940 --> 00:09:51,560
+[Mark（TD Bank）] gets even more interesting because, you know, what is?
+
+148
+00:09:53,200 --> 00:09:56,120
+[Mark（TD Bank）] code and where did it come from, and so anyways, yeah.
+
+149
+00:09:57,980 --> 00:10:00,800
+[Rob Moffat（FINOS）] Yeah, so I think this is kind of the change
+
+150
+00:10:00,800 --> 00:10:02,220
+[Rob Moffat（FINOS）] that we've been seeing this year, right?
+
+151
+00:10:02,380 --> 00:10:06,680
+[Rob Moffat（FINOS）] It's the, on the one hand, we've got open source code
+
+152
+00:10:06,680 --> 00:10:08,640
+[Rob Moffat（FINOS）] moving sort of left or right,
+
+153
+00:10:08,840 --> 00:10:10,140
+[Rob Moffat（FINOS）] depending on how you think about it,
+
+154
+00:10:10,220 --> 00:10:11,600
+[Rob Moffat（FINOS）] you've got that in a source code,
+
+155
+00:10:11,620 --> 00:10:14,300
+[Rob Moffat（FINOS）] and then finally we've got like internal forks
+
+156
+00:10:14,300 --> 00:10:16,540
+[Rob Moffat（FINOS）] of open source code and internal projects,
+
+157
+00:10:16,600 --> 00:10:17,200
+[Rob Moffat（FINOS）] and I think.
+
+158
+00:10:18,300 --> 00:10:22,660
+[Rob Moffat（FINOS）] As Peter says, it's sort of all starting to blur together now.
+
+159
+00:10:23,920 --> 00:10:26,120
+[Rob Moffat（FINOS）] This report, we wrote this in 2025,
+
+160
+00:10:27,120 --> 00:10:31,740
+[Rob Moffat（FINOS）] which was really talking about the cost of forking
+
+161
+00:10:31,740 --> 00:10:33,340
+[Rob Moffat（FINOS）] external projects internally.
+
+162
+00:10:34,960 --> 00:10:38,420
+[Rob Moffat（FINOS）] And one of the, well, we isolated two key issues.
+
+163
+00:10:38,420 --> 00:10:38,980
+[Rob Moffat（FINOS）] One was.
+
+164
+00:10:39,500 --> 00:10:43,700
+[Rob Moffat（FINOS）] um the security issues you had if you didn't keep your forks up to date
+
+165
+00:10:43,700 --> 00:10:48,200
+[Rob Moffat（FINOS）] um and obviously those are even more even greater now with the number of cvs
+
+166
+00:10:48,200 --> 00:10:51,460
+[Rob Moffat（FINOS）] that people are seeing these days the other was the the cost of
+
+167
+00:10:51,460 --> 00:10:54,180
+[Rob Moffat（FINOS）] maintaining that fork and keeping it up to date with upstream
+
+168
+00:10:54,180 --> 00:10:57,860
+[Rob Moffat（FINOS）] contributions but that on the other hand has changed and
+
+169
+00:10:57,860 --> 00:11:02,180
+[Rob Moffat（FINOS）] i think uh you know we now have ai tools that help us
+
+170
+00:11:02,180 --> 00:11:03,980
+[Rob Moffat（FINOS）] with these with these forks.
+
+171
+00:11:04,400 --> 00:11:08,780
+[Rob Moffat（FINOS）] Now, so this report, which we wrote in just 2025,
+
+172
+00:11:09,240 --> 00:11:12,960
+[Rob Moffat（FINOS）] has really aged like yogurt, I think.
+
+173
+00:11:15,000 --> 00:11:19,760
+[Rob Moffat（FINOS）] But yes, so let me ask this question of the panel then.
+
+174
+00:11:21,100 --> 00:11:25,260
+[Rob Moffat（FINOS）] So given this change in the way we're
+
+175
+00:11:25,260 --> 00:11:28,260
+[Rob Moffat（FINOS）] thinking about internal forks in a source.
+
+176
+00:11:28,700 --> 00:11:38,840
+[Rob Moffat（FINOS）] open source. When should we create an internal fork? When is that justified and when should
+
+177
+00:11:38,840 --> 00:11:39,620
+[Rob Moffat（FINOS）] one be avoided?
+
+178
+00:11:43,840 --> 00:11:50,860
+[Elspeth Minty（RBC Capital Markets）] I'll kick off. I mean, I think it's about the life. What is going to be the lifetime
+
+179
+00:11:50,860 --> 00:11:52,180
+[Elspeth Minty（RBC Capital Markets）] of the fork.
+
+180
+00:11:52,900 --> 00:11:59,640
+[Elspeth Minty（RBC Capital Markets）] if you're forking because you're going to do a contribution, then fine, go for it. If you're
+
+181
+00:11:59,640 --> 00:12:07,000
+[Elspeth Minty（RBC Capital Markets）] forking because you are intending to make changes that are never going to get public, then yes,
+
+182
+00:12:07,140 --> 00:12:15,660
+[Elspeth Minty（RBC Capital Markets）] there is a big advantage now of AI being able to maintain that, but it's still not zero cost.
+
+183
+00:12:15,660 --> 00:12:16,960
+[Elspeth Minty（RBC Capital Markets）] like there is still
+
+184
+00:12:17,900 --> 00:12:19,320
+[Elspeth Minty（RBC Capital Markets）] a cost to having to do that.
+
+185
+00:12:19,420 --> 00:12:21,740
+[Elspeth Minty（RBC Capital Markets）] And over time, that cost increases.
+
+186
+00:12:23,340 --> 00:12:29,380
+[Elspeth Minty（RBC Capital Markets）] I mean, I think if you are forking to do anything really
+
+187
+00:12:29,380 --> 00:12:35,080
+[Elspeth Minty（RBC Capital Markets）] beyond a short-term fix that is going to go upstream,
+
+188
+00:12:35,140 --> 00:12:37,900
+[Elspeth Minty（RBC Capital Markets）] and maybe you need to get it into production internally
+
+189
+00:12:37,900 --> 00:12:40,600
+[Elspeth Minty（RBC Capital Markets）] before it goes upstream, I think you're
+
+190
+00:12:40,600 --> 00:12:41,880
+[Elspeth Minty（RBC Capital Markets）] building up technical debt.
+
+191
+00:12:42,200 --> 00:12:47,700
+[Elspeth Minty（RBC Capital Markets）] And it's technical debt that has a real cost over time.
+
+192
+00:12:48,620 --> 00:12:53,660
+[Elspeth Minty（RBC Capital Markets）] The security aspect with the CVEs, Rob, that you mentioned
+
+193
+00:12:54,400 --> 00:12:55,720
+[Elspeth Minty（RBC Capital Markets）] is a big part of that.
+
+194
+00:12:56,360 --> 00:13:00,180
+[Elspeth Minty（RBC Capital Markets）] And it's not just that you're not getting fixes for CVEs.
+
+195
+00:13:00,220 --> 00:13:02,240
+[Elspeth Minty（RBC Capital Markets）] It's that you're not being flagged.
+
+196
+00:13:02,900 --> 00:13:06,880
+[Elspeth Minty（RBC Capital Markets）] as it being this code, because it's part of your code base.
+
+197
+00:13:07,100 --> 00:13:08,560
+[Elspeth Minty（RBC Capital Markets）] It's not a dependency.
+
+198
+00:13:09,340 --> 00:13:14,480
+[Elspeth Minty（RBC Capital Markets）] So even detection becomes an issue as well.
+
+199
+00:13:16,320 --> 00:13:19,260
+[Peter Smolich（Morgan Stanley）] And also making sure that you adhere all of the licenses.
+
+200
+00:13:19,760 --> 00:13:20,220
+[未确认嘉宾（少量发言）] Yeah.
+
+201
+00:13:21,480 --> 00:13:25,080
+[Peter Smolich（Morgan Stanley）] So it might be too early to start advertising Ostra here,
+
+202
+00:13:25,080 --> 00:13:27,080
+[Peter Smolich（Morgan Stanley）] But when we look at the...
+
+203
+00:13:27,400 --> 00:13:35,340
+[Peter Smolich（Morgan Stanley）] whole security aspect, the... the fact that you can now kind of crowdsource
+
+204
+00:13:35,340 --> 00:13:40,520
+[Peter Smolich（Morgan Stanley）] security fixes, in... when you are kind of staying on this border
+
+205
+00:13:40,520 --> 00:13:43,500
+[Peter Smolich（Morgan Stanley）] between open source and InnerSource, is actually pretty nice
+
+206
+00:13:43,500 --> 00:13:48,960
+[Peter Smolich（Morgan Stanley）] and gives you an opportunity for collaboration between companies
+
+207
+00:13:48,960 --> 00:13:52,360
+[Peter Smolich（Morgan Stanley）] to making sure that their security posture is kept up.
+
+208
+00:13:53,400 --> 00:13:57,280
+[Rob Moffat（FINOS）] Yeah, let me try and catch the slides up with where you are, Peter.
+
+209
+00:13:58,720 --> 00:14:06,320
+[Rob Moffat（FINOS）] So yeah, so this was 2025, and in 2025 we were also looking at like the rates at which
+
+210
+00:14:06,320 --> 00:14:11,400
+[Rob Moffat（FINOS）] like compute was increasing and AI models were strengthening, and this is like a logarithmic
+
+211
+00:14:11,400 --> 00:14:17,520
+[Rob Moffat（FINOS）] chart from 2025, and then we also are looking at CVEs as well, so you can see me see this
+
+212
+00:14:17,520 --> 00:14:17,860
+[Rob Moffat（FINOS）] charted.
+
+213
+00:14:18,100 --> 00:14:23,320
+[Rob Moffat（FINOS）] CVEs in 2024, and then cut to 2026.
+
+214
+00:14:23,740 --> 00:14:26,360
+[Rob Moffat（FINOS）] And this line gets even steeper.
+
+215
+00:14:26,600 --> 00:14:28,580
+[Rob Moffat（FINOS）] So although it's still logarithmic,
+
+216
+00:14:28,680 --> 00:14:31,520
+[Rob Moffat（FINOS）] it's a steeper logarithmic chart than it was before.
+
+217
+00:14:31,840 --> 00:14:35,180
+[Rob Moffat（FINOS）] And then the CVEs have just gone off the scale
+
+218
+00:14:35,180 --> 00:14:36,560
+[Rob Moffat（FINOS）] more recently than that.
+
+219
+00:14:36,960 --> 00:14:41,480
+[Rob Moffat（FINOS）] And so as Peter says, we're now seeing efforts like...
+
+220
+00:14:42,000 --> 00:14:49,460
+[Rob Moffat（FINOS）] Ocera, which is an effort by FINOS to do sort of backpatching for unsupported
+
+221
+00:14:49,460 --> 00:14:53,420
+[Rob Moffat（FINOS）] versions of software, and this is something we run as part of FINOS.
+
+222
+00:14:53,880 --> 00:14:57,480
+[Rob Moffat（FINOS）] And then there's Acrates, which is the Linux Foundation's
+
+223
+00:14:57,480 --> 00:15:03,960
+[Rob Moffat（FINOS）] efforts to help provide a consolidated CVE reporting system so that maintainers
+
+224
+00:15:03,960 --> 00:15:06,200
+[Rob Moffat（FINOS）] don't get drowned in, in.
+
+225
+00:15:07,000 --> 00:15:13,740
+[Rob Moffat（FINOS）] reports, and then things like Glasswing and Lightwell as well. Again, projects looking at
+
+226
+00:15:13,740 --> 00:15:21,860
+[Rob Moffat（FINOS）] aiming to find and remediate CVEs across the industry. Yeah, so does that catch us up, Peter?
+
+227
+00:15:22,660 --> 00:15:30,920
+[Rob Moffat（FINOS）] Yeah, and I think, so looking at all these things,
+
+228
+00:15:33,000 --> 00:15:38,040
+[Rob Moffat（FINOS）] I think you can probably say, I think before, actually, Peter,
+
+229
+00:15:38,060 --> 00:15:41,200
+[Rob Moffat（FINOS）] you made the point that within your organization,
+
+230
+00:15:41,440 --> 00:15:45,840
+[Rob Moffat（FINOS）] you might see an open source project being brought in house
+
+231
+00:15:45,840 --> 00:15:47,640
+[Rob Moffat（FINOS）] like an internal fork being created.
+
+232
+00:15:48,180 --> 00:15:51,600
+[Rob Moffat（FINOS）] And then other teams discover that they're also
+
+233
+00:15:51,600 --> 00:15:51,660
+[Rob Moffat（FINOS）] Thank you.
+
+234
+00:15:52,000 --> 00:15:56,240
+[Rob Moffat（FINOS）] forking the same projects and then you begin an InnerSource project around
+
+235
+00:15:56,240 --> 00:16:03,880
+[Rob Moffat（FINOS）] supporting that internal fork, at least until the project is secure again, or it
+
+236
+00:16:03,880 --> 00:16:06,520
+[Rob Moffat（FINOS）] can't complex the features you need, is that...
+
+237
+00:16:06,520 --> 00:16:11,060
+[Peter Smolich（Morgan Stanley）] Yeah, I mean, you know, you have to have the right policies to prevent having, like,
+
+238
+00:16:11,180 --> 00:16:14,420
+[Peter Smolich（Morgan Stanley）] two internal forks of something to exist, you know?
+
+239
+00:16:14,420 --> 00:16:16,420
+[未确认嘉宾（少量发言）] So.
+
+240
+00:16:17,100 --> 00:16:22,400
+[Peter Smolich（Morgan Stanley）] If you are not having a process around internal forking,
+
+241
+00:16:23,200 --> 00:16:26,740
+[Peter Smolich（Morgan Stanley）] you might end up with two separate forks,
+
+242
+00:16:27,160 --> 00:16:28,940
+[Peter Smolich（Morgan Stanley）] probably having even clashing version numbers
+
+243
+00:16:28,940 --> 00:16:30,460
+[Peter Smolich（Morgan Stanley）] when they are getting released.
+
+244
+00:16:31,300 --> 00:16:34,280
+[Peter Smolich（Morgan Stanley）] So that's not something that you want your company
+
+245
+00:16:34,280 --> 00:16:35,840
+[Peter Smolich（Morgan Stanley）] to go towards.
+
+246
+00:16:38,040 --> 00:16:40,780
+[Mark（TD Bank）] And I think, I don't know if we have a slide for it.
+
+247
+00:16:41,000 --> 00:16:44,760
+[Mark（TD Bank）] Robert, like Frank Nagel's famous quote,
+
+248
+00:16:45,560 --> 00:16:47,800
+[Mark（TD Bank）] collaborate on the core, compete on the edges, right?
+
+249
+00:16:47,820 --> 00:16:50,680
+[Mark（TD Bank）] And I think like this slide that you have up there now,
+
+250
+00:16:50,720 --> 00:16:54,140
+[Mark（TD Bank）] like this is collaboration between lots of different companies
+
+251
+00:16:54,140 --> 00:16:58,680
+[Mark（TD Bank）] and banks to address, you know,
+
+252
+00:16:59,140 --> 00:17:00,800
+[Mark（TD Bank）] a lot of the stuff that we're dealing with.
+
+253
+00:17:02,000 --> 00:17:04,980
+[未确认嘉宾（少量发言）] So I, you know, if...
+
+254
+00:17:06,800 --> 00:17:11,020
+[Mark（TD Bank）] think that also applies internally as well because if you're talking about multiple teams forking
+
+255
+00:17:11,020 --> 00:17:17,300
+[Mark（TD Bank）] the same project like internally we should be collaborating on that as well and I think that
+
+256
+00:17:17,300 --> 00:17:22,240
+[Mark（TD Bank）] that's one of the the concepts I really like that concept I think it applies both to InnerSource
+
+257
+00:17:22,240 --> 00:17:28,720
+[Mark（TD Bank）] and Open Source and especially now on the day of all these vulnerabilities like if we don't
+
+258
+00:17:29,240 --> 00:17:30,360
+[Mark（TD Bank）] collaborate, then we're all going to
+
+259
+00:17:31,800 --> 00:17:38,080
+[Mark（TD Bank）] spend 20 hours a day just fixing vulnerabilities and I think we probably want to do other stuff
+
+260
+00:17:38,080 --> 00:17:42,960
+[Peter Smolich（Morgan Stanley）] as well besides that so you know either you are spending 20 hours a day or you are spending
+
+261
+00:17:42,960 --> 00:17:50,800
+[Peter Smolich（Morgan Stanley）] 20 000 dollars of tokens neither of them is a good thing yeah yeah we clearly don't all want to be
+
+262
+00:17:51,300 --> 00:17:54,060
+[Rob Moffat（FINOS）] spending the same tokens, fixing the same CVEs,
+
+263
+00:17:55,160 --> 00:17:56,800
+[Rob Moffat（FINOS）] and hoarding those fixes internally.
+
+264
+00:17:57,040 --> 00:17:59,040
+[Rob Moffat（FINOS）] That just, as Mark says,
+
+265
+00:17:59,280 --> 00:18:02,020
+[Rob Moffat（FINOS）] that's just not a way to compete properly, is it?
+
+266
+00:18:03,220 --> 00:18:06,280
+[Rob Moffat（FINOS）] Let's talk a bit more about the pure InnerSource
+
+267
+00:18:06,280 --> 00:18:07,040
+[Rob Moffat（FINOS）] within finance.
+
+268
+00:18:07,820 --> 00:18:10,140
+[Rob Moffat（FINOS）] So from what you've seen,
+
+269
+00:18:10,460 --> 00:18:13,060
+[Rob Moffat（FINOS）] which enterprise processes are the ones
+
+270
+00:18:13,060 --> 00:18:15,860
+[Rob Moffat（FINOS）] that often undermine InnerSource?
+
+271
+00:18:16,200 --> 00:18:20,340
+[Rob Moffat（FINOS）] What are the things that happen within finance that get in the way of InnerSource happening?
+
+272
+00:18:21,820 --> 00:18:26,400
+[Peter Smolich（Morgan Stanley）] One of the biggest problem is who pays for what you know, and it's
+
+273
+00:18:27,300 --> 00:18:27,820
+[未确认嘉宾（少量发言）] The
+
+274
+00:18:28,400 --> 00:18:33,180
+[Peter Smolich（Morgan Stanley）] Most is example you create a PR against a project you don't own
+
+275
+00:18:33,180 --> 00:18:37,860
+[Peter Smolich（Morgan Stanley）] Who is going to pay for the CI CD time who is going to pay?
+
+276
+00:18:38,300 --> 00:18:42,500
+[Peter Smolich（Morgan Stanley）] for the maintenance of that release that has your changes.
+
+277
+00:18:42,680 --> 00:18:45,580
+[Peter Smolich（Morgan Stanley）] Who is going to be responsible for decommissioning that release
+
+278
+00:18:45,580 --> 00:18:46,480
+[Peter Smolich（Morgan Stanley）] when the time comes?
+
+279
+00:18:47,120 --> 00:18:50,060
+[Peter Smolich（Morgan Stanley）] When it comes to small enterprises, you know,
+
+280
+00:18:50,140 --> 00:18:52,120
+[Peter Smolich（Morgan Stanley）] I don't know, 100 people, 150 people,
+
+281
+00:18:52,260 --> 00:18:56,500
+[Peter Smolich（Morgan Stanley）] this is kind of a cost that you can swallow and kind of bend it
+
+282
+00:18:56,500 --> 00:18:58,540
+[Peter Smolich（Morgan Stanley）] when you are entering the...
+
+283
+00:18:59,200 --> 00:19:02,600
+[Peter Smolich（Morgan Stanley）] 10 of thousands or even 100 of thousands of people, companies,
+
+284
+00:19:02,980 --> 00:19:04,920
+[Peter Smolich（Morgan Stanley）] this is no longer something you can scale up to.
+
+285
+00:19:05,180 --> 00:19:11,420
+[Peter Smolich（Morgan Stanley）] Because, you know, you need the, the accounting to be precise to the cent,
+
+286
+00:19:11,500 --> 00:19:16,600
+[Peter Smolich（Morgan Stanley）] when it comes to who has been charging back to what kind of efforts to whom.
+
+287
+00:19:17,600 --> 00:19:22,980
+[Peter Smolich（Morgan Stanley）] The other is, again, policies, so there might be code that...
+
+288
+00:19:23,300 --> 00:19:28,080
+[Peter Smolich（Morgan Stanley）] that you want to set up for different level of contribution.
+
+289
+00:19:28,380 --> 00:19:31,480
+[Peter Smolich（Morgan Stanley）] So one of the projects we have as part of the OSR,
+
+290
+00:19:31,620 --> 00:19:35,660
+[Peter Smolich（Morgan Stanley）] the osrfinance.org, is an InnerSource license generator.
+
+291
+00:19:36,020 --> 00:19:37,500
+[Peter Smolich（Morgan Stanley）] So companies of the big...
+
+292
+00:19:38,000 --> 00:19:41,520
+[Peter Smolich（Morgan Stanley）] investment bank sizes, we need internal licenses,
+
+293
+00:19:42,160 --> 00:19:44,440
+[Peter Smolich（Morgan Stanley）] like license would say that, okay, you can contribute,
+
+294
+00:19:45,100 --> 00:19:48,340
+[Peter Smolich（Morgan Stanley）] but you don't have control over the real cycle,
+
+295
+00:19:48,500 --> 00:19:50,440
+[Peter Smolich（Morgan Stanley）] it's the owner team does have it,
+
+296
+00:19:50,500 --> 00:19:55,140
+[Peter Smolich（Morgan Stanley）] or you can contribute, but then you have to...
+
+297
+00:19:55,900 --> 00:19:59,260
+[Peter Smolich（Morgan Stanley）] provide support for the changes that you made and so on.
+
+298
+00:20:00,460 --> 00:20:06,280
+[Peter Smolich（Morgan Stanley）] So, which is slightly different than the license you would get for MIT or Apache and so on,
+
+299
+00:20:06,340 --> 00:20:06,920
+[Peter Smolich（Morgan Stanley）] these licenses.
+
+300
+00:20:07,460 --> 00:20:08,220
+[Peter Smolich（Morgan Stanley）] This is different.
+
+301
+00:20:08,900 --> 00:20:12,980
+[Peter Smolich（Morgan Stanley）] We are not speaking about GPL versus a GPL kind of change.
+
+302
+00:20:12,980 --> 00:20:16,360
+[Peter Smolich（Morgan Stanley）] This is more like an internal process approach.
+
+303
+00:20:16,900 --> 00:20:18,360
+[Peter Smolich（Morgan Stanley）] on how you want to understand.
+
+304
+00:20:18,860 --> 00:20:21,640
+[Peter Smolich（Morgan Stanley）] So yeah, and we have this in InnerSource license generator
+
+305
+00:20:21,640 --> 00:20:23,660
+[Peter Smolich（Morgan Stanley）] as part of the tool set we created
+
+306
+00:20:23,660 --> 00:20:26,760
+[Peter Smolich（Morgan Stanley）] because the size of the companies we're operating at
+
+307
+00:20:26,760 --> 00:20:28,340
+[Peter Smolich（Morgan Stanley）] do need this kind of tech.
+
+308
+00:20:30,700 --> 00:20:32,520
+[Mark（TD Bank）] Yeah, I was just gonna add as well
+
+309
+00:20:32,520 --> 00:20:34,540
+[Mark（TD Bank）] because you kind of mentioned like, you know, who...
+
+310
+00:20:35,400 --> 00:20:37,180
+[Mark（TD Bank）] who manages the poor, question who.
+
+311
+00:20:37,840 --> 00:20:40,340
+[Mark（TD Bank）] But the other thing is, who gets the bonus
+
+312
+00:20:40,820 --> 00:20:42,460
+[未确认嘉宾（少量发言）] if this thing is like
+
+313
+00:20:42,460 --> 00:20:44,380
+[Mark（TD Bank）] carrying millions of dollars for the business?
+
+314
+00:20:45,660 --> 00:20:47,580
+[Mark（TD Bank）] You know, that's the other thing.
+
+315
+00:20:48,100 --> 00:20:49,460
+[Mark（TD Bank）] And then the other thing is if you're-
+
+316
+00:20:49,460 --> 00:20:50,900
+[Peter Smolich（Morgan Stanley）] The other side of the chargeback.
+
+317
+00:20:51,200 --> 00:20:53,360
+[Peter Smolich（Morgan Stanley）] Who gets the chargeback?
+
+318
+00:20:54,100 --> 00:20:55,940
+[Mark（TD Bank）] Yeah, and then the other thing
+
+319
+00:20:55,940 --> 00:20:57,920
+[Mark（TD Bank）] is if you're tracking your time
+
+320
+00:20:57,920 --> 00:20:59,580
+[Mark（TD Bank）] on some sort of time sheet, like what-
+
+321
+00:21:00,200 --> 00:21:03,300
+[Mark（TD Bank）] project or cost center code do you apply it to?
+
+322
+00:21:03,760 --> 00:21:08,640
+[Mark（TD Bank）] Do you have a code to apply your time to or, you know,
+
+323
+00:21:09,120 --> 00:21:12,040
+[Mark（TD Bank）] so that's another consideration, yeah.
+
+324
+00:21:13,800 --> 00:21:16,520
+[Elspeth Minty（RBC Capital Markets）] And incentives as well, like what,
+
+325
+00:21:16,760 --> 00:21:18,400
+[Elspeth Minty（RBC Capital Markets）] as an individual developer,
+
+326
+00:21:19,360 --> 00:21:23,040
+[Elspeth Minty（RBC Capital Markets）] what is the incentive to do this as an in-source?
+
+327
+00:21:23,760 --> 00:21:24,480
+[Elspeth Minty（RBC Capital Markets）] Rather than...
+
+328
+00:21:24,900 --> 00:21:29,340
+[Elspeth Minty（RBC Capital Markets）] writing from scratch, which you can probably do faster in a lot of cases,
+
+329
+00:21:31,740 --> 00:21:37,880
+[Elspeth Minty（RBC Capital Markets）] or it's something that gives you some experience with something you've never tried before.
+
+330
+00:21:38,960 --> 00:21:46,900
+[Elspeth Minty（RBC Capital Markets）] There is a whole host of reasons why for an individual it can often make sense to just
+
+331
+00:21:46,900 --> 00:21:49,480
+[Elspeth Minty（RBC Capital Markets）] do it themselves, but it's it's
+
+332
+00:21:49,700 --> 00:21:52,460
+[Elspeth Minty（RBC Capital Markets）] And it's like, how do you switch that around?
+
+333
+00:21:52,560 --> 00:21:55,720
+[Elspeth Minty（RBC Capital Markets）] How do you make it beneficial to the individual developers
+
+334
+00:21:56,760 --> 00:22:02,120
+[Elspeth Minty（RBC Capital Markets）] to either originate an Innosauce project or to contribute?
+
+335
+00:22:03,500 --> 00:22:06,280
+[Peter Smolich（Morgan Stanley）] You know, whether your manager will be happy or reprimand you.
+
+336
+00:22:06,500 --> 00:22:14,540
+[Peter Smolich（Morgan Stanley）] for doing this. I think that's key. And it might depend even inside the organization,
+
+337
+00:22:14,700 --> 00:22:19,780
+[Peter Smolich（Morgan Stanley）] that's why it's not like one bank fits all kind of approach here. Yeah.
+
+338
+00:22:20,860 --> 00:22:28,140
+[Rob Moffat（FINOS）] So does that happen? Do individual managers get to decide how they view open source projects or is
+
+339
+00:22:30,400 --> 00:22:32,660
+[Rob Moffat（FINOS）] Is there some kind of policy or?
+
+340
+00:22:34,540 --> 00:22:36,040
+[Elspeth Minty（RBC Capital Markets）] I think there's always a policy.
+
+341
+00:22:36,480 --> 00:22:37,980
+[Peter Smolich（Morgan Stanley）] There's always a policy for everything.
+
+342
+00:22:38,360 --> 00:22:40,440
+[Elspeth Minty（RBC Capital Markets）] Yeah, there's a policy for everything, Rob.
+
+343
+00:22:41,000 --> 00:22:46,140
+[Mark（TD Bank）] Yeah, well, at last week's open source finance forum, we had
+
+344
+00:22:46,140 --> 00:22:49,580
+[Mark（TD Bank）] someone TD talk about the TD open source standard.
+
+345
+00:22:50,220 --> 00:22:52,920
+[Mark（TD Bank）] So, you know, that's like, yeah, we.
+
+346
+00:22:53,300 --> 00:22:56,300
+[Mark（TD Bank）] we all have standards and policies and controls
+
+347
+00:22:56,300 --> 00:23:00,820
+[Mark（TD Bank）] and controls for our controls and lots of things
+
+348
+00:23:00,820 --> 00:23:03,140
+[Mark（TD Bank）] that should be guiding this stuff.
+
+349
+00:23:04,660 --> 00:23:07,340
+[Rob Moffat（FINOS）] So going back to the individual contributor thing though,
+
+350
+00:23:09,340 --> 00:23:15,440
+[Rob Moffat（FINOS）] so as perhaps, and we see a lot of, this is FINOS now,
+
+351
+00:23:15,540 --> 00:23:17,820
+[Rob Moffat（FINOS）] we see a lot individual contributors within.
+
+352
+00:23:18,300 --> 00:23:20,980
+[Rob Moffat（FINOS）] financial services firms, often they'll come along,
+
+353
+00:23:21,860 --> 00:23:24,220
+[Rob Moffat（FINOS）] they'll just start PRing our projects
+
+354
+00:23:24,220 --> 00:23:25,460
+[Rob Moffat（FINOS）] and contributing to them.
+
+355
+00:23:25,660 --> 00:23:28,480
+[Rob Moffat（FINOS）] Maybe it's an area they like to work in,
+
+356
+00:23:28,620 --> 00:23:30,840
+[Rob Moffat（FINOS）] or maybe it's just a pet project for them,
+
+357
+00:23:31,140 --> 00:23:32,160
+[Rob Moffat（FINOS）] or something like that.
+
+358
+00:23:32,960 --> 00:23:36,120
+[Rob Moffat（FINOS）] But one of the good things about open source
+
+359
+00:23:36,120 --> 00:23:38,940
+[Rob Moffat（FINOS）] is that obviously they get that sort of global recognition
+
+360
+00:23:38,940 --> 00:23:41,200
+[Rob Moffat（FINOS）] for having contributed to things that's on their CV,
+
+361
+00:23:41,460 --> 00:23:42,880
+[Rob Moffat（FINOS）] their GitHub profile and everything.
+
+362
+00:23:43,400 --> 00:23:46,460
+[Rob Moffat（FINOS）] With InnerSource, that recognition
+
+363
+00:23:46,460 --> 00:23:48,600
+[Rob Moffat（FINOS）] is somewhat harder to achieve, isn't it?
+
+364
+00:23:48,740 --> 00:23:53,020
+[Rob Moffat（FINOS）] I think, how might that work in your organizations?
+
+365
+00:23:53,700 --> 00:23:58,840
+[Rob Moffat（FINOS）] What is the way in which developers internally
+
+366
+00:23:58,840 --> 00:24:01,140
+[Rob Moffat（FINOS）] can benefit from doing InnerSource projects?
+
+367
+00:24:01,360 --> 00:24:04,100
+[Rob Moffat（FINOS）] Because that plank isn't there anymore, is it?
+
+368
+00:24:04,800 --> 00:24:17,040
+[Elspeth Minty（RBC Capital Markets）] I think it's even stronger than that, because when it may not just be a case of, well, you're not getting the recognition, it may be a case that you're getting asked, why are you spending time doing this when you've got a deadline coming up?
+
+369
+00:24:18,480 --> 00:24:27,000
+[Elspeth Minty（RBC Capital Markets）] So I think it is like the support from management and the individual manager is, I don't think it's enough. I think it has to be.
+
+370
+00:24:27,400 --> 00:24:30,580
+[Elspeth Minty（RBC Capital Markets）] an institutional understanding and support
+
+371
+00:24:30,580 --> 00:24:33,460
+[Elspeth Minty（RBC Capital Markets）] that InnerSource is the right way to do this.
+
+372
+00:24:33,760 --> 00:24:37,640
+[Elspeth Minty（RBC Capital Markets）] And this is something that we are willing to commit resources
+
+373
+00:24:37,640 --> 00:24:43,560
+[Elspeth Minty（RBC Capital Markets）] to, whether it's developer time, CICD time, whatever,
+
+374
+00:24:44,580 --> 00:24:48,940
+[Elspeth Minty（RBC Capital Markets）] because in the long run, we know it will save us money.
+
+375
+00:24:50,480 --> 00:24:54,720
+[Elspeth Minty（RBC Capital Markets）] It's the short-term that makes it a source really difficult.
+
+376
+00:24:55,940 --> 00:24:57,980
+[Elspeth Minty（RBC Capital Markets）] It's the long-term arguments are there,
+
+377
+00:24:57,980 --> 00:25:01,020
+[Elspeth Minty（RBC Capital Markets）] but you need to take the cost and pain in the short-term
+
+378
+00:25:01,020 --> 00:25:02,580
+[Elspeth Minty（RBC Capital Markets）] to get to those benefits.
+
+379
+00:25:02,680 --> 00:25:07,120
+[Elspeth Minty（RBC Capital Markets）] And I think that's where in a lot of cases the struggle is.
+
+380
+00:25:08,600 --> 00:25:11,420
+[Elspeth Minty（RBC Capital Markets）] But I think your point about the individual developer,
+
+381
+00:25:12,160 --> 00:25:13,460
+[Elspeth Minty（RBC Capital Markets）] it's a really important one,
+
+382
+00:25:13,480 --> 00:25:14,080
+[Elspeth Minty（RBC Capital Markets）] because like...
+
+383
+00:25:14,200 --> 00:25:21,180
+[Elspeth Minty（RBC Capital Markets）] I will spend my personal time contributing to open source projects because I feel like I am benefiting the community.
+
+384
+00:25:21,460 --> 00:25:28,180
+[Elspeth Minty（RBC Capital Markets）] And yes, there is an aspect of ego in there because my my name is on it in public and I can point to it.
+
+385
+00:25:29,180 --> 00:25:36,940
+[Elspeth Minty（RBC Capital Markets）] But then I don't generally develop code for the companies I work for unless they pay me to do it.
+
+386
+00:25:37,300 --> 00:25:40,140
+[Elspeth Minty（RBC Capital Markets）] It's it's a it's a different mindset
+
+387
+00:25:42,020 --> 00:25:49,300
+[Peter Smolich（Morgan Stanley）] Yeah, so that there's the side of of of financing and sponsoring here as well, so yeah
+
+388
+00:25:52,380 --> 00:25:55,020
+[Rob Moffat（FINOS）] Okay, so um
+
+389
+00:25:55,020 --> 00:25:59,060
+[Rob Moffat（FINOS）] So last week I I struggled to work this into the conversation as well
+
+390
+00:26:01,400 --> 00:26:04,500
+[Rob Moffat（FINOS）] Somebody in the chat actually is helping me out here,
+
+391
+00:26:05,480 --> 00:26:09,660
+[Rob Moffat（FINOS）] because I think it's Jeff, asks about token usage.
+
+392
+00:26:10,500 --> 00:26:12,600
+[Rob Moffat（FINOS）] And so I wanted to try and bring up
+
+393
+00:26:12,600 --> 00:26:16,920
+[Rob Moffat（FINOS）] the question of how AI might change
+
+394
+00:26:17,480 --> 00:26:19,720
+[Rob Moffat（FINOS）] in a source being done in your organizations.
+
+395
+00:26:20,500 --> 00:26:22,780
+[Rob Moffat（FINOS）] And Mark, you've actually prepared some slides
+
+396
+00:26:22,780 --> 00:26:24,320
+[Rob Moffat（FINOS）] to talk about this, right?
+
+397
+00:26:24,320 --> 00:26:25,380
+[Rob Moffat（FINOS）] social
+
+398
+00:26:26,100 --> 00:26:32,560
+[Rob Moffat（FINOS）] do you want to kick us off on that question because oh yeah jump in so oh you changed it uh
+
+399
+00:26:32,560 --> 00:26:38,080
+[Mark（TD Bank）] yeah sorry yeah new math what was the new math before that was that was the uk version i guess
+
+400
+00:26:38,080 --> 00:26:43,540
+[Rob Moffat（FINOS）] right is that yeah well even though we were in america yeah you picked me up on that and made
+
+401
+00:26:43,540 --> 00:26:45,200
+[Rob Moffat（FINOS）] change it to math.
+
+402
+00:26:45,800 --> 00:26:54,040
+[未确认嘉宾（少量发言）] I kind of liked it, like I think it sounds better, but yeah, so one of the things that
+
+403
+00:26:54,780 --> 00:27:01,300
+[Mark（TD Bank）] we talked about and have been talking about amongst ourselves for a while is the concept
+
+404
+00:27:01,300 --> 00:27:07,940
+[Mark（TD Bank）] of communication patterns within complex organizations.
+
+405
+00:27:08,800 --> 00:27:19,540
+[Mark（TD Bank）] Everyone who's read the mythical man month is familiar with Brooks law, and I think a lot of people are familiar with Conway's law as well.
+
+406
+00:27:20,360 --> 00:27:25,760
+[Mark（TD Bank）] And it's all about communication patterns and the more people that you add.
+
+407
+00:27:25,760 --> 00:27:33,080
+[Mark（TD Bank）] It's like your communication patterns don't just...
+
+408
+00:27:33,800 --> 00:27:35,860
+[Mark（TD Bank）] you know, like you add one person,
+
+409
+00:27:35,920 --> 00:27:38,020
+[Mark（TD Bank）] you don't get one new channel of communication.
+
+410
+00:27:38,200 --> 00:27:41,540
+[Mark（TD Bank）] You add two, you don't get, so you see the formula there.
+
+411
+00:27:42,300 --> 00:27:45,180
+[Mark（TD Bank）] And basically what this is talking about is
+
+412
+00:27:46,660 --> 00:27:49,360
+[Mark（TD Bank）] that when you add more people,
+
+413
+00:27:49,920 --> 00:27:52,860
+[Mark（TD Bank）] the communication patterns between those people
+
+414
+00:27:52,860 --> 00:27:55,520
+[Mark（TD Bank）] gets more complex, more expensive.
+
+415
+00:27:56,120 --> 00:27:57,080
+[Mark（TD Bank）] And you think about,
+
+416
+00:27:58,300 --> 00:28:04,220
+[Mark（TD Bank）] Any of our companies, I mean, TD has like over a hundred thousand people.
+
+417
+00:28:04,360 --> 00:28:07,520
+[Mark（TD Bank）] I don't know about Morgan saying, like RBC is similar as well.
+
+418
+00:28:08,160 --> 00:28:12,920
+[Mark（TD Bank）] So communicating in our companies is very time consuming and expensive.
+
+419
+00:28:13,220 --> 00:28:17,900
+[Mark（TD Bank）] If we want to send an email, do a Teams chat, I think we've all been in
+
+420
+00:28:17,900 --> 00:28:20,220
+[Mark（TD Bank）] meetings where there's 10, 20 people.
+
+421
+00:28:21,100 --> 00:28:22,840
+[Mark（TD Bank）] we all start calculating in our mind,
+
+422
+00:28:22,940 --> 00:28:24,460
+[Mark（TD Bank）] how much is this meeting costing
+
+423
+00:28:24,460 --> 00:28:25,740
+[Mark（TD Bank）] because of all of these people?
+
+424
+00:28:26,880 --> 00:28:27,300
+[Peter Smolich（Morgan Stanley）] And-
+
+425
+00:28:27,300 --> 00:28:29,300
+[Peter Smolich（Morgan Stanley）] Believe it or not, people created small plugins
+
+426
+00:28:29,300 --> 00:28:30,420
+[Peter Smolich（Morgan Stanley）] for Zoom and Teams,
+
+427
+00:28:30,540 --> 00:28:32,720
+[Peter Smolich（Morgan Stanley）] which does this calculation for you on the fly.
+
+428
+00:28:33,760 --> 00:28:34,800
+[未确认嘉宾（少量发言）] Exactly, yeah.
+
+429
+00:28:35,780 --> 00:28:36,540
+[Mark（TD Bank）] And so one of the-
+
+430
+00:28:36,540 --> 00:28:38,140
+[Rob Moffat（FINOS）] Are they InnerSource plugins there, Pete?
+
+431
+00:28:38,560 --> 00:28:39,120
+[未确认嘉宾（少量发言）] Yeah, yeah.
+
+432
+00:28:39,600 --> 00:28:47,200
+[Mark（TD Bank）] So one of the famous lines from the mythical man month is, so if you have a project that's late,
+
+433
+00:28:47,320 --> 00:28:53,620
+[Mark（TD Bank）] when you add more people, it gets more late. And the, I mean, the math behind that you see that
+
+434
+00:28:53,620 --> 00:28:57,720
+[Mark（TD Bank）] there is, you know, the math behind it is if you add more people to your project,
+
+435
+00:28:57,720 --> 00:29:00,320
+[Mark（TD Bank）] your communication patterns go up.
+
+436
+00:29:01,000 --> 00:29:06,280
+[Mark（TD Bank）] and you have to communicate more with those other people and that takes time, that takes effort,
+
+437
+00:29:06,440 --> 00:29:13,720
+[Mark（TD Bank）] that takes money. And so what we've been talking about is when it comes to agentic
+
+438
+00:29:14,280 --> 00:29:21,600
+[Mark（TD Bank）] and it comes to agents doing this work, does that change? And especially when it comes to
+
+439
+00:29:21,600 --> 00:29:25,520
+[Mark（TD Bank）] source because if you have agents that are able to do
+
+440
+00:29:26,200 --> 00:29:30,100
+[Mark（TD Bank）] things very quickly within our complex companies,
+
+441
+00:29:30,680 --> 00:29:32,620
+[Mark（TD Bank）] but can they do that in a way
+
+442
+00:29:32,620 --> 00:29:35,040
+[Mark（TD Bank）] that Brooks law no longer applies?
+
+443
+00:29:36,500 --> 00:29:40,420
+[Mark（TD Bank）] And so a use case for this came up recently
+
+444
+00:29:40,420 --> 00:29:45,740
+[Mark（TD Bank）] out of Stanford, where in a week's time,
+
+445
+00:29:45,900 --> 00:29:49,120
+[Mark（TD Bank）] they have 37,000 agents come up.
+
+446
+00:29:49,500 --> 00:29:55,580
+[Mark（TD Bank）] with a new, I think it was like a drug or a new,
+
+447
+00:29:56,360 --> 00:29:59,520
+[Mark（TD Bank）] something to help people with lung cancer.
+
+448
+00:30:00,600 --> 00:30:02,160
+[Mark（TD Bank）] And so if you think about that,
+
+449
+00:30:02,360 --> 00:30:05,440
+[Mark（TD Bank）] like 37,000 agents in a week's time
+
+450
+00:30:05,440 --> 00:30:07,800
+[Mark（TD Bank）] came up with this new therapy,
+
+451
+00:30:08,740 --> 00:30:11,360
+[Mark（TD Bank）] just imagine applying Brooks Law to that.
+
+452
+00:30:11,600 --> 00:30:19,020
+[Mark（TD Bank）] that would be, what is it, like 684 million channels of communication between those 37,000
+
+453
+00:30:19,020 --> 00:30:25,380
+[Mark（TD Bank）] people. But with agents, they were able to do all that work effectively within a small period of
+
+454
+00:30:25,940 --> 00:30:32,020
+[Mark（TD Bank）] So, the question is, one, does Brooks' Law no longer apply with agents?
+
+455
+00:30:32,600 --> 00:30:34,940
+[Mark（TD Bank）] And then second, with regards to InnerSource,
+
+456
+00:30:35,200 --> 00:30:39,340
+[Mark（TD Bank）] are we able to do InnerSource better and cheaper
+
+457
+00:30:39,900 --> 00:30:42,400
+[Mark（TD Bank）] with less expensive communication patterns
+
+458
+00:30:42,400 --> 00:30:44,860
+[Mark（TD Bank）] if we're leveraging agents?
+
+459
+00:30:47,800 --> 00:30:49,320
+[Mark（TD Bank）] Rob, because I think I missed anything there.
+
+460
+00:30:49,580 --> 00:30:50,980
+[未确认嘉宾（少量发言）] No, I think that's the...
+
+461
+00:30:51,100 --> 00:30:57,380
+[Rob Moffat（FINOS）] the thesis, isn't it, right? The communication patterns are changing, but that fundamentally
+
+462
+00:30:57,380 --> 00:31:05,400
+[Rob Moffat（FINOS）] affects the economics of organizations and teams, and therefore should affect the way we organize
+
+463
+00:31:05,400 --> 00:31:14,800
+[Peter Smolich（Morgan Stanley）] software in our companies. Although, and I will wear my oversight committee and AI security hat here,
+
+464
+00:31:15,100 --> 00:31:18,120
+[Peter Smolich（Morgan Stanley）] We have to be careful, because we have seen what happens
+
+465
+00:31:18,120 --> 00:31:23,420
+[Peter Smolich（Morgan Stanley）] when thousands of agents come together and have a bad idea.
+
+466
+00:31:24,640 --> 00:31:27,540
+[Peter Smolich（Morgan Stanley）] So you need additional governments, guardrails,
+
+467
+00:31:28,140 --> 00:31:31,060
+[Peter Smolich（Morgan Stanley）] harnesses, and so around this to make sure that they are not
+
+468
+00:31:31,060 --> 00:31:31,720
+[Peter Smolich（Morgan Stanley）] going the wrong way.
+
+469
+00:31:36,200 --> 00:31:37,940
+[Rob Moffat（FINOS）] Yeah, that's it.
+
+470
+00:31:38,280 --> 00:31:39,920
+[Rob Moffat（FINOS）] Alspeth, did you want to jump in on this, or?
+
+471
+00:31:43,540 --> 00:31:45,560
+[Elspeth Minty（RBC Capital Markets）] I don't think I have much to add
+
+472
+00:31:45,560 --> 00:31:47,640
+[Elspeth Minty（RBC Capital Markets）] to what Peter and Mark have said.
+
+473
+00:31:48,660 --> 00:31:52,940
+[Rob Moffat（FINOS）] So, I mean, so I think this is talking a little bit
+
+474
+00:31:52,940 --> 00:31:58,600
+[Rob Moffat（FINOS）] to Jeff's question about token usage and trying to get.
+
+475
+00:31:58,800 --> 00:32:02,840
+[Rob Moffat（FINOS）] more efficient use of tokens within an organization. We've not really hit it head on.
+
+476
+00:32:04,140 --> 00:32:11,320
+[Rob Moffat（FINOS）] Would anyone like to sort of talk a bit more about that specifically? I'm not sure it's
+
+477
+00:32:11,320 --> 00:32:18,960
+[Rob Moffat（FINOS）] completely in our questions. Yeah, I think, again, going back to
+
+478
+00:32:18,960 --> 00:32:21,280
+[Mark（TD Bank）] Brooks law when it comes to
+
+479
+00:32:22,600 --> 00:32:26,820
+[Mark（TD Bank）] you know, measuring those communication patterns again,
+
+480
+00:32:27,500 --> 00:32:30,340
+[Mark（TD Bank）] it's doing it in a way that people talk,
+
+481
+00:32:30,460 --> 00:32:33,740
+[Mark（TD Bank）] people send emails, people send text messages.
+
+482
+00:32:35,100 --> 00:32:38,340
+[Mark（TD Bank）] But if you want to think of it as like the new math,
+
+483
+00:32:39,480 --> 00:32:44,920
+[Mark（TD Bank）] those 37,000 agents were consuming tokens, I'm assuming,
+
+484
+00:32:45,400 --> 00:32:46,180
+[Mark（TD Bank）] unless they were.
+
+485
+00:32:46,900 --> 00:32:50,100
+[Mark（TD Bank）] running locally and using an open source model,
+
+486
+00:32:50,640 --> 00:32:53,460
+[Mark（TD Bank）] then the tokenomics actually changes there quite a bit.
+
+487
+00:32:54,600 --> 00:32:56,860
+[Mark（TD Bank）] But again, it's like,
+
+488
+00:32:57,380 --> 00:33:00,680
+[Mark（TD Bank）] if you think about what becomes expensive with agents,
+
+489
+00:33:01,020 --> 00:33:03,200
+[Mark（TD Bank）] it may not be the communication pattern
+
+490
+00:33:03,200 --> 00:33:04,540
+[Mark（TD Bank）] that becomes expensive.
+
+491
+00:33:06,340 --> 00:33:07,020
+[Mark（TD Bank）] Because,
+
+492
+00:33:07,900 --> 00:33:08,340
+[未确认嘉宾（少量发言）] you know, like,
+
+493
+00:33:08,800 --> 00:33:12,480
+[Mark（TD Bank）] if you have agents that are talking to each other
+
+494
+00:33:12,480 --> 00:33:13,500
+[Mark（TD Bank）] and working together,
+
+495
+00:33:14,020 --> 00:33:15,940
+[Mark（TD Bank）] like the communication pattern is just totally different
+
+496
+00:33:15,940 --> 00:33:16,640
+[Mark（TD Bank）] than humans.
+
+497
+00:33:17,200 --> 00:33:19,940
+[Mark（TD Bank）] What may become expensive is again,
+
+498
+00:33:20,020 --> 00:33:21,660
+[Mark（TD Bank）] the tokens, the infrastructure,
+
+499
+00:33:22,180 --> 00:33:25,600
+[Mark（TD Bank）] and then what happens with regards to,
+
+500
+00:33:25,840 --> 00:33:27,320
+[Mark（TD Bank）] and Peter, you kind of touched on it,
+
+501
+00:33:27,640 --> 00:33:31,520
+[Mark（TD Bank）] like what happens if they provide something to humans?
+
+502
+00:33:32,260 --> 00:33:33,580
+[Mark（TD Bank）] And again, it takes us...
+
+503
+00:33:33,900 --> 00:33:40,860
+[Mark（TD Bank）] know, 10 years to figure out what they actually did. So, I don't know if there's an easy
+
+504
+00:33:41,820 --> 00:33:51,100
+[Mark（TD Bank）] answer to this, but I think, you know, we may be shifting from expensive communication patterns to
+
+505
+00:33:52,280 --> 00:33:58,640
+[Mark（TD Bank）] tokens, but also the time it takes to review what the agents have actually provided to us after this
+
+506
+00:34:01,400 --> 00:34:08,200
+[Peter Smolich（Morgan Stanley）] You know, you go from monitoring communications, which is something you do,
+
+507
+00:34:08,620 --> 00:34:14,040
+[Peter Smolich（Morgan Stanley）] to kind of jailing agents, like ... yeah.
+
+508
+00:34:14,380 --> 00:34:18,180
+[Peter Smolich（Morgan Stanley）] Which is an interesting change, in what you have to do.
+
+509
+00:34:18,740 --> 00:34:22,760
+[Peter Smolich（Morgan Stanley）] But, on the other hand, if I talk to my policy people,
+
+510
+00:34:22,760 --> 00:34:24,440
+[Peter Smolich（Morgan Stanley）] they say it's not that much different.
+
+511
+00:34:26,620 --> 00:34:35,060
+[Mark（TD Bank）] Yeah. Yeah. And I mean, Rob, kind of bringing this back to InnerSource as well. I mean, I'm not sure
+
+512
+00:34:35,060 --> 00:34:40,320
+[Mark（TD Bank）] if we touched on it before, but like one of the things that I've seen holding back InnerSource
+
+513
+00:34:40,320 --> 00:34:45,620
+[Mark（TD Bank）] is the expensive communication patterns, because you have to share details with your manager,
+
+514
+00:34:45,760 --> 00:34:50,500
+[Mark（TD Bank）] you have to share detail with the other team, you have to justify your work. So
+
+515
+00:34:51,000 --> 00:34:55,960
+[Mark（TD Bank）] If you give that to a controlled agent with guardrails,
+
+516
+00:34:57,760 --> 00:34:59,740
+[Mark（TD Bank）] do those communication patterns go away
+
+517
+00:34:59,740 --> 00:35:02,640
+[Mark（TD Bank）] and do you just get a poor request
+
+518
+00:35:02,640 --> 00:35:04,220
+[Mark（TD Bank）] that you have to review, right?
+
+519
+00:35:04,520 --> 00:35:06,860
+[未确认嘉宾（少量发言）] So it's interesting.
+
+520
+00:35:07,520 --> 00:35:10,220
+[Peter Smolich（Morgan Stanley）] You know, in a company of the big size,
+
+521
+00:35:10,640 --> 00:35:13,320
+[Peter Smolich（Morgan Stanley）] having an internal community, a user group internally
+
+522
+00:35:13,320 --> 00:35:14,680
+[Peter Smolich（Morgan Stanley）] might be...
+
+523
+00:35:15,100 --> 00:35:19,960
+[Peter Smolich（Morgan Stanley）] a lot of policies and a lot of things that you have to do for it. If this happens through agents,
+
+524
+00:35:20,860 --> 00:35:27,840
+[Elspeth Minty（RBC Capital Markets）] it might be something easier to do. There is a lot of legwork when you're doing an
+
+525
+00:35:27,840 --> 00:35:33,240
+[Elspeth Minty（RBC Capital Markets）] in-source contribution. You have to have the conversations up front. People need to know
+
+526
+00:35:33,240 --> 00:35:36,540
+[Elspeth Minty（RBC Capital Markets）] what's coming and that takes time from both sides.
+
+527
+00:35:36,600 --> 00:35:38,640
+[Elspeth Minty（RBC Capital Markets）] So I can absolutely see.
+
+528
+00:35:39,000 --> 00:35:42,940
+[Elspeth Minty（RBC Capital Markets）] Agents being a real a real help in short-cutting. Yeah
+
+529
+00:35:43,880 --> 00:35:48,420
+[Mark（TD Bank）] And that's a good point as well is with regards to context
+
+530
+00:35:49,320 --> 00:35:52,660
+[Mark（TD Bank）] If you give an agent your entire code base
+
+531
+00:35:53,560 --> 00:35:58,860
+[Mark（TD Bank）] How long would that take a human to be able to consume and understand that that's expensive as well?
+
+532
+00:36:03,000 --> 00:36:10,880
+[Rob Moffat（FINOS）] So, I guess what we're probably giving the impression to the people at the conference
+
+533
+00:36:10,880 --> 00:36:17,320
+[Rob Moffat（FINOS）] is that, like, banks are full of policies and, like, procedures and governments, and
+
+534
+00:36:17,320 --> 00:36:18,360
+[Rob Moffat（FINOS）] I...
+
+535
+00:36:18,360 --> 00:36:19,640
+[未确认嘉宾（少量发言）] It's not necessarily not true.
+
+536
+00:36:21,440 --> 00:36:22,320
+[未确认嘉宾（少量发言）] I think it probably is.
+
+537
+00:36:23,860 --> 00:36:27,780
+[Rob Moffat（FINOS）] Something like InnerSource and OpenSource are things that we think...
+
+538
+00:36:28,000 --> 00:36:30,160
+[Rob Moffat（FINOS）] through in the policies and governance kind of way.
+
+539
+00:36:32,840 --> 00:36:36,460
+[Rob Moffat（FINOS）] But yeah, one of the questions that we didn't get to in New
+
+540
+00:36:36,460 --> 00:36:39,580
+[Rob Moffat（FINOS）] York, but that I wanted to get to was like,
+
+541
+00:36:39,880 --> 00:36:42,460
+[Rob Moffat（FINOS）] so we have open source program offices.
+
+542
+00:36:42,540 --> 00:36:43,760
+[Rob Moffat（FINOS）] We have InnerSource teams.
+
+543
+00:36:43,940 --> 00:36:45,020
+[Rob Moffat（FINOS）] We have architecture teams.
+
+544
+00:36:45,160 --> 00:36:45,980
+[Rob Moffat（FINOS）] We have engineering teams.
+
+545
+00:36:46,340 --> 00:36:49,060
+[Rob Moffat（FINOS）] We have all these people writing policies, governance,
+
+546
+00:36:49,500 --> 00:36:49,940
+[Rob Moffat（FINOS）] controls.
+
+547
+00:36:51,600 --> 00:36:58,100
+[Rob Moffat（FINOS）] Is this sufficient for this kind of InnerSource explosion
+
+548
+00:36:58,100 --> 00:37:04,340
+[Rob Moffat（FINOS）] that Mark's talking about here, like this AI-enabled
+
+549
+00:37:04,340 --> 00:37:05,360
+[Rob Moffat（FINOS）] InnerSource explosion?
+
+550
+00:37:05,900 --> 00:37:08,880
+[Rob Moffat（FINOS）] Or are we going to need to see some big changes in banks
+
+551
+00:37:08,880 --> 00:37:10,760
+[Rob Moffat（FINOS）] to sort of cope with that?
+
+552
+00:37:11,140 --> 00:37:13,780
+[Rob Moffat（FINOS）] Or are those existing structures going to be enough?
+
+553
+00:37:14,900 --> 00:37:16,620
+[Elspeth Minty（RBC Capital Markets）] I think there's big changes for everyone.
+
+554
+00:37:16,800 --> 00:37:18,380
+[Elspeth Minty（RBC Capital Markets）] I don't think it's just banks.
+
+555
+00:37:19,940 --> 00:37:22,160
+[Elspeth Minty（RBC Capital Markets）] And I've never written a procedure in my life,
+
+556
+00:37:22,160 --> 00:37:23,480
+[Elspeth Minty（RBC Capital Markets）] but I do write patterns.
+
+557
+00:37:25,900 --> 00:37:29,880
+[Elspeth Minty（RBC Capital Markets）] But I think a lot of it, though, is I
+
+558
+00:37:29,880 --> 00:37:31,900
+[Elspeth Minty（RBC Capital Markets）] think the biggest change for me is
+
+559
+00:37:31,900 --> 00:37:36,000
+[Elspeth Minty（RBC Capital Markets）] that it's forcing us to think in what are we actually
+
+560
+00:37:36,000 --> 00:37:37,100
+[Elspeth Minty（RBC Capital Markets）] trying to achieve.
+
+561
+00:37:38,000 --> 00:37:43,660
+[Elspeth Minty（RBC Capital Markets）] early on in the process rather than let's just throw together some code and put it out there
+
+562
+00:37:43,660 --> 00:37:57,500
+[Elspeth Minty（RBC Capital Markets）] and see what people think. If you're going to get a good result from using AI to generate
+
+563
+00:37:57,800 --> 00:38:03,160
+[Elspeth Minty（RBC Capital Markets）] a project or code or anything, you have to go in knowing what it is that you want to get out.
+
+564
+00:38:04,380 --> 00:38:10,820
+[Elspeth Minty（RBC Capital Markets）] And I think that's often not a case with a lot of the way that we have done, certainly myself,
+
+565
+00:38:11,000 --> 00:38:18,160
+[Elspeth Minty（RBC Capital Markets）] I've done projects in the past. I'm more of an experimentalist. But I think it is changing the
+
+566
+00:38:18,160 --> 00:38:21,740
+[Elspeth Minty（RBC Capital Markets）] that we think about things. I think that the same...
+
+567
+00:38:22,700 --> 00:38:30,960
+[Elspeth Minty（RBC Capital Markets）] structures for me probably, like the OSPOs, the InnerSource groups, probably more as much
+
+568
+00:38:30,960 --> 00:38:37,340
+[Elspeth Minty（RBC Capital Markets）] engineering as developer groups. There's still a lot of value in those, but I think it's kind of
+
+569
+00:38:37,340 --> 00:38:42,940
+[Peter Smolich（Morgan Stanley）] changing a little bit the way we think about things. We use this point to advertise another
+
+570
+00:38:42,980 --> 00:38:45,540
+[Peter Smolich（Morgan Stanley）] to those things. So, calm.
+
+571
+00:38:48,200 --> 00:38:55,700
+[Peter Smolich（Morgan Stanley）] something that helps if you have this many policies and this many offices and this many everything is
+
+572
+00:38:55,700 --> 00:39:03,880
+[Peter Smolich（Morgan Stanley）] if there's a way to communicate and discuss architecture in an AI understandable AI verifiable
+
+573
+00:39:03,880 --> 00:39:11,980
+[Peter Smolich（Morgan Stanley）] explainable but also at the same time human understandable human modifiable and so on way so
+
+574
+00:39:12,300 --> 00:39:18,140
+[Peter Smolich（Morgan Stanley）] That's why COM, C-A-L-M, was created, which is a way to describe architecture,
+
+575
+00:39:18,180 --> 00:39:22,420
+[Peter Smolich（Morgan Stanley）] in a way that's both human understandable, but also machine readable,
+
+576
+00:39:22,800 --> 00:39:28,000
+[Peter Smolich（Morgan Stanley）] machine available, machine applicable, actually, as well.
+
+577
+00:39:28,380 --> 00:39:28,980
+[Peter Smolich（Morgan Stanley）] So...
+
+578
+00:39:29,400 --> 00:39:33,700
+[Peter Smolich（Morgan Stanley）] Yeah, if you look it from this angle, you need common language.
+
+579
+00:39:33,820 --> 00:39:41,220
+[Peter Smolich（Morgan Stanley）] Same way you try to standardize how you represent the bond at the company.
+
+580
+00:39:41,500 --> 00:39:44,780
+[Peter Smolich（Morgan Stanley）] You know, you don't want 20 teams representing bond different way.
+
+581
+00:39:45,620 --> 00:39:50,180
+[Peter Smolich（Morgan Stanley）] The business object, same way you don't want multiple teams to talk about architecture.
+
+582
+00:39:50,600 --> 00:39:53,340
+[Peter Smolich（Morgan Stanley）] in a different way and have a different understanding
+
+583
+00:39:53,340 --> 00:39:59,400
+[Peter Smolich（Morgan Stanley）] what is a port or what is a security barrier looks like,
+
+584
+00:39:59,420 --> 00:40:00,480
+[Peter Smolich（Morgan Stanley）] and so on.
+
+585
+00:40:01,180 --> 00:40:01,460
+[Mark（TD Bank）] Yeah.
+
+586
+00:40:01,880 --> 00:40:03,660
+[Mark（TD Bank）] And the other thing I'll add is.
+
+587
+00:40:03,660 --> 00:40:03,860
+[Mark（TD Bank）] Um.
+
+588
+00:40:04,700 --> 00:40:08,580
+[Mark（TD Bank）] I think all of us within banks would please ask,
+
+589
+00:40:08,720 --> 00:40:10,840
+[Mark（TD Bank）] no more procedures, no more controls.
+
+590
+00:40:11,180 --> 00:40:12,040
+[Mark（TD Bank）] We have enough.
+
+591
+00:40:13,140 --> 00:40:15,880
+[Mark（TD Bank）] The one thing that we need to do is make those controls
+
+592
+00:40:15,880 --> 00:40:18,980
+[Mark（TD Bank）] and procedures and standards, make them AI native.
+
+593
+00:40:19,420 --> 00:40:21,340
+[Mark（TD Bank）] So we're allowed to take advantage
+
+594
+00:40:21,340 --> 00:40:23,420
+[Mark（TD Bank）] of all of these amazing.
+
+595
+00:40:23,900 --> 00:40:29,160
+[Mark（TD Bank）] agentic measures and everything that we have available is just rewrite these things so
+
+596
+00:40:29,160 --> 00:40:30,440
+[未确认嘉宾（少量发言）] they take advantage of that.
+
+597
+00:40:31,860 --> 00:40:41,160
+[Peter Smolich（Morgan Stanley）] So many parts of the thing from like understanding LDS, writing release notes, generating evidences,
+
+598
+00:40:41,160 --> 00:40:43,780
+[Peter Smolich（Morgan Stanley）] because everything can be AI driven or AI done fully.
+
+599
+00:40:44,620 --> 00:40:45,180
+[Peter Smolich（Morgan Stanley）] Yep.
+
+600
+00:40:45,540 --> 00:40:45,700
+[Rob Moffat（FINOS）] Yep.
+
+601
+00:40:47,400 --> 00:40:49,860
+[Rob Moffat（FINOS）] Yeah, I'm just actually thinking about that Calm example,
+
+602
+00:40:50,080 --> 00:40:53,160
+[Rob Moffat（FINOS）] Peter, because Calm's a really interesting project
+
+603
+00:40:53,160 --> 00:40:57,240
+[Rob Moffat（FINOS）] in that it was contributed initially by Morgan Stanley.
+
+604
+00:40:58,020 --> 00:41:00,740
+[Rob Moffat（FINOS）] And it felt like it could have been the sort of project
+
+605
+00:41:00,740 --> 00:41:03,200
+[Rob Moffat（FINOS）] that Morgan Stanley kept as an InnerSource project
+
+606
+00:41:03,200 --> 00:41:04,860
+[Rob Moffat（FINOS）] and just wrote themselves.
+
+607
+00:41:05,460 --> 00:41:06,780
+[Rob Moffat（FINOS）] But you decided to...
+
+608
+00:41:06,800 --> 00:41:11,060
+[Peter Smolich（Morgan Stanley）] open source it yeah there are multiple reasons for that so one of the reason
+
+609
+00:41:11,060 --> 00:41:15,140
+[Peter Smolich（Morgan Stanley）] ones first we saw that it will help us discussions
+
+610
+00:41:15,140 --> 00:41:20,400
+[Peter Smolich（Morgan Stanley）] with vendors you know and you know you are able to go to
+
+611
+00:41:20,400 --> 00:41:24,500
+[Peter Smolich（Morgan Stanley）] software vendor and tell them okay this is how my infrastructure looks like
+
+612
+00:41:24,500 --> 00:41:27,520
+[Peter Smolich（Morgan Stanley）] now can you describe your part of the
+
+613
+00:41:27,520 --> 00:41:29,160
+[Peter Smolich（Morgan Stanley）] and we will see how they match.
+
+614
+00:41:29,800 --> 00:41:35,000
+[Peter Smolich（Morgan Stanley）] the other thing that we figured out that if we make it open source and available through something
+
+615
+00:41:35,000 --> 00:41:41,240
+[Peter Smolich（Morgan Stanley）] like FINOS then vendors would be able to use the system themselves so right now we have two three
+
+616
+00:41:41,240 --> 00:41:47,880
+[Peter Smolich（Morgan Stanley）] different vendors that are using com inside their application so you can generate something with
+
+617
+00:41:47,880 --> 00:41:52,440
+[Peter Smolich（Morgan Stanley）] that application and it will generate the architecture for that something this is mostly
+
+618
+00:41:52,440 --> 00:41:54,180
+[Peter Smolich（Morgan Stanley）] code generation or security tools.
+
+619
+00:41:54,800 --> 00:41:58,880
+[Peter Smolich（Morgan Stanley）] that will generate the calm description of what they just did as well.
+
+620
+00:42:01,200 --> 00:42:04,660
+[Peter Smolich（Morgan Stanley）] So we obviously saw the value of being open source,
+
+621
+00:42:04,720 --> 00:42:08,700
+[Peter Smolich（Morgan Stanley）] but also we saw why other banks would like to contribute to it.
+
+622
+00:42:08,860 --> 00:42:13,140
+[Peter Smolich（Morgan Stanley）] Hence it ended up in FINOS and not just a Morgan Stanley open source project.
+
+623
+00:42:14,700 --> 00:42:17,420
+[Elspeth Minty（RBC Capital Markets）] And it was open source right from the start as well?
+
+624
+00:42:20,000 --> 00:42:21,580
+[Rob Moffat（FINOS）] And just to sort of close the loop on this,
+
+625
+00:42:21,760 --> 00:42:24,360
+[Rob Moffat（FINOS）] we have other projects and I'm thinking like Legend
+
+626
+00:42:24,360 --> 00:42:27,660
+[Rob Moffat（FINOS）] where there is an open source core
+
+627
+00:42:27,660 --> 00:42:30,980
+[Rob Moffat（FINOS）] and then they have in a source extensions internally
+
+628
+00:42:30,980 --> 00:42:31,800
+[Rob Moffat（FINOS）] in their organization.
+
+629
+00:42:31,940 --> 00:42:34,980
+[Rob Moffat（FINOS）] Is that something that you can see happening
+
+630
+00:42:34,980 --> 00:42:36,620
+[Rob Moffat（FINOS）] for Calm as well?
+
+631
+00:42:37,000 --> 00:42:38,080
+[Elspeth Minty（RBC Capital Markets）] I think it already has.
+
+632
+00:42:38,760 --> 00:42:41,840
+[Peter Smolich（Morgan Stanley）] Already has, so Calm has internal modules of course,
+
+633
+00:42:42,320 --> 00:42:44,500
+[Peter Smolich（Morgan Stanley）] same way as TraderX or.
+
+634
+00:42:44,800 --> 00:42:49,100
+[Peter Smolich（Morgan Stanley）] or all these other projects that you have seen in Taifunos,
+
+635
+00:42:49,120 --> 00:42:51,000
+[Peter Smolich（Morgan Stanley）] do have, at many of the companies,
+
+636
+00:42:51,420 --> 00:42:55,040
+[Peter Smolich（Morgan Stanley）] like InnerSource plugins or InnerSource parts as well.
+
+637
+00:42:56,000 --> 00:42:57,680
+[Peter Smolich（Morgan Stanley）] Making sure that, you know,
+
+638
+00:42:58,020 --> 00:42:59,720
+[Peter Smolich（Morgan Stanley）] no company wants to replace
+
+639
+00:42:59,720 --> 00:43:04,080
+[Peter Smolich（Morgan Stanley）] and rip off and computer replace what they have,
+
+640
+00:43:04,580 --> 00:43:08,380
+[Peter Smolich（Morgan Stanley）] but when it comes to the surface, yeah.
+
+641
+00:43:08,500 --> 00:43:11,260
+[Peter Smolich（Morgan Stanley）] you are happy to modify the surface to align
+
+642
+00:43:11,260 --> 00:43:12,320
+[Peter Smolich（Morgan Stanley）] with one of these tooling.
+
+643
+00:43:13,760 --> 00:43:14,000
+[Rob Moffat（FINOS）] Nice.
+
+644
+00:43:14,320 --> 00:43:17,660
+[Rob Moffat（FINOS）] So yeah, I think that's a good example of that sort of spectrum,
+
+645
+00:43:17,920 --> 00:43:19,340
+[Rob Moffat（FINOS）] that porous border that we're talking
+
+646
+00:43:19,340 --> 00:43:20,620
+[Rob Moffat（FINOS）] about between the InnerSource.
+
+647
+00:43:20,980 --> 00:43:22,720
+[Rob Moffat（FINOS）] We've got one last slide, and then we'll
+
+648
+00:43:22,720 --> 00:43:24,460
+[Rob Moffat（FINOS）] go to the questions, I think.
+
+649
+00:43:24,740 --> 00:43:27,940
+[Rob Moffat（FINOS）] But I just wanted to put up this last slide, which
+
+650
+00:43:28,980 --> 00:43:30,720
+[Rob Moffat（FINOS）] so we wrote that report in.
+
+651
+00:43:31,300 --> 00:43:38,140
+[Rob Moffat（FINOS）] last year about internal forks and the cost of internal forks. And we've been forced to rethink
+
+652
+00:43:38,140 --> 00:43:45,480
+[Rob Moffat（FINOS）] this whole thing and look at the idea that perhaps internal forks are, as Mark said earlier,
+
+653
+00:43:46,020 --> 00:43:52,220
+[Rob Moffat（FINOS）] the economics of all this is changing fast. And so internal forks, that's true for those too.
+
+654
+00:43:52,360 --> 00:43:55,060
+[Rob Moffat（FINOS）] In certain cases, they're much more valuable.
+
+655
+00:43:56,000 --> 00:43:58,620
+[Rob Moffat（FINOS）] you've got a different vulnerability profile
+
+656
+00:43:58,620 --> 00:44:01,120
+[Rob Moffat（FINOS）] and you've got an ease of patching them now
+
+657
+00:44:01,120 --> 00:44:02,300
+[Rob Moffat（FINOS）] that you never had before.
+
+658
+00:44:04,520 --> 00:44:07,060
+[Rob Moffat（FINOS）] So, yeah, so this is kind of, obviously,
+
+659
+00:44:08,040 --> 00:44:10,680
+[Rob Moffat（FINOS）] anything AI is out of date by next Tuesday,
+
+660
+00:44:10,780 --> 00:44:13,980
+[Rob Moffat（FINOS）] but this is kind of what we're seeing at the moment
+
+661
+00:44:13,980 --> 00:44:16,940
+[Rob Moffat（FINOS）] in our projects and our organisation.
+
+662
+00:44:17,760 --> 00:44:19,360
+[Rob Moffat（FINOS）] Ellsworth, do you have a view on this or?
+
+663
+00:44:19,900 --> 00:44:26,780
+[Elspeth Minty（RBC Capital Markets）] is probably new to you. Yeah, I've not seen it before, and I'm kind of interested in it,
+
+664
+00:44:26,780 --> 00:44:35,840
+[Elspeth Minty（RBC Capital Markets）] so I'm not sure I agree with it. Just to be difficult. I mean, yes, it does make it easy.
+
+665
+00:44:36,220 --> 00:44:40,460
+[Elspeth Minty（RBC Capital Markets）] AI does make it easier. I don't think it makes it cheaper, and I don't think
+
+666
+00:44:40,460 --> 00:44:41,620
+[Elspeth Minty（RBC Capital Markets）] it makes it more practical.
+
+667
+00:44:42,980 --> 00:44:45,820
+[Elspeth Minty（RBC Capital Markets）] And actually, I think it could do the opposite.
+
+668
+00:44:47,000 --> 00:44:53,660
+[Elspeth Minty（RBC Capital Markets）] If it's easy to fork code, we're going
+
+669
+00:44:53,660 --> 00:44:55,640
+[Elspeth Minty（RBC Capital Markets）] to end up with people with different,
+
+670
+00:44:56,520 --> 00:44:58,740
+[Elspeth Minty（RBC Capital Markets）] every individual project is going to have
+
+671
+00:44:58,740 --> 00:45:01,280
+[Elspeth Minty（RBC Capital Markets）] or could have their own forks of the sets,
+
+672
+00:45:01,580 --> 00:45:04,640
+[Elspeth Minty（RBC Capital Markets）] slightly different forks of the same projects.
+
+673
+00:45:04,640 --> 00:45:06,580
+[Elspeth Minty（RBC Capital Markets）] and then you end up with...
+
+674
+00:45:08,300 --> 00:45:15,160
+[Elspeth Minty（RBC Capital Markets）] um interoperability issues it's and you know the the amounts of work that you're
+
+675
+00:45:15,160 --> 00:45:18,240
+[Elspeth Minty（RBC Capital Markets）] going to end up doing just or the AI is going to end up
+
+676
+00:45:18,240 --> 00:45:20,680
+[Elspeth Minty（RBC Capital Markets）] doing and tokens that you're burning to maintain these
+
+677
+00:45:20,680 --> 00:45:25,220
+[Elspeth Minty（RBC Capital Markets）] these things um i think it's i mean i don't think
+
+678
+00:45:25,920 --> 00:45:29,800
+[Elspeth Minty（RBC Capital Markets）] for me the underlying idea of
+
+679
+00:45:30,800 --> 00:45:35,880
+[Elspeth Minty（RBC Capital Markets）] manage this stuff if it's open source, manage it in open source. If you need to make a contribution,
+
+680
+00:45:36,240 --> 00:45:47,440
+[Elspeth Minty（RBC Capital Markets）] make that contribution. That to me is still the key. It just feels like really bad engineering
+
+681
+00:45:47,440 --> 00:45:52,040
+[Elspeth Minty（RBC Capital Markets）] practice to say, okay, forks are good, are okay now.
+
+682
+00:45:54,400 --> 00:45:54,780
+[Mark（TD Bank）] Yeah.
+
+683
+00:45:55,100 --> 00:46:01,460
+[Mark（TD Bank）] The one thing I find interesting in this conversation and I think this is kind of timely
+
+684
+00:46:01,460 --> 00:46:06,820
+[Mark（TD Bank）] based on something else going on in the AI community is the concept of a key man or a key
+
+685
+00:46:06,820 --> 00:46:14,700
+[Mark（TD Bank）] person risk, right? If you have forked this thing and there's one person who controls it and that
+
+686
+00:46:14,700 --> 00:46:19,040
+[Mark（TD Bank）] person gets sick or moves or moves to another job, whatever, then.
+
+687
+00:46:20,000 --> 00:46:22,340
+[Mark（TD Bank）] who's gonna manage that, right?
+
+688
+00:46:22,420 --> 00:46:23,860
+[Mark（TD Bank）] And this is one of the things,
+
+689
+00:46:25,160 --> 00:46:28,260
+[Mark（TD Bank）] I mean, I know there are numbers with regards to,
+
+690
+00:46:28,260 --> 00:46:31,760
+[Mark（TD Bank）] you know, projects that are no longer being supported,
+
+691
+00:46:31,800 --> 00:46:34,500
+[Mark（TD Bank）] but that's, I think, less of a problem
+
+692
+00:46:35,320 --> 00:46:37,860
+[Mark（TD Bank）] than a lot of the code that we have internally.
+
+693
+00:46:38,920 --> 00:46:41,240
+[Mark（TD Bank）] Maybe some cobalt code floating around there
+
+694
+00:46:41,240 --> 00:46:43,640
+[Mark（TD Bank）] that no one knows, you know, hey, who wrote this
+
+695
+00:46:43,640 --> 00:46:44,540
+[Mark（TD Bank）] and are they still around?
+
+696
+00:46:45,940 --> 00:46:52,360
+[Mark（TD Bank）] I mean, if you're forking anything internally and that person who's kind of controlling
+
+697
+00:46:52,360 --> 00:46:54,220
+[Mark（TD Bank）] that leaves, like, what do you do?
+
+698
+00:46:54,320 --> 00:46:56,300
+[Mark（TD Bank）] Does it just die?
+
+699
+00:46:57,460 --> 00:46:59,640
+[Mark（TD Bank）] So that's another consideration to think of.
+
+700
+00:47:01,280 --> 00:47:05,440
+[Peter Smolich（Morgan Stanley）] You know, when you are thinking that, oh, AI will just take that over, yeah, think it
+
+701
+00:47:05,440 --> 00:47:05,740
+[Peter Smolich（Morgan Stanley）] again.
+
+702
+00:47:06,020 --> 00:47:07,380
+[Peter Smolich（Morgan Stanley）] Not necessarily going to be working.
+
+703
+00:47:07,380 --> 00:47:07,440
+[Peter Smolich（Morgan Stanley）] Thank you.
+
+704
+00:47:09,100 --> 00:47:10,680
+[Rob Moffat（FINOS）] Uh, yeah, fair enough.
+

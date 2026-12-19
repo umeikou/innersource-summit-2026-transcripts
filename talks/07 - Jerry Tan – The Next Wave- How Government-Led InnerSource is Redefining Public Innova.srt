@@ -1,0 +1,1192 @@
+1
+00:00:04,800 --> 00:00:08,360
+[Jerry Tan（COPU）] Hello everyone, and thank you for having me.
+
+2
+00:00:08,620 --> 00:00:09,960
+[Jerry Tan（COPU）] My name is Jerry Tan.
+
+3
+00:00:10,720 --> 00:00:13,280
+[Jerry Tan（COPU）] I am Deputy Secretary General of COPU,
+
+4
+00:00:13,420 --> 00:00:15,580
+[Jerry Tan（COPU）] the China Open Source Promotion Union,
+
+5
+00:00:15,980 --> 00:00:17,820
+[Jerry Tan（COPU）] and a member of InnerSource Commons.
+
+6
+00:00:18,400 --> 00:00:22,100
+[Jerry Tan（COPU）] I am so glad to be here to discuss my topic,
+
+7
+00:00:22,960 --> 00:00:26,080
+[Jerry Tan（COPU）] how government-led InnerSource
+
+8
+00:00:26,080 --> 00:00:28,760
+[Jerry Tan（COPU）] is redefining public innovation.
+
+9
+00:00:29,300 --> 00:00:31,620
+[Jerry Tan（COPU）] Let me start with one question
+
+10
+00:00:31,620 --> 00:00:33,800
+[Jerry Tan（COPU）] I will come back to throughout.
+
+11
+00:00:34,460 --> 00:00:36,640
+[Jerry Tan（COPU）] When a government pays for software,
+
+12
+00:00:37,460 --> 00:00:39,920
+[Jerry Tan（COPU）] who is actually allowed to change it
+
+13
+00:00:39,920 --> 00:00:42,260
+[Jerry Tan（COPU）] and who is actually able to?
+
+14
+00:00:43,120 --> 00:00:45,300
+[Jerry Tan（COPU）] Let me say a little more about myself
+
+15
+00:00:45,980 --> 00:00:47,720
+[Jerry Tan（COPU）] and where this work comes from.
+
+16
+00:00:48,120 --> 00:00:53,580
+[Jerry Tan（COPU）] I have spent over 20 years in tech at Sun Microsystems.
+
+17
+00:00:53,900 --> 00:00:55,300
+[Jerry Tan（COPU）] Baidu and Tencent.
+
+18
+00:00:55,760 --> 00:00:59,540
+[Jerry Tan（COPU）] I have been active in open source communities throughout
+
+19
+00:01:00,100 --> 00:01:04,700
+[Jerry Tan（COPU）] Mozilla, Gnome, Apache, and InnerSource Commons.
+
+20
+00:01:05,320 --> 00:01:08,520
+[Jerry Tan（COPU）] Today, I chair the technical oversight committee
+
+21
+00:01:08,520 --> 00:01:10,580
+[Jerry Tan（COPU）] of the Open Atom Foundation,
+
+22
+00:01:11,520 --> 00:01:13,620
+[Jerry Tan（COPU）] China's National Open Source Foundation.
+
+23
+00:01:14,120 --> 00:01:16,940
+[Jerry Tan（COPU）] I am a member of the Apache Software Foundation.
+
+24
+00:01:17,600 --> 00:01:20,920
+[Jerry Tan（COPU）] and I founded and lead the China InnerSource community.
+
+25
+00:01:21,380 --> 00:01:26,480
+[Jerry Tan（COPU）] Beyond that, I focus on AI, DevOps and Cloud Native
+
+26
+00:01:27,100 --> 00:01:29,600
+[Jerry Tan（COPU）] and have published several books on AI.
+
+27
+00:01:30,040 --> 00:01:31,500
+[Jerry Tan（COPU）] Here is what I noticed.
+
+28
+00:01:32,460 --> 00:01:35,600
+[Jerry Tan（COPU）] InnerSource is not only being adopted by enterprises.
+
+29
+00:01:36,340 --> 00:01:39,620
+[Jerry Tan（COPU）] In recent years, governments have started
+
+30
+00:01:39,620 --> 00:01:41,000
+[Jerry Tan（COPU）] to take it up as well.
+
+31
+00:01:41,400 --> 00:01:47,180
+[Jerry Tan（COPU）] So I did some research, and today I want to share what I found.
+
+32
+00:01:48,100 --> 00:01:50,880
+[Jerry Tan（COPU）] Here is the roadmap for the next 20 minutes.
+
+33
+00:01:51,220 --> 00:01:55,740
+[Jerry Tan（COPU）] First, three problems that store digital government everywhere,
+
+34
+00:01:56,280 --> 00:01:59,340
+[Jerry Tan（COPU）] and one recurring structural cause behind them.
+
+35
+00:01:59,880 --> 00:02:03,820
+[Jerry Tan（COPU）] Second, how three governments have responded.
+
+36
+00:02:03,820 --> 00:02:05,540
+[Jerry Tan（COPU）] The United States
+
+37
+00:02:05,900 --> 00:02:12,180
+[Jerry Tan（COPU）] Saudi Arabia and Singapore, each using a very different instrument.
+
+38
+00:02:12,580 --> 00:02:17,620
+[Jerry Tan（COPU）] Third, one field case, Longgang, a district in Shenzhen.
+
+39
+00:02:18,120 --> 00:02:22,140
+[Jerry Tan（COPU）] Its InnerSource platform has been live since August this year.
+
+40
+00:02:22,580 --> 00:02:26,420
+[Jerry Tan（COPU）] And if you remember one line from this talk, make it this one.
+
+41
+00:02:26,760 --> 00:02:30,640
+[Jerry Tan（COPU）] Government-led InnerSource is my answer to that question.
+
+42
+00:02:31,500 --> 00:02:37,940
+[Jerry Tan（COPU）] is allowed to change this code. Government led simply means the public body owns the platform
+
+43
+00:02:37,940 --> 00:02:46,000
+[Jerry Tan（COPU）] and sets the rules, not the vendor. InnerSource decides who may change the code, AI decides who
+
+44
+00:02:46,000 --> 00:02:53,420
+[Jerry Tan（COPU）] can write it. Start with the money, because the money is not the problem. Worldwide, governments
+
+45
+00:02:53,420 --> 00:02:55,420
+[Jerry Tan（COPU）] and education will span about
+
+46
+00:02:55,900 --> 00:02:59,940
+[Jerry Tan（COPU）] $861 billion on IT this year.
+
+47
+00:03:00,320 --> 00:03:05,300
+[Jerry Tan（COPU）] That is up 6.1% and Gardner expects it to pass
+
+48
+00:03:06,000 --> 00:03:09,320
+[Jerry Tan（COPU）] 1.1 trillion by 2029.
+
+49
+00:03:10,180 --> 00:03:12,000
+[Jerry Tan（COPU）] In the United States alone,
+
+50
+00:03:12,620 --> 00:03:18,280
+[Jerry Tan（COPU）] federal IT is a $102 billion line in the 2025 budget.
+
+51
+00:03:18,780 --> 00:03:20,700
+[Jerry Tan（COPU）] So the scale is there.
+
+52
+00:03:21,200 --> 00:03:23,080
+[Jerry Tan（COPU）] The capability is not.
+
+53
+00:03:23,660 --> 00:03:25,820
+[Jerry Tan（COPU）] The budget arrives every year.
+
+54
+00:03:26,260 --> 00:03:34,620
+[Jerry Tan（COPU）] The estate only grows by 10 HR systems for 10 departments, and you do not have one system
+
+55
+00:03:34,620 --> 00:03:35,680
+[Jerry Tan（COPU）] and nine copies.
+
+56
+00:03:36,360 --> 00:03:42,140
+[Jerry Tan（COPU）] You have 10 maintenance bills, 10 upgrade cycles, and 10 vendors.
+
+57
+00:03:42,840 --> 00:03:45,700
+[Jerry Tan（COPU）] Three problems sit behind that gap.
+
+58
+00:03:46,700 --> 00:03:50,780
+[Jerry Tan（COPU）] Problem one, and you know this one better than I do,
+
+59
+00:03:51,340 --> 00:03:53,340
+[Jerry Tan（COPU）] everyone builds the same wheel.
+
+60
+00:03:53,840 --> 00:03:56,540
+[Jerry Tan（COPU）] Inside a company, it happens between teams.
+
+61
+00:03:57,420 --> 00:04:00,440
+[Jerry Tan（COPU）] In government, it happens between agencies
+
+62
+00:04:01,080 --> 00:04:03,980
+[Jerry Tan（COPU）] and the budget mechanics actively rewarded.
+
+63
+00:04:04,960 --> 00:04:07,560
+[Jerry Tan（COPU）] Projects are funded one at a time.
+
+64
+00:04:07,980 --> 00:04:09,280
+[Jerry Tan（COPU）] When you write a proposal,
+
+65
+00:04:10,000 --> 00:04:16,220
+[Jerry Tan（COPU）] You cannot see what already exists two floors away, and nobody credits you for reusing it.
+
+66
+00:04:16,400 --> 00:04:20,800
+[Jerry Tan（COPU）] So you write the requirement as if nothing had ever been built.
+
+67
+00:04:21,380 --> 00:04:27,760
+[Jerry Tan（COPU）] The cost is not only money, it is the people who maintain four copies of one system, each
+
+68
+00:04:27,760 --> 00:04:31,560
+[Jerry Tan（COPU）] with its own supplier, contract, and upgrade date,
+
+69
+00:04:32,220 --> 00:04:34,240
+[Jerry Tan（COPU）] and who fixed the same security bug.
+
+70
+00:04:34,600 --> 00:04:41,480
+[Jerry Tan（COPU）] four times. Chenqiu Hou, who was the government CIO of Singapore, said it better than I can.
+
+71
+00:04:42,820 --> 00:04:48,240
+[Jerry Tan（COPU）] Government systems look different, but the functions are nearly identical. Government
+
+72
+00:04:48,240 --> 00:04:51,400
+[Jerry Tan（COPU）] systems look different, But the functions are nearly
+
+73
+00:04:51,400 --> 00:04:58,080
+[Jerry Tan（COPU）] identical. We built the same wheel dozens of times. So the fix is not better engineering.
+
+74
+00:04:58,800 --> 00:05:01,840
+[Jerry Tan（COPU）] make assets visible before you decide to build,
+
+75
+00:05:02,440 --> 00:05:05,400
+[Jerry Tan（COPU）] you cannot reuse what you cannot see.
+
+76
+00:05:06,120 --> 00:05:07,520
+[Jerry Tan（COPU）] Problem two is worse
+
+77
+00:05:08,100 --> 00:05:10,540
+[Jerry Tan（COPU）] because it hides behind a signature.
+
+78
+00:05:11,020 --> 00:05:14,180
+[Jerry Tan（COPU）] The contract says the code belongs to the government.
+
+79
+00:05:15,060 --> 00:05:18,100
+[Jerry Tan（COPU）] The handover happens, there is a ceremony,
+
+80
+00:05:18,820 --> 00:05:19,780
+[Jerry Tan（COPU）] folders are copied.
+
+81
+00:05:20,500 --> 00:05:22,020
+[Jerry Tan（COPU）] Then six months later,
+
+82
+00:05:22,500 --> 00:05:25,560
+[Jerry Tan（COPU）] You run three tests, code fidelity.
+
+83
+00:05:26,440 --> 00:05:30,080
+[Jerry Tan（COPU）] No pipeline proves the code matches
+
+84
+00:05:30,080 --> 00:05:31,780
+[Jerry Tan（COPU）] what is running in production.
+
+85
+00:05:32,600 --> 00:05:35,860
+[Jerry Tan（COPU）] Reproducibility, no build environment,
+
+86
+00:05:36,560 --> 00:05:37,800
+[Jerry Tan（COPU）] no deployment nodes,
+
+87
+00:05:38,480 --> 00:05:41,240
+[Jerry Tan（COPU）] nothing lets a new team rebuild it.
+
+88
+00:05:41,720 --> 00:05:46,100
+[Jerry Tan（COPU）] Maintainability, few on your side know it well enough.
+
+89
+00:05:46,900 --> 00:05:49,560
+[Jerry Tan（COPU）] one change risks the whole system.
+
+90
+00:05:50,020 --> 00:05:53,260
+[Jerry Tan（COPU）] A real handover needs three things,
+
+91
+00:05:54,100 --> 00:05:56,280
+[Jerry Tan（COPU）] a pipeline that builds the system,
+
+92
+00:05:57,400 --> 00:05:59,500
+[Jerry Tan（COPU）] an environment that runs it,
+
+93
+00:06:00,020 --> 00:06:02,760
+[Jerry Tan（COPU）] and at least one person on the government side
+
+94
+00:06:02,760 --> 00:06:04,680
+[Jerry Tan（COPU）] who has changed it before.
+
+95
+00:06:05,220 --> 00:06:08,220
+[Jerry Tan（COPU）] Most of the handovers deliver a zip file.
+
+96
+00:06:08,580 --> 00:06:10,480
+[Jerry Tan（COPU）] If you cannot answer those three,
+
+97
+00:06:10,900 --> 00:06:13,480
+[Jerry Tan（COPU）] The government owns the code on paper,
+
+98
+00:06:13,760 --> 00:06:16,080
+[Jerry Tan（COPU）] but it does not control the life cycle.
+
+99
+00:06:16,540 --> 00:06:19,160
+[Jerry Tan（COPU）] That is what lock-in looks like in practice.
+
+100
+00:06:20,040 --> 00:06:21,840
+[Jerry Tan（COPU）] Low bid, then the real price.
+
+101
+00:06:22,520 --> 00:06:24,720
+[Jerry Tan（COPU）] The vendor is paid again for every change.
+
+102
+00:06:25,360 --> 00:06:26,280
+[Jerry Tan（COPU）] You bought the code.
+
+103
+00:06:26,980 --> 00:06:29,060
+[Jerry Tan（COPU）] You are still renting the dependency.
+
+104
+00:06:30,220 --> 00:06:32,860
+[Jerry Tan（COPU）] Problem three burns time instead of money.
+
+105
+00:06:33,400 --> 00:06:40,280
+[Jerry Tan（COPU）] Building a government system means propose, review, tender, build, accept.
+
+106
+00:06:41,300 --> 00:06:46,060
+[Jerry Tan（COPU）] One round is measured in months, sometimes in budget cycles.
+
+107
+00:06:46,760 --> 00:06:49,380
+[Jerry Tan（COPU）] An emergency is not measured that way.
+
+108
+00:06:50,000 --> 00:06:55,900
+[Jerry Tan（COPU）] The system has to work on the day the event happens, not the quarter after.
+
+109
+00:06:55,900 --> 00:06:57,460
+[Jerry Tan（COPU）] Whether that is a flood?
+
+110
+00:06:58,100 --> 00:07:02,120
+[Jerry Tan（COPU）] an outbreak or a payment failure, the clock is the same.
+
+111
+00:07:02,540 --> 00:07:06,540
+[Jerry Tan（COPU）] And this is where a lot of good InnerSource work
+
+112
+00:07:06,540 --> 00:07:07,740
+[Jerry Tan（COPU）] quietly stops.
+
+113
+00:07:08,820 --> 00:07:13,180
+[Jerry Tan（COPU）] A repository is storage, not capability.
+
+114
+00:07:13,800 --> 00:07:16,880
+[Jerry Tan（COPU）] You can hand a team a thousand repositories
+
+115
+00:07:16,880 --> 00:07:19,160
+[Jerry Tan（COPU）] and they still cannot ship next week
+
+116
+00:07:19,160 --> 00:07:21,820
+[Jerry Tan（COPU）] because storage does not include the people.
+
+117
+00:07:22,100 --> 00:07:23,560
+[Jerry Tan（COPU）] who know how to build on it.
+
+118
+00:07:23,980 --> 00:07:25,340
+[Jerry Tan（COPU）] Look at the two clocks,
+
+119
+00:07:26,040 --> 00:07:28,980
+[Jerry Tan（COPU）] one delivery cycle, one emergency response.
+
+120
+00:07:29,600 --> 00:07:31,340
+[Jerry Tan（COPU）] They are not on the same scale
+
+121
+00:07:31,860 --> 00:07:35,000
+[Jerry Tan（COPU）] and no procurement process is going to make them match.
+
+122
+00:07:35,520 --> 00:07:39,280
+[Jerry Tan（COPU）] So the emergency team stops asking for a system
+
+123
+00:07:39,820 --> 00:07:41,840
+[Jerry Tan（COPU）] and starts asking for a spreadsheet.
+
+124
+00:07:42,640 --> 00:07:43,980
+[Jerry Tan（COPU）] The spreadsheet wins
+
+125
+00:07:43,980 --> 00:07:46,640
+[Jerry Tan（COPU）] because the spreadsheet arrives today.
+
+126
+00:07:47,700 --> 00:07:49,440
+[Jerry Tan（COPU）] So, three symptoms.
+
+127
+00:07:50,360 --> 00:07:51,520
+[Jerry Tan（COPU）] Let me name the course,
+
+128
+00:07:51,940 --> 00:07:54,640
+[Jerry Tan（COPU）] because the course is boring and it is everywhere.
+
+129
+00:07:55,260 --> 00:07:58,580
+[Jerry Tan（COPU）] Project-based funding is one of the structural reasons.
+
+130
+00:07:59,180 --> 00:08:01,340
+[Jerry Tan（COPU）] Not the only one, but the one that keeps repeating.
+
+131
+00:08:02,260 --> 00:08:05,800
+[Jerry Tan（COPU）] We fund software as a project and close it as a project.
+
+132
+00:08:06,260 --> 00:08:08,980
+[Jerry Tan（COPU）] A project has a start and end,
+
+133
+00:08:09,500 --> 00:08:12,440
+[Jerry Tan（COPU）] an acceptance document and a budget line.
+
+134
+00:08:12,700 --> 00:08:15,360
+[Jerry Tan（COPU）] that disappears when the project closes.
+
+135
+00:08:15,920 --> 00:08:19,340
+[Jerry Tan（COPU）] Once it closes, nobody owns reuse.
+
+136
+00:08:20,000 --> 00:08:24,600
+[Jerry Tan（COPU）] Nobody budgets for it and nobody is rewarded for it.
+
+137
+00:08:24,900 --> 00:08:29,020
+[Jerry Tan（COPU）] That is why the fixes that actually work are not technical.
+
+138
+00:08:29,540 --> 00:08:33,860
+[Jerry Tan（COPU）] They change who owns the asset after the project ends.
+
+139
+00:08:34,980 --> 00:08:37,080
+[Jerry Tan（COPU）] Three governments attacked exactly that.
+
+140
+00:08:37,700 --> 00:08:41,440
+[Jerry Tan（COPU）] One wrote a law, one wrote ownership into procurement.
+
+141
+00:08:42,220 --> 00:08:43,900
+[Jerry Tan（COPU）] One built the platform first.
+
+142
+00:08:45,020 --> 00:08:47,380
+[Jerry Tan（COPU）] The United States started with a memo.
+
+143
+00:08:48,120 --> 00:08:52,220
+[Jerry Tan（COPU）] In 2016, the federal source code policy said,
+
+144
+00:08:52,640 --> 00:08:56,200
+[Jerry Tan（COPU）] custom code should be reusable across government
+
+145
+00:08:56,200 --> 00:08:59,360
+[Jerry Tan（COPU）] with code.gov as the index.
+
+146
+00:08:59,980 --> 00:09:00,780
+[Jerry Tan（COPU）] Good intention.
+
+147
+00:09:01,400 --> 00:09:12,100
+[Jerry Tan（COPU）] uneven implementation. Then, in December 2024, Congress passed the Share It Act. Sharing became
+
+148
+00:09:12,100 --> 00:09:21,800
+[Jerry Tan（COPU）] a statutory requirement. Custom code deposited within 210 days, and contracts must secure the
+
+149
+00:09:22,360 --> 00:09:23,800
+[Jerry Tan（COPU）] share, and to modify.
+
+150
+00:09:24,740 --> 00:09:25,820
+[Jerry Tan（COPU）] The right to modify
+
+151
+00:09:26,200 --> 00:09:35,880
+[Jerry Tan（COPU）] is now written into procurement. In April 2025, OMB went further with M2521.
+
+152
+00:09:36,280 --> 00:09:43,180
+[Jerry Tan（COPU）] Custom AI code, including models and model weights, must be shared for AI applications
+
+153
+00:09:43,180 --> 00:09:50,500
+[Jerry Tan（COPU）] in active use, subject to stated exceptions, and released as open source where practicable.
+
+154
+00:09:51,000 --> 00:09:52,740
+[Jerry Tan（COPU）] Why did this one stick?
+
+155
+00:09:53,420 --> 00:09:56,160
+[Jerry Tan（COPU）] A law outlives an administration.
+
+156
+00:09:56,940 --> 00:10:00,040
+[Jerry Tan（COPU）] The terms are signed before the contract.
+
+157
+00:10:00,760 --> 00:10:03,200
+[Jerry Tan（COPU）] And there is a default repository
+
+158
+00:10:03,200 --> 00:10:05,440
+[Jerry Tan（COPU）] instead of a polite request.
+
+159
+00:10:06,040 --> 00:10:08,820
+[Jerry Tan（COPU）] Eight years from a memo to a law.
+
+160
+00:10:09,400 --> 00:10:12,460
+[Jerry Tan（COPU）] And that is the honest timeline for this kind of change.
+
+161
+00:10:13,720 --> 00:10:15,280
+[Jerry Tan（COPU）] Saudi Arabia took a different route.
+
+162
+00:10:15,900 --> 00:10:24,880
+[Jerry Tan（COPU）] ownership. In 2021, the cabinet issued resolution number 14, which set the framework for free
+
+163
+00:10:24,880 --> 00:10:32,400
+[Jerry Tan（COPU）] and open government software and made clear that the government keeps the rights. Not a suggestion,
+
+164
+00:10:32,980 --> 00:10:40,380
+[Jerry Tan（COPU）] a rule. Then they wired reuse into the process at both ends. Before you start,
+
+165
+00:10:40,800 --> 00:10:42,940
+[Jerry Tan（COPU）] Reuse is part of project review.
+
+166
+00:10:43,640 --> 00:10:45,820
+[Jerry Tan（COPU）] If something similar already exists,
+
+167
+00:10:46,300 --> 00:10:48,420
+[Jerry Tan（COPU）] you have to justify building it again.
+
+168
+00:10:48,940 --> 00:10:50,020
+[Jerry Tan（COPU）] After you finish,
+
+169
+00:10:50,580 --> 00:10:54,040
+[Jerry Tan（COPU）] qualifying software goes into a national repository
+
+170
+00:10:54,600 --> 00:10:56,520
+[Jerry Tan（COPU）] where the next team can find it.
+
+171
+00:10:56,840 --> 00:11:00,180
+[Jerry Tan（COPU）] And the numbers are the argument.
+
+172
+00:11:01,540 --> 00:11:03,640
+[Jerry Tan（COPU）] 696 requests reviewed.
+
+173
+00:11:04,200 --> 00:11:06,420
+[Jerry Tan（COPU）] 187 rejected.
+
+174
+00:11:07,100 --> 00:11:12,300
+[Jerry Tan（COPU）] The DGA estimates savings of 204 million Rials
+
+175
+00:11:12,300 --> 00:11:13,900
+[Jerry Tan（COPU）] in the first year,
+
+176
+00:11:14,640 --> 00:11:18,780
+[Jerry Tan（COPU）] and roughly 798 million over 10 years.
+
+177
+00:11:19,280 --> 00:11:21,800
+[Jerry Tan（COPU）] Those are estimates from their cost model,
+
+178
+00:11:22,420 --> 00:11:23,780
+[Jerry Tan（COPU）] not audited savings,
+
+179
+00:11:24,240 --> 00:11:27,080
+[Jerry Tan（COPU）] but they show what preventing duplication is worth.
+
+180
+00:11:27,700 --> 00:11:28,980
+[Jerry Tan（COPU）] Check before you start.
+
+181
+00:11:29,500 --> 00:11:34,820
+[Jerry Tan（COPU）] Deposit when you finish, and reuse becomes the default, not a favor.
+
+182
+00:11:35,920 --> 00:11:38,720
+[Jerry Tan（COPU）] Singapore did the engineering version.
+
+183
+00:11:39,220 --> 00:11:41,340
+[Jerry Tan（COPU）] GovTech wrote the order into policy.
+
+184
+00:11:42,340 --> 00:11:44,820
+[Jerry Tan（COPU）] Reuse before buy, before build.
+
+185
+00:11:45,660 --> 00:11:49,100
+[Jerry Tan（COPU）] Ministries are expected to check for a reusable component
+
+186
+00:11:49,100 --> 00:11:50,560
+[Jerry Tan（COPU）] before they build or buy.
+
+187
+00:11:51,060 --> 00:11:52,920
+[Jerry Tan（COPU）] But a rule like that only works.
+
+188
+00:11:53,200 --> 00:11:55,000
+[Jerry Tan（COPU）] if there is something to reuse.
+
+189
+00:11:55,780 --> 00:11:57,700
+[Jerry Tan（COPU）] So they built the layers underneath.
+
+190
+00:11:58,400 --> 00:12:00,820
+[Jerry Tan（COPU）] SGTS is the Shared Government Stack,
+
+191
+00:12:01,480 --> 00:12:06,780
+[Jerry Tan（COPU）] and inside it, ShipHats hosts code and runs CI CD,
+
+192
+00:12:07,480 --> 00:12:11,160
+[Jerry Tan（COPU）] which means code is visible and searchable by default.
+
+193
+00:12:11,840 --> 00:12:15,120
+[Jerry Tan（COPU）] On top of that stack sit the Shared Services,
+
+194
+00:12:15,820 --> 00:12:18,000
+[Jerry Tan（COPU）] Digital Identity, Payments,
+
+195
+00:12:18,400 --> 00:12:21,880
+[Jerry Tan（COPU）] notifications, more than 40 agencies,
+
+196
+00:12:22,440 --> 00:12:26,200
+[Jerry Tan（COPU）] more than 200 systems, and the platform records
+
+197
+00:12:26,200 --> 00:12:29,940
+[Jerry Tan（COPU）] who uses what, which turns the reuse rule
+
+198
+00:12:29,940 --> 00:12:32,820
+[Jerry Tan（COPU）] from a promise into a number you can audit.
+
+199
+00:12:33,460 --> 00:12:36,480
+[Jerry Tan（COPU）] And the results show up in delivery time.
+
+200
+00:12:37,300 --> 00:12:40,980
+[Jerry Tan（COPU）] My info took four months instead of the planned 12.
+
+201
+00:12:41,780 --> 00:12:42,760
+[Jerry Tan（COPU）] Mask go where?
+
+202
+00:12:43,300 --> 00:12:46,200
+[Jerry Tan（COPU）] a site for finding masks during the pandemic,
+
+203
+00:12:46,860 --> 00:12:48,000
+[Jerry Tan（COPU）] when live in a day.
+
+204
+00:12:48,400 --> 00:12:49,340
+[Jerry Tan（COPU）] The order matters.
+
+205
+00:12:50,000 --> 00:12:51,940
+[Jerry Tan（COPU）] The base layer came first.
+
+206
+00:12:52,500 --> 00:12:55,520
+[Jerry Tan（COPU）] Only then could the reuse rule be enforced,
+
+207
+00:12:56,080 --> 00:12:59,440
+[Jerry Tan（COPU）] because only then did the rule point at something real.
+
+208
+00:13:00,460 --> 00:13:03,220
+[Jerry Tan（COPU）] Step back and look at the three of them,
+
+209
+00:13:03,920 --> 00:13:07,480
+[Jerry Tan（COPU）] a law, an ownership rule, and a shared platform.
+
+210
+00:13:08,500 --> 00:13:16,600
+[Jerry Tan（COPU）] US-legislated Saudi Arabia secure the rights. Singapore built shared infrastructure through
+
+211
+00:13:16,600 --> 00:13:24,880
+[Jerry Tan（COPU）] a decade of engineering investment. These are not three competing models, they are three instruments.
+
+212
+00:13:26,100 --> 00:13:32,220
+[Jerry Tan（COPU）] Policy creates the obligation. Ownership secures the rights. Shared infrastructure
+
+213
+00:13:32,500 --> 00:13:39,220
+[Jerry Tan（COPU）] makes reuse practical. None of them is enough on its own, and this one needs a standing
+
+214
+00:13:39,220 --> 00:13:44,560
+[Jerry Tan（COPU）] engineering organisation behind it. A district government does not have that.
+
+215
+00:13:44,960 --> 00:13:52,020
+[Jerry Tan（COPU）] So if you are a smaller government, copy the order, not the bill. Write the rule, then
+
+216
+00:13:52,020 --> 00:13:56,160
+[Jerry Tan（COPU）] build a place where code live, then make the components real.
+
+217
+00:13:56,700 --> 00:14:00,620
+[Jerry Tan（COPU）] A rule on its own gives you a policy nobody can follow.
+
+218
+00:14:01,100 --> 00:14:03,020
+[Jerry Tan（COPU）] What can a district government do
+
+219
+00:14:03,020 --> 00:14:05,420
+[Jerry Tan（COPU）] with limited engineering capacity?
+
+220
+00:14:05,980 --> 00:14:07,520
+[Jerry Tan（COPU）] And then AI arrived.
+
+221
+00:14:08,160 --> 00:14:10,780
+[Jerry Tan（COPU）] AI does not build a platform for you.
+
+222
+00:14:11,200 --> 00:14:14,440
+[Jerry Tan（COPU）] It changes the cost of building on a shared platform.
+
+223
+00:14:15,680 --> 00:14:20,440
+[Jerry Tan（COPU）] Now, the field case, Shenzhen Longgang District.
+
+224
+00:14:21,100 --> 00:14:25,580
+[Jerry Tan（COPU）] Long Yuan went live on the 27th of August this year.
+
+225
+00:14:25,980 --> 00:14:29,120
+[Jerry Tan（COPU）] And as far as we know, it is one of the earliest
+
+226
+00:14:29,120 --> 00:14:32,400
+[Jerry Tan（COPU）] publicly documented district level
+
+227
+00:14:32,400 --> 00:14:34,660
+[Jerry Tan（COPU）] in a source platforms in China.
+
+228
+00:14:35,220 --> 00:14:39,580
+[Jerry Tan（COPU）] The official in charge described the starting point to me
+
+229
+00:14:39,580 --> 00:14:41,520
+[Jerry Tan（COPU）] in eight Chinese characters.
+
+230
+00:14:42,340 --> 00:14:44,100
+[Jerry Tan（COPU）] The code is in our hands.
+
+231
+00:14:44,800 --> 00:14:46,760
+[Jerry Tan（COPU）] and we still do not feel safe.
+
+232
+00:14:47,220 --> 00:14:49,360
+[Jerry Tan（COPU）] So they built for three things.
+
+233
+00:14:49,880 --> 00:14:51,100
+[Jerry Tan（COPU）] What it is?
+
+234
+00:14:51,660 --> 00:14:55,260
+[Jerry Tan（COPU）] One InnerSource platform for a district government.
+
+235
+00:14:56,140 --> 00:14:59,920
+[Jerry Tan（COPU）] Shared code, shared components, one catalog,
+
+236
+00:15:00,520 --> 00:15:04,500
+[Jerry Tan（COPU）] so a new team can see what exists before it writes a line.
+
+237
+00:15:05,020 --> 00:15:06,560
+[Jerry Tan（COPU）] How control is maintained.
+
+238
+00:15:07,400 --> 00:15:08,680
+[Jerry Tan（COPU）] Data stays in the domain.
+
+239
+00:15:09,300 --> 00:15:10,960
+[Jerry Tan（COPU）] Source code stays local.
+
+240
+00:15:11,420 --> 00:15:13,180
+[Jerry Tan（COPU）] Access rules are not relaxed.
+
+241
+00:15:13,900 --> 00:15:16,180
+[Jerry Tan（COPU）] The whole thing runs on the government network
+
+242
+00:15:16,180 --> 00:15:18,440
+[Jerry Tan（COPU）] and never crosses the public internet.
+
+243
+00:15:19,000 --> 00:15:23,080
+[Jerry Tan（COPU）] It also runs on domestic chips and a domestic model stack.
+
+244
+00:15:23,980 --> 00:15:26,420
+[Jerry Tan（COPU）] The binding constraint was data sovereignty.
+
+245
+00:15:27,420 --> 00:15:29,480
+[Jerry Tan（COPU）] What the data is allowed to touch.
+
+246
+00:15:30,140 --> 00:15:31,080
+[Jerry Tan（COPU）] What changed?
+
+247
+00:15:32,080 --> 00:15:34,080
+[Jerry Tan（COPU）] Finance and emergency teams.
+
+248
+00:15:34,800 --> 00:15:38,340
+[Jerry Tan（COPU）] built their own applications instead of filing a request.
+
+249
+00:15:39,020 --> 00:15:42,020
+[Jerry Tan（COPU）] Two tools did it, long code for engineers,
+
+250
+00:15:42,780 --> 00:15:44,720
+[Jerry Tan（COPU）] long code air for business staff.
+
+251
+00:15:45,460 --> 00:15:50,480
+[Jerry Tan（COPU）] The AI is not generating a system out of nothing.
+
+252
+00:15:51,260 --> 00:15:54,760
+[Jerry Tan（COPU）] It writes on top of components that already exist
+
+253
+00:15:54,760 --> 00:15:57,860
+[Jerry Tan（COPU）] and have already passed security review.
+
+254
+00:15:58,700 --> 00:16:01,780
+[Jerry Tan（COPU）] That is the difference between AI as a demo
+
+255
+00:16:01,780 --> 00:16:03,640
+[Jerry Tan（COPU）] and AI as delivery.
+
+256
+00:16:04,260 --> 00:16:06,940
+[Jerry Tan（COPU）] The finance team ran a budget comparison
+
+257
+00:16:06,940 --> 00:16:11,740
+[Jerry Tan（COPU）] across 11 sub-districts and 201 budget projects
+
+258
+00:16:11,740 --> 00:16:15,200
+[Jerry Tan（COPU）] and flagged 711 anomalies.
+
+259
+00:16:15,880 --> 00:16:17,980
+[Jerry Tan（COPU）] Delivery moved from months to days.
+
+260
+00:16:18,600 --> 00:16:19,680
+[Jerry Tan（COPU）] A month after launch,
+
+261
+00:16:20,200 --> 00:16:28,320
+[Jerry Tan（COPU）] The platform had 182 accounts, 56 applications, and more than 70 shared components.
+
+262
+00:16:29,100 --> 00:16:33,740
+[Jerry Tan（COPU）] One district, five months from the decision to running software.
+
+263
+00:16:34,260 --> 00:16:41,540
+[Jerry Tan（COPU）] And each one can contribute components, patterns, and workflows back to the catalog.
+
+264
+00:16:41,540 --> 00:16:44,720
+[Jerry Tan（COPU）] So the next team starts from something.
+
+265
+00:16:45,200 --> 00:16:46,100
+[Jerry Tan（COPU）] rather than nothing.
+
+266
+00:16:46,640 --> 00:16:49,620
+[Jerry Tan（COPU）] That is how a platform turns individual work
+
+267
+00:16:49,620 --> 00:16:52,180
+[Jerry Tan（COPU）] into an organizational asset.
+
+268
+00:16:53,120 --> 00:16:56,040
+[Jerry Tan（COPU）] AI lowers the barrier to building software,
+
+269
+00:16:56,580 --> 00:16:58,760
+[Jerry Tan（COPU）] and it also makes it very easy
+
+270
+00:16:58,760 --> 00:17:03,300
+[Jerry Tan（COPU）] to produce isolated applications and duplicated solutions.
+
+271
+00:17:04,000 --> 00:17:06,800
+[Jerry Tan（COPU）] InnerSource is what connects those new builders,
+
+272
+00:17:07,440 --> 00:17:09,360
+[Jerry Tan（COPU）] so their work gets discovered.
+
+273
+00:17:09,800 --> 00:17:12,080
+[Jerry Tan（COPU）] reviewed, reused, and improved.
+
+274
+00:17:13,060 --> 00:17:14,540
+[Jerry Tan（COPU）] The point is not the numbers.
+
+275
+00:17:15,280 --> 00:17:19,260
+[Jerry Tan（COPU）] The point is that the people who understood the problem
+
+276
+00:17:19,260 --> 00:17:21,580
+[Jerry Tan（COPU）] were allowed to build the answer.
+
+277
+00:17:22,400 --> 00:17:24,220
+[Jerry Tan（COPU）] This is not a theoretical model.
+
+278
+00:17:24,660 --> 00:17:26,580
+[Jerry Tan（COPU）] It is running in Shenzhen.
+
+279
+00:17:27,360 --> 00:17:28,800
+[Jerry Tan（COPU）] Three things to take away.
+
+280
+00:17:29,080 --> 00:17:34,000
+[Jerry Tan（COPU）] One, treat software as an asset, not a one-off project.
+
+281
+00:17:34,400 --> 00:17:39,960
+[Jerry Tan（COPU）] The same cost keeps repeating because the funding model keeps repeating.
+
+282
+00:17:40,880 --> 00:17:44,840
+[Jerry Tan（COPU）] Once the project closes, nobody owns the asset.
+
+283
+00:17:45,940 --> 00:17:51,100
+[Jerry Tan（COPU）] Two, law, ownership, and platform create the conditions for reuse.
+
+284
+00:17:51,840 --> 00:17:57,660
+[Jerry Tan（COPU）] Start where your system is strongest and expect years, not quarters.
+
+285
+00:17:57,660 --> 00:17:58,420
+[Jerry Tan（COPU）] Three.
+
+286
+00:17:59,300 --> 00:18:01,900
+[Jerry Tan（COPU）] AI expands who can create.
+
+287
+00:18:02,780 --> 00:18:05,300
+[Jerry Tan（COPU）] InnerSource makes that creation reusable.
+
+288
+00:18:06,280 --> 00:18:08,020
+[Jerry Tan（COPU）] Governments now need both.
+
+289
+00:18:08,580 --> 00:18:10,980
+[Jerry Tan（COPU）] If you only remember one of the three,
+
+290
+00:18:11,620 --> 00:18:13,080
+[Jerry Tan（COPU）] remember the last one.
+
+291
+00:18:13,940 --> 00:18:15,600
+[Jerry Tan（COPU）] That is where I will stop.
+
+292
+00:18:16,300 --> 00:18:20,560
+[Jerry Tan（COPU）] I am happy to go deeper on any of the three countries
+
+293
+00:18:21,180 --> 00:18:22,720
+[Jerry Tan（COPU）] on the long gun numbers.
+
+294
+00:18:23,100 --> 00:18:25,160
+[Jerry Tan（COPU）] or on the parts that did not work.
+
+295
+00:18:25,580 --> 00:18:26,600
+[Jerry Tan（COPU）] What is your question?
+
+296
+00:18:27,680 --> 00:18:28,360
+[Jerry Tan（COPU）] Thank you.
+
+297
+00:18:28,800 --> 00:18:31,300
+[Jerry Tan（COPU）] My email and LinkedIn are on the screen,
+
+298
+00:18:31,700 --> 00:18:33,140
+[Jerry Tan（COPU）] so please do get in touch.
+

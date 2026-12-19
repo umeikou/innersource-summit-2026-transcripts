@@ -1,0 +1,659 @@
+So let's jump right in because our time is short and we want to make the most of it. And if at all
+possible, get maybe a question or two from our audience. So, you know, how do we stop solving
+the same problem twice? I, you know, was reflecting on some of the things that you've said, and I want
+to kind of break this down from an individual level to a team level, and then go on looking at.
+the bill, and I think a really great place to start when we think about having a problem
+solved twice is an individual and the awareness of what an individual contributes.
+You tell a great story about James Turnbull knowing about your contributions to Puppet
+before your manager even does.
+And I think that that says something about reputation.
+What do you?
+What is, where does the reputation come from?
+I think if you work in a company,
+I think you said you want to start at the individual level.
+You know, you kind of get a reputation
+for getting things done.
+You know, depending on what your impact radius is,
+it could be someone to size your Jira ticket
+and you get it done on time.
+You update that ticket and that person is very happy.
+there's a chance that only that person may know the quality of your work and
+your reputation starts there. Then there's also like urgent issues
+right that come from maybe the org level like this really needs to get done this
+week or this quarter. A lot of people experience this I think
+when there's an outage right those scenarios where it's like
+nothing else is more important than dealing with this outage at this
+a moment.
+And so in those instances, anyone that's involved in an outage
+or impacted by the outage could be your customers,
+could be the whole company.
+And the people that are kind of brought in
+to solve those issues tend to build a reputation,
+like, wow, you really saved the company today.
+But look forward to doing this in a couple of weeks.
+And then there's the open source,
+which is like this magnifying glass on things.
+Because when you think about that particular impact radius,
+If you have a problem, it could just be a problem
+you observe on your laptop or doing that outage
+and you go solve it upstream in open source,
+that's probably at least my first time
+ever experiencing impact beyond the company's four walls,
+your hierarchy, your director, your manager.
+Now that lives upstream.
+And if lots of people around the world
+have had that problem, you immediately show up
+on their radar.
+you immediately show up in the release notes.
+And I think at that moment, you kind of realize that
+even small changes can have big impact.
+And I think that's how a lot of people get into this idea
+that, you know, change can come from anywhere,
+solutions can come from anywhere.
+And so that's like the first time I've ever transcended
+like, hey, my area of focus
+to something that could be expanded to the whole world.
+That's why I like to think about...
+you know, being able to make change that impacts
+and helps you build a reputation.
+And so then people start to know you by your GitHub handle
+or something like that.
+And so I think that's where we started to get this cycle
+of feedback of, I can do work and it can be respected
+even beyond my immediate team.
+Yeah.
+Do you think that an engineer can really take that?
+that open source practice, right?
+Open source gave you such agency over your career
+and opened up all kinds of possibilities.
+Do you think that that can be done inside an organization
+for an engineer and what would have to be true
+about how they show up within the organization
+for them to have that kind of benefit?
+It was funny when I first heard this term InnerSource.
+and that means that we're trying to solve a problem.
+And then what's the problem we're trying to
+solve and it's very unfortunate that a lot of companies
+have gotten to the point where we're on the same team,
+the same companies at the top of our paycheck.
+And it feels like we're isolated from each other,
+like we all work for three letter agencies
+at different countries and we shall share no information
+unless absolutely necessary.
+And so you're on the same time and it's almost like
+you're put in the adversarial position.
+everything is on a need to know basis.
+I'll talk to you if you show up with your lawyer.
+It's like, I don't work in the same company.
+And I remember when things like microservices came out
+where I'm building a service that your team may depend on.
+So you literally need to interact with me
+but you can't see the source code.
+You can't see any of the things behind the scenes.
+So if there's any issues,
+you have to go through this formal process
+of like open a ticket, get approval.
+so I can see it, and then I can only interact with you
+through the ticketing system,
+even if our guests are right next to each other.
+And that's a really tough and challenging way to work.
+And so when you think about this concept of open source,
+even if you take open source out of it,
+you take all the words out of it,
+what is it like to contribute at the highest level
+that we know is possible?
+So if you've been in school before,
+you have a group project,
+you kind of work within proximity of each other,
+you share everything,
+and the more visibility, the more transparency,
+the better the group gets to work.
+And for some reason, depending on the organizations,
+all organizations are not the same.
+But depending on the organization, we strip all that away.
+Everything that makes humans have easy time collaborating
+with each other.
+throw away. It's like trying to make a movie where every actor, the director, are all working in
+isolation and we're going to splice the movie together later. That's not going to be very
+productive. I do think it's possible because we've seen it before and I think a lot of companies
+have come to realize that there is some value and at least showing people a read-only mode
+of what's happening or what their tools are doing to them even if you want to allow them to make
+changes.
+And I think we've been practicing that for a long time,
+but I think you want to get the very best out of people,
+giving them the ability to see a problem and solve a problem,
+like see something, say something.
+So an enterprise would be like,
+see something, code something,
+or see something, fix something.
+And the more access you give, the more trust you learn.
+I think you're gonna figure out
+that you can actually get people to move at the speed
+that's necessary for them to accomplish their goals.
+And somehow people in those modes, they tend to remove the bottom heads on their own because they have access to and I get it.
+Trust is the name of the game here.
+If you do that, there's a chance or may do something they're not supposed to do.
+But ideally, this system then corrects for that limited situation when it does arise versus preventing anyone from benefiting from a more transparent system.
+Yeah.
+Yeah, that's it's a it's a powerful thing when you can see what you're dealing with.
+Right. I think the first step to not doing the same thing over and over again or solving the same problem twice is to see it.
+It already exists. Excuse me.
+So when you, I appreciate that with,
+people having trust in the InnerSource community,
+we refer to maintainers typically in the open source community
+as Trusted Committers, which means that they know
+the technology up and down and everywhere.
+And they also have the capacity
+and are mentoring those around them to get better
+and to be able to interact with what they're working on.
+And being able to see that is a key piece to be able to move on.
+The human aspect of development is sometimes
+not in the focus point when we're
+talking about tooling or what you're working on.
+And the human aspect has huge impact.
+Let's move on to a larger setting, maybe a team.
+I think when you look at a team, it's why do people choose?
+Why is it chosen to solve the problem twice?
+Because sometimes that happens.
+Why is that happening?
+And how do we choose something differently in that light?
+I think looking back over your career
+and your place in the Kubernetes community, when
+it.
+Kubernetes started, or when Kubernetes won,
+you've said that Kubernetes won because of community
+and not because of the technology.
+And they didn't reinvent Docker,
+but there were competitors out there.
+MISOS had really great engineers.
+What do you think it is that Kubernetes did
+that made them win ultimately?
+I think that project was very successful mainly because number one, the stakeholders and motivations.
+If you think about it, Google is big enough.
+You don't need to win with an open source project, even we don't.
+So you've got a situation, a really good situation where Kubernetes is an open source project.
+Doesn't need to become a business on its own.
+It doesn't need to become a super profitable.
+and no center of focus.
+And so therefore it's okay if it plays the role
+of Switzerland in this analogy.
+And so if you think about Docker,
+Docker just sets the tone.
+The whole world is aware of it.
+There's no need to try to create your own container runtime.
+So we get consensus at one level.
+And it's very clear what the value is
+because we had a couple of years of people playing
+with Kubernetes, trying new ideas.
+And I think people forget that part.
+There was a gap between Docker being insanely popular
+and lots of experiment.
+Because before Kubernetes, we had all these like
+homegrown container runtimes.
+Lots of companies got to experience.
+And a lot of companies shared that experience in public.
+Like that's the other component of it.
+The fact that you had conferences like KubeCon
+and DockerCon and local meetups,
+people were like, hey, this is just Docker thing.
+Here's how we're building tooling around it to make it work.
+And you can just watch that video or speak to that person
+and figure out like, should we be building our own thing
+or should we join forces with them?
+And we have this constant conversation.
+If you take that to an enterprise,
+you might have one company that's negotiating
+the software contract with the vendor,
+but they almost do it in secrecy
+because they have their own budget.
+And another company right across the hall
+is doing the exact same thing with the same vendor
+and negotiating different terms, different licensing packages,
+and they're all doing it on their own budget.
+They're implementing it at the same time.
+They may have different use cases,
+but they may not have found the time
+to collaborate with each other.
+It's like, oh, you have the same problem we have.
+Are you going to buy versus build in this situation?
+No, we're considering this vendor.
+How about we just do that project together?
+And sometimes you don't do that because of trust.
+Maybe this team tends to move a little slower.
+Maybe they're more security minded
+and they want to make sure it's well integrated,
+well understood before they launch into production.
+And your team is a little bit faster.
+Like, hey, we're going to go from POC to production
+and then we'll patch it up as we go.
+In the Kubernetes case,
+given the fact that we all had common vocabulary,
+we are trying to solve the problem of containers.
+running across cloud or multiple services,
+networking and service discovery is a thing.
+And so when it became time,
+I do think there was a bit of a leadership thing.
+We didn't try to necessarily do it by committee.
+I know a lot of people believe that all open source projects
+are this huge democracy where we vote on everything.
+Not quite true.
+We took one of the most experienced companies at the time.
+I was working at a startup called CoreOS.
+And Google's like, hey, we've been working on this for like 10 years.
+We've been written white papers on this stuff.
+And so based on what everyone is doing, we'll realize that we're a
+little late to this game, right?
+Other people have solved various problems.
+So it looks like the only thing left to solve is this thing's on the edge,
+AKA Kubernetes that takes etcd for the data store.
+It takes Docker as a runtime.
+We realized that the ecosystem is flourishing on its own.
+So let's just reuse that and just build from there.
+And there was an open invitation of,
+well, we don't know how to solve everything.
+She's gonna do this thing in public.
+So we're at not 1.0, we're at 0.0.1.
+This is what currently works.
+And the other parts of it, we need help.
+And one of the things that was most interesting to me was,
+out of the gate.
+Google understood as big as it was,
+as much engineering talent that it had,
+it needed a partner.
+And it went out and got a company like Red Hat
+and said, look, you're really good at open source.
+You also have been doing this a lot longer
+than that outside of the cloud.
+How about you partner with us on this thing?
+And even when that project was announced,
+this guy named Kelsey Hightower
+off in the corner at the small startup.
+gets visibility into that project.
+And I remember day one,
+as I was trying to download the project,
+I had visibility.
+And when I found little issues or bugs,
+they were very open to contributions.
+Even though I never met anyone on that project,
+they already had a process in place
+to take contributions for outsiders.
+You add in things like KubeCon and the community element,
+and we extend that invitation to everyone else.
+You just end up with this healthy project.
+And there's one last critical component.
+Kubernetes had a release valve for when
+it was time to say no.
+So the project has a very stable core.
+It's designed around deploying containers
+in a declarative way.
+That's the core of the project.
+But people have other visions for their workloads
+or other things they would like to do with Kubernetes.
+And we built an extension point.
+when we call them CRDs, custom resource definitions.
+But what it allows us to do is say no in the core,
+so it doesn't get too big, it doesn't get unmanageable,
+but it allows another company to move at a pace
+that makes sense for themselves.
+So maybe they want to come up with a,
+you know, new type of workload architecture.
+We can say, well, no, not in core,
+but you can do it on the outside.
+And if you do it.
+gonna make sense when you bring it back together. That's a key piece to extend maybe trust beyond
+your core boundaries. Wow, very nice. I know when I was looking through stories to talk about today,
+I crossed paths with one that I think is a good example, but please correct me if I'm wrong,
+of a team that decided to not duplicate the work. So
+Core OS retired fleet.
+And that was probably a really hard choice.
+I mean, they had built it, you know, it was theirs.
+You know, how did that decision get made?
+And what did that team, what did it cost the team
+to make that decision?
+To choose to not, you know, duplicate that work?
+I think that's a really critical component
+in building software and involving our products.
+Sometimes you're creating things and all of us know.
+software development is like, you're always creating,
+adding bug fixes, new features.
+But there's also a part where you're removing,
+taking away and making a conscious effort to say,
+the reason why we built what we built is no longer true.
+So in the case of fleet during the early Kubernetes
+or containers days of pre Kubernetes,
+there was this need to try to orchestrate containers
+across multiple machines.
+and co-rested the exact same thing,
+Docker's great at running on one machine.
+We need a tool that allows us to manage Docker
+across a fleet of machines, hence the name fleet.
+And of course, we did it in the open.
+And look, the project had a really good starting.
+People kind of liked the philosophy.
+We were using existing components.
+We did it in open source.
+And there were some people who became customers of that.
+So once...
+You go from users to customers, the whole game changes, right?
+Because now it's part of your product portfolio,
+and the expectations become high,
+and now it's in production.
+And so we're running on that roadmap.
+We have our roadmap.
+We probably have a vision for what
+it's going to be in a couple of years.
+And that's the trajectory the company's on.
+We have team leads.
+You have engineers.
+We have open issues.
+We have people counting on us, and we
+have outside contributors.
+When Kubernetes gets released, it's in its infancy.
+At that moment in time, there's no indication
+that this thing is going to be better
+than what we're working on.
+And so as a team, you look at it and say,
+hey, let's just wait and see.
+Right, we have our roadmap, now they have theirs.
+And we'll see, should we adopt their API
+or should we stay the course?
+Now it's competition.
+And even in an enterprise,
+you often have this kind of motive friendly competition.
+We have a thing that has been working.
+You're the new hire.
+That's great.
+You have new ideas,
+but it took a long time to get where we are.
+But maybe it's not even a welcome than ideas.
+New ideas just show up.
+And I remember contributing to Kubernetes
+like we can't ignore it.
+So that's step one.
+You can't ignore it
+And I think sometimes in the enterprise, it's easy to dismiss something as we already have
+a solution, there's no need to explore any further.
+And luckily for us, we didn't get to make that decision.
+The industry got to make that decision, and as Kubernetes started to take up steam, I
+was one of those early contributors, like, I got to see how this thing works.
+and going deep into the code base.
+I even did the work of trying to get it to run
+on top of CoreOS itself.
+So here I am, someone that works at CoreOS,
+doing this public deep dive,
+trying to make sure that that competing project
+runs well on our stack.
+And that allowed us to kind of really
+get a good relationship going
+in many ways if you want to think of it this way
+as with one of our competitors.
+After a while, it became very clear
+that that ecosystem
+and their area of expertise was much broader than ours.
+There was no way a team of five was ever gonna compete
+with a community of thousands.
+So we make the decision.
+I remember going into the office and saying,
+hey, we gotta make a tough decision.
+It's not a fleet and Kubernetes, that's not sustainable.
+We can't maintain both of those projects.
+We gotta make a conscious decision.
+not to just quietly stop development.
+A lot of companies tend to abandon software.
+So there's no clarity if I should keep using it or not.
+And then you staff it with a minimal team.
+And I think that kills morale.
+This team knows that they're never gonna grow,
+they're never gonna get bigger,
+and they're never gonna to get the same amount of attention
+as a shining new thing off in the corner.
+And then that creates that fragmentation.
+This group lives on an island.
+while everyone else is chasing after the thing
+that's probably gonna get them promoted.
+So we did the conscious decision to say,
+not only we need to turn our focus to Kubernetes,
+we also need to communicate to everyone else
+that fleet has to stop, it has to be deprecated
+and it has to go away over a short amount of time.
+So all the people who worked on it,
+there's a conversation to be had
+because you're breaking this news to them.
+and you have to have a plan for what's next.
+And the plan for what's the next was,
+can Kubernetes do all the things that Fleet does,
+and if it doesn't, can we contribute the difference?
+And the answer was yes.
+And so we turned down that project, we go to GitHub,
+we update that README, and we announce to people that,
+look, we're all in on Kubernetes,
+and then here's how you can participate,
+and maybe here's how you think about migration
+until you turn that thing off.
+the, you know, on the flip side, when Ingress Engine was deprecated, right, nobody stepped
+up to maintain it. Why, why was that? And what do you think that that tells leaders
+inside companies about the code that's living inside their walls?
+I think this is probably the biggest Achilles heels of open source. If everyone's being
+honest, at least.
+the couple of decades I've been in the tech industry.
+We celebrate this idea of transparency and democracy,
+but democracy doesn't work if people don't participate.
+And so an open source is real easy to sit on the sidelines
+and download things for free,
+especially from a committed group of people
+who wanna see high quality, they pour their expertise.
+They pour night and day and weekends into these projects.
+And then we get that feedback loop
+of what we talked about earlier.
+I'm making global impact.
+Now the world relies on me, not just my team.
+And that can be addictive.
+And then sometimes that addiction turns into exploitation
+by the people around them.
+If I see the same four or five people
+contributing all the bug fixes and code,
+then we tend to step back and let them do all the work.
+and we can just open issues and then it becomes this thing of,
+even though you're practicing open source or InnerSource,
+sometimes that transparency just results in more work.
+Oh, look at this really cool project.
+Hey, now that I have access to this thing,
+I have a bunch of feature requests.
+And you're like, oh, what did we do?
+We've opened ourselves up to the entire organization
+and now everyone's bringing their laundry list to us
+and we are not staffed.
+to support everyone's desires, maybe one team,
+maybe one org, but not the whole company.
+And so I can see where that starts to put a lot of pressure
+on the maintainers, right?
+Even in an end-of-source deployment,
+you tend to have like an owner's file, right?
+The experts around this part of the code base
+are these five people.
+And when you open it up to the whole company,
+now those five people are trying to support something huge.
+So if you take this ingress controller.
+So when Kubernetes comes out to make it really integrate well
+with the rest of the world, we started doing things
+like these integrations.
+So Nginx is a very popular open source project
+for routing HTTP traffic.
+We built an adapter, what we call the ingress controller,
+which takes Nginx and makes it play nice with Kubernetes.
+Man, did that see a lot of community adoption.
+And so a lot of people just thought about it as a default free option.
+This is just what you do.
+And then over time, the maintainers did such a good job.
+You almost felt that they'd never needed any help, right?
+To the point where you don't even know who's maintaining it.
+There's just constant releases.
+And when things are running so smooth, the attention goes away.
+And so over time, it becomes very clear that.
+Number one, this abstraction we call ingress
+is no longer sustainable to expose
+all the functionality of every load balancer.
+The world isn't just NGINX.
+There's Apache, there's HA proxy,
+there's the cloud provider specific ones.
+And we start to realize that Kubernetes itself
+needs a new abstraction.
+And now we're at this crossroads where the maintainers is like,
+look, this is not sustainable.
+number of feature requests, the directions different people want to take this in. We can't
+do this. So how about this? Let's go look for help. Let's go try to find some new maintainers
+to pass the baton to. Turns out this stuff is not a marathon, it's a relay race. You're supposed to
+be handing the baton off at your peak. If you hand the baton off your peak, then you'll have
+enough energy to make a clean handoff.
+they'll have enough energy to get a clean head start.
+But a marathon, you're extremely exhausted
+at the end of that thing,
+where the only thing you want to do is get some rest
+and maybe not even talk to anyone.
+And the race is now over.
+And I think what it came to for Ingress was
+they ran a really strong marathon.
+Even if they finish in first place, the race is over.
+and it takes a lot of energy to build it back up.
+So they decided to, can't find anyone to step up to do this.
+And look, maybe it made sense
+that we don't necessarily need that product
+to exist in that form anymore.
+And maybe we need to let new projects replace it over time.
+The blowback from that though, is if you're an enterprise,
+you're used to vendor support
+where you get seven year notice.
+10 year contracts. But in this case, there's no one to pay. The people working on this are done.
+And there's nothing you really can do about it this late in the game. And you got to make a
+different decision. And I think that's the classic thing you see in most enterprises. We call that
+stuff legacy software. We still need it. But no one wants to work on it. And even if you made it
+open and transparent.
+There's nothing that's pulling people to go work
+in that dark corner of the code base
+because there's no incentives.
+And I think that's kind of manifested
+in so many regards.
+Yeah, when you're looking at CVEs coming out, right?
+It's usually, you know, there's a handful of people,
+maybe that one person who's been there 12 years
+who knows exactly how to solve it.
+And then, you know, that person leaves.
+What happens when that person leaves?
+Now we're...
+We're trying to solve it for the third time.
+And it just continues to be an issue.
+And now in the era of AI,
+we're seeing astronomical costs associated with it.
+I mean, I think we started off this year
+or maybe late last year,
+use as many tokens as you can, get out there and spend,
+and then four months, everything's gone.
+All the CEOs are saying, no more spend, we can't do this.
+You know, and there's duplication, right?
+People are just duplicating the work all over the place.
+You know, the agent doesn't know that two floors over
+somebody has created the same agent that they have
+and the documentation.
+And so I wanna give a moment of thinking about the AI bill
+because I think that really illuminates the value
+of InnerSource, which one of our...
+big pieces is reuse, right? There's a lot of things that are reusable within organizations.
+You don't need to create the new wheel. But when, when you look at, when you look
+at how quickly it is for an agent to rebuild something, why is it important for it to be
+human-read, right, to be human-readable.
+and for that documentation to continue to exist and live in this era that we're facing
+now.
+I mean, this is the crux of this discussion now.
+So all of this buildup, we think about what happens when there's no transparency.
+Everyone has probably experienced a company buying the same software multiple times, running
+different versions of the same libraries.
+and also having two teams at the same company building a custom implementation of the same
+thing used in different places.
+And the cost for that I think was typically minimal before AI because the cost to do that
+kind of work could take weeks or months.
+And so like you just can't make that mistake fast enough for it to be like the number one
+that you're having.
+but it sucks when the problem does show up.
+And now you bring in this thing that can just generate code.
+Now, for the sake of this conversation,
+I won't argue whether it's good at doing it or not.
+Probably not as important to think about a situation
+where you can ask a thing a question,
+and depending on the level of context you've given it.
+So I think this is a case where context matters.
+So if you're kind of running solo on your laptop,
+You've installed the latest and greatest LLM.
+You have the best harness in the world.
+You don't have to talk to anyone.
+You don't even need access
+to all the other code repositories.
+You know what?
+We can even ignore GitHub.
+We don't even have to look at prior art.
+You can just ask for something.
+And if you restrict your model or your agent
+or your harness from using additional context
+outside of what you've given it.
+it will probably just recreate those libraries from scratch.
+Why?
+Because you didn't tell it to do otherwise.
+And yes, you've totally solved the problem.
+So now a team of 10 that had a lot of friction
+with working together,
+because they had to build consensus.
+They had to talk to each other.
+Who's doing what?
+What are we doing?
+All right, now that we're clear.
+Let's try to do that.
+And then we have to merge our code together,
+and we have to resolve the conflicts.
+And it seems like a high price to pay.
+But if you do it right, you might remove some of the things
+we're talking about downstream or later.
+But now we're in this world where
+people seem to be really excited about going solo.
+Don't even look at the code.
+Hell, let the agent review the pull request.
+I'm not saying that it can't do a good job of it, but the job that you've asked it to
+do is not one that may say, do not duplicate existing things, unless you're smart enough
+to know, or you have the foresight to know, hey, don't generate new code if a library
+is available.
+Matter of fact, if we didn't do InnerSource before...
+It's in our best interest to do it in a source now,
+because if I give this agent more content or more context,
+access to more code bases,
+maybe access to more of the knowledge bases
+that we tend to keep private,
+and you give it those instructions,
+first check if something exists before you generate it again.
+And then if you do generate something that doesn't exist,
+please turn it into a library so that other agents and people
+can reuse it.
+And I think that's part of the curation process
+that's going to be necessary.
+So if you thought InnerSource wasn't necessary before,
+moving at this speed is probably going
+to be in your best interest to figure out
+how to make sure not only people but their agents have
+all the context they need.
+That's great. I realize we are coming up rapidly at time, and I feel like we could go on for quite a bit longer. So I will end with maybe two rapid questions, right? A little bit of a lightning round. So what is one thing a leader, leaders in the industry should stop doing right now?
+I'll stop doing
+Stop guessing with authority. I think when people put up all those token burning leaderboards
+You thought that was a real real thing that provided value
+You were just guessing turns out people woken up to that they stopped doing it. Don't guess with authority
+It's okay to experiment and say you don't know
+All right. I like that. Okay, so finish the sentence. We'll stop solving the same problem twice when
+We're paid to do so
+Okay, good answer.
+Well, to wrap up our time,
+I know we've got to keep on schedule.
+I really appreciate you being with us, Kelsey.
+I know you're a busy man,
+so thank you so much for making the time
+to joining us at this summit.
+And you guys heard it from Kelsey.
+Let's make our work transparent.
+Let's document so people can find it
+and let's incentivize them to reuse it.
+Thanks so much.

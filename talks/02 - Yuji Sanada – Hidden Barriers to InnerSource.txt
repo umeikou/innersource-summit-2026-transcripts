@@ -1,0 +1,218 @@
+I'm Yuji Sanada from Mitsubishi Electric Corporation.
+Today, I will share what we learned as InnerSource group
+across our group companies
+and what we found behind the barriers to knowledge sharing.
+First, let me briefly introduce myself.
+I started my career at another company,
+where I developed software for digital TVs
+and worked on Chromium open source community for HBB TV.
+After joining Mitsubishi Electric,
+I worked on AOSP, AI video analysis,
+and technical data research.
+Today,
+I'm a senior manager in the strategy planning group,
+working on open source and InnerSource strategy
+across the group companies.
+At Mitsubishi Electric, OSPO means the open source
+and InnerSource program office.
+I started as a software engineer, but today,
+I work on company-wide strategy, so I have seen both sides of this story.
+So this story started at InnerSource Summit 2025.
+Last year, our OSPO head, Mr. Oidate,
+presented the InnerSource value co-creation model,
+which we call IVCM.
+It has three layers.
+Implementation sharing is about source code.
+Approach sharing is about useful methods and ways of working.
+And challenge sharing makes common business or engineering problems visible.
+The main idea is simple.
+Even when we cannot reuse source code, we can still create value.
+by sharing useful approaches and learning from common challenges.
+In the same 2025 presentation, we also introduced a system
+for helping engineers find and use shared knowledge.
+Useful knowledge was spread across many repositories,
+including source code, issues, requests.
+and documents.
+At that time, GitHub Copilot spaces could use only one repository as its lag target.
+To solve this, we developed a crawler that collects information from those repositories
+on our schedule.
+It stores the collected information
+in one aggregated repository.
+Engineers could then ask questions through Copilot
+and get answers based on the knowledge in the repository.
+This makes stored knowledge easier to find and reuse.
+At the same time,
+Our InnerSource activity was growing across the group companies.
+Now let me show you how far the activity has grown.
+As of November 12th, our community had more than 4,000 members, and GitHub-based platform
+2,000 users and over 1,000 repositories.
+The activity started with early adapters.
+Over time, it expanded to business unit and group
+companies.
+So InnerSource was becoming a group company's wide activity.
+As activity grew, we expected more knowledge to become visible across the group companies.
+But that did not happen as much as we expected.
+So we had made shared knowledge easier to use.
+We also had a growing community and a program
+built for sharing.
+What we learned was that being able to share and sharing
+in practice are two different things.
+Only some knowledge became visible.
+we saw the same pattern across the source code, documents, designs, and know-how.
+So our next challenge was to turn gluing participation
+into knowledge flow across organizational boundaries.
+We saw this not only a gap, but also an opportunity.
+To explore that opportunity, we stepped back and looked at our company as a whole.
+So Mitsubishi Electric works in 12 business fields,
+from space systems to home appliance.
+Each field has its own products, technologies, customers,
+and knowledge.
+This diversity gives us many possible connections.
+Knowledge from one field may help another,
+and combining that, knowledge may create new value.
+A conglomerate can be more than a group of business.
+It can become a knowledge network.
+The connection shown here are our vision,
+not where we are today.
+In other words, Knowledge Flow can turn the diversity of a conglomerate into a competitive advantage.
+To make this vision real, Knowledge needs a clear path from one part of the company to another.
+That path is what I will show next.
+This is a knowledge sharing pipeline.
+It applies to code, designs, documents, and know-how.
+It shows what happens before.
+People can share that knowledge.
+The first step is review.
+People need to know which rules apply.
+and who they need to ask.
+The next step is decide.
+People need to know who can make the decision, what can be
+shared, and under what conditions.
+Depending on the case, the information owner, managers,
+or people from legal or legal...
+IP or security may take part.
+The path is not always the same, and it does not always
+go through the engineer's direct manager.
+Knowledge flow only when the organization
+can review and decide.
+So what makes these two steps so difficult?
+So, what we found was not one single barrier.
+Several conditions were working together.
+On the left, we have organizational systems,
+which means rules, laws, and decision paths.
+People may not know what they can share.
+The person...
+who can decide maybe in another part of the company,
+and the review may have many layers.
+On the right, we have people and practice,
+which means experience, support, and confidence.
+People may have limited experience with sharing.
+and they may not know whom to ask.
+So in this way, they want to share.
+They may stop because the risks are unclear.
+When these conditions come together, keeping knowledge inside feels safer, while sharing
+feels like extra work.
+This means the conditions around people also influence their decisions.
+So if we want a different result, we need to work on both sides.
+the two sides need different approaches
+and change happens on different time scales.
+For organizational systems,
+we need clear rules, roles, and decision paths.
+We also need simpler review and contract processes.
+We have made progress with our internal rules,
+and we are also preparing useful guidance
+on customer contracts, including copyright issues.
+Changing to company-wide rules takes time
+because they affect many parts of the company.
+We need to check them.
+carefully and make sure they do not conflict with other rules.
+We also work with senior business leaders and specialist groups such as legal and IP.
+Changes in people and practice can happen faster.
+Communities and events help people learn by doing, while tools help them find the knowledge
+and people outside their group.
+As both sides improve, sharing can become part of the daily work rather than extra work.
+So while we continue our long-term work on rules,
+we are also creating tools that people can use now.
+One of those tools is InnerSource Regular.
+The AI systems I showed earlier
+helps engineers use shared knowledge,
+but it does not show them the full picture
+of what exists across the group company.
+With almost 1,000 repositories,
+how can an engineer find the right one?
+Another group may be using a similar technology
+or solving the same kind of problem,
+but the two groups may not know about each other.
+So we built an InnerSource radar,
+which places repositories in a 3D space.
+Each point is a repository.
+Engineers can move from the full map to one repository
+and see its connections.
+The current version mainly uses the programming language
+metadata, but we plan to include information from readme files
+and other sources later.
+This makes related repositories easier to find
+across the organizational boundaries.
+It may lead to use decision or joint development.
+And InnerSource Radar also has a collaboration map.
+It uses pull request reviews to show connections
+between people.
+Each point is one person.
+And each line shows who reviewed the full pull requests.
+An organization chart cannot show these working
+relationship, but this map can.
+It shows who connects different groups, where reviews are active and where connections are
+still limited.
+So one view shows how close the repositories are, while the other shows how people are
+See you next week.
+Together, they help engineers find both knowledge and people.
+So, InnerSource Leader is one example of how our OSPO creates opportunities for co-creation.
+The people involved include engineers and committees and senior business leaders and
+people from legal IP and security.
+The OSPOR connects these groups.
+But we do not make every rule or risk decision by ourselves.
+We create chances for people to work together.
+We also listen to people in the field
+and bring common issues to the manager
+for groups that can help.
+This can lead to guidance that people can use.
+Sometimes, Ospo creates it,
+while in other cases, we work with legal IP
+or another group.
+So our Ospo acts as a hub for cooperation
+and for improving the conditions for sharing.
+When these activities come together, they create this cycle.
+First, people capture code, documents, and design,
+and this lessons in repositories.
+Before that knowledge becomes available across the company,
+The organization reviews
+it and decides the sharing conditions.
+After it is shared, engineers can use AI
+and tools such as the InnerSource radar
+to find the knowledge and people across the group company.
+They may reuse the knowledge.
+adapt it to a new context,
+or work with others to create something new.
+When that works creates new knowledge,
+it can go back into the repository.
+So the next type start with more knowledge than before.
+This is the future we are working toward.
+InnerSource groups when this cycle crosses organizational boundaries rather than depending
+on only a few people.
+The OSPO helps keep the cycle moving by connecting people and improving the conditions for sharing.
+So, I would like to close with a quote from Edward Deming.
+A bad system will beat a good person every time.
+This does not mean that our company has a bad system.
+It means that asking people to try harder is not enough.
+When engineers hesitate to share,
+we need to look at what is around them, including the rules, decision path, experience, and what
+feels safer in daily work. If we can make those conditions visible, we can start to change them.
+Our promise is to share what we learn, learn from others,
+and use that learning to change our organization.
+We cannot do this alone, which is why the InnerSource
+Commons community is important to us.
+By learning together, we can make knowledge flow.
+So thank you very much for listening.
+I would be happy to hear about the barriers in your company
+and what you are doing to change them.
+So please feel free to contact me on LinkedIn.
+Thank you very much.

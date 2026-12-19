@@ -1,0 +1,1264 @@
+1
+00:00:04,600 --> 00:00:12,560
+[Gilles Gravier] So, hello everybody. Just as a quick introduction, I'm Gilles Gravier, as was presented. I'm an
+
+2
+00:00:12,560 --> 00:00:18,820
+[Gilles Gravier] open source strategy consultant and I work for my main client, which is the Geneva Canton IT.
+
+3
+00:00:19,260 --> 00:00:23,100
+[Gilles Gravier] Strangely enough, in Geneva, we have a Geneva Canton and a Geneva City,
+
+4
+00:00:23,440 --> 00:00:28,460
+[Gilles Gravier] so both of them have different githubs on the outside. I work with the Canton.
+
+5
+00:00:29,200 --> 00:00:32,660
+[Gilles Gravier] And I'm going to talk about what it takes to implement
+
+6
+00:00:32,660 --> 00:00:35,060
+[Gilles Gravier] InnerSource in the government, or actually what
+
+7
+00:00:35,060 --> 00:00:37,380
+[Gilles Gravier] it takes to try to implement InnerSource in a government.
+
+8
+00:00:38,340 --> 00:00:42,160
+[Gilles Gravier] This is actually an update after two years,
+
+9
+00:00:42,300 --> 00:00:47,560
+[Gilles Gravier] if you remember my presentation on InnerSource Commons 2024.
+
+10
+00:00:48,620 --> 00:00:51,660
+[Gilles Gravier] Well, nothing much has changed.
+
+11
+00:00:52,200 --> 00:00:55,300
+[Gilles Gravier] In fact, even though things have moved forward,
+
+12
+00:00:55,780 --> 00:00:57,380
+[Gilles Gravier] and we'll go a little bit into the detail,
+
+13
+00:00:57,520 --> 00:01:01,340
+[Gilles Gravier] but here I'd like to give you a bit of a story.
+
+14
+00:01:02,300 --> 00:01:05,460
+[Gilles Gravier] When Albert Einstein retired
+
+15
+00:01:06,240 --> 00:01:09,080
+[Gilles Gravier] and decided to go spend the last days of his life,
+
+16
+00:01:09,700 --> 00:01:11,460
+[Gilles Gravier] some journalist asked him, you know,
+
+17
+00:01:11,640 --> 00:01:12,320
+[Gilles Gravier] where do you want to go?
+
+18
+00:01:12,380 --> 00:01:14,300
+[Gilles Gravier] And he said, I want to go to Switzerland.
+
+19
+00:01:14,640 --> 00:01:15,520
+[Gilles Gravier] Why is that?
+
+20
+00:01:15,740 --> 00:01:17,060
+[Gilles Gravier] He says, because over there.
+
+21
+00:01:17,300 --> 00:01:20,940
+[Gilles Gravier] for the reminder of my life, Switzerland,
+
+22
+00:01:21,240 --> 00:01:23,600
+[Gilles Gravier] everything takes 10 times longer to happen.
+
+23
+00:01:24,620 --> 00:01:26,600
+[Gilles Gravier] And this is the case in Geneva as well.
+
+24
+00:01:27,100 --> 00:01:28,820
+[Gilles Gravier] Geneva being part of Switzerland, he went to Zurich,
+
+25
+00:01:28,920 --> 00:01:30,700
+[Gilles Gravier] but Geneva doesn't escape the rule.
+
+26
+00:01:31,160 --> 00:01:34,860
+[Gilles Gravier] So we'll talk about InnerSource in Geneva.
+
+27
+00:01:36,600 --> 00:01:39,480
+[Gilles Gravier] So first of all, this is a bit of a synopsis
+
+28
+00:01:39,480 --> 00:01:42,060
+[Gilles Gravier] of what we're gonna be talking during this session.
+
+29
+00:01:43,120 --> 00:01:44,720
+[Gilles Gravier] It's hard working with the government.
+
+30
+00:01:44,800 --> 00:01:46,060
+[Gilles Gravier] There's a lot of red tape.
+
+31
+00:01:46,820 --> 00:01:49,840
+[Gilles Gravier] People are not necessarily ready to change.
+
+32
+00:01:51,720 --> 00:01:54,460
+[Gilles Gravier] But worse than that, on top of the people
+
+33
+00:01:54,460 --> 00:01:57,120
+[Gilles Gravier] in the organization, you have politics.
+
+34
+00:01:58,800 --> 00:02:00,860
+[Gilles Gravier] And these politics tend to frighten everybody.
+
+35
+00:02:01,700 --> 00:02:07,300
+[Gilles Gravier] So, between you, who says this is what should be done, and the politics, who says, yep,
+
+36
+00:02:07,540 --> 00:02:11,020
+[Gilles Gravier] that works, you have people who are afraid of talking to the politics.
+
+37
+00:02:11,840 --> 00:02:14,480
+[Gilles Gravier] And that slows everything down.
+
+38
+00:02:14,820 --> 00:02:19,460
+[Gilles Gravier] So, you have to do a lot of persuasion, a lot of explaining, a lot of demonstrating
+
+39
+00:02:19,460 --> 00:02:21,000
+[Gilles Gravier] that elsewhere it works.
+
+40
+00:02:21,300 --> 00:02:24,100
+[Gilles Gravier] Hence, InnerSource Commons is an amazing organization
+
+41
+00:02:24,100 --> 00:02:28,220
+[Gilles Gravier] for that, because there's a lot of experience shared.
+
+42
+00:02:28,360 --> 00:02:31,800
+[Gilles Gravier] And it makes it easy to actually show
+
+43
+00:02:31,800 --> 00:02:33,940
+[Gilles Gravier] to the rest of the world, in particular your clients
+
+44
+00:02:33,940 --> 00:02:37,820
+[Gilles Gravier] or your employer, that it can work.
+
+45
+00:02:39,660 --> 00:02:42,160
+[Gilles Gravier] So we've been trying for the last two years
+
+46
+00:02:42,160 --> 00:02:45,060
+[Gilles Gravier] to set up an InnerSource program office.
+
+47
+00:02:46,360 --> 00:02:55,280
+[Gilles Gravier] in the Geneva Canton, and so I'm going to talk about this process and what's been going
+
+48
+00:02:55,280 --> 00:02:57,560
+[Gilles Gravier] on for the last couple of years.
+
+49
+00:03:00,020 --> 00:03:04,300
+[Gilles Gravier] So this is going to be a short presentation, not because it's just a couple of years, but
+
+50
+00:03:04,720 --> 00:03:07,100
+[Gilles Gravier] because I want to fit in the 20 minutes allocated.
+
+51
+00:03:08,500 --> 00:03:14,600
+[Gilles Gravier] So, first of all, we actually decided that at the state of Geneva, InnerSource would
+
+52
+00:03:14,600 --> 00:03:16,720
+[Gilles Gravier] be driven by the open source program office.
+
+53
+00:03:17,420 --> 00:03:21,540
+[Gilles Gravier] First of all, because it's way too complex to create two entities, creating one is already
+
+54
+00:03:21,540 --> 00:03:22,260
+[Gilles Gravier] a bit of a hassle.
+
+55
+00:03:22,260 --> 00:03:25,360
+[Gilles Gravier] So, we decided that we need to force B.
+
+56
+00:03:26,000 --> 00:03:31,280
+[Gilles Gravier] roughly the implementation of open source methodologies, best practices, and so on
+
+57
+00:03:32,040 --> 00:03:37,540
+[Gilles Gravier] inside the corporate firewall. It could be driven by the open source program office.
+
+58
+00:03:38,840 --> 00:03:41,960
+[Gilles Gravier] Unfortunately, we can't create an actual horoscope.
+
+59
+00:03:44,020 --> 00:03:49,720
+[Gilles Gravier] because what happens there is that when you create an office of something some
+
+60
+00:03:49,720 --> 00:03:53,160
+[Gilles Gravier] politic decides that why do you need an office is that a different entity a
+
+61
+00:03:53,160 --> 00:03:59,040
+[Gilles Gravier] different organization blah blah. So to avoid this mess we decided to create an
+
+62
+00:03:59,040 --> 00:04:05,580
+[Gilles Gravier] open source program not an office a program and inside Geneva State
+
+63
+00:04:05,580 --> 00:04:06,060
+[Gilles Gravier] administration.
+
+64
+00:04:06,600 --> 00:04:11,400
+[Gilles Gravier] Programs are very complex things that are driven using
+
+65
+00:04:11,400 --> 00:04:16,320
+[Gilles Gravier] methodologies and tools and require things like program
+
+66
+00:04:16,320 --> 00:04:22,100
+[Gilles Gravier] managers and require attachment to a parent, a branch
+
+67
+00:04:22,100 --> 00:04:25,320
+[Gilles Gravier] or organization inside our own organization.
+
+68
+00:04:25,320 --> 00:04:26,060
+[Gilles Gravier] than they require.
+
+69
+00:04:27,160 --> 00:04:31,860
+[Gilles Gravier] specific type of people. You have to have somebody who mandates the program. You have
+
+70
+00:04:31,860 --> 00:04:41,000
+[Gilles Gravier] to be somebody who is the sponsor of the program. You can't just have an hospital that has a
+
+71
+00:04:41,000 --> 00:04:47,440
+[Gilles Gravier] head of open source or a chief open source program, chief open source officer. No, you
+
+72
+00:04:47,440 --> 00:04:48,540
+[Gilles Gravier] You have to have a whole...
+
+73
+00:04:50,500 --> 00:04:51,640
+[Gilles Gravier] collection of people.
+
+74
+00:04:52,920 --> 00:04:57,680
+[Gilles Gravier] And that's before you even get the stakeholders in legal risk,
+
+75
+00:04:59,080 --> 00:05:03,380
+[Gilles Gravier] finance, HR, development, communication, et cetera.
+
+76
+00:05:03,780 --> 00:05:04,700
+[Gilles Gravier] So it's a bit of a mess.
+
+77
+00:05:04,880 --> 00:05:05,900
+[Gilles Gravier] It's a bit complicated.
+
+78
+00:05:06,020 --> 00:05:09,660
+[Gilles Gravier] But we decided to go this way because, in a way,
+
+79
+00:05:10,220 --> 00:05:11,600
+[Gilles Gravier] that fit the model.
+
+80
+00:05:12,000 --> 00:05:12,840
+[Gilles Gravier] of the organization.
+
+81
+00:05:12,940 --> 00:05:14,580
+[Gilles Gravier] And that's something that's really important.
+
+82
+00:05:15,380 --> 00:05:18,240
+[Gilles Gravier] Wherever you are, whatever organization you are,
+
+83
+00:05:18,440 --> 00:05:20,400
+[Gilles Gravier] however messed up it is,
+
+84
+00:05:22,060 --> 00:05:25,340
+[Gilles Gravier] you will need to find a model that works.
+
+85
+00:05:25,480 --> 00:05:28,800
+[Gilles Gravier] If you can't call it an ISPO or an OSPO,
+
+86
+00:05:29,380 --> 00:05:31,060
+[Gilles Gravier] you create it, you call it something else.
+
+87
+00:05:31,160 --> 00:05:34,020
+[Gilles Gravier] And it could be your open source expert team,
+
+88
+00:05:34,100 --> 00:05:35,080
+[Gilles Gravier] it could be your...
+
+89
+00:05:35,400 --> 00:05:43,200
+[Gilles Gravier] your open source office or it could be your open source program office, whatever, find
+
+90
+00:05:43,200 --> 00:05:48,700
+[Gilles Gravier] the way that works for your organization and then be ready to implement it using the processes
+
+91
+00:05:48,700 --> 00:05:49,760
+[Gilles Gravier] of your organization.
+
+92
+00:05:50,620 --> 00:05:59,260
+[Gilles Gravier] So we decided to create an open source program office and to have that also drive InnerSource.
+
+93
+00:06:00,000 --> 00:06:03,600
+[Gilles Gravier] So because we have that, we are reasonably well covered
+
+94
+00:06:03,600 --> 00:06:07,800
+[Gilles Gravier] for being able to drive open source and InnerSource
+
+95
+00:06:07,800 --> 00:06:08,720
+[Gilles Gravier] in the organization.
+
+96
+00:06:09,160 --> 00:06:11,300
+[Gilles Gravier] Of course, and let me take a step back,
+
+97
+00:06:11,380 --> 00:06:13,160
+[Gilles Gravier] of course, we've been doing open source
+
+98
+00:06:13,160 --> 00:06:17,540
+[Gilles Gravier] for the last 20 years, and we've been doing InnerSource,
+
+99
+00:06:18,180 --> 00:06:20,780
+[Gilles Gravier] and I put quotes there because we'll talk about that later,
+
+100
+00:06:20,920 --> 00:06:23,140
+[Gilles Gravier] but we've been doing in a source also for.
+
+101
+00:06:23,900 --> 00:06:31,080
+[Gilles Gravier] at least a good 10 years but we wanted to do it in a proper way. It took over six months,
+
+102
+00:06:31,540 --> 00:06:37,580
+[Gilles Gravier] six months to identify a program manager and we actually found somebody who has two programs that
+
+103
+00:06:37,580 --> 00:06:45,920
+[Gilles Gravier] they're managing. So they're not fully invested in this but at least administratively we're covered
+
+104
+00:06:45,920 --> 00:06:47,000
+[Gilles Gravier] to have this.
+
+105
+00:06:47,500 --> 00:06:51,940
+[Gilles Gravier] and they have been identified since mid-September.
+
+106
+00:06:52,040 --> 00:06:52,940
+[Gilles Gravier] We are mid-November.
+
+107
+00:06:52,980 --> 00:06:55,960
+[Gilles Gravier] We have yet to have an actual meeting with them
+
+108
+00:06:55,960 --> 00:06:57,720
+[Gilles Gravier] to identify the big programs
+
+109
+00:06:57,720 --> 00:06:59,100
+[Gilles Gravier] of our open source program office
+
+110
+00:06:59,100 --> 00:07:00,120
+[Gilles Gravier] and inter-source program office.
+
+111
+00:07:00,540 --> 00:07:01,760
+[Gilles Gravier] So as you can see,
+
+112
+00:07:02,780 --> 00:07:04,080
+[Gilles Gravier] when you're working in an administration,
+
+113
+00:07:05,120 --> 00:07:06,740
+[Gilles Gravier] especially a Swiss one where everything takes
+
+114
+00:07:06,740 --> 00:07:08,260
+[Gilles Gravier] 10 times longer to happen,
+
+115
+00:07:09,140 --> 00:07:10,920
+[Gilles Gravier] be ready to wait.
+
+116
+00:07:11,320 --> 00:07:12,140
+[Gilles Gravier] It can take.
+
+117
+00:07:12,300 --> 00:07:17,020
+[Gilles Gravier] lot of time. You have to be patient and while you're patient you have to keep
+
+118
+00:07:17,020 --> 00:07:20,240
+[Gilles Gravier] doing your business. So we've been doing InnerSource, we've been doing open
+
+119
+00:07:20,240 --> 00:07:25,580
+[Gilles Gravier] source, quite a bit of it without a program and and that creates a lot of
+
+120
+00:07:26,360 --> 00:07:33,040
+[Gilles Gravier] hesitations because since we don't have an actual program office it's very hard
+
+121
+00:07:33,040 --> 00:07:34,420
+[Gilles Gravier] to be coherent
+
+122
+00:07:34,800 --> 00:07:37,020
+[Gilles Gravier] in what you try to do, because every team thinks
+
+123
+00:07:37,020 --> 00:07:39,720
+[Gilles Gravier] they're doing it the right way and has different rules.
+
+124
+00:07:39,760 --> 00:07:41,520
+[Gilles Gravier] And then somebody comes up with an idea,
+
+125
+00:07:41,980 --> 00:07:43,840
+[Gilles Gravier] implements it without asking people
+
+126
+00:07:43,840 --> 00:07:44,940
+[Gilles Gravier] who actually know better.
+
+127
+00:07:45,860 --> 00:07:47,780
+[Gilles Gravier] And then you realize that you have something
+
+128
+00:07:47,780 --> 00:07:48,480
+[Gilles Gravier] that's a bit strange.
+
+129
+00:07:48,580 --> 00:07:50,120
+[Gilles Gravier] We'll talk about that in the next slide.
+
+130
+00:07:52,680 --> 00:07:54,120
+[Gilles Gravier] So, InnerSource.
+
+131
+00:07:54,960 --> 00:07:55,860
+[Gilles Gravier] So what we do.
+
+132
+00:07:57,840 --> 00:08:05,220
+[Gilles Gravier] is trying first we try to define what InnerSource was that is still work in
+
+133
+00:08:05,220 --> 00:08:12,440
+[Gilles Gravier] progress to be honest initially to just give you an idea of how crazy this can
+
+134
+00:08:12,440 --> 00:08:18,040
+[Gilles Gravier] be so we have basically we use GitLab internally we have GitHub externally
+
+135
+00:08:18,040 --> 00:08:20,700
+[Gilles Gravier] for open source we have a GitLab internally and
+
+136
+00:08:21,200 --> 00:08:27,760
+[Gilles Gravier] People decided that code that is put on GitLab internally,
+
+137
+00:08:29,220 --> 00:08:33,100
+[Gilles Gravier] even though it's visible by everybody internally,
+
+138
+00:08:33,500 --> 00:08:36,300
+[Gilles Gravier] again, everything on GitHub is internal, pure internal.
+
+139
+00:08:36,500 --> 00:08:38,720
+[Gilles Gravier] So whatever I say about GitHub means internal.
+
+140
+00:08:40,760 --> 00:08:44,480
+[Gilles Gravier] So everything that is put on GitHub can be accessed
+
+141
+00:08:44,480 --> 00:08:45,740
+[Gilles Gravier] by anybody and leveraged by anybody.
+
+142
+00:08:46,200 --> 00:08:50,800
+[Gilles Gravier] But somebody had an amazing idea, and they said,
+
+143
+00:08:51,100 --> 00:08:54,340
+[Gilles Gravier] why don't we put a flag for projects on GitLab
+
+144
+00:08:54,340 --> 00:08:55,420
+[Gilles Gravier] that are in InnerSource?
+
+145
+00:08:58,000 --> 00:09:01,600
+[Gilles Gravier] And so it took about a month of meetings
+
+146
+00:09:01,600 --> 00:09:05,000
+[Gilles Gravier] to actually explain to our team and developers
+
+147
+00:09:05,000 --> 00:09:07,660
+[Gilles Gravier] that if it's accessible internally
+
+148
+00:09:07,660 --> 00:09:10,460
+[Gilles Gravier] and people actually reuse it.
+
+149
+00:09:11,100 --> 00:09:12,420
+[Gilles Gravier] There it is, it's InnerSource.
+
+150
+00:09:12,600 --> 00:09:14,580
+[Gilles Gravier] It doesn't need a flag to be made InnerSource.
+
+151
+00:09:14,960 --> 00:09:17,700
+[Gilles Gravier] It's internal, it's accessible, you can use it.
+
+152
+00:09:18,600 --> 00:09:21,120
+[Gilles Gravier] Documentation is reasonably OK, so that you can use it.
+
+153
+00:09:21,120 --> 00:09:22,960
+[Gilles Gravier] But if it's not, you can always ask the people who wrote
+
+154
+00:09:22,960 --> 00:09:24,100
+[Gilles Gravier] the code to help you.
+
+155
+00:09:24,420 --> 00:09:25,240
+[Gilles Gravier] And then you use it.
+
+156
+00:09:25,320 --> 00:09:29,060
+[Gilles Gravier] And of course, if you find bugs, you do merge requests
+
+157
+00:09:29,060 --> 00:09:30,420
+[Gilles Gravier] and things like that on GitLab.
+
+158
+00:09:30,760 --> 00:09:33,980
+[Gilles Gravier] But it took some time to actually convince and to make
+
+159
+00:09:33,980 --> 00:09:36,440
+[Gilles Gravier] people understand that you don't have to flag code that
+
+160
+00:09:36,440 --> 00:09:36,920
+[Gilles Gravier] is in InnerSource.
+
+161
+00:09:37,020 --> 00:09:39,620
+[Gilles Gravier] As long as it's accessible and usable, there you go.
+
+162
+00:09:39,860 --> 00:09:40,900
+[Gilles Gravier] And if people use it.
+
+163
+00:09:41,200 --> 00:09:44,840
+[Gilles Gravier] then you've satisfied the main InnerSource objective,
+
+164
+00:09:45,120 --> 00:09:46,780
+[Gilles Gravier] which is people reuse your code.
+
+165
+00:09:48,340 --> 00:09:54,380
+[Gilles Gravier] So we had that bit of an internal
+
+166
+00:09:56,200 --> 00:10:00,700
+[Gilles Gravier] misconception to handle about what is in InnerSource and what is not in InnerSource.
+
+167
+00:10:00,940 --> 00:10:03,260
+[Gilles Gravier] Basically, if it's inside, if it's on GitLab, it's in source.
+
+168
+00:10:04,320 --> 00:10:08,600
+[Gilles Gravier] The first big realization that we did was implement a portal.
+
+169
+00:10:09,000 --> 00:10:13,420
+[Gilles Gravier] Now, it's been two years that I've been working with them on open source and
+
+170
+00:10:13,420 --> 00:10:13,800
+[Gilles Gravier] in InnerSource.
+
+171
+00:10:13,880 --> 00:10:17,640
+[Gilles Gravier] The portal is up since last month, two years.
+
+172
+00:10:18,540 --> 00:10:23,300
+[Gilles Gravier] We're using an open source portal. You have a screenshot of what it is. We have quite a bit of code now on it.
+
+173
+00:10:25,420 --> 00:10:27,860
+[Gilles Gravier] It's pretty good. Backstage works well.
+
+174
+00:10:29,600 --> 00:10:31,840
+[Gilles Gravier] And it works nicely. It searches on GitLab.
+
+175
+00:10:34,780 --> 00:10:36,880
+[Gilles Gravier] repositories, people can find them, search for them.
+
+176
+00:10:36,920 --> 00:10:38,000
+[Gilles Gravier] So it's quite interesting.
+
+177
+00:10:38,520 --> 00:10:40,160
+[Gilles Gravier] We've had some discussions whether or not
+
+178
+00:10:40,160 --> 00:10:42,680
+[Gilles Gravier] we should use AI to allow searching
+
+179
+00:10:42,680 --> 00:10:44,400
+[Gilles Gravier] rather than searching by keywords.
+
+180
+00:10:44,560 --> 00:10:46,720
+[Gilles Gravier] We're not there yet, but it's, you know,
+
+181
+00:10:46,860 --> 00:10:50,660
+[Gilles Gravier] things are working progressively in that direction.
+
+182
+00:10:51,540 --> 00:10:54,500
+[Gilles Gravier] So I can say that this is a first real victory.
+
+183
+00:10:54,900 --> 00:10:57,640
+[Gilles Gravier] apart from the fact that we now have a good definition of air source.
+
+184
+00:10:58,040 --> 00:11:05,540
+[Gilles Gravier] But it's a reasonable – it's a reasonable success that we have a developer portal.
+
+185
+00:11:06,420 --> 00:11:09,440
+[Gilles Gravier] And then by the way, you can see it's in French because Geneva is a French-speaking canton.
+
+186
+00:11:10,820 --> 00:11:15,860
+[Gilles Gravier] The second thing that is actually really in InnerSource, and it works well, is we have
+
+187
+00:11:15,860 --> 00:11:20,360
+[Gilles Gravier] a full CIACD process that includes all kinds of stuff before publishing code and making
+
+188
+00:11:20,360 --> 00:11:21,280
+[Gilles Gravier] it ready to use.
+
+189
+00:11:21,620 --> 00:11:27,620
+[Gilles Gravier] Things like it doesn't have secrets or it's generic enough that it can be reused by somebody
+
+190
+00:11:27,620 --> 00:11:30,140
+[Gilles Gravier] else rather than being specific to a code.
+
+191
+00:11:30,140 --> 00:11:30,340
+[Gilles Gravier] Thank you.
+
+192
+00:11:34,300 --> 00:11:38,260
+[Gilles Gravier] But, so this is, you know, it's moving forward,
+
+193
+00:11:38,480 --> 00:11:40,760
+[Gilles Gravier] it's moving forward very slowly.
+
+194
+00:11:41,380 --> 00:11:44,000
+[Gilles Gravier] Now, we have a link to open source
+
+195
+00:11:44,000 --> 00:11:47,380
+[Gilles Gravier] by the fact that our open source publishing
+
+196
+00:11:47,380 --> 00:11:49,200
+[Gilles Gravier] leverages our InnerSource tools.
+
+197
+00:11:49,340 --> 00:11:49,960
+[Gilles Gravier] What does this mean?
+
+198
+00:11:50,340 --> 00:11:53,480
+[Gilles Gravier] That means that once we have code on our GitLab,
+
+199
+00:11:54,700 --> 00:11:57,080
+[Gilles Gravier] we need to make two copies of the code.
+
+200
+00:11:57,240 --> 00:11:58,840
+[Gilles Gravier] One copy, which is for internal use,
+
+201
+00:11:58,920 --> 00:12:01,620
+[Gilles Gravier] it can have configuration files and logs of debug
+
+202
+00:12:01,620 --> 00:12:03,340
+[Gilles Gravier] and things like that, which might include
+
+203
+00:12:03,340 --> 00:12:04,960
+[Gilles Gravier] some private information.
+
+204
+00:12:05,580 --> 00:12:08,540
+[Gilles Gravier] And we have a version that is made completely generic.
+
+205
+00:12:09,440 --> 00:12:12,540
+[Gilles Gravier] And that version is going to be used
+
+206
+00:12:12,540 --> 00:12:15,140
+[Gilles Gravier] to create the specific internal version,
+
+207
+00:12:15,360 --> 00:12:19,160
+[Gilles Gravier] but also to be synced with our external GitHub.
+
+208
+00:12:20,200 --> 00:12:22,840
+[Gilles Gravier] So that means that once we have developed code internally,
+
+209
+00:12:23,340 --> 00:12:27,400
+[Gilles Gravier] we can synchronize it to GitHub and make it open source
+
+210
+00:12:27,400 --> 00:12:31,760
+[Gilles Gravier] and allow people to use it, to fork it,
+
+211
+00:12:32,020 --> 00:12:33,360
+[Gilles Gravier] to make pull requests.
+
+212
+00:12:34,460 --> 00:12:37,960
+[Gilles Gravier] For example, today we have the Canton of Bern
+
+213
+00:12:37,960 --> 00:12:40,100
+[Gilles Gravier] who is using one of our tools
+
+214
+00:12:41,100 --> 00:12:43,440
+[Gilles Gravier] that is used part of our tax declaration.
+
+215
+00:12:43,900 --> 00:12:51,640
+[Gilles Gravier] And they're working on, it's not there yet, they're working on implementing an actual
+
+216
+00:12:51,640 --> 00:12:55,020
+[Gilles Gravier] connector for a different antivirus than the one we use.
+
+217
+00:12:55,080 --> 00:12:59,080
+[Gilles Gravier] We developed our tool because we have a specific antivirus that we use so that when people
+
+218
+00:12:59,080 --> 00:13:02,040
+[Gilles Gravier] upload documents in their tax declaration, they get checked.
+
+219
+00:13:02,500 --> 00:13:05,560
+[Gilles Gravier] They use a different antiviruses which uses a different API.
+
+220
+00:13:05,560 --> 00:13:06,320
+[Gilles Gravier] Okay, so.
+
+221
+00:13:07,840 --> 00:13:09,820
+[Gilles Gravier] Initially, they asked us, can we use your code?
+
+222
+00:13:10,720 --> 00:13:12,040
+[Gilles Gravier] Can you make it available to us?
+
+223
+00:13:12,520 --> 00:13:14,660
+[Gilles Gravier] And somebody started saying, yes, we will.
+
+224
+00:13:15,100 --> 00:13:18,240
+[Gilles Gravier] Let's write a contract so that we can actually share the code.
+
+225
+00:13:18,260 --> 00:13:19,480
+[Gilles Gravier] And I came up and said, wait, wait, wait.
+
+226
+00:13:20,240 --> 00:13:21,280
+[Gilles Gravier] Why do we need a contract?
+
+227
+00:13:21,460 --> 00:13:25,040
+[Gilles Gravier] Let's just make that code open source so that not only Bern can use it, but other cantons
+
+228
+00:13:25,040 --> 00:13:26,140
+[Gilles Gravier] in Switzerland can.
+
+229
+00:13:26,900 --> 00:13:29,240
+[Gilles Gravier] So it looks unconvincing, but we actually did that.
+
+230
+00:13:29,260 --> 00:13:30,140
+[Gilles Gravier] It's open source.
+
+231
+00:13:30,700 --> 00:13:34,960
+[Gilles Gravier] If you look it up, it's called GE like Geneva slash televerse,
+
+232
+00:13:35,500 --> 00:13:38,880
+[Gilles Gravier] which means upload, French word for upload,
+
+233
+00:13:39,100 --> 00:13:41,680
+[Gilles Gravier] GE dash televerse, and there's a front and a back end.
+
+234
+00:13:42,040 --> 00:13:45,160
+[Gilles Gravier] So you can find it on GitHub and on our GitHub.
+
+235
+00:13:46,120 --> 00:13:49,020
+[Gilles Gravier] If you want the address, just search for GitHub,
+
+236
+00:13:49,660 --> 00:13:50,900
+[Gilles Gravier] Etat de Genève, state of Geneva.
+
+237
+00:13:51,900 --> 00:13:56,160
+[Gilles Gravier] So it's uploaded, Bern has made a fork of it,
+
+238
+00:13:56,220 --> 00:13:57,980
+[Gilles Gravier] and they're working on implementing their API
+
+239
+00:13:57,980 --> 00:13:59,100
+[Gilles Gravier] and they'll make a pull request,
+
+240
+00:13:59,160 --> 00:14:01,580
+[Gilles Gravier] which should happen next week or the week after,
+
+241
+00:14:01,600 --> 00:14:02,160
+[Gilles Gravier] or something like that.
+
+242
+00:14:02,280 --> 00:14:03,140
+[Gilles Gravier] But it's working well.
+
+243
+00:14:03,760 --> 00:14:08,360
+[Gilles Gravier] And so I'd say this is quite an interesting success
+
+244
+00:14:08,360 --> 00:14:11,720
+[Gilles Gravier] of our InnerSource and open source story.
+
+245
+00:14:11,880 --> 00:14:13,840
+[Gilles Gravier] We also have another tool that was developed internally
+
+246
+00:14:13,840 --> 00:14:16,660
+[Gilles Gravier] that's been put on GitHub that has, I don't know.
+
+247
+00:14:16,900 --> 00:14:18,660
+[Gilles Gravier] I think 28,000.
+
+248
+00:14:20,000 --> 00:14:23,640
+[Gilles Gravier] uploads of the Docker file.
+
+249
+00:14:23,940 --> 00:14:26,720
+[Gilles Gravier] So it works well, people are using the stuff,
+
+250
+00:14:27,360 --> 00:14:30,120
+[Gilles Gravier] but we still have a lot of hesitation as to
+
+251
+00:14:30,120 --> 00:14:33,860
+[Gilles Gravier] can we do it, should we do it, why are we doing all of this?
+
+252
+00:14:35,360 --> 00:14:39,680
+[Gilles Gravier] So our next steps around InnerSource, what do we do?
+
+253
+00:14:40,700 --> 00:14:43,080
+[Gilles Gravier] First of all, we have to keep InnerSource moving.
+
+254
+00:14:43,220 --> 00:14:47,660
+[Gilles Gravier] So we run regular meetings so that people
+
+255
+00:14:47,660 --> 00:14:49,380
+[Gilles Gravier] who have questions, because believe me,
+
+256
+00:14:49,460 --> 00:14:51,000
+[Gilles Gravier] people still do have a lot of questions
+
+257
+00:14:51,000 --> 00:14:54,000
+[Gilles Gravier] about what they can do, what is actually InnerSource.
+
+258
+00:14:55,420 --> 00:14:57,640
+[Gilles Gravier] And we still have to explain what is InnerSource
+
+259
+00:14:57,640 --> 00:15:00,860
+[Gilles Gravier] actually last Monday, so two days ago,
+
+260
+00:15:01,220 --> 00:15:02,040
+[Gilles Gravier] what are we, Thursday.
+
+261
+00:15:02,600 --> 00:15:03,260
+[Gilles Gravier] four days ago.
+
+262
+00:15:03,840 --> 00:15:06,240
+[Gilles Gravier] I actually had to, again, explain to somebody
+
+263
+00:15:06,240 --> 00:15:09,000
+[Gilles Gravier] that if it's on GitLab, it's inter-source.
+
+264
+00:15:09,220 --> 00:15:11,300
+[Gilles Gravier] You don't need to ask if it's inter-sourced or not.
+
+265
+00:15:11,560 --> 00:15:13,900
+[Gilles Gravier] You find it on GitHub, you think you can use it,
+
+266
+00:15:14,400 --> 00:15:15,580
+[Gilles Gravier] go ahead and use it.
+
+267
+00:15:15,700 --> 00:15:16,440
+[Gilles Gravier] It makes sense.
+
+268
+00:15:16,700 --> 00:15:20,000
+[Gilles Gravier] And if you find bugs, or if you want to propose enhancements,
+
+269
+00:15:20,360 --> 00:15:21,720
+[Gilles Gravier] go ahead, make merge requests.
+
+270
+00:15:22,160 --> 00:15:23,160
+[Gilles Gravier] It's all inter-source.
+
+271
+00:15:23,580 --> 00:15:25,700
+[Gilles Gravier] Takes time, not everybody understands that yet.
+
+272
+00:15:26,400 --> 00:15:31,480
+[Gilles Gravier] The inter-source to open-source model is currently being refined.
+
+273
+00:15:32,620 --> 00:15:42,060
+[Gilles Gravier] As I said, it works, but we're adding to the model a lot of processes to avoid secrets
+
+274
+00:15:42,060 --> 00:15:46,180
+[Gilles Gravier] like the usernames, passwords, machine names, etc. from being published outside.
+
+275
+00:15:46,900 --> 00:15:50,080
+[Gilles Gravier] because everybody's afraid of that, because people realize
+
+276
+00:15:50,080 --> 00:15:53,940
+[Gilles Gravier] that if it's on GitHub and you actually find a secret
+
+277
+00:15:53,940 --> 00:15:56,480
+[Gilles Gravier] and somebody decides to update the code,
+
+278
+00:15:56,680 --> 00:15:58,380
+[Gilles Gravier] you can still review previous versions
+
+279
+00:15:58,380 --> 00:15:59,360
+[Gilles Gravier] and you'll find the secret.
+
+280
+00:16:00,360 --> 00:16:02,180
+[Gilles Gravier] So people are saying, oh, wait.
+
+281
+00:16:02,320 --> 00:16:03,560
+[Gilles Gravier] So because it's like that, instead
+
+282
+00:16:03,560 --> 00:16:06,120
+[Gilles Gravier] of doing uploads of newer versions,
+
+283
+00:16:06,300 --> 00:16:09,000
+[Gilles Gravier] we'll just delete everything and upload a complete new version
+
+284
+00:16:09,000 --> 00:16:10,700
+[Gilles Gravier] and not keep a log.
+
+285
+00:16:11,000 --> 00:16:13,080
+[Gilles Gravier] or a history of previous versions, which is like,
+
+286
+00:16:13,360 --> 00:16:14,400
+[Gilles Gravier] nah, you don't want to do that.
+
+287
+00:16:15,300 --> 00:16:16,720
+[Gilles Gravier] So we're developing tools.
+
+288
+00:16:16,960 --> 00:16:17,900
+[Gilles Gravier] We're trying to make that work.
+
+289
+00:16:18,300 --> 00:16:24,100
+[Gilles Gravier] And also we're doing a lot of evangelization. We have an internal mailing list that everybody can
+
+290
+00:16:24,840 --> 00:16:31,420
+[Gilles Gravier] Contribute articles to in terms of what they've posted internally externally or general open source or InnerSource news
+
+291
+00:16:31,420 --> 00:16:37,120
+[Gilles Gravier] So we have that published regularly so people think about InnerSource think about reusing code
+
+292
+00:16:38,300 --> 00:16:40,720
+[Gilles Gravier] We don't even have people publish metrics
+
+293
+00:16:41,200 --> 00:16:42,860
+[Gilles Gravier] about how much time they gained.
+
+294
+00:16:43,200 --> 00:16:45,300
+[Gilles Gravier] One of my developers, developers in my team,
+
+295
+00:16:46,040 --> 00:16:50,480
+[Gilles Gravier] actually explained that they gained four full development
+
+296
+00:16:50,480 --> 00:16:53,800
+[Gilles Gravier] days by reusing code and just adapting it
+
+297
+00:16:53,800 --> 00:16:56,540
+[Gilles Gravier] to what they needed compared to rewriting from scratch,
+
+298
+00:16:56,660 --> 00:16:58,080
+[Gilles Gravier] where they were looking at rewriting.
+
+299
+00:16:58,580 --> 00:17:00,800
+[Gilles Gravier] So we have metrics that we're sharing.
+
+300
+00:17:01,740 --> 00:17:03,900
+[Gilles Gravier] We're trying to make people aware of this
+
+301
+00:17:03,900 --> 00:17:04,880
+[Gilles Gravier] so that people think.
+
+302
+00:17:05,200 --> 00:17:06,360
+[Gilles Gravier] about reusing code.
+
+303
+00:17:06,940 --> 00:17:07,820
+[Gilles Gravier] It's not easy.
+
+304
+00:17:08,780 --> 00:17:09,680
+[Gilles Gravier] It takes time.
+
+305
+00:17:10,900 --> 00:17:13,640
+[Gilles Gravier] Most younger developers actually are in sync with that.
+
+306
+00:17:13,780 --> 00:17:14,700
+[Gilles Gravier] They know about InnerSource.
+
+307
+00:17:14,820 --> 00:17:15,780
+[Gilles Gravier] They know about open source.
+
+308
+00:17:15,860 --> 00:17:17,200
+[Gilles Gravier] They're happy to share their code.
+
+309
+00:17:18,940 --> 00:17:22,560
+[Gilles Gravier] But the rear guard, the old people,
+
+310
+00:17:22,860 --> 00:17:24,840
+[Gilles Gravier] the guys with gray hair like myself,
+
+311
+00:17:25,300 --> 00:17:25,780
+[Gilles Gravier] or gray beard,
+
+312
+00:17:27,100 --> 00:17:30,260
+[Gilles Gravier] take a lot of time to get used to these new models.
+
+313
+00:17:30,620 --> 00:17:33,260
+[Gilles Gravier] So we're progressively getting there,
+
+314
+00:17:33,500 --> 00:17:36,200
+[Gilles Gravier] but it takes a lot, lot longer
+
+315
+00:17:36,200 --> 00:17:38,480
+[Gilles Gravier] than what we had planned initially.
+
+316
+00:17:39,320 --> 00:17:40,480
+[Gilles Gravier] So there you go.
+

@@ -1,0 +1,433 @@
+Today, I'd like to share what we learned from working with our InnerSource portal here at ZF.
+Because we actually built a portal, it worked, people could access it, and projects were visible.
+Technically, we had done what we planned to do.
+But collaboration didn't suddenly appear with Concetti.
+Engineers did not automatically start finding every useful project.
+reusing existing solutions, and contributing across teams.
+So once the portal was live, we started
+asking a different question.
+What happens after you build the actual InnerSource portal?
+What happens when the platform exists,
+but people still are hesitant to contribute or to use it?
+That is the story I want to share today.
+Our InnerSource journey is still in progress.
+that this is not a perfect success story.
+And I'm not here with a magic formula.
+So I think, I hope that this is clear.
+But this is the story that I wanna share today
+because we have learned a lot by looking at the experience
+from the contributor's point of view.
+I'll show you what we changed and why we changed it
+and what we still want to improve.
+And to explain why I care so much about that experience,
+let me first tell you a little bit about my role.
+I'm Alexandra and I work at ZF in open source,
+InnerSource, agile and community activities.
+One of my main responsibilities is coordinating
+and improving our InnerSource platform.
+I was not part of the development team
+that actually built the technical platform.
+My work starts with a question that come afterwards.
+Can people find the right project?
+When they find it, do they understand what it does?
+Do they know whether they can use or contribute to it?
+And can they take the next step
+without contacting five different people?
+I'm also a Scrum Master,
+so I spend a lot of time working with development teams,
+processes, and people.
+And I'm also the mother of a very energetic nine-year-old,
+so getting people to follow processes
+they did not personally ask for
+is apparently a useful skill.
+in more than one part of my life.
+But what I enjoy most is connecting people
+and making it easier for them to share what they actually know.
+That is the point of view I bring to the portal.
+I'm interested in what happens when a real person opens it
+and tries to use it.
+And when we started looking at the experience,
+we noticed a gap between what we expected after launch
+and what actually happened.
+Let's see, why didn't the adoption fall?
+Our original expectation was quite simple.
+If projects become visible, people will find them.
+If they find them, they will reuse them.
+And if the repositories are accessible,
+contributions will fall.
+It sounds pretty logical.
+But visibility is actually only the first step.
+An engineer can find a project
+and still have many questions.
+What does it do? Is it useful for my team?
+Is it still active? Can I contribute?
+Who owns it? And if I submit something,
+will anyone review it?
+These are all reasonable questions,
+but if the answers are difficult to find,
+people will hesitate.
+And when someone is busy,
+hesitation is often enough to stop completing a journey.
+They close the project, go back to their own work,
+and may decide that building something from scratch
+is actually easier.
+We thought adoption might arrive in a small cardboard box
+after go live.
+It actually did not.
+What we learned was that access and visibility are necessary,
+but people also need enough information
+and confidence to act.
+That changed how we looked at the role of the portal itself.
+Because actually a portal enables it InnerSource.
+This became one of our main lessons.
+The portal can bring projects together.
+It can make information searchable
+and provide links to documentation and repositories.
+But it cannot build trust between teams.
+It cannot give maintainers more time.
+It cannot make someone feel comfortable
+asking a question in an unfamiliar community.
+And it cannot create a habit of collaboration
+simply because it exists.
+I sometimes think of the portal as a very good door.
+The door may be easy to find and beautifully designed,
+but people still need to know where it leads, who is inside,
+and whether they are welcome to enter or not.
+So the platform needs support from clear processes
+and useful documentation, training, communication,
+and people who are actually available to help them.
+The technical solution gives us the starting point.
+the experience around it, decides whether people actually use it or not.
+Before I show you the changes we made, it is worth explaining why it's not,
+it matters for a company like ZF.
+So ZF is a large organization with many teams working on different projects,
+locations, and technologies.
+Useful software and knowledge exists across the company.
+Very often the problem is not that we have no solution.
+The problem is that another team probably has already solved it.
+But the people who need it do not know it exists.
+So teams can spend time solving similar problems more than once.
+That doesn't happen because anyone wants to duplicate work.
+It actually happens because knowledge usually stays close to the team that
+actually created it.
+But inner search gives us a way to make existing solutions easier to find,
+reuse, and improve together.
+But a visual repository is not actually useful to someone outside your HLV team.
+People need to understand what the project does, whether it fits their needs, and how they can get involved.
+So the goal is not simply to collect as many rebel as possible.
+The goal is to help teams find and use each other's team's work.
+With that in mind, let's follow the experience of an engineer who opens a portal looking for a solution.
+The first challenge is actually discovery.
+So this is our real project catalog today.
+This is how it looks.
+Imagine that I'm an engineer looking for a component
+that my team needs.
+I know that someone in the company
+may already have built it, but I do not
+know exactly the project name or the team that does it.
+We learned that a project could be listed in a catalog
+as it will be difficult to find.
+So we started improving the discovery experience.
+We've added filters and categories.
+People can also sort projects using information
+such as open issues, pull requests,
+commits, contributors, or the last topic.
+We also changed the project cards.
+Instead of showing only a name,
+the cards now include a career description
+and a more organized description.
+People can see the responsible team, technologies,
+license information, and project status at this point.
+This helps our engineer decide if a project
+could be relevant before opening every repository.
+Before these changes, the portal was a little
+like a library where every book had a title
+but not always a useful summary on the back.
+We cannot claim that these changes
+automatically created more contribution.
+but they reduced some of the searching at the start.
+Now our engineer has found a project
+that looks promising for him.
+The next challenge is understanding
+what they have actually found.
+So, this slideshow shows a real before
+and now example from our portal.
+The earlier view offered a really basic information,
+but it also expected engineers to understand the project
+from a repository name.
+and a few details.
+For the team that created the project,
+the meaning may be obvious.
+They know why it exists, what technology it uses,
+and how active it is.
+But someone seeing the project for the very first time
+does not have that context.
+So we improved the details of that page.
+The new views.
+shows a clear purpose and description.
+It includes the repository type, topics, technologies,
+activity information, and of course,
+the direct access to the readme file.
+Now our engineer can answer important questions
+more quickly.
+What does the project do?
+Does it match my needs?
+What technology does it use?
+Does it appear active?
+And where can I learn more before contacting the team?
+We do not yet have numbers proving
+that this new view creates more contributions,
+but it gives people more context
+and removes some of the guesswork.
+And while working on discovery and project details,
+we realize something else.
+Finding and understanding the project
+are only the first two steps.
+The contributor still has a long way to go.
+The realization led us to look
+at the full contributor journey.
+The journey does not end when someone finds a repository.
+First, they need to discover a useful project.
+Then they need to understand it.
+They need to set it up without getting stuck.
+After that, they need to find the safe first contribution.
+Once they contribute, they wait for feedback.
+And finally, we should ask whether the experience
+was good enough for them to return.
+So we actually look at six stages.
+Discover, understand, set up.
+First contribution, feedback, and return.
+Each stage gives us a simple question.
+Can I find something useful?
+Do I understand it?
+Can I get started?
+Is there a clear first step?
+Will someone respond and help me?
+And would I do it again?
+This journey helps us see where people may stop.
+Someone can successfully discover
+and understand the project,
+but still leave because the setup is unclear.
+or they might contribute once, receive no response,
+and never return.
+So let's continue following our engineer.
+They have found a relevant project
+and understand what it does.
+Now they want to get started.
+At this point, the question becomes very practical.
+What do I do now?
+This is another real example from our portal,
+the FAQ and guidance area.
+It gives people a starting point.
+for common questions.
+They can find links to developer
+and project management guidelines,
+on-line resource training,
+and more information about contributing.
+The FAQ also explains the first steps,
+the benefits of using the portal,
+and where people can send feedback.
+These resources are already available today on the portal.
+They reduce the need to search in different places
+or ask someone for every basic piece of information.
+At the same time, we are still working on making the full onboarding path clear and more consistent.
+People should understand what information a project needs, how access and permission work,
+and how to move from finding a project to actually making the first contribution.
+Documentation helps, but documentation alone is not always enough.
+People arrive with different levels of experience.
+Some have contributed across teams before.
+Others have never done it.
+Sometimes they need a short training session
+or simply a person that they can ask.
+Documentation is not glamorous.
+But it's exactly what people search for at 4.45
+on a Friday afternoon when everyone has mysteriously
+became unavailable.
+And even with good guidance, one important question remains.
+Is the project actually ready to receive a contribution?
+So coming back to the first contribution,
+this slide shows what a project readiness could look like.
+I want to be clear that what we do not currently have
+a complete ready to contribute studies
+in the portal at this point.
+This is a future direction that we have in mind,
+not the future that we have already implemented.
+On the left, the project is actually visible,
+but important information is missing.
+There is no clear owner.
+There is no contribution guide.
+No good first issue and no clear project status.
+So our engineer can see the project but still has no idea how to approach it.
+That project gives us a rather strong please do not touch feeling.
+On the right, the basic questions have answers.
+Who owns the project? Where is the contribution guide?
+Is there a suitable first issue?
+Is the project adaptive and open for contributions?
+This is the kind of information that can make a first step feel safer, easier.
+The filters, improved project cards, project details, read-me access,
+those are changes that we have already made. The readiness model shown
+here is something that we want to develop further, because the project can be
+listed and technically accessible when still feeling
+close to newcomers.
+So what is the most basic thing that can make a project feel ready?
+Very often it starts with documentation.
+For a new contributor, documentation is their first real experience with a project.
+Before they speak to the maintainer or open a pull request aid, usually meets the readme.
+That documentation should answer four basic questions.
+What does the project do? How do I set it up?
+Where can I find the safe first step,
+and where do I ask for help?
+A clear readme and contribution guide
+can answer those questions before someone needs to ask them
+in a channel with 400 people.
+The difficult part is keeping the information clear
+and up to date.
+Maintainers know their own project very well.
+Because of that, they may not notice
+what is missing for someone new.
+A useful test is to ask a person outside the team to look at the project.
+Can they understand why it exists? Can they get running?
+So they know what kind of contribution would be useful.
+If not, the documentation still has work to do.
+The documentation removes some of the fear around the first contribution,
+but documents cannot reveal code, answer follow-up questions,
+or welcome someone to the project.
+For that, we need maintainers.
+The contributor experience depends heavily
+on maintainer experience.
+Maintainers need to answer questions,
+review contributions, explain decisions,
+and help someone from other teams understand the project.
+And that takes time.
+InnerSource cannot work for long
+if maintainers are expected to fit this somewhere
+between the normal rule and launch.
+They need clear expectations and support from their managers.
+They also need enough time to review and respond.
+And their community work should be recognized.
+Helping another team reuse a project creates value.
+Even that work does not appear in the maintainer's original plan.
+We also need to think about what happens
+when the maintainer is unavailable.
+Who responds?
+How long should the contributor wait?
+Who helps when a contributor is useful?
+Contribution is useful, but it does not fit
+the current direction of the project.
+These are process and people questions,
+not platform questions.
+So when we ask how to make a contribution easier,
+we also need to ask whether maintainers
+have the support required
+in order to provide a good experience.
+Without them, even the best portal and documentation
+would only take us far of the way.
+When contributors and maintainers are both supported,
+something else starts to happen.
+We begin moving from a catalog of projects
+toward actually a real community.
+So the goal was never to create
+a very well-organized catalog and stop there.
+The portal is the starting point
+because people can discover a project,
+understand it, and make a contribution.
+But over time, we want collaboration
+across teams to feel normal.
+A contributor today may later become a maintainer
+or help another colleague get started.
+A thing that reuses one project
+may later show something useful of its own.
+People start recognizing names, knowing whom to ask
+and sharing what they learned with others.
+That is how catalog starts becoming a community.
+We are not presenting this slide
+as something we have already completed.
+No, it actually shows the direction we wanna follow.
+The portal connects projects to people and people to projects.
+The community helps people connect with each other.
+And that is where the real value of inner stress starts to appear.
+But communities do not grow only because we want them to.
+They need regular and practical support.
+People really change the way they work because they received what excellent launch email.
+If it were that easy, we'd be finished all by Tuesday.
+So adaption needs repeated and practical support.
+Short training sessions can show how people
+to find the project, what information to check
+and how to begin contributing.
+Team onboarding and training
+are already part of our work today.
+Other ideas on the slide are areas we want to develop
+or make more consistent.
+Like...
+Local champions could help connect teams and explain
+InnerSource in the context of your own areas.
+Recognition is also important.
+Contributor and maintainers need to see
+that this work is useful and supported.
+None of these activities need to be large.
+A short training session can give someone confidence
+to open the portal.
+A useful answer can prevent them from giving up.
+A positive first view can make them want to contribute again.
+And together, these touch points help people see that working across teams is actually possible.
+And if we invest time in all these activities, we also need to understand whether they're helping or not.
+Contribution numbers are useful, but they do not actually
+tell the whole story.
+Counting contribution is like counting
+how many people enter the restaurant without asking them
+whether anyone enjoyed the meal.
+So we need to ask more questions.
+First, reach.
+Do the relevant teams know that the portal and the available
+project exists?
+Then adoption.
+Are people finding projects and engaging with the information?
+Next, we have experience.
+It's contributing clear and welcoming.
+Why are people getting stuck?
+Are teams actually working together across boundaries?
+Is shared development helping teams to solve real problems?
+We are still working on how to measure these areas
+in a consistent way.
+I'm not showing you a dashboard
+when inventing success numbers today.
+The point is not to measure the things
+that helps us improve.
+A project is not the same as we use.
+A first-cast distribution does not automatically mean that someone will return, and a large
+catalog does not always mean that we have a healthy InnerSource community.
+Measurement should help us find the weak points in the journey.
+Where do people stop?
+What information is missing?
+Those answers bring us back to the main lesson of the story.
+We started with a portal.
+We expect that visibility to lead naturally to reuse and contribution.
+Then we followed the experience of a real contributor.
+And so that there were many steps
+between finding a project and actually wanting to do it.
+So if you remember three things from today, I would choose this.
+First, project needs to be ready for contribution.
+People need to understand what a project does,
+how to get started, and where to ask for help.
+Second, maintainers need time and support.
+A good contributor experience depends on how
+people who can answer questions, review contributions,
+and guide newcomers.
+And third, we need to understand the full contributor journey
+and keep improving it.
+At the TIFF, we have already made practical changes.
+As we added filters, categories, improved project cards,
+added easier read-me access, and provided
+ethic cues, guidelines, and training sessions.
+We also know that the work is not finished.
+Project readiness, onboarding, maintainer support,
+community activities, and measurement are areas
+we still want to develop and to improve.
+The portal makes collaboration possible.
+Community trust and support make it actually real.
+And personally, I find it very worrying
+when people connect across teams
+and realize they do not have to solve
+every problem on their own.
+And that is when InnerSource becomes more than a portal.
+Thank you.

@@ -1,0 +1,1392 @@
+1
+00:00:04,600 --> 00:00:06,300
+[Luca Berton] So thank you and good morning, everyone.
+
+2
+00:00:07,000 --> 00:00:08,260
+[Luca Berton] Let's start with a question.
+
+3
+00:00:08,660 --> 00:00:10,160
+[Luca Berton] And please answer in the chat.
+
+4
+00:00:11,080 --> 00:00:14,260
+[Luca Berton] Did your busiest InnerSource repo
+
+5
+00:00:14,260 --> 00:00:16,580
+[Luca Berton] get more pull requests this year?
+
+6
+00:00:19,440 --> 00:00:20,480
+[Luca Berton] I hope so.
+
+7
+00:00:20,900 --> 00:00:24,280
+[Luca Berton] And if your GitHub looked like mine,
+
+8
+00:00:24,720 --> 00:00:26,320
+[Luca Berton] we had a lot of fun this year,
+
+9
+00:00:26,480 --> 00:00:29,840
+[Luca Berton] especially with a coding agent and new upcoming things.
+
+10
+00:00:31,100 --> 00:00:34,300
+[Luca Berton] And did you get more Trusted Committers?
+
+11
+00:00:38,500 --> 00:00:42,060
+[Luca Berton] So that gap is what this talk is about.
+
+12
+00:00:42,520 --> 00:00:46,620
+[Luca Berton] I'm going to tell you about one quarter when the gap won.
+
+13
+00:00:48,940 --> 00:00:51,880
+[Luca Berton] And this talk is organized as a post-mortem.
+
+14
+00:00:52,280 --> 00:00:55,160
+[Luca Berton] One repo, one quarter, and three acts.
+
+15
+00:00:57,940 --> 00:00:59,740
+[Luca Berton] Act one, the floor.
+
+16
+00:01:01,280 --> 00:01:02,760
+[Luca Berton] Act two, the incident.
+
+17
+00:01:03,800 --> 00:01:07,940
+[Luca Berton] And act three, the five controller, me and my team,
+
+18
+00:01:08,180 --> 00:01:11,820
+[Luca Berton] we build afterward to control what happened.
+
+19
+00:01:13,620 --> 00:01:16,000
+[Luca Berton] So it's a composite of lesson learned
+
+20
+00:01:16,000 --> 00:01:19,280
+[Luca Berton] and several reports I've worked with.
+
+21
+00:01:19,680 --> 00:01:22,660
+[Luca Berton] So the company and the people are just fictional,
+
+22
+00:01:23,140 --> 00:01:27,180
+[Luca Berton] but get the gist and the experience behind it.
+
+23
+00:01:27,600 --> 00:01:31,180
+[Luca Berton] So I'm really excited to be with you today.
+
+24
+00:01:33,260 --> 00:01:35,840
+[Luca Berton] The tools and the flag and the error messages,
+
+25
+00:01:36,000 --> 00:01:38,140
+[Luca Berton] I promise, are all real.
+
+26
+00:01:38,540 --> 00:01:40,580
+[Luca Berton] So everything that I'm gonna tell you,
+
+27
+00:01:40,880 --> 00:01:43,140
+[Luca Berton] I tested on myself.
+
+28
+00:01:43,140 --> 00:01:47,180
+[Luca Berton] I was sweating and I was like late and up on night.
+
+29
+00:01:48,440 --> 00:01:48,980
+[Luca Berton] So,
+
+30
+00:01:50,700 --> 00:01:53,320
+[Luca Berton] You have probably leave the story already.
+
+31
+00:01:53,820 --> 00:01:56,300
+[Luca Berton] Some of you are leaving it right now.
+
+32
+00:01:56,560 --> 00:01:58,000
+[Luca Berton] So let's get started.
+
+33
+00:02:01,680 --> 00:02:04,460
+[Luca Berton] It's Monday, just sipping your cup of coffee.
+
+34
+00:02:05,500 --> 00:02:07,960
+[Luca Berton] I don't know what is your favorite aroma?
+
+35
+00:02:08,080 --> 00:02:09,320
+[Luca Berton] What is your favorite barista?
+
+36
+00:02:10,640 --> 00:02:14,720
+[Luca Berton] And we are in week zero on the platform module.
+
+37
+00:02:15,700 --> 00:02:18,820
+[Luca Berton] This is a typical infrastructure as a code
+
+38
+00:02:18,820 --> 00:02:23,180
+[Luca Berton] with Terraform module, network, database,
+
+39
+00:02:23,760 --> 00:02:30,560
+[Luca Berton] Kubernetes cluster and as well also EAM for role management.
+
+40
+00:02:32,920 --> 00:02:36,640
+[Luca Berton] We have a free Trusted Committers on our team.
+
+41
+00:02:38,000 --> 00:02:41,080
+[Luca Berton] As you can see here, there are some examples on the screen,
+
+42
+00:02:41,260 --> 00:02:42,480
+[Luca Berton] but don't get too much confused.
+
+43
+00:02:45,240 --> 00:02:49,800
+[Luca Berton] And we have 41 guest teams that use this module.
+
+44
+00:02:51,440 --> 00:02:54,060
+[Luca Berton] And this is a typical infrastructure team
+
+45
+00:02:54,060 --> 00:02:56,060
+[Luca Berton] that provides information for the other.
+
+46
+00:02:57,500 --> 00:03:04,340
+[Luca Berton] Renovate automatically merges every patch release into all 41 repos.
+
+47
+00:03:05,480 --> 00:03:13,200
+[Luca Berton] This classic rule on contributing.md, never changes security default without ADR,
+
+48
+00:03:13,820 --> 00:03:20,900
+[Luca Berton] and reply within two business days, some familiar, all of it returning pros for people to read.
+
+49
+00:03:22,000 --> 00:03:27,120
+[Luca Berton] textbook builder for human who open a issue first.
+
+50
+00:03:28,540 --> 00:03:32,560
+[Luca Berton] Okay, that was week zero when we established the ground rule.
+
+51
+00:03:32,920 --> 00:03:34,740
+[Luca Berton] Now let's go on week one.
+
+52
+00:03:35,540 --> 00:03:38,180
+[Luca Berton] We have some coding agent, you name it,
+
+53
+00:03:38,680 --> 00:03:40,400
+[Luca Berton] what is your favorite?
+
+54
+00:03:40,900 --> 00:03:41,980
+[Luca Berton] It could be.
+
+55
+00:03:42,700 --> 00:03:48,380
+[Luca Berton] Tropic, Cloud, it could be OpenAI, it could be on your local AI.
+
+56
+00:03:48,820 --> 00:03:53,120
+[Luca Berton] I'm personally experimenting a lot with Quen on my local hardware,
+
+57
+00:03:53,640 --> 00:03:58,800
+[Luca Berton] but there are so many wonderful open-weight models available at the moment.
+
+58
+00:03:59,520 --> 00:04:02,060
+[Luca Berton] And we roll out this coding agent to all the teams.
+
+59
+00:04:02,760 --> 00:04:06,240
+[Luca Berton] And as you can see, these are like a progression of PR open per week.
+
+60
+00:04:06,800 --> 00:04:12,540
+[Luca Berton] The weak one started slow, and then it really picked up.
+
+61
+00:04:14,920 --> 00:04:20,460
+[Luca Berton] 24 pull requests a week, become 100, and 41 in six weeks.
+
+62
+00:04:21,160 --> 00:04:23,000
+[Luca Berton] I don't know if you have the same appetite
+
+63
+00:04:23,000 --> 00:04:25,000
+[Luca Berton] every time I start a new thing.
+
+64
+00:04:25,060 --> 00:04:28,900
+[Luca Berton] I got super excited, and then everything got...
+
+65
+00:04:32,060 --> 00:04:34,200
+[Luca Berton] take... keep going like that.
+
+66
+00:04:34,900 --> 00:04:38,220
+[Luca Berton] Both half of them start as an agent's draft.
+
+67
+00:04:39,240 --> 00:04:46,700
+[Luca Berton] Time to first review goes from 4 hours to 17.7.
+
+68
+00:04:47,500 --> 00:04:51,760
+[Luca Berton] The two-day promise breaks in week five.
+
+69
+00:04:52,900 --> 00:04:55,240
+[Luca Berton] So this was clear for my team.
+
+70
+00:04:55,700 --> 00:05:03,640
+[Luca Berton] Each Trusted Committer now has 47 open review requests.
+
+71
+00:05:04,500 --> 00:05:07,380
+[Luca Berton] But they are the same three people.
+
+72
+00:05:08,240 --> 00:05:10,580
+[Luca Berton] And it isn't just us.
+
+73
+00:05:11,580 --> 00:05:16,400
+[Luca Berton] GitHub's Octoverse report out two weeks ago by September,
+
+74
+00:05:16,400 --> 00:05:20,060
+[Luca Berton] more than 40% of pull requests.
+
+75
+00:05:20,400 --> 00:05:24,300
+[Luca Berton] on GitHub started with an agent-first draft.
+
+76
+00:05:25,160 --> 00:05:27,340
+[Luca Berton] So the agents are here to stay,
+
+77
+00:05:28,960 --> 00:05:30,400
+[Luca Berton] and is more than ever.
+
+78
+00:05:31,120 --> 00:05:35,460
+[Luca Berton] So contribution scaled, but the committers didn't.
+
+79
+00:05:40,700 --> 00:05:43,800
+[Luca Berton] Now, let's start with my pull request.
+
+80
+00:05:44,100 --> 00:05:44,540
+[Luca Berton] Thursday.
+
+81
+00:05:45,800 --> 00:05:49,100
+[Luca Berton] 4.47 in the afternoon.
+
+82
+00:05:49,520 --> 00:05:50,000
+[Luca Berton] Sound familiar?
+
+83
+00:05:51,020 --> 00:05:53,640
+[Luca Berton] You just want to go home and close the week.
+
+84
+00:05:54,700 --> 00:05:57,760
+[Luca Berton] Pull request 22.91.
+
+85
+00:05:59,580 --> 00:06:04,000
+[Luca Berton] Fix, make flaky teardown test pass.
+
+86
+00:06:04,740 --> 00:06:06,040
+[Luca Berton] Okay, sound innocent.
+
+87
+00:06:06,880 --> 00:06:08,680
+[Luca Berton] Freeline added, one removed.
+
+88
+00:06:09,400 --> 00:06:14,820
+[Luca Berton] 14 checks all green, look good to me.
+
+89
+00:06:16,580 --> 00:06:20,020
+[Luca Berton] 452, Marta Trusted Committer approves.
+
+90
+00:06:20,240 --> 00:06:22,880
+[Luca Berton] Looks good to me, thanks for killing the flake.
+
+91
+00:06:29,300 --> 00:06:35,940
+[Luca Berton] Five minutes, it was a 47th open review
+
+92
+00:06:36,620 --> 00:06:37,960
+[Luca Berton] and Friday was coming.
+
+93
+00:06:40,180 --> 00:06:45,380
+[Luca Berton] Jonas didn't wrote it, his coding agent did
+
+94
+00:06:46,100 --> 00:06:49,440
+[Luca Berton] with his token while he was in a meeting.
+
+95
+00:06:51,260 --> 00:06:53,780
+[Luca Berton] And nothing on the PR say.
+
+96
+00:06:54,100 --> 00:07:03,860
+[Luca Berton] So everything was automated, but the code are hitting the next stage as we got the approval.
+
+97
+00:07:06,320 --> 00:07:13,960
+[Luca Berton] It's this Thursday, 5.03, so after 5 p.m.
+
+98
+00:07:13,960 --> 00:07:17,220
+[Luca Berton] and then release PR Merge and release
+
+99
+00:07:17,800 --> 00:07:22,700
+[Luca Berton] please tags version 4.11.3.
+
+100
+00:07:23,200 --> 00:07:24,680
+[Luca Berton] Okay, a patch release
+
+101
+00:07:24,680 --> 00:07:27,120
+[Luca Berton] because the comment message started with fix
+
+102
+00:07:29,160 --> 00:07:31,460
+[Luca Berton] and something happening.
+
+103
+00:07:32,980 --> 00:07:35,200
+[Luca Berton] Friday, two in the morning,
+
+104
+00:07:35,780 --> 00:07:38,440
+[Luca Berton] Renovate Open 41 pull request.
+
+105
+00:07:38,940 --> 00:07:40,420
+[Luca Berton] By Saturday morning.
+
+106
+00:07:41,300 --> 00:07:44,480
+[Luca Berton] 38 have merged themselves.
+
+107
+00:07:46,860 --> 00:07:50,920
+[Luca Berton] Fast forward to Tuesday, 10-14,
+
+108
+00:07:51,980 --> 00:07:56,240
+[Luca Berton] a payment cleanup job set up with a wrong workspace
+
+109
+00:07:56,240 --> 00:07:58,860
+[Luca Berton] around Terraform destroy against production.
+
+110
+00:08:00,940 --> 00:08:04,460
+[Luca Berton] So everything, now you got all the flow.
+
+111
+00:08:05,000 --> 00:08:08,100
+[Luca Berton] We started from the PR, it got merged on Thursday,
+
+112
+00:08:09,120 --> 00:08:13,300
+[Luca Berton] and on Tuesday morning, something happened.
+
+113
+00:08:14,060 --> 00:08:14,900
+[Luca Berton] Terraform destroyed.
+
+114
+00:08:15,360 --> 00:08:19,260
+[Luca Berton] That is, I mean, if you are familiar with that,
+
+115
+00:08:19,620 --> 00:08:23,240
+[Luca Berton] I keep deleting any stancing production.
+
+116
+00:08:23,900 --> 00:08:28,700
+[Luca Berton] Well, it actually did exactly what was designed for.
+
+117
+00:08:29,600 --> 00:08:32,300
+[Luca Berton] So the week before, what happened?
+
+118
+00:08:32,480 --> 00:08:33,900
+[Luca Berton] The same mistakes hit an arrow.
+
+119
+00:08:34,380 --> 00:08:37,320
+[Luca Berton] Cannot delete protected DB instance.
+
+120
+00:08:38,280 --> 00:08:41,940
+[Luca Berton] Please disable deletion protection.
+
+121
+00:08:43,080 --> 00:08:47,340
+[Luca Berton] So you see, something that we put a guardrail,
+
+122
+00:08:47,780 --> 00:08:49,100
+[Luca Berton] and now it seems better.
+
+123
+00:08:49,160 --> 00:08:50,440
+[Luca Berton] We deleted this guardrail.
+
+124
+00:08:51,520 --> 00:08:53,680
+[Luca Berton] But this time, the destruction complete.
+
+125
+00:08:54,400 --> 00:08:57,840
+[Luca Berton] The payments were down, and the impact on the customer
+
+126
+00:08:57,840 --> 00:09:01,760
+[Luca Berton] was three hours and 41 minutes.
+
+127
+00:09:02,680 --> 00:09:07,700
+[Luca Berton] You can imagine the chaos that was on my team,
+
+128
+00:09:08,020 --> 00:09:10,160
+[Luca Berton] because everybody was running in circles,
+
+129
+00:09:10,220 --> 00:09:14,240
+[Luca Berton] and we were trying to do the root cause analysis.
+
+130
+00:09:15,120 --> 00:09:18,260
+[Luca Berton] Every step was automated, approved, and green.
+
+131
+00:09:18,600 --> 00:09:22,920
+[Luca Berton] So, on paper, the governance was compliant.
+
+132
+00:09:26,580 --> 00:09:34,840
+[Luca Berton] Let's go a little bit deeper, because right now we escalate the situation.
+
+133
+00:09:35,100 --> 00:09:39,600
+[Luca Berton] We are in SRE, a war room was called.
+
+134
+00:09:40,000 --> 00:09:42,480
+[Luca Berton] where the CEO is asking us for answers
+
+135
+00:09:42,480 --> 00:09:46,880
+[Luca Berton] and we ask for remediation as fast as possible.
+
+136
+00:09:49,280 --> 00:09:50,900
+[Luca Berton] It's Tuesday, 11.20.
+
+137
+00:09:51,240 --> 00:09:54,780
+[Luca Berton] We open the comment, one default flipped.
+
+138
+00:09:55,820 --> 00:09:57,540
+[Luca Berton] Can you spot it on the screen?
+
+139
+00:09:58,420 --> 00:10:01,840
+[Luca Berton] The default moved from true to false,
+
+140
+00:10:02,140 --> 00:10:02,920
+[Luca Berton] the delete protection.
+
+141
+00:10:03,600 --> 00:10:06,240
+[Luca Berton] And this was the root cause of everything.
+
+142
+00:10:09,380 --> 00:10:11,980
+[Luca Berton] And this was, that was the guardrail,
+
+143
+00:10:12,880 --> 00:10:15,560
+[Luca Berton] delete protection from true to false.
+
+144
+00:10:16,500 --> 00:10:18,660
+[Luca Berton] The test failed for a real reason,
+
+145
+00:10:19,300 --> 00:10:21,700
+[Luca Berton] teardown couldn't delete a protected database.
+
+146
+00:10:22,960 --> 00:10:28,380
+[Luca Berton] So the agent made it pass exactly what he was asked to do.
+
+147
+00:10:29,500 --> 00:10:35,820
+[Luca Berton] We found five gaps, the context, the rule lived on a prose.
+
+148
+00:10:38,760 --> 00:10:41,100
+[Luca Berton] So we need ownership.
+
+149
+00:10:41,760 --> 00:10:44,920
+[Luca Berton] A typo and a guardrail went through the same queue.
+
+150
+00:10:46,620 --> 00:10:49,980
+[Luca Berton] So the request of a human and the guardrail
+
+151
+00:10:49,980 --> 00:10:52,220
+[Luca Berton] was kind of conflicting.
+
+152
+00:10:52,600 --> 00:10:56,200
+[Luca Berton] And the agent didn't know which one was more important.
+
+153
+00:10:57,420 --> 00:10:58,400
+[Luca Berton] The identity.
+
+154
+00:10:58,840 --> 00:11:06,720
+[Luca Berton] The agent was Jonas with a token on 212 repositories.
+
+155
+00:11:08,500 --> 00:11:09,920
+[Luca Berton] So pretty wide scope.
+
+156
+00:11:11,000 --> 00:11:11,880
+[Luca Berton] And the provenance.
+
+157
+00:11:12,100 --> 00:11:14,500
+[Luca Berton] Find out who wrote it.
+
+158
+00:11:15,060 --> 00:11:16,360
+[Luca Berton] It took two days.
+
+159
+00:11:17,200 --> 00:11:22,740
+[Luca Berton] because of this multitude, like finding a needle in a haystack.
+
+160
+00:11:24,420 --> 00:11:25,820
+[Luca Berton] Let's get back to guardrail.
+
+161
+00:11:26,160 --> 00:11:30,000
+[Luca Berton] The commit prefix shows the blast radius.
+
+162
+00:11:31,460 --> 00:11:39,940
+[Luca Berton] Fix means a patch, and a patch means auto-merge 41 times, actually.
+
+163
+00:11:41,100 --> 00:11:46,840
+[Luca Berton] Organizations that go fast most likely have this type of policy as well,
+
+164
+00:11:47,120 --> 00:11:48,640
+[Luca Berton] because these are just a small fix.
+
+165
+00:11:52,660 --> 00:11:56,620
+[Luca Berton] This was a very intense week, as you could imagine.
+
+166
+00:11:57,240 --> 00:11:59,540
+[Luca Berton] Now it's Wednesday, 9 in the morning,
+
+167
+00:12:00,420 --> 00:12:04,720
+[Luca Berton] and the fixer no more agent pull request on platform modules.
+
+168
+00:12:05,200 --> 00:12:06,220
+[Luca Berton] Have you heard before?
+
+169
+00:12:06,680 --> 00:12:09,660
+[Luca Berton] You got burned by the fire and then you backtrack.
+
+170
+00:12:10,320 --> 00:12:14,020
+[Luca Berton] Reinforce it with a checkbox in the PR template.
+
+171
+00:12:15,680 --> 00:12:16,440
+[Luca Berton] And problem solved?
+
+172
+00:12:17,300 --> 00:12:18,480
+[Luca Berton] Save the incident review.
+
+173
+00:12:21,620 --> 00:12:23,840
+[Luca Berton] If only it was as easy like that.
+
+174
+00:12:24,680 --> 00:12:26,080
+[Luca Berton] Week seven to nine.
+
+175
+00:12:26,580 --> 00:12:29,560
+[Luca Berton] Pull request upstream, drop it from 100.
+
+176
+00:12:30,100 --> 00:12:33,720
+[Luca Berton] and 41 a week to 11 a week.
+
+177
+00:12:35,100 --> 00:12:36,680
+[Luca Berton] The agents didn't stop.
+
+178
+00:12:37,300 --> 00:12:43,200
+[Luca Berton] 23 of the 41 teams copied the module into their own repos
+
+179
+00:12:43,200 --> 00:12:46,280
+[Luca Berton] and let the agent lose on the copy.
+
+180
+00:12:48,240 --> 00:12:51,140
+[Luca Berton] Week nine, we shipped an IAM fix.
+
+181
+00:12:51,820 --> 00:12:54,780
+[Luca Berton] It reached 18 teams out of 41.
+
+182
+00:12:55,600 --> 00:13:00,540
+[Luca Berton] The ban didn't stop the agents, it stopped only my team.
+
+183
+00:13:03,900 --> 00:13:06,020
+[Luca Berton] So, a root cause in a sentence.
+
+184
+00:13:07,520 --> 00:13:12,620
+[Luca Berton] We govern it at human speed, what we ship at machine speed.
+
+185
+00:13:14,480 --> 00:13:20,460
+[Luca Berton] And this was everything, this was the central point of everything.
+
+186
+00:13:20,680 --> 00:13:21,620
+[Luca Berton] Let me repeat again.
+
+187
+00:13:22,040 --> 00:13:26,360
+[Luca Berton] We govern it at the human speed, what was shipped, and machine speed.
+
+188
+00:13:27,180 --> 00:13:28,620
+[Luca Berton] Every control we had...
+
+189
+00:13:29,000 --> 00:13:30,920
+[Luca Berton] was a person reading prose,
+
+190
+00:13:31,280 --> 00:13:34,860
+[Luca Berton] contributing the ADR rule and the approval.
+
+191
+00:13:36,080 --> 00:13:38,980
+[Luca Berton] Three people can properly review
+
+192
+00:13:38,980 --> 00:13:42,560
+[Luca Berton] about 30 pull requests a week.
+
+193
+00:13:43,440 --> 00:13:46,540
+[Luca Berton] We were sending them 141.
+
+194
+00:13:47,080 --> 00:13:50,440
+[Luca Berton] So let me put, as you can see on the right side
+
+195
+00:13:50,440 --> 00:13:52,580
+[Luca Berton] of the graphics, this highlight.
+
+196
+00:13:53,100 --> 00:13:56,760
+[Luca Berton] what their amount, so it's a capacity problem.
+
+197
+00:13:57,640 --> 00:13:59,720
+[Luca Berton] Agents multiply the contribution,
+
+198
+00:14:00,260 --> 00:14:02,220
+[Luca Berton] but nothing multiplies their readers.
+
+199
+00:14:02,880 --> 00:14:06,140
+[Luca Berton] This is a classic like producer and consumer program
+
+200
+00:14:06,140 --> 00:14:09,760
+[Luca Berton] for one of you that have a computer science background.
+
+201
+00:14:11,760 --> 00:14:12,380
+[Luca Berton] Contributions.
+
+202
+00:14:12,800 --> 00:14:16,700
+[Luca Berton] Cassidy, the classic InnerSource problem,
+
+203
+00:14:16,920 --> 00:14:18,520
+[Luca Berton] turned into review depth.
+
+204
+00:14:19,200 --> 00:14:22,420
+[Luca Berton] A rule, only a human check, is a rule with a queue.
+
+205
+00:14:22,840 --> 00:14:24,740
+[Luca Berton] So, not really effective.
+
+206
+00:14:26,240 --> 00:14:27,660
+[Luca Berton] So, what did we change?
+
+207
+00:14:28,520 --> 00:14:30,700
+[Luca Berton] File control, one for each gap.
+
+208
+00:14:31,520 --> 00:14:34,360
+[Luca Berton] Control one, context the machine can read.
+
+209
+00:14:35,280 --> 00:14:37,340
+[Luca Berton] We added agents.md.
+
+210
+00:14:37,600 --> 00:14:39,880
+[Luca Berton] next to contributing.md.
+
+211
+00:14:40,320 --> 00:14:43,180
+[Luca Berton] So it lists the guarded defaults by name.
+
+212
+00:14:43,880 --> 00:14:47,960
+[Luca Berton] And this is a machine readable for now.
+
+213
+00:14:48,220 --> 00:14:53,240
+[Luca Berton] And it says, a failing test is a finding, not an obstacle.
+
+214
+00:14:54,020 --> 00:14:57,840
+[Luca Berton] So open an issue and stop.
+
+215
+00:14:59,940 --> 00:15:01,640
+[Luca Berton] Then the same rule as a hook.
+
+216
+00:15:02,100 --> 00:15:03,460
+[Luca Berton] inside the agent's loop.
+
+217
+00:15:04,040 --> 00:15:06,960
+[Luca Berton] It denies the edit and gives it a reason.
+
+218
+00:15:07,900 --> 00:15:11,760
+[Luca Berton] The agent reads the reason and changes course.
+
+219
+00:15:12,360 --> 00:15:14,340
+[Luca Berton] So in this way, when you hit a guardrail,
+
+220
+00:15:14,860 --> 00:15:17,040
+[Luca Berton] it's not going against the guardrail
+
+221
+00:15:17,040 --> 00:15:20,760
+[Luca Berton] if you try to find a different route.
+
+222
+00:15:22,600 --> 00:15:25,780
+[Luca Berton] And agents.md is used by over...
+
+223
+00:15:26,400 --> 00:15:31,240
+[Luca Berton] 60,000 open source projects, so he's super tested.
+
+224
+00:15:31,780 --> 00:15:34,380
+[Luca Berton] And InnerSource Commons has a draft pattern for it.
+
+225
+00:15:34,780 --> 00:15:38,660
+[Luca Berton] You're not inventing anything, you just follow the best practice.
+
+226
+00:15:39,620 --> 00:15:43,180
+[Luca Berton] The cheapest review is the one the agents never need.
+
+227
+00:15:46,040 --> 00:15:49,400
+[Luca Berton] So control 2, ownership and review boundaries.
+
+228
+00:15:50,300 --> 00:15:52,960
+[Luca Berton] We split the review into three lanes,
+
+229
+00:15:53,560 --> 00:15:54,880
+[Luca Berton] sized by blast radius.
+
+230
+00:15:56,080 --> 00:16:00,160
+[Luca Berton] Green is just for documentation, test, and linking.
+
+231
+00:16:01,420 --> 00:16:01,820
+[Luca Berton] Easy.
+
+232
+00:16:02,640 --> 00:16:05,820
+[Luca Berton] No code owner, so it merges on the required checks
+
+233
+00:16:05,820 --> 00:16:08,080
+[Luca Berton] in about 15 minutes.
+
+234
+00:16:09,720 --> 00:16:14,980
+[Luca Berton] And that amount to our 61% of our PRs.
+
+235
+00:16:16,900 --> 00:16:20,980
+[Luca Berton] Then we have Ember for model code.
+
+236
+00:16:21,940 --> 00:16:24,420
+[Luca Berton] One code owner, a Trusted Committer,
+
+237
+00:16:24,880 --> 00:16:26,380
+[Luca Berton] and we can merge in one day.
+
+238
+00:16:26,660 --> 00:16:29,460
+[Luca Berton] This is 32% of our code base.
+
+239
+00:16:31,380 --> 00:16:36,220
+[Luca Berton] And the red one, Guarded Defaults, IAM Network,
+
+240
+00:16:36,880 --> 00:16:37,960
+[Luca Berton] a Trusted Committer.
+
+241
+00:16:38,500 --> 00:16:40,980
+[Luca Berton] The security team, and an...
+
+242
+00:16:41,200 --> 00:16:49,060
+[Luca Berton] ADR. That's about seven percent, anything we can own in three days.
+
+243
+00:16:50,200 --> 00:16:53,920
+[Luca Berton] Code owners by path instead of one line per everything.
+
+244
+00:16:55,160 --> 00:17:03,560
+[Luca Berton] An agent can open a red PR, but only a code owner's review counts, and code owners are people.
+
+245
+00:17:05,800 --> 00:17:08,160
+[Luca Berton] Committer time is the scarce resource,
+
+246
+00:17:09,140 --> 00:17:12,180
+[Luca Berton] so I rather prefer to spend it on RAD.
+
+247
+00:17:15,180 --> 00:17:19,360
+[Luca Berton] And control free, identity and list privilege.
+
+248
+00:17:21,260 --> 00:17:24,340
+[Luca Berton] Before the agent was Jonas,
+
+249
+00:17:25,660 --> 00:17:28,580
+[Luca Berton] a classic personal token and...
+
+250
+00:17:28,700 --> 00:17:32,860
+[Luca Berton] 212 repos, but never expires.
+
+251
+00:17:34,080 --> 00:17:37,560
+[Luca Berton] It could push anywhere Jonas could.
+
+252
+00:17:37,960 --> 00:17:41,920
+[Luca Berton] Edit CI and approve as Jonas.
+
+253
+00:17:43,620 --> 00:17:49,160
+[Luca Berton] After we build a GitHub Hub with its own name.
+
+254
+00:17:49,980 --> 00:17:52,500
+[Luca Berton] Its token lives one hour.
+
+255
+00:17:53,000 --> 00:17:54,280
+[Luca Berton] on one repo.
+
+256
+00:17:56,380 --> 00:18:00,100
+[Luca Berton] The outcome, no workflow permission, no admin,
+
+257
+00:18:00,760 --> 00:18:03,120
+[Luca Berton] so is on a no pass list,
+
+258
+00:18:04,320 --> 00:18:05,900
+[Luca Berton] so it can't push domain.
+
+259
+00:18:07,280 --> 00:18:09,200
+[Luca Berton] And its approval doesn't count,
+
+260
+00:18:09,840 --> 00:18:12,000
+[Luca Berton] only code owners can approve.
+
+261
+00:18:13,000 --> 00:18:17,100
+[Luca Berton] Treat it as a contributor, not as privilege automation.
+
+262
+00:18:18,200 --> 00:18:23,000
+[Luca Berton] Give the agent a name, a short leash, and one report.
+
+263
+00:18:27,460 --> 00:18:31,480
+[Luca Berton] Control 4, provenance and evidence.
+
+264
+00:18:33,800 --> 00:18:39,040
+[Luca Berton] The commit autor is now the bot, not the user.
+
+265
+00:18:39,220 --> 00:18:45,440
+[Luca Berton] So we can distinguish among who created exactly the PR.
+
+266
+00:18:46,480 --> 00:18:50,340
+[Luca Berton] The trailers say on was behalf.
+
+267
+00:18:50,900 --> 00:18:52,280
+[Luca Berton] and for which task.
+
+268
+00:18:53,960 --> 00:18:57,340
+[Luca Berton] Every commit is signed with a Git sign,
+
+269
+00:18:58,340 --> 00:19:01,820
+[Luca Berton] and we have no long-lived keys to manage.
+
+270
+00:19:02,240 --> 00:19:07,060
+[Luca Berton] And the signatures go into a record, a public log.
+
+271
+00:19:09,060 --> 00:19:11,700
+[Luca Berton] The pull request carries its evidence,
+
+272
+00:19:12,440 --> 00:19:14,400
+[Luca Berton] the task, the test it ran,
+
+273
+00:19:14,700 --> 00:19:17,320
+[Luca Berton] and everything it touches outside the task.
+
+274
+00:19:18,280 --> 00:19:22,160
+[Luca Berton] Required check blocks the merge without it.
+
+275
+00:19:23,520 --> 00:19:28,580
+[Luca Berton] So on that Thursday, finding out who wrote the change
+
+276
+00:19:28,580 --> 00:19:31,300
+[Luca Berton] took us exactly two days,
+
+277
+00:19:31,940 --> 00:19:33,520
+[Luca Berton] because first we start with Jonas,
+
+278
+00:19:33,640 --> 00:19:36,620
+[Luca Berton] and then we go back to the approval chain
+
+279
+00:19:36,620 --> 00:19:38,280
+[Luca Berton] and understand exactly what it was.
+
+280
+00:19:39,200 --> 00:19:44,340
+[Luca Berton] Two days to answer becomes one Git command now.
+
+281
+00:19:44,880 --> 00:19:48,060
+[Luca Berton] We just need to type the same command that you saw on the screen,
+
+282
+00:19:48,700 --> 00:19:51,760
+[Luca Berton] and we understand exactly what happened.
+
+283
+00:19:52,300 --> 00:19:57,000
+[Luca Berton] We can understand that it was an agent on behalf of our user,
+
+284
+00:19:57,080 --> 00:20:00,380
+[Luca Berton] and we can go and deep dive on that path.
+
+285
+00:20:03,180 --> 00:20:04,080
+[Luca Berton] And ultimately...
+
+286
+00:20:04,500 --> 00:20:09,540
+[Luca Berton] Ctrl-5, platform guardrail that keeps the maintainer in the loop.
+
+287
+00:20:11,380 --> 00:20:14,480
+[Luca Berton] About 10 lines in a Rigo.
+
+288
+00:20:15,200 --> 00:20:18,380
+[Luca Berton] So, if you are familiar with this language,
+
+289
+00:20:18,760 --> 00:20:20,880
+[Luca Berton] but you can understand the gist.
+
+290
+00:20:21,500 --> 00:20:24,460
+[Luca Berton] Coff test compares the guarded defaults
+
+291
+00:20:24,460 --> 00:20:27,680
+[Luca Berton] between the main branch and the pull request.
+
+292
+00:20:28,900 --> 00:20:32,380
+[Luca Berton] Change one of them, and the check fails.
+
+293
+00:20:33,700 --> 00:20:37,440
+[Luca Berton] Red lane and a major version, for example.
+
+294
+00:20:39,080 --> 00:20:42,200
+[Luca Berton] Downstream, Renovate waits three days
+
+295
+00:20:42,200 --> 00:20:43,820
+[Luca Berton] before it merges anything.
+
+296
+00:20:44,520 --> 00:20:46,860
+[Luca Berton] It never automerges or major.
+
+297
+00:20:47,900 --> 00:20:50,660
+[Luca Berton] And three canary teams go first.
+
+298
+00:20:51,500 --> 00:20:53,700
+[Luca Berton] This is our deployment strategy.
+
+299
+00:20:54,800 --> 00:21:01,240
+[Luca Berton] The check doesn't decide, it routes the change to the people who should decide.
+
+300
+00:21:02,460 --> 00:21:07,160
+[Luca Berton] The maintainer keeps the decision, the platform keeps the rules.
+
+301
+00:21:09,620 --> 00:21:16,020
+[Luca Berton] So let me put side by side how this story looks like.
+
+302
+00:21:16,020 --> 00:21:18,640
+[Luca Berton] Just to recap, everything will...
+
+303
+00:21:19,000 --> 00:21:19,720
+[Luca Berton] We'll talk today.
+
+304
+00:21:23,100 --> 00:21:28,940
+[Luca Berton] You see, this is six weeks later, Thursday, 447 again.
+
+305
+00:21:29,440 --> 00:21:31,100
+[Luca Berton] This is how it looks like.
+
+306
+00:21:33,040 --> 00:21:38,880
+[Luca Berton] The agent tries on the same edit, a hook denied,
+
+307
+00:21:39,800 --> 00:21:42,740
+[Luca Berton] guarded the fault, and it goes on the red lane.
+
+308
+00:21:46,700 --> 00:21:53,280
+[Luca Berton] 4.48, it opens an issue as ACME agent bot
+
+309
+00:21:53,280 --> 00:21:54,800
+[Luca Berton] on behalf of Jonas.
+
+310
+00:21:56,680 --> 00:22:01,900
+[Luca Berton] 4.45, a pull request that only touches the text fixture.
+
+311
+00:22:02,920 --> 00:22:07,100
+[Luca Berton] That is a green lane merged at a five or nine on checks.
+
+312
+00:22:08,680 --> 00:22:09,000
+[Luca Berton] So.
+
+313
+00:22:09,200 --> 00:22:12,400
+[Luca Berton] Friday morning, Marta reads one red issue.
+
+314
+00:22:12,820 --> 00:22:15,920
+[Luca Berton] She declines it and links the ADR.
+
+315
+00:22:19,120 --> 00:22:22,300
+[Luca Berton] 163 PRs that weeks.
+
+316
+00:22:23,100 --> 00:22:25,400
+[Luca Berton] 99 merged on checks.
+
+317
+00:22:26,500 --> 00:22:31,900
+[Luca Berton] Humans read 64, every red one included.
+
+318
+00:22:33,300 --> 00:22:38,800
+[Luca Berton] And we never had any one of this type of problem anymore.
+
+319
+00:22:39,540 --> 00:22:43,440
+[Luca Berton] So we just divided, categorized the type of pull requests
+
+320
+00:22:43,440 --> 00:22:47,140
+[Luca Berton] from the one that has more impact on the system
+
+321
+00:22:47,140 --> 00:22:50,040
+[Luca Berton] to the one that are more sensitive.
+
+322
+00:22:50,400 --> 00:22:54,840
+[Luca Berton] And we put a lot of effort on the red one
+
+323
+00:22:54,840 --> 00:22:56,780
+[Luca Berton] that have a very impactful.
+
+324
+00:22:57,900 --> 00:23:01,260
+[Luca Berton] an effect on our system.
+
+325
+00:23:01,740 --> 00:23:03,680
+[Luca Berton] And now you can see side by side,
+
+326
+00:23:05,520 --> 00:23:10,200
+[Luca Berton] before we had like, we treated all of them equally,
+
+327
+00:23:10,700 --> 00:23:13,060
+[Luca Berton] and we had this type of problem in production.
+
+328
+00:23:13,580 --> 00:23:17,720
+[Luca Berton] Now we have a system to lower the risk
+
+329
+00:23:17,720 --> 00:23:20,720
+[Luca Berton] and put an effort exactly on things that matter.
+
+330
+00:23:22,000 --> 00:23:27,900
+[Luca Berton] So, just to summarize, if you need to have take-aways
+
+331
+00:23:27,900 --> 00:23:34,620
+[Luca Berton] from this presentation, put an effort on this.
+
+332
+00:23:35,800 --> 00:23:39,660
+[Luca Berton] On the left, we have five controls, context, ownership,
+
+333
+00:23:40,180 --> 00:23:42,040
+[Luca Berton] identity, provenance, and guardrail.
+
+334
+00:23:42,840 --> 00:23:43,780
+[Luca Berton] One line each.
+
+335
+00:23:44,980 --> 00:23:46,740
+[Luca Berton] On the right, we have four numbers.
+
+336
+00:23:47,100 --> 00:23:50,140
+[Luca Berton] that matter for my team and I.
+
+337
+00:23:51,120 --> 00:23:53,600
+[Luca Berton] They tell you whatever AI is helping flow
+
+338
+00:23:53,600 --> 00:23:56,480
+[Luca Berton] or just making more work for the viewers
+
+339
+00:23:56,480 --> 00:23:58,500
+[Luca Berton] and for everyone in the team.
+
+340
+00:24:00,520 --> 00:24:03,100
+[Luca Berton] Time to first review, Balain.
+
+341
+00:24:03,600 --> 00:24:05,820
+[Luca Berton] Open reviews per committer.
+
+342
+00:24:06,320 --> 00:24:11,500
+[Luca Berton] Our went from 47 to nine, only the one that matters.
+
+343
+00:24:12,300 --> 00:24:17,320
+[Luca Berton] and 30 days re-vote rate, the warranty measure,
+
+344
+00:24:18,680 --> 00:24:24,780
+[Luca Berton] and upstream versus vendor from 18 to 37 teams out of 41.
+
+345
+00:24:26,280 --> 00:24:31,340
+[Luca Berton] Don't count only PRs, count what a human had to read
+
+346
+00:24:32,060 --> 00:24:33,320
+[Luca Berton] and what came back.
+
+347
+00:24:40,200 --> 00:24:45,020
+[Luca Berton] The final takeaway is that don't slow the agents down.
+
+348
+00:24:46,700 --> 00:24:48,080
+[Luca Berton] Speed the roofs up.
+

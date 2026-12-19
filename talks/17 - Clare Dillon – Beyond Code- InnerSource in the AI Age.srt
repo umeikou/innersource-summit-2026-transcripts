@@ -1,0 +1,1720 @@
+1
+00:00:04,300 --> 00:00:07,400
+[Clare Dillon] And I thought I'd start by just giving a bit of a background
+
+2
+00:00:07,400 --> 00:00:10,120
+[Clare Dillon] as to who I am and where I'm at, where I've come from,
+
+3
+00:00:10,180 --> 00:00:11,020
+[Clare Dillon] where I'm going to.
+
+4
+00:00:11,060 --> 00:00:13,640
+[Clare Dillon] It always helps when you're hearing from someone
+
+5
+00:00:13,640 --> 00:00:15,460
+[Clare Dillon] to understand a little bit of the context.
+
+6
+00:00:16,340 --> 00:00:19,240
+[Clare Dillon] I've had, I think, nearly over 30 years now
+
+7
+00:00:19,240 --> 00:00:20,500
+[Clare Dillon] experience in the IT industry,
+
+8
+00:00:20,600 --> 00:00:22,820
+[Clare Dillon] started in some startups here in Dublin, Ireland,
+
+9
+00:00:23,240 --> 00:00:25,320
+[Clare Dillon] moved on to big tech for a number of years.
+
+10
+00:00:25,960 --> 00:00:27,200
+[Clare Dillon] But I think a big shift in my life
+
+11
+00:00:27,200 --> 00:00:29,060
+[Clare Dillon] really came in about 2018.
+
+12
+00:00:29,300 --> 00:00:34,800
+[Clare Dillon] when I left Microsoft where I'd been in for a number of years and moved to a small company
+
+13
+00:00:34,800 --> 00:00:39,520
+[Clare Dillon] where I happened to meet Danese Cooper, who some of you may know of as being the founder of Inner
+
+14
+00:00:39,520 --> 00:00:43,840
+[Clare Dillon] Source Commons. She introduced me to the world of InnerSource and also to the world of open source
+
+15
+00:00:43,840 --> 00:00:45,640
+[Clare Dillon] and through working with Danese.
+
+16
+00:00:46,600 --> 00:00:48,300
+[Clare Dillon] I came to work at InnerSource Commons,
+
+17
+00:00:48,440 --> 00:00:51,020
+[Clare Dillon] and in fact, I was the first InnerSource Commons
+
+18
+00:00:51,020 --> 00:00:54,020
+[Clare Dillon] executive director when I first became a 501c3.
+
+19
+00:00:54,340 --> 00:00:57,740
+[Clare Dillon] And I have been a very enthusiastic member
+
+20
+00:00:57,740 --> 00:01:00,860
+[Clare Dillon] of InnerSource Commons since then,
+
+21
+00:01:01,300 --> 00:01:03,180
+[Clare Dillon] so much so that in a number of years ago,
+
+22
+00:01:03,260 --> 00:01:05,660
+[Clare Dillon] I decided to start a PhD on the topic.
+
+23
+00:01:06,720 --> 00:01:09,160
+[Clare Dillon] Now, in my day job, I'm still working
+
+24
+00:01:09,160 --> 00:01:11,060
+[Clare Dillon] with a number of open source communities.
+
+25
+00:01:11,600 --> 00:01:16,640
+[Clare Dillon] In particular, I work with Curious, which is a community for university open source program offices.
+
+26
+00:01:18,700 --> 00:01:23,260
+[Clare Dillon] in the rest of the time I'm doing a PhD with the University of Galway on the topic of InnerSource
+
+27
+00:01:23,260 --> 00:01:29,380
+[Clare Dillon] and my talk here today is going to cover some of the research that I've been doing and I'm planning
+
+28
+00:01:29,380 --> 00:01:35,240
+[Clare Dillon] to do in right now around this whole idea of InnerSource and AI and I'm hoping to share with
+
+29
+00:01:35,240 --> 00:01:39,960
+[Clare Dillon] you some thoughts and perhaps also get some of your feedback and maybe you could be part of this
+
+30
+00:01:39,960 --> 00:01:40,560
+[Clare Dillon] research journey.
+
+31
+00:01:41,200 --> 00:01:46,760
+[Clare Dillon] So I suppose to start with, I really wanted to kind of frame it in this kind of efficiency
+
+32
+00:01:46,760 --> 00:01:52,080
+[Clare Dillon] conversation that's going on quite a lot in a number of organizations, right, because AI spend is going up.
+
+33
+00:01:52,600 --> 00:01:54,880
+[Clare Dillon] And the money for the AI spend has to come from somewhere.
+
+34
+00:01:55,040 --> 00:01:57,300
+[Clare Dillon] Now, sometimes that comes from headcount costs,
+
+35
+00:01:57,520 --> 00:01:59,900
+[Clare Dillon] which they need to reduce in order to be able
+
+36
+00:01:59,900 --> 00:02:01,880
+[Clare Dillon] to spend on tokens.
+
+37
+00:02:02,420 --> 00:02:04,500
+[Clare Dillon] Indeed, you know, they also have to make sure
+
+38
+00:02:04,500 --> 00:02:06,580
+[Clare Dillon] and the whole goal of a lot of the spend
+
+39
+00:02:06,580 --> 00:02:07,500
+[Clare Dillon] is often efficiency.
+
+40
+00:02:07,680 --> 00:02:10,300
+[Clare Dillon] Now, one would argue that it shouldn't just be efficiency,
+
+41
+00:02:10,540 --> 00:02:12,460
+[Clare Dillon] that AI transformation shouldn't just be
+
+42
+00:02:12,460 --> 00:02:13,620
+[Clare Dillon] about gaining efficiency,
+
+43
+00:02:14,040 --> 00:02:16,440
+[Clare Dillon] but you can see it in a number of like earnings calls
+
+44
+00:02:16,440 --> 00:02:17,580
+[Clare Dillon] and things like that for the larger.
+
+45
+00:02:17,600 --> 00:02:21,900
+[Clare Dillon] organizations that they are obsessed with describing efficiency in terms of AI
+
+46
+00:02:21,900 --> 00:02:25,640
+[Clare Dillon] transformations. Sometimes before they've even actually achieved those
+
+47
+00:02:25,640 --> 00:02:29,580
+[Clare Dillon] efficiencies, but that's neither here nor there. And the point being that that
+
+48
+00:02:29,800 --> 00:02:32,680
+[Clare Dillon] oftentimes this is impacting the number of staff
+
+49
+00:02:32,680 --> 00:02:36,340
+[Clare Dillon] that people have and the funding that gets given
+
+50
+00:02:36,340 --> 00:02:39,000
+[Clare Dillon] to people related initiatives,
+
+51
+00:02:39,160 --> 00:02:41,680
+[Clare Dillon] which may be not as obviously producing
+
+52
+00:02:41,680 --> 00:02:45,960
+[Clare Dillon] very explicit outputs as some other programs
+
+53
+00:02:45,960 --> 00:02:48,940
+[Clare Dillon] and funding that may be happening in the organization.
+
+54
+00:02:49,280 --> 00:02:52,280
+[Clare Dillon] And we know also that this is explicitly affecting
+
+55
+00:02:52,280 --> 00:02:53,480
+[Clare Dillon] the younger generation.
+
+56
+00:02:54,100 --> 00:03:00,180
+[Clare Dillon] There is some studies out there that show that there's actually been a decline of about 20%
+
+57
+00:03:00,180 --> 00:03:07,460
+[Clare Dillon] in terms of younger developers being employed from 2022. So we can see a trend whereby in the
+
+58
+00:03:07,460 --> 00:03:14,200
+[Clare Dillon] latter years, particularly since AI-generated code has become popular, you're starting to see
+
+59
+00:03:14,200 --> 00:03:18,960
+[Clare Dillon] a decline, particularly in the hiring of younger developers.
+
+60
+00:03:19,600 --> 00:03:22,420
+[Clare Dillon] And this kind of brings me to the question of like,
+
+61
+00:03:22,560 --> 00:03:25,040
+[Clare Dillon] how does InnerSource fit into this efficiency story?
+
+62
+00:03:25,180 --> 00:03:27,520
+[Clare Dillon] Because actually for a long time,
+
+63
+00:03:27,560 --> 00:03:30,440
+[Clare Dillon] and we still talk about InnerSource as being
+
+64
+00:03:31,000 --> 00:03:33,660
+[Clare Dillon] something that drives efficiencies for organizations,
+
+65
+00:03:34,460 --> 00:03:36,440
+[Clare Dillon] because organizations, when you ask them
+
+66
+00:03:36,440 --> 00:03:38,140
+[Clare Dillon] what motivates them to do InnerSource,
+
+67
+00:03:38,220 --> 00:03:40,380
+[Clare Dillon] they will often tell you that it's code reuse
+
+68
+00:03:40,380 --> 00:03:44,120
+[Clare Dillon] or speed of code generation or productivity development.
+
+69
+00:03:44,600 --> 00:03:58,020
+[Clare Dillon] And that has been like we've done some state of InnerSource commons state of InnerSource surveys for the last number of years and that has become the top reason for a number of years why the organizations say they are motivated to do InnerSource.
+
+70
+00:03:58,500 --> 00:04:02,620
+[Clare Dillon] Now, what's interesting is that when you look at why developers themselves say
+
+71
+00:04:02,620 --> 00:04:05,280
+[Clare Dillon] they're motivated to do InnerSource, the answer is slightly different.
+
+72
+00:04:06,180 --> 00:04:09,520
+[Clare Dillon] They're motivated to do InnerSource because of the learning opportunities,
+
+73
+00:04:10,080 --> 00:04:13,360
+[Clare Dillon] because of the knowledge sharing, because of the cross-team relationships
+
+74
+00:04:13,360 --> 00:04:15,920
+[Clare Dillon] and the social aspects of InnerSource.
+
+75
+00:04:16,280 --> 00:04:21,940
+[Clare Dillon] So that's really interesting because there are actually maybe two separate motivations going on.
+
+76
+00:04:22,300 --> 00:04:28,780
+[Clare Dillon] But they are indeed related because there's research out there from Stahl and Morgan,
+
+77
+00:04:29,140 --> 00:04:32,460
+[Clare Dillon] and that's Klaus Jan Stahl, who some of you may know, also another foundation member of
+
+78
+00:04:32,460 --> 00:04:38,760
+[Clare Dillon] InnerSource Commons. And that research was all around how InnerSource is related to social capital.
+
+79
+00:04:39,100 --> 00:04:45,540
+[Clare Dillon] And how social capital is actually, can be talked about in the context of networks and
+
+80
+00:04:45,540 --> 00:04:51,980
+[Clare Dillon] relationships between developers, the knowledge, the shared context that that produces between
+
+81
+00:04:51,980 --> 00:04:56,260
+[Clare Dillon] those developers, and the trust that's created because of that.
+
+82
+00:04:56,260 --> 00:04:58,080
+[Clare Dillon] And because of that trust.
+
+83
+00:04:58,400 --> 00:05:01,260
+[Clare Dillon] That's what actually drives the code reuse
+
+84
+00:05:01,260 --> 00:05:03,140
+[Clare Dillon] and the speed and the productivity.
+
+85
+00:05:03,620 --> 00:05:06,180
+[Clare Dillon] Because we all know, we've seen patterns in InnerSource
+
+86
+00:05:06,180 --> 00:05:09,980
+[Clare Dillon] to say that just having the code out there
+
+87
+00:05:09,980 --> 00:05:14,500
+[Clare Dillon] sitting somewhere may not be as effective as if you go out.
+
+88
+00:05:14,900 --> 00:05:17,600
+[Clare Dillon] make relationships, communicate and tell people
+
+89
+00:05:17,600 --> 00:05:18,580
+[Clare Dillon] that the code is there.
+
+90
+00:05:18,940 --> 00:05:21,900
+[Clare Dillon] We've heard earlier today a number of presentations
+
+91
+00:05:21,900 --> 00:05:24,000
+[Clare Dillon] talking about the importance of communications,
+
+92
+00:05:24,560 --> 00:05:27,160
+[Clare Dillon] the importance of like portals where you're actually,
+
+93
+00:05:27,360 --> 00:05:29,880
+[Clare Dillon] and indeed engagement with other development teams
+
+94
+00:05:29,880 --> 00:05:32,420
+[Clare Dillon] so that you can share the fact that you have the portal.
+
+95
+00:05:32,960 --> 00:05:35,720
+[Clare Dillon] So if someone has to go to the portal, find the code,
+
+96
+00:05:36,100 --> 00:05:37,420
+[Clare Dillon] they're more likely to reuse it
+
+97
+00:05:37,420 --> 00:05:39,060
+[Clare Dillon] if they know the folks that it's coming from
+
+98
+00:05:39,060 --> 00:05:39,880
+[Clare Dillon] and that they've got a relationship.
+
+99
+00:05:39,900 --> 00:05:41,200
+[Clare Dillon] relationship from that for us.
+
+100
+00:05:42,000 --> 00:05:45,100
+[Clare Dillon] Indeed, the originating team are more likely
+
+101
+00:05:45,100 --> 00:05:48,380
+[Clare Dillon] to accept contributions from people that they do know
+
+102
+00:05:48,380 --> 00:05:51,300
+[Clare Dillon] or have spoken to, or where there's some conversations
+
+103
+00:05:51,300 --> 00:05:51,960
+[Clare Dillon] that's been happening.
+
+104
+00:05:52,060 --> 00:05:55,960
+[Clare Dillon] So we all know intuitively that the code reuse
+
+105
+00:05:55,960 --> 00:05:59,000
+[Clare Dillon] and the speed of the entire system of code production
+
+106
+00:05:59,000 --> 00:06:01,900
+[Clare Dillon] happens better in a high trust environment.
+
+107
+00:06:02,440 --> 00:06:05,640
+[Clare Dillon] And that is what InnerSource can help.
+
+108
+00:06:05,900 --> 00:06:07,500
+[Clare Dillon] provide for an organization.
+
+109
+00:06:08,480 --> 00:06:11,060
+[Clare Dillon] And indeed, InnerSource, I think, produces three things.
+
+110
+00:06:11,240 --> 00:06:14,240
+[Clare Dillon] We often do focus on the shared code
+
+111
+00:06:14,240 --> 00:06:16,840
+[Clare Dillon] as being the output or the artifact
+
+112
+00:06:16,840 --> 00:06:18,320
+[Clare Dillon] of an InnerSource collaboration.
+
+113
+00:06:18,780 --> 00:06:21,200
+[Clare Dillon] But we also know that InnerSource produces
+
+114
+00:06:21,200 --> 00:06:23,200
+[Clare Dillon] two other things that are incredibly important,
+
+115
+00:06:23,320 --> 00:06:24,160
+[Clare Dillon] as just described.
+
+116
+00:06:24,780 --> 00:06:26,120
+[Clare Dillon] One of those things is knowledge,
+
+117
+00:06:26,360 --> 00:06:28,800
+[Clare Dillon] which can be broken down into two parts, I think.
+
+118
+00:06:28,920 --> 00:06:30,680
+[Clare Dillon] One is the kind of knowledge that...
+
+119
+00:06:30,900 --> 00:06:33,780
+[Clare Dillon] could be considered more factual knowledge
+
+120
+00:06:33,780 --> 00:06:34,900
+[Clare Dillon] or instructional knowledge.
+
+121
+00:06:35,000 --> 00:06:37,200
+[Clare Dillon] Things like the readme's that are required
+
+122
+00:06:37,200 --> 00:06:38,100
+[Clare Dillon] for collaboration.
+
+123
+00:06:38,500 --> 00:06:40,920
+[Clare Dillon] Things like good documentation around the code base.
+
+124
+00:06:41,260 --> 00:06:43,340
+[Clare Dillon] These are all assets,
+
+125
+00:06:43,820 --> 00:06:45,300
+[Clare Dillon] InnerSource assets that are produced
+
+126
+00:06:45,300 --> 00:06:46,480
+[Clare Dillon] through the InnerSource practice.
+
+127
+00:06:46,640 --> 00:06:48,160
+[Clare Dillon] And we talk about them a lot.
+
+128
+00:06:49,000 --> 00:06:51,580
+[Clare Dillon] But the second type of knowledge that's created
+
+129
+00:06:51,580 --> 00:06:53,540
+[Clare Dillon] is that contextual knowledge
+
+130
+00:06:53,540 --> 00:06:57,380
+[Clare Dillon] that's often buried deeply within people's heads.
+
+131
+00:06:58,280 --> 00:07:02,900
+[Clare Dillon] Bob decided to write that code that way because X, Y, Z.
+
+132
+00:07:03,540 --> 00:07:05,620
+[Clare Dillon] And oftentimes with InnerSource practices,
+
+133
+00:07:06,060 --> 00:07:07,620
+[Clare Dillon] that kind of contextual knowledge,
+
+134
+00:07:07,860 --> 00:07:09,180
+[Clare Dillon] why it was done the way it was done.
+
+135
+00:07:09,500 --> 00:07:13,080
+[Clare Dillon] how it was designed, what were the limitations or constraints
+
+136
+00:07:13,080 --> 00:07:16,020
+[Clare Dillon] within the organization, what were the user inputs
+
+137
+00:07:16,020 --> 00:07:18,120
+[Clare Dillon] that meant that we built it in this way
+
+138
+00:07:18,120 --> 00:07:20,600
+[Clare Dillon] using these tools for these reasons.
+
+139
+00:07:21,120 --> 00:07:24,060
+[Clare Dillon] That's all the kind of contextual organizational knowledge
+
+140
+00:07:24,060 --> 00:07:27,400
+[Clare Dillon] that InnerSource also surfaces, which is really great.
+
+141
+00:07:28,000 --> 00:07:37,520
+[Clare Dillon] And then the third thing is relationships, and we often don't necessarily measure that as being a great, I suppose, output.
+
+142
+00:07:37,800 --> 00:07:40,440
+[Clare Dillon] of InnerSource, but it can be incredibly important.
+
+143
+00:07:40,620 --> 00:07:42,980
+[Clare Dillon] I remember, and it always strikes me,
+
+144
+00:07:43,920 --> 00:07:47,760
+[Clare Dillon] seeing Georg from Bosch show that great diagram.
+
+145
+00:07:48,000 --> 00:07:49,980
+[Clare Dillon] And I hope we could, maybe someday we'll pull it up again,
+
+146
+00:07:50,040 --> 00:07:50,980
+[Clare Dillon] I'll include it on the slide,
+
+147
+00:07:51,060 --> 00:07:52,400
+[Clare Dillon] where he showed all the interactions
+
+148
+00:07:52,400 --> 00:07:54,540
+[Clare Dillon] across various different Bosch departments
+
+149
+00:07:54,540 --> 00:07:56,760
+[Clare Dillon] and how InnerSource helped make that happen.
+
+150
+00:07:57,060 --> 00:07:57,980
+[Clare Dillon] Those kinds of relationships.
+
+151
+00:07:58,000 --> 00:08:01,880
+[Clare Dillon] And I think we heard from the speaker earlier today
+
+152
+00:08:01,880 --> 00:08:02,780
+[Clare Dillon] about how that still happens.
+
+153
+00:08:02,800 --> 00:08:03,740
+[Clare Dillon] happening in Bosch, right?
+
+154
+00:08:03,820 --> 00:08:06,380
+[Clare Dillon] That the networks that it creates are incredibly valuable
+
+155
+00:08:06,380 --> 00:08:08,440
+[Clare Dillon] and it makes this real rich structure
+
+156
+00:08:08,440 --> 00:08:09,700
+[Clare Dillon] and organizational health.
+
+157
+00:08:10,100 --> 00:08:13,360
+[Clare Dillon] that perhaps we don't give as much credit to
+
+158
+00:08:13,360 --> 00:08:13,860
+[Clare Dillon] that we should.
+
+159
+00:08:15,080 --> 00:08:16,000
+[Clare Dillon] So what can AI do?
+
+160
+00:08:16,240 --> 00:08:18,340
+[Clare Dillon] Well, we all know AI can create code.
+
+161
+00:08:18,600 --> 00:08:21,400
+[Clare Dillon] We also know that many people are starting to use AI
+
+162
+00:08:21,400 --> 00:08:23,940
+[Clare Dillon] to fill the gaps in that instructional knowledge
+
+163
+00:08:23,940 --> 00:08:25,000
+[Clare Dillon] that we talked about.
+
+164
+00:08:25,360 --> 00:08:26,620
+[Clare Dillon] The things that might be important,
+
+165
+00:08:26,820 --> 00:08:28,460
+[Clare Dillon] like the documentation for the code,
+
+166
+00:08:29,080 --> 00:08:34,260
+[Clare Dillon] like readme's, like making sure that licenses are there.
+
+167
+00:08:34,980 --> 00:08:37,720
+[Clare Dillon] All of those sorts of types of instructional knowledge,
+
+168
+00:08:37,780 --> 00:08:39,800
+[Clare Dillon] AI can help actually generate.
+
+169
+00:08:39,880 --> 00:08:43,320
+[Clare Dillon] And that can be a bonus to folks trying to do InnerSource
+
+170
+00:08:43,320 --> 00:08:43,580
+[Clare Dillon] to make sure.
+
+171
+00:08:43,600 --> 00:08:48,780
+[Clare Dillon] that that's more complete and more useful for folks to do it.
+
+172
+00:08:49,300 --> 00:08:53,220
+[Clare Dillon] But I do think that the organizational context
+
+173
+00:08:53,220 --> 00:08:54,280
+[Clare Dillon] that we talked about there,
+
+174
+00:08:54,380 --> 00:08:56,720
+[Clare Dillon] like the history of why it was done that way
+
+175
+00:08:56,720 --> 00:08:59,300
+[Clare Dillon] and the relationships between people,
+
+176
+00:08:59,740 --> 00:09:01,440
+[Clare Dillon] AI can't produce those things.
+
+177
+00:09:01,880 --> 00:09:03,100
+[Clare Dillon] It can consume it.
+
+178
+00:09:03,800 --> 00:09:07,760
+[Clare Dillon] it can also degrade it because it's not like it doesn't have a go perhaps to create the context.
+
+179
+00:09:08,020 --> 00:09:11,540
+[Clare Dillon] Like if you asked it, I'm sure it would elucinate well up what the context was,
+
+180
+00:09:11,640 --> 00:09:16,780
+[Clare Dillon] even if it had no idea. It would infer what the context might have been. In fact,
+
+181
+00:09:17,260 --> 00:09:21,460
+[Clare Dillon] thereby probably degrading the whole thing more because you've got sort of untrusted
+
+182
+00:09:21,460 --> 00:09:28,340
+[Clare Dillon] history in the system. But it can't really give you that trusted context or the history.
+
+183
+00:09:28,600 --> 00:09:31,680
+[Clare Dillon] of why something was done in a particular type of way.
+
+184
+00:09:32,340 --> 00:09:33,500
+[Clare Dillon] So organizations who've been doing
+
+185
+00:09:33,500 --> 00:09:34,680
+[Clare Dillon] InnerSource for a while are lucky,
+
+186
+00:09:34,900 --> 00:09:37,300
+[Clare Dillon] because they have a lot of that already now documented
+
+187
+00:09:37,300 --> 00:09:40,500
+[Clare Dillon] through the conversations that happen between contributors
+
+188
+00:09:40,500 --> 00:09:41,580
+[Clare Dillon] and maintainers.
+
+189
+00:09:42,480 --> 00:09:46,000
+[Clare Dillon] But if they don't, then that's not something AI can create.
+
+190
+00:09:46,640 --> 00:09:48,640
+[Clare Dillon] And even if they've had it in the past,
+
+191
+00:09:49,100 --> 00:09:51,200
+[Clare Dillon] If AI starts getting pulled into the mix,
+
+192
+00:09:51,460 --> 00:09:53,540
+[Clare Dillon] maybe they won't necessarily have as much of it
+
+193
+00:09:53,540 --> 00:09:54,140
+[Clare Dillon] in the future.
+
+194
+00:09:55,220 --> 00:09:58,320
+[Clare Dillon] So what happens when AI enters the picture in general,
+
+195
+00:09:58,660 --> 00:10:00,340
+[Clare Dillon] when you're thinking about co-development
+
+196
+00:10:00,340 --> 00:10:01,260
+[Clare Dillon] and collaboration?
+
+197
+00:10:01,940 --> 00:10:04,180
+[Clare Dillon] Well, first of all, questions stop coming.
+
+198
+00:10:04,500 --> 00:10:07,540
+[Clare Dillon] So we know from research and from evidence
+
+199
+00:10:07,540 --> 00:10:11,660
+[Clare Dillon] that the actual number of questions people ask goes down
+
+200
+00:10:11,660 --> 00:10:14,440
+[Clare Dillon] because they start asking agents what the answer is.
+
+201
+00:10:14,980 --> 00:10:17,220
+[Clare Dillon] So a great example of this is Stack Overflow
+
+202
+00:10:17,220 --> 00:10:20,520
+[Clare Dillon] where you can actually see that the,
+
+203
+00:10:20,520 --> 00:10:23,420
+[Clare Dillon] now some of these declines have been due
+
+204
+00:10:23,420 --> 00:10:26,300
+[Clare Dillon] to moderation changes, but you can see a huge cliff
+
+205
+00:10:26,300 --> 00:10:28,620
+[Clare Dillon] that the questions on Stack Overflow goes off
+
+206
+00:10:28,620 --> 00:10:29,480
+[Clare Dillon] once ChatG.
+
+207
+00:10:29,500 --> 00:10:33,300
+[Clare Dillon] and other agents were introduced into the developer ecosystem.
+
+208
+00:10:33,720 --> 00:10:39,520
+[Clare Dillon] That was actually compared in a study against some of the other question platforms in areas
+
+209
+00:10:39,520 --> 00:10:43,520
+[Clare Dillon] or places where they didn't have AI, like our chat GPT wasn't available,
+
+210
+00:10:43,840 --> 00:10:48,360
+[Clare Dillon] and you could see an additional 25% decline over and above any...
+
+211
+00:10:49,600 --> 00:10:54,700
+[Clare Dillon] forums or sites where they didn't have chat GPT available.
+
+212
+00:10:55,240 --> 00:10:57,360
+[Clare Dillon] So what's really happening is that
+
+213
+00:10:57,360 --> 00:10:59,140
+[Clare Dillon] it's not that the questions are going away.
+
+214
+00:10:59,360 --> 00:11:01,660
+[Clare Dillon] It's just that they're not being asked of people anymore.
+
+215
+00:11:01,840 --> 00:11:03,040
+[Clare Dillon] They're being asked of an AI.
+
+216
+00:11:03,340 --> 00:11:07,040
+[Clare Dillon] So it actually then results in a decline
+
+217
+00:11:07,040 --> 00:11:09,460
+[Clare Dillon] of these kinds of relationships or interactions
+
+218
+00:11:09,460 --> 00:11:11,200
+[Clare Dillon] that can create relationships.
+
+219
+00:11:12,600 --> 00:11:24,220
+[Clare Dillon] Similarly, if you look specifically at the types of relationships and social stuff that's happening around collaborations in the open source world, this is another research.
+
+220
+00:11:24,500 --> 00:11:27,860
+[Clare Dillon] a project that was done that looked at 38,000 freelance
+
+221
+00:11:27,860 --> 00:11:28,700
+[Clare Dillon] developers on GitHub.
+
+222
+00:11:28,840 --> 00:11:31,700
+[Clare Dillon] And it was tracked every quarter from 2019 to 2025.
+
+223
+00:11:32,360 --> 00:11:35,900
+[Clare Dillon] And they measured their commits and their activities
+
+224
+00:11:35,900 --> 00:11:39,440
+[Clare Dillon] before and after AI coding systems arrived,
+
+225
+00:11:39,460 --> 00:11:40,400
+[Clare Dillon] in this case, Copilot.
+
+226
+00:11:40,920 --> 00:11:43,120
+[Clare Dillon] And they showed that the actual output was up.
+
+227
+00:11:43,400 --> 00:11:45,500
+[Clare Dillon] So things that often people like to measure,
+
+228
+00:11:45,740 --> 00:11:48,880
+[Clare Dillon] like the number of commits, that was all up.
+
+229
+00:11:49,260 --> 00:11:50,800
+[Clare Dillon] They went up about a third indeed,
+
+230
+00:11:50,960 --> 00:11:53,720
+[Clare Dillon] so that they were becoming more efficient in that regard.
+
+231
+00:11:54,940 --> 00:11:56,360
+[Clare Dillon] Reviews went down.
+
+232
+00:11:56,700 --> 00:12:11,700
+[Clare Dillon] And so the reviews that were actually given actually declined in that time period, the mentions of people went down, the people that were actually interacted with around, you know, if you were a developer, the number of people you interact
+
+233
+00:12:11,700 --> 00:12:20,220
+[Clare Dillon] with in a given quarter went down by a quarter and 58% and this was in the the follow up survey 58% of the developers.
+
+234
+00:12:20,800 --> 00:12:24,280
+[Clare Dillon] asked for help less often since adopting AI.
+
+235
+00:12:25,020 --> 00:12:28,200
+[Clare Dillon] So you're really starting to see a decline in,
+
+236
+00:12:28,300 --> 00:12:32,440
+[Clare Dillon] whereas your code reviews and commits may be going up,
+
+237
+00:12:32,780 --> 00:12:34,960
+[Clare Dillon] the actual interactions that you're having
+
+238
+00:12:34,960 --> 00:12:36,860
+[Clare Dillon] with other developers are going down.
+
+239
+00:12:37,760 --> 00:12:38,540
+[Clare Dillon] So what does that mean?
+
+240
+00:12:39,120 --> 00:12:42,720
+[Clare Dillon] Well, AI will give us more code than ever.
+
+241
+00:12:43,000 --> 00:12:47,200
+[Clare Dillon] And we are going to be able to produce code quite cheaply,
+
+242
+00:12:47,260 --> 00:12:50,020
+[Clare Dillon] at least for the cost of tokens,
+
+243
+00:12:50,660 --> 00:12:52,980
+[Clare Dillon] but the amount of code is going to grow.
+
+244
+00:12:53,120 --> 00:12:54,020
+[Clare Dillon] That's going to balloon.
+
+245
+00:12:54,500 --> 00:12:57,780
+[Clare Dillon] Indeed, we may even have more docs and READMEs.
+
+246
+00:12:57,780 --> 00:12:59,440
+[Clare Dillon] And we may even have types of assets,
+
+247
+00:12:59,520 --> 00:13:01,800
+[Clare Dillon] because you might include, as we heard earlier today,
+
+248
+00:13:02,220 --> 00:13:05,120
+[Clare Dillon] you'd have skills MDs, you have agent MD files,
+
+249
+00:13:05,260 --> 00:13:06,800
+[Clare Dillon] you might have all these other assets
+
+250
+00:13:06,800 --> 00:13:09,900
+[Clare Dillon] that we can start creating with AI that will give you
+
+251
+00:13:09,900 --> 00:13:11,980
+[Clare Dillon] a much richer view of the code.
+
+252
+00:13:12,080 --> 00:13:14,080
+[Clare Dillon] And some of that may be automated in the future.
+
+253
+00:13:14,160 --> 00:13:17,880
+[Clare Dillon] And that's helpful for InnerSource practices.
+
+254
+00:13:19,000 --> 00:13:20,860
+[Clare Dillon] but you're actually starting to see things
+
+255
+00:13:20,860 --> 00:13:23,940
+[Clare Dillon] like organizational context shrink, right?
+
+256
+00:13:24,120 --> 00:13:24,820
+[Clare Dillon] Because there's less,
+
+257
+00:13:24,900 --> 00:13:27,220
+[Clare Dillon] because AI agents are talking to AI agents
+
+258
+00:13:27,220 --> 00:13:28,620
+[Clare Dillon] or AI agents are talking people,
+
+259
+00:13:29,080 --> 00:13:32,980
+[Clare Dillon] there's less opportunity for the types of interactions
+
+260
+00:13:32,980 --> 00:13:36,460
+[Clare Dillon] that surface the organizational knowledge that's unique.
+
+261
+00:13:36,700 --> 00:13:37,720
+[Clare Dillon] to an organization.
+
+262
+00:13:38,300 --> 00:13:40,620
+[Clare Dillon] So in many ways, these things, the context
+
+263
+00:13:40,620 --> 00:13:43,080
+[Clare Dillon] and the relationships that are so important
+
+264
+00:13:43,080 --> 00:13:45,220
+[Clare Dillon] to an organizational's resilience,
+
+265
+00:13:45,960 --> 00:13:47,360
+[Clare Dillon] like they're being degraded.
+
+266
+00:13:47,500 --> 00:13:48,980
+[Clare Dillon] It's like it's eating its own supply chain
+
+267
+00:13:48,980 --> 00:13:50,920
+[Clare Dillon] because those things are so important
+
+268
+00:13:50,920 --> 00:13:54,660
+[Clare Dillon] for excellent code to be created in an organization
+
+269
+00:13:54,660 --> 00:13:58,180
+[Clare Dillon] that is particular to that organization's context.
+
+270
+00:13:58,240 --> 00:13:59,520
+[Clare Dillon] And it's not just a generic.
+
+271
+00:14:00,000 --> 00:14:04,620
+[Clare Dillon] piece of code that is being inferred as the one thing to do.
+
+272
+00:14:04,800 --> 00:14:07,920
+[Clare Dillon] Now, that may be okay if you're just building something
+
+273
+00:14:07,920 --> 00:14:10,500
+[Clare Dillon] that is generic, that you're using, say,
+
+274
+00:14:10,600 --> 00:14:13,480
+[Clare Dillon] open source components to do in a similar way.
+
+275
+00:14:13,780 --> 00:14:16,500
+[Clare Dillon] But it's not so good if you're trying to build something
+
+276
+00:14:16,500 --> 00:14:18,620
+[Clare Dillon] that is particular to your needs,
+
+277
+00:14:18,920 --> 00:14:22,020
+[Clare Dillon] which is where we know a lot of the value
+
+278
+00:14:22,020 --> 00:14:23,240
+[Clare Dillon] from InnerSource comes from.
+
+279
+00:14:24,500 --> 00:14:28,360
+[Clare Dillon] So I think that that's a kind of a trend
+
+280
+00:14:28,360 --> 00:14:34,200
+[Clare Dillon] that we risk perhaps accelerating if we don't consider it
+
+281
+00:14:34,200 --> 00:14:36,960
+[Clare Dillon] and with intent decide to do something about it.
+
+282
+00:14:37,360 --> 00:14:40,220
+[Clare Dillon] And I think where that really kind of hits home
+
+283
+00:14:40,220 --> 00:14:44,180
+[Clare Dillon] is these scenarios where it just doesn't work anymore
+
+284
+00:14:44,180 --> 00:14:44,780
+[Clare Dillon] because...
+
+285
+00:14:45,100 --> 00:14:48,600
+[Clare Dillon] The real areas where this really doesn't work
+
+286
+00:14:48,600 --> 00:14:50,040
+[Clare Dillon] is when something breaks down.
+
+287
+00:14:50,540 --> 00:14:52,500
+[Clare Dillon] So if no one happened to write down
+
+288
+00:14:52,500 --> 00:14:54,480
+[Clare Dillon] why that piece of code was done that way,
+
+289
+00:14:54,560 --> 00:14:57,840
+[Clare Dillon] or no one happens to understand why the AI agent decided,
+
+290
+00:14:58,000 --> 00:15:00,620
+[Clare Dillon] that whole bit of code that the AI agent decided
+
+291
+00:15:00,620 --> 00:15:01,800
+[Clare Dillon] to commit in or whatever,
+
+292
+00:15:02,440 --> 00:15:04,220
+[Clare Dillon] if no one wrote it down, when something breaks,
+
+293
+00:15:04,600 --> 00:15:05,800
+[Clare Dillon] you don't know who to call.
+
+294
+00:15:06,200 --> 00:15:06,940
+[Clare Dillon] There is no someone.
+
+295
+00:15:07,020 --> 00:15:09,760
+[Clare Dillon] And I loved the example we had in an earlier talk
+
+296
+00:15:09,760 --> 00:15:11,560
+[Clare Dillon] where perhaps there is an intent,
+
+297
+00:15:11,720 --> 00:15:14,100
+[Clare Dillon] there's an explicit intent for that information
+
+298
+00:15:14,100 --> 00:15:18,600
+[Clare Dillon] to come along with an actual AI agents commit.
+
+299
+00:15:19,140 --> 00:15:21,700
+[Clare Dillon] That was a great perhaps pattern that was called earlier
+
+300
+00:15:21,700 --> 00:15:23,040
+[Clare Dillon] because if you don't do that.
+
+301
+00:15:23,400 --> 00:15:25,880
+[Clare Dillon] You don't know who to call at 2 a.m. in the morning
+
+302
+00:15:25,880 --> 00:15:26,800
+[Clare Dillon] when something goes wrong.
+
+303
+00:15:27,220 --> 00:15:28,860
+[Clare Dillon] And those are the kinds of relationships
+
+304
+00:15:28,860 --> 00:15:31,200
+[Clare Dillon] that we know are so important
+
+305
+00:15:31,200 --> 00:15:34,440
+[Clare Dillon] for an organizational to work very well
+
+306
+00:15:34,440 --> 00:15:38,080
+[Clare Dillon] and to be confident that when something does go wrong,
+
+307
+00:15:38,340 --> 00:15:40,840
+[Clare Dillon] they know how to make it better.
+
+308
+00:15:41,880 --> 00:15:43,620
+[Clare Dillon] But then the other thing is when something new happens,
+
+309
+00:15:44,040 --> 00:15:45,380
+[Clare Dillon] because in many respects,
+
+310
+00:15:45,900 --> 00:15:49,580
+[Clare Dillon] AI is great from telling you what happened in the past.
+
+311
+00:15:49,780 --> 00:15:52,520
+[Clare Dillon] It's like it's telling you all the data that so far would
+
+312
+00:15:52,520 --> 00:15:53,700
+[Clare Dillon] suggest that this.
+
+313
+00:15:54,080 --> 00:15:57,520
+[Clare Dillon] But if it's doing something in a new, unique area
+
+314
+00:15:57,520 --> 00:16:00,220
+[Clare Dillon] where things are complex, where there's
+
+315
+00:16:00,220 --> 00:16:03,380
+[Clare Dillon] no necessarily well-defined rules about what's happening,
+
+316
+00:16:03,780 --> 00:16:07,840
+[Clare Dillon] then it's so important for the human relationships
+
+317
+00:16:07,840 --> 00:16:08,820
+[Clare Dillon] and context.
+
+318
+00:16:09,200 --> 00:16:11,560
+[Clare Dillon] the information that you would lean from a conversation
+
+319
+00:16:11,560 --> 00:16:15,340
+[Clare Dillon] with a customer or that you would intuitively get
+
+320
+00:16:15,340 --> 00:16:19,020
+[Clare Dillon] from just having a creative conversation with a colleague
+
+321
+00:16:19,020 --> 00:16:20,640
+[Clare Dillon] around maybe what shared needs are.
+
+322
+00:16:20,880 --> 00:16:22,660
+[Clare Dillon] These are the sorts of things that, again,
+
+323
+00:16:23,020 --> 00:16:24,560
+[Clare Dillon] when it's new and creative,
+
+324
+00:16:24,740 --> 00:16:28,480
+[Clare Dillon] that the AI may not be able to get the right context for.
+
+325
+00:16:28,980 --> 00:16:30,480
+[Clare Dillon] And of course, generally speaking,
+
+326
+00:16:30,660 --> 00:16:32,340
+[Clare Dillon] when trust goes down in an organization,
+
+327
+00:16:33,000 --> 00:16:35,000
+[Clare Dillon] even if you're just counting token cost,
+
+328
+00:16:35,380 --> 00:16:37,760
+[Clare Dillon] the control cost goes up
+
+329
+00:16:37,760 --> 00:16:39,720
+[Clare Dillon] because if there's a lower trust environment,
+
+330
+00:16:40,000 --> 00:16:42,220
+[Clare Dillon] then you have to do more checks and more things.
+
+331
+00:16:42,560 --> 00:16:44,380
+[Clare Dillon] Whereas if you do have some trust
+
+332
+00:16:44,380 --> 00:16:46,800
+[Clare Dillon] or if you know the groups of the people who are committing,
+
+333
+00:16:46,880 --> 00:16:48,760
+[Clare Dillon] even with AI enabled code,
+
+334
+00:16:49,280 --> 00:16:51,980
+[Clare Dillon] then there may be a more trusted environment
+
+335
+00:16:51,980 --> 00:16:54,860
+[Clare Dillon] and in general that that may be better for you.
+
+336
+00:16:55,900 --> 00:16:56,260
+[Clare Dillon] So.
+
+337
+00:16:56,600 --> 00:16:58,420
+[Clare Dillon] Going back to what we said earlier,
+
+338
+00:16:58,940 --> 00:17:01,680
+[Clare Dillon] if you actually have and focus on
+
+339
+00:17:01,680 --> 00:17:04,480
+[Clare Dillon] and build knowledge sharing across team relationships,
+
+340
+00:17:04,560 --> 00:17:05,960
+[Clare Dillon] you have a higher trust environment
+
+341
+00:17:05,960 --> 00:17:07,920
+[Clare Dillon] and that can actually be better for code reviews
+
+342
+00:17:07,920 --> 00:17:09,240
+[Clare Dillon] and speed and productivity.
+
+343
+00:17:10,220 --> 00:17:13,340
+[Clare Dillon] And indeed, InnerSource produces not just code,
+
+344
+00:17:13,640 --> 00:17:15,600
+[Clare Dillon] not just the instructional information,
+
+345
+00:17:15,900 --> 00:17:18,340
+[Clare Dillon] but it does build organizational context
+
+346
+00:17:18,340 --> 00:17:19,820
+[Clare Dillon] and relationships and trust.
+
+347
+00:17:20,800 --> 00:17:21,180
+[Clare Dillon] So...
+
+348
+00:17:21,300 --> 00:17:28,020
+[Clare Dillon] How do you do that then in a world of AI and when AI is coming in? Well, in my research anyway,
+
+349
+00:17:28,320 --> 00:17:33,100
+[Clare Dillon] this has to be done by intent. It doesn't necessarily happen by accident. And one of
+
+350
+00:17:33,100 --> 00:17:38,640
+[Clare Dillon] the things that organizations are using or where that's happening is with the folks whose job it
+
+351
+00:17:38,640 --> 00:17:45,780
+[Clare Dillon] is to do that. And actually, it's one of the main functions of an InnerSource program office or officer.
+
+352
+00:17:46,200 --> 00:17:48,240
+[Clare Dillon] or the guy called Bob,
+
+353
+00:17:48,320 --> 00:17:49,720
+[Clare Dillon] who just happens to be the InnerSource champion,
+
+354
+00:17:50,080 --> 00:17:52,660
+[Clare Dillon] whoever that might be in your organization,
+
+355
+00:17:53,300 --> 00:17:56,520
+[Clare Dillon] if you have a function whose role it is to do
+
+356
+00:17:56,520 --> 00:17:58,000
+[Clare Dillon] or enable InnerSource,
+
+357
+00:17:58,240 --> 00:18:00,660
+[Clare Dillon] then that we can call an InnerSource program office.
+
+358
+00:18:00,960 --> 00:18:03,360
+[Clare Dillon] And we're starting to see more organizations
+
+359
+00:18:03,360 --> 00:18:05,860
+[Clare Dillon] invest in that as a function,
+
+360
+00:18:06,240 --> 00:18:10,280
+[Clare Dillon] because it's that role that can help shore up.
+
+361
+00:18:11,940 --> 00:18:18,100
+[Clare Dillon] any erosion that might be happening around the relationships and the knowledge creation,
+
+362
+00:18:18,260 --> 00:18:21,000
+[Clare Dillon] the contextual knowledge creation that's happening within an organization.
+
+363
+00:18:21,500 --> 00:18:25,200
+[Clare Dillon] And when you actually look, I did some research with a number of the InnerSource
+
+364
+00:18:25,200 --> 00:18:29,520
+[Clare Dillon] program offices that are involved in the working group in InnerSource Commons.
+
+365
+00:18:30,300 --> 00:18:32,280
+[Clare Dillon] And you can see that a lot of their activities
+
+366
+00:18:32,280 --> 00:18:33,920
+[Clare Dillon] are focused on connecting people.
+
+367
+00:18:34,300 --> 00:18:36,020
+[Clare Dillon] They're focusing on creating coherence
+
+368
+00:18:36,020 --> 00:18:39,160
+[Clare Dillon] where they're translating between different roles
+
+369
+00:18:39,160 --> 00:18:41,180
+[Clare Dillon] so that the legal folk understand
+
+370
+00:18:41,180 --> 00:18:43,820
+[Clare Dillon] what the developers are doing and the developers understand
+
+371
+00:18:43,820 --> 00:18:45,160
+[Clare Dillon] what the design people are doing.
+
+372
+00:18:45,420 --> 00:18:48,340
+[Clare Dillon] And how all that works and how they all collaborate together
+
+373
+00:18:48,340 --> 00:18:52,040
+[Clare Dillon] is all being worked out and aided by the Inner
+
+374
+00:18:52,040 --> 00:18:52,840
+[Clare Dillon] Source Program Office.
+
+375
+00:18:52,940 --> 00:18:54,980
+[Clare Dillon] So it helps build that relationship.
+
+376
+00:18:55,400 --> 00:18:56,900
+[Clare Dillon] and the organizational context.
+
+377
+00:18:58,140 --> 00:19:01,200
+[Clare Dillon] And I think when you think about how AI can help that role,
+
+378
+00:19:01,360 --> 00:19:02,040
+[Clare Dillon] it can, right?
+
+379
+00:19:02,100 --> 00:19:04,900
+[Clare Dillon] Because you can hand over to AI things like
+
+380
+00:19:04,900 --> 00:19:07,420
+[Clare Dillon] the instructional information, first pass documentation.
+
+381
+00:19:07,720 --> 00:19:08,960
+[Clare Dillon] Again, we heard it earlier today
+
+382
+00:19:08,960 --> 00:19:13,320
+[Clare Dillon] that some people are kind of doing draft context information
+
+383
+00:19:13,320 --> 00:19:15,440
+[Clare Dillon] that you could actually add into a PR,
+
+384
+00:19:15,840 --> 00:19:17,060
+[Clare Dillon] maybe the first pass review.
+
+385
+00:19:17,580 --> 00:19:18,340
+[Clare Dillon] Some of that work.
+
+386
+00:19:18,600 --> 00:19:23,960
+[Clare Dillon] helping suggest suitable repositories to look at, all of those sort of things can be very useful.
+
+387
+00:19:24,480 --> 00:19:31,380
+[Clare Dillon] But you need to make sure that you are also holding on to some very valuable things that
+
+388
+00:19:31,380 --> 00:19:36,040
+[Clare Dillon] cause interactions and build relationships, like making sure that the design conversation
+
+389
+00:19:36,040 --> 00:19:42,000
+[Clare Dillon] and where the why gets argued is captured, not just the why it happened but why we didn't do it
+
+390
+00:19:42,000 --> 00:19:43,000
+[Clare Dillon] or waste, for example.
+
+391
+00:19:43,700 --> 00:19:48,580
+[Clare Dillon] newcomers first review so we can start building that next generation. All of that sort of thing
+
+392
+00:19:48,580 --> 00:19:53,420
+[Clare Dillon] maybe is somewhere where you want to invest a human in the loop so that you can actually build
+
+393
+00:19:53,920 --> 00:19:59,660
+[Clare Dillon] a warm and welcoming place which could be perhaps automated a little bit later on when trust is built
+
+394
+00:19:59,660 --> 00:20:05,620
+[Clare Dillon] and things like introductions between people and questions from owners. These are things
+
+395
+00:20:06,100 --> 00:20:07,320
+[Clare Dillon] A human touch really helps.
+
+396
+00:20:07,840 --> 00:20:09,120
+[Clare Dillon] So we should think about the outcome
+
+397
+00:20:09,120 --> 00:20:12,820
+[Clare Dillon] of what you're trying to get before you start bringing in AI
+
+398
+00:20:12,820 --> 00:20:16,400
+[Clare Dillon] into an organization and using it to assist
+
+399
+00:20:16,400 --> 00:20:17,540
+[Clare Dillon] in InnerSource development.
+
+400
+00:20:18,400 --> 00:20:20,520
+[Clare Dillon] So if you're interested in these sorts of topics,
+
+401
+00:20:21,040 --> 00:20:23,640
+[Clare Dillon] we're currently running an AI Pulse survey
+
+402
+00:20:23,640 --> 00:20:27,020
+[Clare Dillon] instead of the usual stage of InnerSource survey
+
+403
+00:20:27,020 --> 00:20:28,620
+[Clare Dillon] that we've done for the last number of years.
+
+404
+00:20:28,960 --> 00:20:30,920
+[Clare Dillon] We're going to run this, which is very much focused
+
+405
+00:20:30,920 --> 00:20:32,680
+[Clare Dillon] on this question of AI and InnerSource
+
+406
+00:20:32,680 --> 00:20:34,400
+[Clare Dillon] for the times that are today.
+
+407
+00:20:34,920 --> 00:20:36,200
+[Clare Dillon] It should only take about five minutes.
+
+408
+00:20:36,440 --> 00:20:40,080
+[Clare Dillon] Really appreciate it if you can take the time
+
+409
+00:20:40,080 --> 00:20:41,580
+[Clare Dillon] to take the survey.
+
+410
+00:20:42,080 --> 00:20:43,160
+[Clare Dillon] We'd really appreciate that.
+
+411
+00:20:44,000 --> 00:20:46,560
+[Clare Dillon] And I think what the takeaways from my talk today are,
+
+412
+00:20:46,860 --> 00:20:50,220
+[Clare Dillon] is that code is the artifact of InnerSource that you can see.
+
+413
+00:20:50,580 --> 00:20:53,460
+[Clare Dillon] But the context, particularly the organizational context,
+
+414
+00:20:53,820 --> 00:20:56,420
+[Clare Dillon] that would be otherwise hidden, and the relationships
+
+415
+00:20:56,420 --> 00:20:57,840
+[Clare Dillon] within that organization are what
+
+416
+00:20:57,840 --> 00:20:59,460
+[Clare Dillon] make that code worth trusting.
+
+417
+00:20:59,880 --> 00:21:04,180
+[Clare Dillon] And it's actually an incredibly valuable organizational assets,
+
+418
+00:21:04,340 --> 00:21:06,360
+[Clare Dillon] like those intangible assets like brands
+
+419
+00:21:06,360 --> 00:21:07,740
+[Clare Dillon] that organizations have.
+
+420
+00:21:08,100 --> 00:21:11,040
+[Clare Dillon] that InnerSource produces, that we can't afford to lose.
+
+421
+00:21:11,200 --> 00:21:12,300
+[Clare Dillon] No one can afford to lose that.
+
+422
+00:21:12,860 --> 00:21:15,620
+[Clare Dillon] So AI runs on those things that it can't make,
+
+423
+00:21:15,780 --> 00:21:17,280
+[Clare Dillon] the relationships and the context.
+
+424
+00:21:17,700 --> 00:21:19,720
+[Clare Dillon] And if you're thinking about who is building those,
+
+425
+00:21:20,300 --> 00:21:23,280
+[Clare Dillon] someone's job should be to build those in your organization.
+
+426
+00:21:23,340 --> 00:21:24,100
+[Clare Dillon] And if it's you.
+
+427
+00:21:24,500 --> 00:21:25,680
+[Clare Dillon] I'd love to chat with you.
+
+428
+00:21:26,260 --> 00:21:30,560
+[Clare Dillon] So that's the end of what I hope to share today.
+
+429
+00:21:30,900 --> 00:21:32,560
+[Clare Dillon] I would love to continue the conversation.
+
+430
+00:21:32,700 --> 00:21:35,020
+[Clare Dillon] So I'll hand it back in case anyone has some questions.
+

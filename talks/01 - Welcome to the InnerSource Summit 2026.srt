@@ -1,0 +1,1976 @@
+1
+00:00:05,200 --> 00:00:12,720
+[Shane Coughlan（InnerSource Commons 副总裁）] Ladies and gentlemen, welcome to the InnerSource Summit 2026.
+
+2
+00:00:13,920 --> 00:00:19,360
+[Shane Coughlan（InnerSource Commons 副总裁）] My name is Shane Coughlan and I'm the vice president of InnerSource Commons.
+
+3
+00:00:19,600 --> 00:00:21,940
+[Shane Coughlan（InnerSource Commons 副总裁）] I'm one of the members of the board.
+
+4
+00:00:22,800 --> 00:00:26,900
+[Shane Coughlan（InnerSource Commons 副总裁）] As a little bit of background, I've been doing open source
+
+5
+00:00:26,900 --> 00:00:30,120
+[Shane Coughlan（InnerSource Commons 副总裁）] and I've been helping companies with open innovation
+
+6
+00:00:30,120 --> 00:00:32,200
+[Shane Coughlan（InnerSource Commons 副总裁）] for about 20 years now.
+
+7
+00:00:33,020 --> 00:00:35,720
+[Shane Coughlan（InnerSource Commons 副总裁）] A lot of that work in practice has been about
+
+8
+00:00:35,720 --> 00:00:39,100
+[Shane Coughlan（InnerSource Commons 副总裁）] starting with InnerSource, building up from there
+
+9
+00:00:39,100 --> 00:00:42,100
+[Shane Coughlan（InnerSource Commons 副总裁）] and trying to create ways to have internal
+
+10
+00:00:42,100 --> 00:00:45,520
+[Shane Coughlan（InnerSource Commons 副总裁）] and eventually external innovation occur.
+
+11
+00:00:46,600 --> 00:00:51,840
+[Shane Coughlan（InnerSource Commons 副总裁）] Now this year we have a very exciting schedule for you.
+
+12
+00:00:52,400 --> 00:00:57,460
+[Shane Coughlan（InnerSource Commons 副总裁）] This is an event that will run for approximately 20 hours.
+
+13
+00:00:58,060 --> 00:00:59,620
+[Shane Coughlan（InnerSource Commons 副总裁）] And in the next few slides,
+
+14
+00:00:59,680 --> 00:01:03,020
+[Shane Coughlan（InnerSource Commons 副总裁）] I'm going to give you details of how we're organizing it
+
+15
+00:01:03,020 --> 00:01:06,700
+[Shane Coughlan（InnerSource Commons 副总裁）] and how you can not only be a part of the audience,
+
+16
+00:01:07,260 --> 00:01:10,820
+[Shane Coughlan（InnerSource Commons 副总裁）] but be part of the interactive nature of the event.
+
+17
+00:01:11,500 --> 00:01:18,500
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, this year, the theme is InnerSource in motion and navigating these shifting tides.
+
+18
+00:01:19,160 --> 00:01:25,420
+[Shane Coughlan（InnerSource Commons 副总裁）] In the next few slides, you'll find out how and why that's an important, indeed critical
+
+19
+00:01:25,420 --> 00:01:29,140
+[Shane Coughlan（InnerSource Commons 副总裁）] aspect of where InnerSource is going next.
+
+20
+00:01:29,140 --> 00:01:36,160
+[Shane Coughlan（InnerSource Commons 副总裁）] InnerSource Commons and the InnerSource community are a remarkable achievement.
+
+21
+00:01:36,600 --> 00:01:43,200
+[Shane Coughlan（InnerSource Commons 副总裁）] of bringing people together to talk about how innovation can occur in companies
+
+22
+00:01:43,720 --> 00:01:50,360
+[Shane Coughlan（InnerSource Commons 副总裁）] in a way that is not siloed. The value of that, the value of this community
+
+23
+00:01:50,360 --> 00:01:57,280
+[Shane Coughlan（InnerSource Commons 副总裁）] is immense and it is just fantastic to have you here as part of the audience.
+
+24
+00:01:57,280 --> 00:01:58,900
+[Shane Coughlan（InnerSource Commons 副总裁）] Now,
+
+25
+00:01:59,700 --> 00:02:02,660
+[Shane Coughlan（InnerSource Commons 副总裁）] I must thank our sponsors this year.
+
+26
+00:02:03,120 --> 00:02:07,480
+[Shane Coughlan（InnerSource Commons 副总裁）] Our silver sponsors, SAP, Airbus, and Dataev.
+
+27
+00:02:07,660 --> 00:02:11,740
+[Shane Coughlan（InnerSource Commons 副总裁）] Our bronze sponsors, Port and Mitsubishi Electric.
+
+28
+00:02:12,100 --> 00:02:15,080
+[Shane Coughlan（InnerSource Commons 副总裁）] And a special shout out to Mitsubishi Electric
+
+29
+00:02:15,080 --> 00:02:17,000
+[Shane Coughlan（InnerSource Commons 副总裁）] here in APEC.
+
+30
+00:02:18,280 --> 00:02:21,240
+[Shane Coughlan（InnerSource Commons 副总裁）] These companies are companies that are
+
+31
+00:02:21,600 --> 00:02:24,200
+[Shane Coughlan（InnerSource Commons 副总裁）] very, very keen on innovation
+
+32
+00:02:24,200 --> 00:02:27,080
+[Shane Coughlan（InnerSource Commons 副总裁）] and being at the forefront of where it's going.
+
+33
+00:02:28,000 --> 00:02:31,320
+[Shane Coughlan（InnerSource Commons 副总裁）] And as we approach the shifting tides of innovation
+
+34
+00:02:31,320 --> 00:02:34,580
+[Shane Coughlan（InnerSource Commons 副总裁）] as AI, for example, becomes critical,
+
+35
+00:02:35,260 --> 00:02:38,640
+[Shane Coughlan（InnerSource Commons 副总裁）] the support of these companies for the InnerSource Commons,
+
+36
+00:02:39,180 --> 00:02:42,700
+[Shane Coughlan（InnerSource Commons 副总裁）] the work they do to help build our community
+
+37
+00:02:42,700 --> 00:02:44,380
+[Shane Coughlan（InnerSource Commons 副总裁）] is utterly critical.
+
+38
+00:02:45,400 --> 00:02:50,540
+[Shane Coughlan（InnerSource Commons 副总裁）] It's a very special thing to have the shoulders of giants
+
+39
+00:02:51,160 --> 00:02:54,980
+[Shane Coughlan（InnerSource Commons 副总裁）] to bring this community forward and to ensure
+
+40
+00:02:54,980 --> 00:02:57,780
+[Shane Coughlan（InnerSource Commons 副总裁）] that this event, by way of example,
+
+41
+00:02:58,600 --> 00:03:00,180
+[Shane Coughlan（InnerSource Commons 副总裁）] is able to come to you.
+
+42
+00:03:01,200 --> 00:03:03,420
+[Shane Coughlan（InnerSource Commons 副总裁）] These are the greatest number of sponsors
+
+43
+00:03:03,420 --> 00:03:07,500
+[Shane Coughlan（InnerSource Commons 副总裁）] we've ever had for the event, and our appreciation
+
+44
+00:03:07,500 --> 00:03:09,260
+[Shane Coughlan（InnerSource Commons 副总裁）] is very deep indeed.
+
+45
+00:03:11,000 --> 00:03:17,900
+[Shane Coughlan（InnerSource Commons 副总裁）] Speaking of appreciation, we also need to talk about the InnerSource Commons Foundation sponsors.
+
+46
+00:03:18,840 --> 00:03:25,100
+[Shane Coughlan（InnerSource Commons 副总裁）] Apart from this event, the InnerSource commons is doing many things around the world to support open
+
+47
+00:03:25,100 --> 00:03:32,760
+[Shane Coughlan（InnerSource Commons 副总裁）] innovation. The sponsors of the foundation are critical to this. They help fund operations,
+
+48
+00:03:32,760 --> 00:03:35,220
+[Shane Coughlan（InnerSource Commons 副总裁）] they help provide insight.
+
+49
+00:03:35,700 --> 00:03:38,660
+[Shane Coughlan（InnerSource Commons 副总裁）] they help provide the support that we need
+
+50
+00:03:38,660 --> 00:03:42,020
+[Shane Coughlan（InnerSource Commons 副总裁）] to deliver activities around the world.
+
+51
+00:03:43,440 --> 00:03:46,360
+[Shane Coughlan（InnerSource Commons 副总裁）] Our partners include Analog Devices,
+
+52
+00:03:46,740 --> 00:03:49,620
+[Shane Coughlan（InnerSource Commons 副总裁）] Microsoft, GitHub, and IBM.
+
+53
+00:03:50,520 --> 00:03:54,200
+[Shane Coughlan（InnerSource Commons 副总裁）] Our supporters include SAP, Bosch,
+
+54
+00:03:54,560 --> 00:03:59,180
+[Shane Coughlan（InnerSource Commons 副总裁）] Mercedes-Benz, Red Hat, Comcast, and Capital One.
+
+55
+00:04:00,700 --> 00:04:07,580
+[Shane Coughlan（InnerSource Commons 副总裁）] Their activities in supporting us help ensure that the InnerSource Commons is freely available
+
+56
+00:04:07,580 --> 00:04:16,420
+[Shane Coughlan（InnerSource Commons 副总裁）] for everyone. In itself, that is a remarkable achievement. Not only embracing internal
+
+57
+00:04:16,420 --> 00:04:22,140
+[Shane Coughlan（InnerSource Commons 副总裁）] innovation, thinking about how open innovation can occur in InnerSource,
+
+58
+00:04:22,800 --> 00:04:26,040
+[Shane Coughlan（InnerSource Commons 副总裁）] but helping the community at large benefit from that
+
+59
+00:04:26,040 --> 00:04:30,680
+[Shane Coughlan（InnerSource Commons 副总裁）] is a remarkable, notable, and worth celebrating.
+
+60
+00:04:32,320 --> 00:04:35,600
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, we must thank the people behind this event.
+
+61
+00:04:35,740 --> 00:04:37,960
+[Shane Coughlan（InnerSource Commons 副总裁）] This event is enormous,
+
+62
+00:04:38,880 --> 00:04:41,580
+[Shane Coughlan（InnerSource Commons 副总裁）] crossing 20 hours and three continents.
+
+63
+00:04:42,980 --> 00:04:45,600
+[Shane Coughlan（InnerSource Commons 副总裁）] Organizing this event is no small thing,
+
+64
+00:04:45,720 --> 00:04:47,440
+[Shane Coughlan（InnerSource Commons 副总裁）] and the people doing so.
+
+65
+00:04:48,000 --> 00:04:55,140
+[Shane Coughlan（InnerSource Commons 副总裁）] I think we should applaud immediately and keep applauding them as we enjoy 20 hours
+
+66
+00:04:55,140 --> 00:04:55,820
+[Shane Coughlan（InnerSource Commons 副总裁）] of programming.
+
+67
+00:04:56,980 --> 00:05:03,340
+[Shane Coughlan（InnerSource Commons 副总裁）] So Michaela Eller is a great supporter and a great leader of this event.
+
+68
+00:05:03,660 --> 00:05:07,920
+[Shane Coughlan（InnerSource Commons 副总裁）] Olive Cannon, who has done so much in the background to bring it to life.
+
+69
+00:05:07,920 --> 00:05:11,940
+[Shane Coughlan（InnerSource Commons 副总裁）] Jeff Bailey, who is a remarkable person.
+
+70
+00:05:12,500 --> 00:05:15,700
+[Shane Coughlan（InnerSource Commons 副总裁）] working day and night to support InnerSource.
+
+71
+00:05:16,080 --> 00:05:20,420
+[Shane Coughlan（InnerSource Commons 副总裁）] Winner Bright, Katie Chutes, Russ Rutledge,
+
+72
+00:05:21,060 --> 00:05:23,560
+[Shane Coughlan（InnerSource Commons 副总裁）] Paul Bershchek, and Mia Westerman
+
+73
+00:05:23,560 --> 00:05:25,600
+[Shane Coughlan（InnerSource Commons 副总裁）] are all worthy of comment.
+
+74
+00:05:26,100 --> 00:05:28,720
+[Shane Coughlan（InnerSource Commons 副总裁）] I want to give a special call out to Katie,
+
+75
+00:05:29,140 --> 00:05:32,940
+[Shane Coughlan（InnerSource Commons 副总裁）] Operations Director, helping to do things in the background
+
+76
+00:05:32,940 --> 00:05:34,720
+[Shane Coughlan（InnerSource Commons 副总裁）] to keep all the plates spinning.
+
+77
+00:05:34,960 --> 00:05:35,980
+[Shane Coughlan（InnerSource Commons 副总裁）] And of course, Russ.
+
+78
+00:05:36,400 --> 00:05:39,660
+[Shane Coughlan（InnerSource Commons 副总裁）] who tirelessly works as our executive director.
+
+79
+00:05:40,540 --> 00:05:43,820
+[Shane Coughlan（InnerSource Commons 副总裁）] Everyone on this slide is very special.
+
+80
+00:05:44,260 --> 00:05:45,380
+[Shane Coughlan（InnerSource Commons 副总裁）] Everyone on this slide
+
+81
+00:05:45,380 --> 00:05:47,920
+[Shane Coughlan（InnerSource Commons 副总裁）] is the reason that we have this event.
+
+82
+00:05:48,760 --> 00:05:50,560
+[Shane Coughlan（InnerSource Commons 副总裁）] The companies they work for,
+
+83
+00:05:51,000 --> 00:05:52,760
+[Shane Coughlan（InnerSource Commons 副总裁）] for instance, EY and Nike,
+
+84
+00:05:53,640 --> 00:05:56,000
+[Shane Coughlan（InnerSource Commons 副总裁）] are also deserving of special credit
+
+85
+00:05:56,000 --> 00:05:58,880
+[Shane Coughlan（InnerSource Commons 副总裁）] for allowing them to spend their time
+
+86
+00:05:58,880 --> 00:06:00,580
+[Shane Coughlan（InnerSource Commons 副总裁）] on something like this.
+
+87
+00:06:01,200 --> 00:06:03,480
+[Shane Coughlan（InnerSource Commons 副总裁）] to help a community grow.
+
+88
+00:06:04,160 --> 00:06:07,540
+[Shane Coughlan（InnerSource Commons 副总裁）] And I think it's worthy of note that these people
+
+89
+00:06:07,540 --> 00:06:09,780
+[Shane Coughlan（InnerSource Commons 副总裁）] working to organize this event
+
+90
+00:06:09,780 --> 00:06:11,840
+[Shane Coughlan（InnerSource Commons 副总裁）] are based all around the world,
+
+91
+00:06:12,240 --> 00:06:15,140
+[Shane Coughlan（InnerSource Commons 副总裁）] reflecting the international nature of what we do.
+
+92
+00:06:16,520 --> 00:06:19,620
+[Shane Coughlan（InnerSource Commons 副总裁）] Now our moderators, the people who will be helping
+
+93
+00:06:19,620 --> 00:06:22,820
+[Shane Coughlan（InnerSource Commons 副总裁）] introduce the talks, helping to introduce.
+
+94
+00:06:23,100 --> 00:06:24,700
+[Shane Coughlan（InnerSource Commons 副总裁）] what we call the postcards,
+
+95
+00:06:24,800 --> 00:06:27,280
+[Shane Coughlan（InnerSource Commons 副总裁）] where we'll have little additional insights
+
+96
+00:06:27,280 --> 00:06:30,000
+[Shane Coughlan（InnerSource Commons 副总裁）] are of special note as well.
+
+97
+00:06:31,180 --> 00:06:34,740
+[Shane Coughlan（InnerSource Commons 副总裁）] People who moderate are the people who carry an event.
+
+98
+00:06:35,640 --> 00:06:40,440
+[Shane Coughlan（InnerSource Commons 副总裁）] Matt Coby, Mishari Macbill are helping us in APEC,
+
+99
+00:06:40,560 --> 00:06:43,560
+[Shane Coughlan（InnerSource Commons 副总裁）] helping ensure that the next few hours of talks
+
+100
+00:06:43,560 --> 00:06:47,160
+[Shane Coughlan（InnerSource Commons 副总裁）] are delivered to you with great cheer.
+
+101
+00:06:47,400 --> 00:06:50,640
+[Shane Coughlan（InnerSource Commons 副总裁）] great enthusiasm, and of course, the optimism
+
+102
+00:06:50,640 --> 00:06:53,340
+[Shane Coughlan（InnerSource Commons 副总裁）] that we all share around innovation.
+
+103
+00:06:54,800 --> 00:06:59,000
+[Shane Coughlan（InnerSource Commons 副总裁）] You should feel entirely open to embrace their work
+
+104
+00:06:59,000 --> 00:07:02,980
+[Shane Coughlan（InnerSource Commons 副总裁）] and to, for instance, participate in the Q&As
+
+105
+00:07:02,980 --> 00:07:03,980
+[Shane Coughlan（InnerSource Commons 副总裁）] that they will run.
+
+106
+00:07:04,560 --> 00:07:07,340
+[Shane Coughlan（InnerSource Commons 副总裁）] Without our moderators, we wouldn't have this event,
+
+107
+00:07:07,540 --> 00:07:10,440
+[Shane Coughlan（InnerSource Commons 副总裁）] this community, and of course fundamentally,
+
+108
+00:07:10,900 --> 00:07:17,000
+[Shane Coughlan（InnerSource Commons 副总裁）] wouldn't have InnerSource commons without this type of contribution. Now
+
+109
+00:07:17,000 --> 00:07:23,780
+[Shane Coughlan（InnerSource Commons 副总裁）] before we begin some of the admin stuff we are live which means of course that
+
+110
+00:07:23,780 --> 00:07:28,900
+[Shane Coughlan（InnerSource Commons 副总裁）] the next 20 hours following the Sun will be based on the fact that we're doing
+
+111
+00:07:28,900 --> 00:07:32,960
+[Shane Coughlan（InnerSource Commons 副总裁）] our best but if anything goes wrong bear with us. We do have a plan
+
+112
+00:07:33,500 --> 00:07:36,400
+[Shane Coughlan（InnerSource Commons 副总裁）] contingencies, and if there's any technical hiccup,
+
+113
+00:07:36,580 --> 00:07:37,520
+[Shane Coughlan（InnerSource Commons 副总裁）] we'll deal with it.
+
+114
+00:07:38,500 --> 00:07:41,040
+[Shane Coughlan（InnerSource Commons 副总裁）] We're going to have these little postcards occurring
+
+115
+00:07:41,040 --> 00:07:43,920
+[Shane Coughlan（InnerSource Commons 副总裁）] from the community, board, and foundation members
+
+116
+00:07:43,920 --> 00:07:45,720
+[Shane Coughlan（InnerSource Commons 副总裁）] in between the main sessions.
+
+117
+00:07:46,320 --> 00:07:49,960
+[Shane Coughlan（InnerSource Commons 副总裁）] They are little additional things that can help inspire,
+
+118
+00:07:50,500 --> 00:07:53,680
+[Shane Coughlan（InnerSource Commons 副总裁）] provide insight, and hopefully provoke conversation.
+
+119
+00:07:54,720 --> 00:07:57,160
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, for obvious reasons, there's no lunch break.
+
+120
+00:07:57,600 --> 00:08:02,400
+[Shane Coughlan（InnerSource Commons 副总裁）] This is a long event and there's no one place in the world
+
+121
+00:08:03,000 --> 00:08:04,960
+[Shane Coughlan（InnerSource Commons 副总裁）] that we can say is lunchtime.
+
+122
+00:08:05,820 --> 00:08:07,740
+[Shane Coughlan（InnerSource Commons 副总裁）] People watching this event are everywhere.
+
+123
+00:08:08,180 --> 00:08:11,100
+[Shane Coughlan（InnerSource Commons 副总裁）] So manage your own schedule, pop in and out as needed.
+
+124
+00:08:11,480 --> 00:08:13,620
+[Shane Coughlan（InnerSource Commons 副总裁）] And if you miss a talk, don't worry.
+
+125
+00:08:13,820 --> 00:08:16,220
+[Shane Coughlan（InnerSource Commons 副总裁）] We are recording the individual talks,
+
+126
+00:08:16,480 --> 00:08:17,580
+[Shane Coughlan（InnerSource Commons 副总裁）] though not the Q&A.
+
+127
+00:08:19,100 --> 00:08:21,680
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, our moderators will introduce each speaker.
+
+128
+00:08:21,920 --> 00:08:25,240
+[Shane Coughlan（InnerSource Commons 副总裁）] They'll run the Q&As and the postcards.
+
+129
+00:08:25,700 --> 00:08:29,200
+[Shane Coughlan（InnerSource Commons 副总裁）] As I mentioned, they are a critical part of what we do.
+
+130
+00:08:29,480 --> 00:08:33,460
+[Shane Coughlan（InnerSource Commons 副总裁）] And of course, they are the faces of carrying the event.
+
+131
+00:08:34,320 --> 00:08:35,920
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, we do have a code of conduct.
+
+132
+00:08:36,300 --> 00:08:39,880
+[Shane Coughlan（InnerSource Commons 副总裁）] It applies all day in every session in everything we do
+
+133
+00:08:39,880 --> 00:08:42,460
+[Shane Coughlan（InnerSource Commons 副总裁）] and in the comments of the event.
+
+134
+00:08:43,200 --> 00:08:46,120
+[Shane Coughlan（InnerSource Commons 副总裁）] Not only is that a normal part of all modern events,
+
+135
+00:08:46,260 --> 00:08:48,200
+[Shane Coughlan（InnerSource Commons 副总裁）] it's a critical part of making sure
+
+136
+00:08:48,200 --> 00:08:50,360
+[Shane Coughlan（InnerSource Commons 副总裁）] that everyone feels welcome
+
+137
+00:08:50,360 --> 00:08:52,720
+[Shane Coughlan（InnerSource Commons 副总裁）] and that we are fully inclusive.
+
+138
+00:08:54,500 --> 00:08:56,620
+[Shane Coughlan（InnerSource Commons 副总裁）] Q and A, this is something
+
+139
+00:08:56,620 --> 00:08:58,720
+[Shane Coughlan（InnerSource Commons 副总裁）] that I think is a little bit special.
+
+140
+00:08:59,320 --> 00:09:00,820
+[Shane Coughlan（InnerSource Commons 副总裁）] Events should not be static.
+
+141
+00:09:01,040 --> 00:09:03,620
+[Shane Coughlan（InnerSource Commons 副总裁）] We should have the ability to lean in,
+
+142
+00:09:03,960 --> 00:09:06,420
+[Shane Coughlan（InnerSource Commons 副总裁）] ask questions and obtain answers.
+
+143
+00:09:06,960 --> 00:09:07,980
+[Shane Coughlan（InnerSource Commons 副总裁）] These are perhaps.
+
+144
+00:09:08,400 --> 00:09:10,620
+[Shane Coughlan（InnerSource Commons 副总裁）] the hallway track of a live event.
+
+145
+00:09:11,140 --> 00:09:14,460
+[Shane Coughlan（InnerSource Commons 副总裁）] So you can ask questions in the comments at any time
+
+146
+00:09:14,460 --> 00:09:17,580
+[Shane Coughlan（InnerSource Commons 副总裁）] and your moderator will bring them to the speakers.
+
+147
+00:09:18,540 --> 00:09:21,440
+[Shane Coughlan（InnerSource Commons 副总裁）] Everything that is happening in the Q&A
+
+148
+00:09:21,440 --> 00:09:23,100
+[Shane Coughlan（InnerSource Commons 副总裁）] is under Chatham House Rule.
+
+149
+00:09:23,740 --> 00:09:26,920
+[Shane Coughlan（InnerSource Commons 副总裁）] What that means is that you can use the knowledge
+
+150
+00:09:26,920 --> 00:09:31,300
+[Shane Coughlan（InnerSource Commons 副总裁）] that you obtain, but you don't reveal who said what
+
+151
+00:09:31,300 --> 00:09:32,660
+[Shane Coughlan（InnerSource Commons 副总裁）] or where they work.
+
+152
+00:09:33,100 --> 00:09:35,920
+[Shane Coughlan（InnerSource Commons 副总裁）] Because those comments are a free-form discussion,
+
+153
+00:09:36,740 --> 00:09:39,840
+[Shane Coughlan（InnerSource Commons 副总裁）] they're not people taking a strong personal stance
+
+154
+00:09:40,380 --> 00:09:42,660
+[Shane Coughlan（InnerSource Commons 副总裁）] or a strong professional stance.
+
+155
+00:09:43,080 --> 00:09:44,900
+[Shane Coughlan（InnerSource Commons 副总裁）] They are the brainstorming.
+
+156
+00:09:45,520 --> 00:09:47,220
+[Shane Coughlan（InnerSource Commons 副总裁）] The Q&A is not recorded.
+
+157
+00:09:47,500 --> 00:09:48,700
+[Shane Coughlan（InnerSource Commons 副总裁）] It is live.
+
+158
+00:09:49,000 --> 00:09:50,860
+[Shane Coughlan（InnerSource Commons 副总裁）] So it is one of the critical parts
+
+159
+00:09:50,860 --> 00:09:52,380
+[Shane Coughlan（InnerSource Commons 副总裁）] of enjoying the conference
+
+160
+00:09:52,380 --> 00:09:54,480
+[Shane Coughlan（InnerSource Commons 副总裁）] and being part of where we're going.
+
+161
+00:09:56,200 --> 00:09:59,600
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, there is something that we call the InnerSource Digital
+
+162
+00:09:59,600 --> 00:10:03,240
+[Shane Coughlan（InnerSource Commons 副总裁）] Passport, and this is about engagement around the event.
+
+163
+00:10:03,300 --> 00:10:07,000
+[Shane Coughlan（InnerSource Commons 副总裁）] And it has prizes involved, so we are encouraging engagement
+
+164
+00:10:07,000 --> 00:10:08,880
+[Shane Coughlan（InnerSource Commons 副总裁）] with actual things.
+
+165
+00:10:09,700 --> 00:10:14,040
+[Shane Coughlan（InnerSource Commons 副总裁）] You earn stamps for being part of the event,
+
+166
+00:10:14,860 --> 00:10:17,800
+[Shane Coughlan（InnerSource Commons 副总裁）] engage with the calls, help share the event.
+
+167
+00:10:18,400 --> 00:10:20,120
+[Shane Coughlan（InnerSource Commons 副总裁）] We are tracking your stamps.
+
+168
+00:10:20,240 --> 00:10:22,020
+[Shane Coughlan（InnerSource Commons 副总裁）] We are tracking the information.
+
+169
+00:10:22,880 --> 00:10:26,200
+[Shane Coughlan（InnerSource Commons 副总裁）] And these little stamps based on your interaction
+
+170
+00:10:26,200 --> 00:10:29,220
+[Shane Coughlan（InnerSource Commons 副总裁）] and supporting the event will be part
+
+171
+00:10:29,220 --> 00:10:31,840
+[Shane Coughlan（InnerSource Commons 副总裁）] of getting you those prizes.
+
+172
+00:10:32,300 --> 00:10:35,960
+[Shane Coughlan（InnerSource Commons 副总裁）] We will be having prizes for each of the three continents
+
+173
+00:10:35,960 --> 00:10:37,680
+[Shane Coughlan（InnerSource Commons 副总裁）] that the event is running on.
+
+174
+00:10:38,280 --> 00:10:40,640
+[Shane Coughlan（InnerSource Commons 副总裁）] You'll see a QR code up on the screen.
+
+175
+00:10:40,740 --> 00:10:43,300
+[Shane Coughlan（InnerSource Commons 副总裁）] That'll help you participate and win.
+
+176
+00:10:43,800 --> 00:10:47,000
+[Shane Coughlan（InnerSource Commons 副总裁）] It's a little bit of fun to help you enjoy the show
+
+177
+00:10:47,000 --> 00:10:49,420
+[Shane Coughlan（InnerSource Commons 副总裁）] and get a little bit extra as we go.
+
+178
+00:10:50,600 --> 00:10:52,340
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, our APEC speakers,
+
+179
+00:10:52,600 --> 00:10:55,220
+[Shane Coughlan（InnerSource Commons 副总裁）] we have a wonderful lineup for you today.
+
+180
+00:10:55,740 --> 00:10:58,140
+[Shane Coughlan（InnerSource Commons 副总裁）] Yuji Sanada from Mitsubishi Electric,
+
+181
+00:10:58,740 --> 00:11:00,800
+[Shane Coughlan（InnerSource Commons 副总裁）] Mishari McBull, who's there
+
+182
+00:11:00,800 --> 00:11:03,620
+[Shane Coughlan（InnerSource Commons 副总裁）] from his Mishari.net representation,
+
+183
+00:11:04,980 --> 00:11:07,480
+[Shane Coughlan（InnerSource Commons 副总裁）] Sudeep Poonami from NatWest.
+
+184
+00:11:07,700 --> 00:11:13,540
+[Shane Coughlan（InnerSource Commons 副总裁）] Wiki Lee from HSBC, Yoshitake Kobayashi from Toshiba,
+
+185
+00:11:13,780 --> 00:11:19,540
+[Shane Coughlan（InnerSource Commons 副总裁）] Jerry Tan from Kopu, Alexandra Zamfir-Circiu from ZF Group.
+
+186
+00:11:20,340 --> 00:11:23,620
+[Shane Coughlan（InnerSource Commons 副总裁）] Everyone there is full of knowledge, enthusiasm,
+
+187
+00:11:23,980 --> 00:11:25,780
+[Shane Coughlan（InnerSource Commons 副总裁）] capability, and experience.
+
+188
+00:11:26,020 --> 00:11:28,920
+[Shane Coughlan（InnerSource Commons 副总裁）] We're very fortunate to have them as our speakers
+
+189
+00:11:28,920 --> 00:11:30,960
+[Shane Coughlan（InnerSource Commons 副总裁）] in this part of the event.
+
+190
+00:11:31,900 --> 00:11:34,920
+[Shane Coughlan（InnerSource Commons 副总裁）] You can see our schedule on the screen.
+
+191
+00:11:35,380 --> 00:11:42,800
+[Shane Coughlan（InnerSource Commons 副总裁）] This opening, of course, is taking place from 12.30 until 1 o'clock Japan Standard Time.
+
+192
+00:11:43,480 --> 00:11:47,720
+[Shane Coughlan（InnerSource Commons 副总裁）] And the schedule that you see on the screen is all based on Japan Standard Time.
+
+193
+00:11:47,840 --> 00:11:49,520
+[Shane Coughlan（InnerSource Commons 副总裁）] It is the APEC schedule.
+
+194
+00:11:50,380 --> 00:11:56,200
+[Shane Coughlan（InnerSource Commons 副总裁）] We will have the full schedule on the website where you can see where we are on each continent.
+
+195
+00:11:56,700 --> 00:12:00,340
+[Shane Coughlan（InnerSource Commons 副总裁）] and see all of the wonderful speakers across 20 hours.
+
+196
+00:12:00,980 --> 00:12:04,540
+[Shane Coughlan（InnerSource Commons 副总裁）] UG Sonata will be opening this event
+
+197
+00:12:04,540 --> 00:12:08,420
+[Shane Coughlan（InnerSource Commons 副总裁）] with the keynote, Hidden Barriers to Open Source.
+
+198
+00:12:09,340 --> 00:12:12,540
+[Shane Coughlan（InnerSource Commons 副总裁）] We will have Alexandra Zamfir-Circiu
+
+199
+00:12:12,540 --> 00:12:14,800
+[Shane Coughlan（InnerSource Commons 副总裁）] closing the APEC session
+
+200
+00:12:14,800 --> 00:12:18,200
+[Shane Coughlan（InnerSource Commons 副总裁）] with why great open source portals fail
+
+201
+00:12:18,200 --> 00:12:19,800
+[Shane Coughlan（InnerSource Commons 副总裁）] and how to avoid it.
+
+202
+00:12:21,100 --> 00:12:23,620
+[Shane Coughlan（InnerSource Commons 副总裁）] In between that, lots of great speeches.
+
+203
+00:12:23,740 --> 00:12:25,520
+[Shane Coughlan（InnerSource Commons 副总裁）] I'm going to highlight one speech,
+
+204
+00:12:25,860 --> 00:12:27,780
+[Shane Coughlan（InnerSource Commons 副总裁）] Yoshitake Kobayashi's speech,
+
+205
+00:12:28,040 --> 00:12:30,200
+[Shane Coughlan（InnerSource Commons 副总裁）] InnerSource in the Age of AI,
+
+206
+00:12:30,560 --> 00:12:33,280
+[Shane Coughlan（InnerSource Commons 副总裁）] Rediscovering the Source in InnerSource.
+
+207
+00:12:34,140 --> 00:12:38,260
+[Shane Coughlan（InnerSource Commons 副总裁）] That talk is an example of something that perfectly fits
+
+208
+00:12:38,260 --> 00:12:41,560
+[Shane Coughlan（InnerSource Commons 副总裁）] our main theme of the overall conference,
+
+209
+00:12:42,620 --> 00:12:43,940
+[Shane Coughlan（InnerSource Commons 副总裁）] the Shifting Tides.
+
+210
+00:12:44,700 --> 00:12:48,440
+[Shane Coughlan（InnerSource Commons 副总裁）] Indeed, all of the talks, all over our event,
+
+211
+00:12:49,200 --> 00:12:51,820
+[Shane Coughlan（InnerSource Commons 副总裁）] are touching on that core theme.
+
+212
+00:12:52,000 --> 00:12:55,400
+[Shane Coughlan（InnerSource Commons 副总裁）] So you can expect everything to be tied together
+
+213
+00:12:55,400 --> 00:12:59,740
+[Shane Coughlan（InnerSource Commons 副总裁）] in knowledge and, of course, in inspiration.
+
+214
+00:13:01,440 --> 00:13:03,120
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, InnerSource Commons itself,
+
+215
+00:13:03,220 --> 00:13:05,740
+[Shane Coughlan（InnerSource Commons 副总裁）] I want to give you a little bit of background on it
+
+216
+00:13:05,740 --> 00:13:06,860
+[Shane Coughlan（InnerSource Commons 副总裁）] in case you're new here.
+
+217
+00:13:07,700 --> 00:13:10,020
+[Shane Coughlan（InnerSource Commons 副总裁）] It is a member-owned nonprofit.
+
+218
+00:13:10,620 --> 00:13:14,480
+[Shane Coughlan（InnerSource Commons 副总裁）] It was founded, well, gosh, 2015,
+
+219
+00:13:14,920 --> 00:13:17,160
+[Shane Coughlan（InnerSource Commons 副总裁）] where, if you think about it, it was
+
+220
+00:13:17,160 --> 00:13:18,780
+[Shane Coughlan（InnerSource Commons 副总裁）] a moment of great innovation.
+
+221
+00:13:19,480 --> 00:13:21,560
+[Shane Coughlan（InnerSource Commons 副总裁）] But since then, we've accelerated.
+
+222
+00:13:22,480 --> 00:13:27,320
+[Shane Coughlan（InnerSource Commons 副总裁）] We're now 11 years in to helping open innovation inside companies,
+
+223
+00:13:27,540 --> 00:13:31,160
+[Shane Coughlan（InnerSource Commons 副总裁）] taking things further, encouraging people to do more.
+
+224
+00:13:32,000 --> 00:13:38,040
+[Shane Coughlan（InnerSource Commons 副总裁）] There are over 4,000 practitioners of InnerSource, over 1,000 organizations.
+
+225
+00:13:38,920 --> 00:13:42,120
+[Shane Coughlan（InnerSource Commons 副总裁）] Membership in our foundation is key.
+
+226
+00:13:42,480 --> 00:13:47,280
+[Shane Coughlan（InnerSource Commons 副总裁）] Members own and govern the foundation, a little bit like shareholders in a company.
+
+227
+00:13:47,840 --> 00:13:52,420
+[Shane Coughlan（InnerSource Commons 副总裁）] It's free for individuals, and new members are elected each year.
+
+228
+00:13:53,240 --> 00:13:55,700
+[Shane Coughlan（InnerSource Commons 副总裁）] The community and the community activities
+
+229
+00:13:56,300 --> 00:13:58,840
+[Shane Coughlan（InnerSource Commons 副总裁）] are open to everyone, not just members.
+
+230
+00:13:59,660 --> 00:14:02,460
+[Shane Coughlan（InnerSource Commons 副总裁）] But membership is a very important part
+
+231
+00:14:02,460 --> 00:14:04,020
+[Shane Coughlan（InnerSource Commons 副总裁）] of supporting InnerSource
+
+232
+00:14:04,020 --> 00:14:06,460
+[Shane Coughlan（InnerSource Commons 副总裁）] and supporting the InnerSource Commons.
+
+233
+00:14:07,900 --> 00:14:10,240
+[Shane Coughlan（InnerSource Commons 副总裁）] Now we have some new foundation members
+
+234
+00:14:10,240 --> 00:14:12,040
+[Shane Coughlan（InnerSource Commons 副总裁）] to celebrate and welcome.
+
+235
+00:14:12,840 --> 00:14:17,660
+[Shane Coughlan（InnerSource Commons 副总裁）] I think we always look at the encouraging growth
+
+236
+00:14:17,660 --> 00:14:20,940
+[Shane Coughlan（InnerSource Commons 副总裁）] of having new ideas and new innovation.
+
+237
+00:14:21,700 --> 00:14:26,560
+[Shane Coughlan（InnerSource Commons 副总裁）] So I want to thank Frederick Sikot-Moray from Airbus,
+
+238
+00:14:27,020 --> 00:14:28,560
+[Shane Coughlan（InnerSource Commons 副总裁）] Jenna Ritten from IBM,
+
+239
+00:14:29,400 --> 00:14:31,680
+[Shane Coughlan（InnerSource Commons 副总裁）] Michaela Eller, of course, from EY,
+
+240
+00:14:32,440 --> 00:14:35,980
+[Shane Coughlan（InnerSource Commons 副总裁）] and Shingo Oidate from Mitsubishi Electric.
+
+241
+00:14:36,840 --> 00:14:40,700
+[Shane Coughlan（InnerSource Commons 副总裁）] Each of these individuals has contributed inspiration
+
+242
+00:14:40,700 --> 00:14:42,580
+[Shane Coughlan（InnerSource Commons 副总裁）] to InnerSource Commons
+
+243
+00:14:42,580 --> 00:14:45,400
+[Shane Coughlan（InnerSource Commons 副总裁）] and to the InnerSource movement as a whole.
+
+244
+00:14:46,800 --> 00:14:53,180
+[Shane Coughlan（InnerSource Commons 副总裁）] I am a great believer and everyone that works alongside me is a great believer in celebrating
+
+245
+00:14:53,180 --> 00:14:59,900
+[Shane Coughlan（InnerSource Commons 副总裁）] the individuals because the individuals are the community and the community is the strength
+
+246
+00:14:59,900 --> 00:15:02,980
+[Shane Coughlan（InnerSource Commons 副总裁）] and key to InnerSource succeeding.
+
+247
+00:15:03,480 --> 00:15:09,020
+[Shane Coughlan（InnerSource Commons 副总裁）] It's the strength and key to all open source, InnerSource and open innovation.
+
+248
+00:15:09,020 --> 00:15:09,040
+[Shane Coughlan（InnerSource Commons 副总裁）] People.
+
+249
+00:15:11,500 --> 00:15:15,060
+[Shane Coughlan（InnerSource Commons 副总裁）] Always people are the center of what we do.
+
+250
+00:15:15,940 --> 00:15:20,240
+[Shane Coughlan（InnerSource Commons 副总裁）] We not only must not forget that, but always celebrate it.
+
+251
+00:15:21,340 --> 00:15:23,780
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, we want you to get involved
+
+252
+00:15:23,780 --> 00:15:27,620
+[Shane Coughlan（InnerSource Commons 副总裁）] in the InnerSource Commons, and this is a critical point.
+
+253
+00:15:29,180 --> 00:15:33,160
+[Shane Coughlan（InnerSource Commons 副总裁）] What we do is something that is open to everyone.
+
+254
+00:15:34,100 --> 00:15:37,040
+[Shane Coughlan（InnerSource Commons 副总裁）] which is potentially shared to everyone,
+
+255
+00:15:37,740 --> 00:15:40,620
+[Shane Coughlan（InnerSource Commons 副总裁）] and of course, helpful to everyone.
+
+256
+00:15:41,460 --> 00:15:44,440
+[Shane Coughlan（InnerSource Commons 副总裁）] The more people who know about the InnerSource Commons,
+
+257
+00:15:45,060 --> 00:15:47,960
+[Shane Coughlan（InnerSource Commons 副总裁）] the more people who can be part of our foundation,
+
+258
+00:15:48,180 --> 00:15:50,160
+[Shane Coughlan（InnerSource Commons 副总裁）] who can take part in our activities,
+
+259
+00:15:50,680 --> 00:15:52,260
+[Shane Coughlan（InnerSource Commons 副总裁）] the more benefit we spread.
+
+260
+00:15:53,180 --> 00:15:54,620
+[Shane Coughlan（InnerSource Commons 副总裁）] At a fundamental level,
+
+261
+00:15:54,920 --> 00:15:58,180
+[Shane Coughlan（InnerSource Commons 副总裁）] we believe in the value of InnerSource.
+
+262
+00:15:58,700 --> 00:16:01,080
+[Shane Coughlan（InnerSource Commons 副总裁）] We believe in the value of open innovation.
+
+263
+00:16:01,600 --> 00:16:05,600
+[Shane Coughlan（InnerSource Commons 副总裁）] We believe in the values of individual inspiration.
+
+264
+00:16:06,920 --> 00:16:09,740
+[Shane Coughlan（InnerSource Commons 副总裁）] We want you to be active participants
+
+265
+00:16:09,740 --> 00:16:11,460
+[Shane Coughlan（InnerSource Commons 副总裁）] in spreading that word.
+
+266
+00:16:12,180 --> 00:16:16,420
+[Shane Coughlan（InnerSource Commons 副总裁）] We have community calls, next one is on December 15th,
+
+267
+00:16:16,600 --> 00:16:19,020
+[Shane Coughlan（InnerSource Commons 副总裁）] where people can share ideas and notes,
+
+268
+00:16:19,540 --> 00:16:20,800
+[Shane Coughlan（InnerSource Commons 副总裁）] where people can share.
+
+269
+00:16:21,100 --> 00:16:24,300
+[Shane Coughlan（InnerSource Commons 副总裁）] the type of inspiration that leads to genuine,
+
+270
+00:16:24,700 --> 00:16:28,060
+[Shane Coughlan（InnerSource Commons 副总裁）] impactful change that helps individual companies,
+
+271
+00:16:28,560 --> 00:16:30,540
+[Shane Coughlan（InnerSource Commons 副总裁）] that helps whole sectors,
+
+272
+00:16:31,020 --> 00:16:32,800
+[Shane Coughlan（InnerSource Commons 副总裁）] that helps everyone in the world
+
+273
+00:16:32,800 --> 00:16:35,480
+[Shane Coughlan（InnerSource Commons 副总裁）] who benefits from innovation.
+
+274
+00:16:36,440 --> 00:16:40,300
+[Shane Coughlan（InnerSource Commons 副总裁）] InnerSource is one of the first steps that companies take
+
+275
+00:16:40,300 --> 00:16:44,380
+[Shane Coughlan（InnerSource Commons 副总裁）] to understanding that silos are not the key to...
+
+276
+00:16:44,700 --> 00:16:48,020
+[Shane Coughlan（InnerSource Commons 副总裁）] the most effective path towards innovation.
+
+277
+00:16:48,960 --> 00:16:53,680
+[Shane Coughlan（InnerSource Commons 副总裁）] That collaboration across departments, across teams,
+
+278
+00:16:54,360 --> 00:16:56,200
+[Shane Coughlan（InnerSource Commons 副总裁）] allows sparks of inspiration.
+
+279
+00:16:57,560 --> 00:16:59,420
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, you'll find us on LinkedIn,
+
+280
+00:16:59,880 --> 00:17:03,640
+[Shane Coughlan（InnerSource Commons 副总裁）] where of course you can benefit from following us
+
+281
+00:17:03,640 --> 00:17:05,260
+[Shane Coughlan（InnerSource Commons 副总裁）] and seeing what we're up to,
+
+282
+00:17:05,620 --> 00:17:08,000
+[Shane Coughlan（InnerSource Commons 副总裁）] but you can also actively help.
+
+283
+00:17:08,400 --> 00:17:11,240
+[Shane Coughlan（InnerSource Commons 副总裁）] by sharing the information that we post.
+
+284
+00:17:12,980 --> 00:17:15,060
+[Shane Coughlan（InnerSource Commons 副总裁）] Individuals sharing posts on LinkedIn
+
+285
+00:17:15,060 --> 00:17:17,400
+[Shane Coughlan（InnerSource Commons 副总裁）] is always a more powerful thing
+
+286
+00:17:17,920 --> 00:17:21,140
+[Shane Coughlan（InnerSource Commons 副总裁）] because people trust people.
+
+287
+00:17:23,360 --> 00:17:27,240
+[Shane Coughlan（InnerSource Commons 副总裁）] Side note, LinkedIn nowadays has a lot of AI stuff on it
+
+288
+00:17:27,240 --> 00:17:29,120
+[Shane Coughlan（InnerSource Commons 副总裁）] and a lot of noise.
+
+289
+00:17:29,700 --> 00:17:35,880
+[Shane Coughlan（InnerSource Commons 副总裁）] I think that a sincere message from an individual sharing something useful from, for example,
+
+290
+00:17:36,080 --> 00:17:43,320
+[Shane Coughlan（InnerSource Commons 副总裁）] the InnerSource Commons Foundation cuts through the noise and it gives people genuine inspiration,
+
+291
+00:17:43,320 --> 00:17:46,120
+[Shane Coughlan（InnerSource Commons 副总裁）] It gives people genuine support in their journey
+
+292
+00:17:46,120 --> 00:17:49,300
+[Shane Coughlan（InnerSource Commons 副总裁）] as they try to do things that.
+
+293
+00:17:49,500 --> 00:17:54,920
+[Shane Coughlan（InnerSource Commons 副总裁）] support their own imagination, their own enthusiasm, but also that of others.
+
+294
+00:17:55,880 --> 00:18:01,520
+[Shane Coughlan（InnerSource Commons 副总裁）] Now we have a new website and it's in multiple languages. We've done a lot of work on making
+
+295
+00:18:01,520 --> 00:18:08,780
+[Shane Coughlan（InnerSource Commons 副总裁）] our message clearer and making it more impactful. We would love you to do two things. Explore our
+
+296
+00:18:09,020 --> 00:18:12,620
+[Shane Coughlan（InnerSource Commons 副总裁）] website and potentially benefit from it, we're fairly confident.
+
+297
+00:18:13,300 --> 00:18:19,000
+[Shane Coughlan（InnerSource Commons 副总裁）] it will help you on your InnerSource journey, but also share that website with others. When people
+
+298
+00:18:19,000 --> 00:18:26,040
+[Shane Coughlan（InnerSource Commons 副总裁）] say, what is InnerSource? Why should I care about it? Tell them to have a look at the website. It's
+
+299
+00:18:26,040 --> 00:18:33,080
+[Shane Coughlan（InnerSource Commons 副总裁）] the onboarding ramp for anyone, people familiar with InnerSource, but also those who are not.
+
+300
+00:18:34,200 --> 00:18:36,120
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, we have a Slack,
+
+301
+00:18:36,280 --> 00:18:39,060
+[Shane Coughlan（InnerSource Commons 副总裁）] so if people want to get in on a conversation
+
+302
+00:18:39,060 --> 00:18:42,060
+[Shane Coughlan（InnerSource Commons 副总裁）] which can be active between individuals,
+
+303
+00:18:42,740 --> 00:18:43,640
+[Shane Coughlan（InnerSource Commons 副总裁）] you can join that.
+
+304
+00:18:43,840 --> 00:18:46,440
+[Shane Coughlan（InnerSource Commons 副总裁）] Everyone is very welcome to be part of it.
+
+305
+00:18:47,140 --> 00:18:49,540
+[Shane Coughlan（InnerSource Commons 副总裁）] And Katie Shoots, our community ambassador,
+
+306
+00:18:50,220 --> 00:18:53,920
+[Shane Coughlan（InnerSource Commons 副总裁）] will be welcoming you and providing support
+
+307
+00:18:53,920 --> 00:18:56,240
+[Shane Coughlan（InnerSource Commons 副总裁）] on that conversational journey.
+
+308
+00:18:57,240 --> 00:18:58,020
+[Shane Coughlan（InnerSource Commons 副总裁）] In other words,
+
+309
+00:18:58,300 --> 00:19:00,460
+[Shane Coughlan（InnerSource Commons 副总裁）] There are a lot of ways to get involved.
+
+310
+00:19:00,740 --> 00:19:03,060
+[Shane Coughlan（InnerSource Commons 副总裁）] Choose one, choose two, choose them all.
+
+311
+00:19:03,840 --> 00:19:04,820
+[Shane Coughlan（InnerSource Commons 副总裁）] We're here for you.
+
+312
+00:19:05,000 --> 00:19:07,560
+[Shane Coughlan（InnerSource Commons 副总裁）] And you, of course, are here for us.
+
+313
+00:19:08,820 --> 00:19:11,100
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, we have some new initiatives.
+
+314
+00:19:11,480 --> 00:19:14,640
+[Shane Coughlan（InnerSource Commons 副总裁）] We are doing things around AI.
+
+315
+00:19:14,720 --> 00:19:16,460
+[Shane Coughlan（InnerSource Commons 副总裁）] I alluded to that already.
+
+316
+00:19:17,560 --> 00:19:19,720
+[Shane Coughlan（InnerSource Commons 副总裁）] One of the important things we're doing
+
+317
+00:19:20,000 --> 00:19:23,820
+[Shane Coughlan（InnerSource Commons 副总裁）] is the InnerSource AI Capture Rate Initiative.
+
+318
+00:19:24,560 --> 00:19:27,780
+[Shane Coughlan（InnerSource Commons 副总裁）] This is about benchmarking AI reuse,
+
+319
+00:19:28,640 --> 00:19:31,040
+[Shane Coughlan（InnerSource Commons 副总裁）] validating the AI capture rate model,
+
+320
+00:19:31,320 --> 00:19:34,640
+[Shane Coughlan（InnerSource Commons 副总裁）] and helping to quantify InnerSource impact
+
+321
+00:19:34,640 --> 00:19:37,220
+[Shane Coughlan（InnerSource Commons 副总裁）] on AI efficiency and spending.
+
+322
+00:19:38,480 --> 00:19:40,540
+[Shane Coughlan（InnerSource Commons 副总裁）] I think it's no exaggeration to say
+
+323
+00:19:40,540 --> 00:19:42,820
+[Shane Coughlan（InnerSource Commons 副总裁）] that that's one of the most important things
+
+324
+00:19:42,820 --> 00:19:44,980
+[Shane Coughlan（InnerSource Commons 副总裁）] in the industry's.
+
+325
+00:19:45,200 --> 00:19:48,300
+[Shane Coughlan（InnerSource Commons 副总裁）] that are using technology today.
+
+326
+00:19:48,700 --> 00:19:50,160
+[Shane Coughlan（InnerSource Commons 副总裁）] And that's every industry.
+
+327
+00:19:51,620 --> 00:19:54,820
+[Shane Coughlan（InnerSource Commons 副总裁）] Everyone is either experimenting or using AI.
+
+328
+00:19:55,500 --> 00:19:58,260
+[Shane Coughlan（InnerSource Commons 副总裁）] Everyone is benefiting from it, but everyone
+
+329
+00:19:58,260 --> 00:20:01,560
+[Shane Coughlan（InnerSource Commons 副总裁）] is facing the question of how efficient are we
+
+330
+00:20:01,560 --> 00:20:03,060
+[Shane Coughlan（InnerSource Commons 副总裁）] and how much are we spending?
+
+331
+00:20:03,660 --> 00:20:06,940
+[Shane Coughlan（InnerSource Commons 副总裁）] How do we delineate getting efficiency
+
+332
+00:20:06,940 --> 00:20:08,620
+[Shane Coughlan（InnerSource Commons 副总裁）] without spending too much money?
+
+333
+00:20:09,700 --> 00:20:13,780
+[Shane Coughlan（InnerSource Commons 副总裁）] Now we're helping to quantify how InnerSource supports that.
+
+334
+00:20:14,020 --> 00:20:17,380
+[Shane Coughlan（InnerSource Commons 副总裁）] The benchmarking, explanation of the impact,
+
+335
+00:20:17,920 --> 00:20:20,780
+[Shane Coughlan（InnerSource Commons 副总裁）] and then sharing that information with the community.
+
+336
+00:20:21,000 --> 00:20:25,180
+[Shane Coughlan（InnerSource Commons 副总裁）] We want you to help work with us on that topic.
+
+337
+00:20:25,720 --> 00:20:29,060
+[Shane Coughlan（InnerSource Commons 副总裁）] We want you to define the benchmark for AI reuse.
+
+338
+00:20:29,300 --> 00:20:30,820
+[Shane Coughlan（InnerSource Commons 副总裁）] There's an email on the screen.
+
+339
+00:20:31,500 --> 00:20:34,660
+[Shane Coughlan（InnerSource Commons 副总裁）] where you can talk to our AI capture rate team.
+
+340
+00:20:35,520 --> 00:20:40,160
+[Shane Coughlan（InnerSource Commons 副总裁）] And by using that, you will be part of perhaps doing
+
+341
+00:20:40,160 --> 00:20:42,680
+[Shane Coughlan（InnerSource Commons 副总裁）] the most important thing this year
+
+342
+00:20:42,680 --> 00:20:45,300
+[Shane Coughlan（InnerSource Commons 副总裁）] and in the years ahead for InnerSource.
+
+343
+00:20:45,880 --> 00:20:49,920
+[Shane Coughlan（InnerSource Commons 副总裁）] There can be no doubt that we will be intertwined with AI
+
+344
+00:20:49,920 --> 00:20:51,520
+[Shane Coughlan（InnerSource Commons 副总裁）] for many years to come.
+
+345
+00:20:52,120 --> 00:20:55,580
+[Shane Coughlan（InnerSource Commons 副总裁）] There can be no that AI will have a positive impact.
+
+346
+00:20:55,800 --> 00:20:58,020
+[Shane Coughlan（InnerSource Commons 副总裁）] on many aspects of innovation,
+
+347
+00:20:58,500 --> 00:21:00,500
+[Shane Coughlan（InnerSource Commons 副总裁）] but there can also be no doubt
+
+348
+00:21:00,500 --> 00:21:02,960
+[Shane Coughlan（InnerSource Commons 副总裁）] that we need to manage it effectively.
+
+349
+00:21:03,920 --> 00:21:06,000
+[Shane Coughlan（InnerSource Commons 副总裁）] InnerSource will be a critical part of that,
+
+350
+00:21:06,360 --> 00:21:09,320
+[Shane Coughlan（InnerSource Commons 副总裁）] and you will be a critical of InnerSource.
+
+351
+00:21:10,760 --> 00:21:12,760
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, I wanted to highlight the community.
+
+352
+00:21:12,800 --> 00:21:16,360
+[Shane Coughlan（InnerSource Commons 副总裁）] I've mentioned community a few times in my speech today,
+
+353
+00:21:16,680 --> 00:21:18,180
+[Shane Coughlan（InnerSource Commons 副总裁）] and that's because...
+
+354
+00:21:18,400 --> 00:21:21,480
+[Shane Coughlan（InnerSource Commons 副总裁）] In my 20 years dealing with different parts
+
+355
+00:21:21,480 --> 00:21:25,840
+[Shane Coughlan（InnerSource Commons 副总裁）] of open innovation, the true heart has not been money.
+
+356
+00:21:26,200 --> 00:21:27,320
+[Shane Coughlan（InnerSource Commons 副总裁）] It hasn't been products.
+
+357
+00:21:27,500 --> 00:21:28,580
+[Shane Coughlan（InnerSource Commons 副总裁）] It hasn't been services.
+
+358
+00:21:28,740 --> 00:21:31,800
+[Shane Coughlan（InnerSource Commons 副总裁）] The true part has been the community.
+
+359
+00:21:32,700 --> 00:21:34,320
+[Shane Coughlan（InnerSource Commons 副总裁）] That continues to be true.
+
+360
+00:21:34,340 --> 00:21:36,660
+[Shane Coughlan（InnerSource Commons 副总裁）] And it's very true of InnerSource.
+
+361
+00:21:37,340 --> 00:21:41,380
+[Shane Coughlan（InnerSource Commons 副总裁）] Whereas we break down silos, we need individuals.
+
+362
+00:21:42,300 --> 00:21:44,280
+[Shane Coughlan（InnerSource Commons 副总裁）] communication between individuals
+
+363
+00:21:44,280 --> 00:21:46,480
+[Shane Coughlan（InnerSource Commons 副总裁）] and trust between individuals.
+
+364
+00:21:47,280 --> 00:21:51,260
+[Shane Coughlan（InnerSource Commons 副总裁）] Now in APEC, we're very fortunate to have active
+
+365
+00:21:51,260 --> 00:21:53,900
+[Shane Coughlan（InnerSource Commons 副总裁）] and inspirational local chapters.
+
+366
+00:21:54,920 --> 00:21:56,620
+[Shane Coughlan（InnerSource Commons 副总裁）] I am of course familiar with these.
+
+367
+00:21:56,680 --> 00:22:01,460
+[Shane Coughlan（InnerSource Commons 副总裁）] I live in Japan and I am encouraged, enthusiastic
+
+368
+00:22:02,020 --> 00:22:04,380
+[Shane Coughlan（InnerSource Commons 副总裁）] and inspired by what happens
+
+369
+00:22:04,380 --> 00:22:06,620
+[Shane Coughlan（InnerSource Commons 副总裁）] with the InnerSource China community.
+
+370
+00:22:07,000 --> 00:22:09,260
+[Shane Coughlan（InnerSource Commons 副总裁）] and the InnerSource Japan community.
+
+371
+00:22:10,280 --> 00:22:13,600
+[Shane Coughlan（InnerSource Commons 副总裁）] These photographs give an indication,
+
+372
+00:22:13,840 --> 00:22:17,680
+[Shane Coughlan（InnerSource Commons 副总裁）] but not full justice to the enthusiasm,
+
+373
+00:22:18,400 --> 00:22:20,080
+[Shane Coughlan（InnerSource Commons 副总裁）] the energy, the contribution,
+
+374
+00:22:20,140 --> 00:22:22,220
+[Shane Coughlan（InnerSource Commons 副总裁）] and the knowledge of the people involved.
+
+375
+00:22:23,440 --> 00:22:25,980
+[Shane Coughlan（InnerSource Commons 副总裁）] Of course, each community is very different.
+
+376
+00:22:26,060 --> 00:22:27,480
+[Shane Coughlan（InnerSource Commons 副总裁）] It suits the local market.
+
+377
+00:22:27,620 --> 00:22:28,860
+[Shane Coughlan（InnerSource Commons 副总裁）] And that's the point.
+
+378
+00:22:29,420 --> 00:22:31,080
+[Shane Coughlan（InnerSource Commons 副总裁）] The whole point is that,
+
+379
+00:22:31,800 --> 00:22:38,460
+[Shane Coughlan（InnerSource Commons 副总裁）] InnerSource, open innovation, collaboration can be different in different countries and
+
+380
+00:22:38,460 --> 00:22:45,840
+[Shane Coughlan（InnerSource Commons 副总裁）] different cultures. That's why a homogenous whole is not the key to community. The key
+
+381
+00:22:45,840 --> 00:22:52,600
+[Shane Coughlan（InnerSource Commons 副总裁）] to community is bringing people together and allowing them to communicate in their languages
+
+382
+00:22:52,600 --> 00:22:55,040
+[Shane Coughlan（InnerSource Commons 副总裁）] with their cultural aspects.
+
+383
+00:22:55,700 --> 00:23:01,960
+[Shane Coughlan（InnerSource Commons 副总裁）] and then to build bridges. Build bridges across countries and across continents.
+
+384
+00:23:02,600 --> 00:23:09,520
+[Shane Coughlan（InnerSource Commons 副总裁）] If you want to start your own local chapter, we don't just encourage it, we actively support it.
+
+385
+00:23:09,920 --> 00:23:16,440
+[Shane Coughlan（InnerSource Commons 副总裁）] So email local at InnerSource Commons.org to get started. Of course, our team will
+
+386
+00:23:16,440 --> 00:23:19,860
+[Shane Coughlan（InnerSource Commons 副总裁）] be responsive to you. Our team will cheer you on.
+
+387
+00:23:20,300 --> 00:23:21,840
+[Shane Coughlan（InnerSource Commons 副总裁）] and we will welcome you.
+
+388
+00:23:21,860 --> 00:23:23,900
+[Shane Coughlan（InnerSource Commons 副总裁）] And so will our other local chapters.
+
+389
+00:23:24,860 --> 00:23:28,860
+[Shane Coughlan（InnerSource Commons 副总裁）] Everyone loves a new part of the community coming to life.
+
+390
+00:23:30,360 --> 00:23:32,820
+[Shane Coughlan（InnerSource Commons 副总裁）] Now we have some InnerSource news from APEC.
+
+391
+00:23:33,160 --> 00:23:34,700
+[Shane Coughlan（InnerSource Commons 副总裁）] I just want to touch from that
+
+392
+00:23:34,700 --> 00:23:37,240
+[Shane Coughlan（InnerSource Commons 副总裁）] as we're approaching the end of my introduction.
+
+393
+00:23:38,260 --> 00:23:41,320
+[Shane Coughlan（InnerSource Commons 副总裁）] One of the things, our approach to adopting AI,
+
+394
+00:23:41,760 --> 00:23:44,980
+[Shane Coughlan（InnerSource Commons 副总裁）] Commonwealth Banks, JNAI Playbook.
+
+395
+00:23:45,200 --> 00:23:50,700
+[Shane Coughlan（InnerSource Commons 副总裁）] it draws on the InnerSource and that's one of the things that I think we can usefully do in this
+
+396
+00:23:50,700 --> 00:23:58,740
+[Shane Coughlan（InnerSource Commons 副总裁）] field. We can help people understand how InnerSource and AI is intertwined in the modern age.
+
+397
+00:23:59,280 --> 00:24:05,520
+[Shane Coughlan（InnerSource Commons 副总裁）] We can provide practical case studies like this which help people get grounded. What is
+
+398
+00:24:05,820 --> 00:24:08,160
+[Shane Coughlan（InnerSource Commons 副总裁）] company doing? Why is it doing it?
+
+399
+00:24:08,600 --> 00:24:11,820
+[Shane Coughlan（InnerSource Commons 副总裁）] What are the advantages and disadvantages that they've found?
+
+400
+00:24:13,100 --> 00:24:15,400
+[Shane Coughlan（InnerSource Commons 副总裁）] As we share these things, we will
+
+401
+00:24:15,400 --> 00:24:17,960
+[Shane Coughlan（InnerSource Commons 副总裁）] become increasingly confident that we
+
+402
+00:24:17,960 --> 00:24:20,640
+[Shane Coughlan（InnerSource Commons 副总裁）] have found the right mix, the right approach
+
+403
+00:24:20,640 --> 00:24:23,680
+[Shane Coughlan（InnerSource Commons 副总裁）] to use AI to support innovation.
+
+404
+00:24:24,820 --> 00:24:26,960
+[Shane Coughlan（InnerSource Commons 副总裁）] We will, of course, be optimizing
+
+405
+00:24:26,960 --> 00:24:29,360
+[Shane Coughlan（InnerSource Commons 副总裁）] how InnerSource does this.
+
+406
+00:24:29,880 --> 00:24:33,120
+[Shane Coughlan（InnerSource Commons 副总裁）] And we are confident that InnerSource is.
+
+407
+00:24:33,600 --> 00:24:35,280
+[Shane Coughlan（InnerSource Commons 副总裁）] and shall remain at the core.
+
+408
+00:24:36,220 --> 00:24:40,980
+[Shane Coughlan（InnerSource Commons 副总裁）] Now the Japan Digital Agency has also been both aware
+
+409
+00:24:40,980 --> 00:24:43,480
+[Shane Coughlan（InnerSource Commons 副总裁）] of the innovation supported by InnerSource
+
+410
+00:24:43,480 --> 00:24:45,340
+[Shane Coughlan（InnerSource Commons 副总裁）] and supportive of it.
+
+411
+00:24:46,120 --> 00:24:50,280
+[Shane Coughlan（InnerSource Commons 副总裁）] So for instance, during an expert committee member meeting,
+
+412
+00:24:50,620 --> 00:24:51,920
+[Shane Coughlan（InnerSource Commons 副总裁）] there was a comment made
+
+413
+00:24:51,920 --> 00:24:54,720
+[Shane Coughlan（InnerSource Commons 副总裁）] that looking at international best practices,
+
+414
+00:24:55,440 --> 00:24:58,240
+[Shane Coughlan（InnerSource Commons 副总裁）] we often see work start with InnerSource.
+
+415
+00:24:58,500 --> 00:25:01,780
+[Shane Coughlan（InnerSource Commons 副总裁）] first and then open up if it looks promising.
+
+416
+00:25:02,300 --> 00:25:04,940
+[Shane Coughlan（InnerSource Commons 副总裁）] That has been my personal experience as well.
+
+417
+00:25:05,820 --> 00:25:10,080
+[Shane Coughlan（InnerSource Commons 副总裁）] What we start in InnerSource often becomes open source.
+
+418
+00:25:10,500 --> 00:25:12,880
+[Shane Coughlan（InnerSource Commons 副总裁）] What we start with internal innovation
+
+419
+00:25:12,880 --> 00:25:15,520
+[Shane Coughlan（InnerSource Commons 副总裁）] often becomes external innovation.
+
+420
+00:25:16,440 --> 00:25:20,540
+[Shane Coughlan（InnerSource Commons 副总裁）] One of our privileges is to help support that journey,
+
+421
+00:25:21,060 --> 00:25:22,420
+[Shane Coughlan（InnerSource Commons 副总裁）] to help people do more.
+
+422
+00:25:22,900 --> 00:25:25,100
+[Shane Coughlan（InnerSource Commons 副总裁）] and then to help people help others.
+
+423
+00:25:25,480 --> 00:25:28,600
+[主持人B（未自报姓名）] Another spotlight for the region here in EMEA.
+
+424
+00:25:29,820 --> 00:25:31,140
+[主持人B（未自报姓名）] We have some local chapters
+
+425
+00:25:31,140 --> 00:25:32,860
+[主持人B（未自报姓名）] that some of you might be aware of.
+
+426
+00:25:33,400 --> 00:25:35,500
+[主持人B（未自报姓名）] For example, Frederic Sycomore
+
+427
+00:25:35,500 --> 00:25:37,580
+[主持人B（未自报姓名）] has started the French Innocence chapter.
+
+428
+00:25:38,560 --> 00:25:39,560
+[主持人B（未自报姓名）] The next session, by the way,
+
+429
+00:25:39,640 --> 00:25:41,460
+[主持人B（未自报姓名）] will take place on November 14th,
+
+430
+00:25:41,480 --> 00:25:42,740
+[主持人B（未自报姓名）] so that's right around the corner.
+
+431
+00:25:43,800 --> 00:25:47,080
+[主持人B（未自报姓名）] I would also like to call out the FOSS Backstage Event.
+
+432
+00:25:47,400 --> 00:25:50,460
+[主持人B（未自报姓名）] And that's an event where many InnerSource people will meet.
+
+433
+00:25:50,520 --> 00:25:51,280
+[主持人B（未自报姓名）] Happens in Berlin.
+
+434
+00:25:51,480 --> 00:25:53,900
+[主持人B（未自报姓名）] And I can wholeheartedly recommend this event.
+
+435
+00:25:54,180 --> 00:25:57,360
+[主持人B（未自报姓名）] At this point, it's my favorite conference of the year.
+
+436
+00:25:58,120 --> 00:26:00,000
+[主持人B（未自报姓名）] Just the right size and awesome people.
+
+437
+00:26:00,960 --> 00:26:04,240
+[主持人B（未自报姓名）] And it turns out we also have a lively community in Africa,
+
+438
+00:26:04,400 --> 00:26:06,660
+[主持人B（未自报姓名）] which is headed by Regina and Ken Schorr.
+
+439
+00:26:07,500 --> 00:26:11,940
+[主持人B（未自报姓名）] And we also see many of our African community members in the Berlin Summit, by the way.
+
+440
+00:26:12,940 --> 00:26:17,760
+[主持人B（未自报姓名）] If you are interested in sharing, or sorry, in starting a local chapter yourself,
+
+441
+00:26:18,100 --> 00:26:22,900
+[主持人B（未自报姓名）] also please reach out to Mia Westermann, her email should be in the chat right now.
+
+442
+00:26:23,600 --> 00:26:28,260
+[主持人B（未自报姓名）] The United Nations has run an 8-week InnerSource accelerator.
+
+443
+00:26:28,780 --> 00:26:31,920
+[主持人B（未自报姓名）] So there were 100 people from 40 offices and entities,
+
+444
+00:26:32,060 --> 00:26:33,540
+[主持人B（未自报姓名）] and they built 15 prototypes.
+
+445
+00:26:34,260 --> 00:26:37,540
+[主持人B（未自报姓名）] And what I think is really cool that two of those
+
+446
+00:26:37,540 --> 00:26:40,300
+[主持人B（未自报姓名）] are actually now live in the UN missions in Cyprus
+
+447
+00:26:40,300 --> 00:26:41,200
+[主持人B（未自报姓名）] and South Sudan.
+
+448
+00:26:41,500 --> 00:26:43,780
+[主持人B（未自报姓名）] So that's the reach that InnerSource can have.
+
+449
+00:26:44,100 --> 00:26:48,680
+[主持人B（未自报姓名）] And our case study is on the InnerSource Commons website and Omar Muzin will tell the
+
+450
+00:26:48,680 --> 00:26:51,340
+[主持人B（未自报姓名）] story himself at 12.30 this morning.
+
+451
+00:26:52,200 --> 00:26:56,240
+[主持人B（未自报姓名）] We now have our local chapters highlighted on our LinkedIn.
+
+452
+00:26:56,720 --> 00:27:00,980
+[主持人B（未自报姓名）] And I want to just take a minute to talk about two, I know we have other chapters, but two
+
+453
+00:27:00,980 --> 00:27:03,800
+[主持人B（未自报姓名）] really fantastic groups in the Americas.
+
+454
+00:27:03,800 --> 00:27:05,360
+[主持人B（未自报姓名）] We have a Portland
+
+455
+00:27:05,900 --> 00:27:14,080
+[主持人B（未自报姓名）] chapter that held its first meetup in January and is having in-person meetups with regularity
+
+456
+00:27:14,080 --> 00:27:16,440
+[主持人B（未自报姓名）] that's led by Jeff of Nike.
+
+457
+00:27:16,620 --> 00:27:19,740
+[主持人B（未自报姓名）] So if you are local to the Portland area, please look it up.
+
+458
+00:27:20,020 --> 00:27:26,180
+[主持人B（未自报姓名）] You can learn more either in our Slack channels and or in our LinkedIn page.
+
+459
+00:27:26,180 --> 00:27:30,760
+[主持人B（未自报姓名）] And then the other chapter that I want to talk about is InnerSource in LaTam.
+
+460
+00:27:31,400 --> 00:27:35,000
+[主持人B（未自报姓名）] Some of these faces may look familiar to you,
+
+461
+00:27:35,140 --> 00:27:37,960
+[主持人B（未自报姓名）] Galerme and Tiago Fernando,
+
+462
+00:27:38,380 --> 00:27:42,740
+[主持人B（未自报姓名）] they have been leading kind of this virtual meeting
+
+463
+00:27:42,740 --> 00:27:45,960
+[主持人B（未自报姓名）] to discuss trends in AI, trends in InnerSource,
+
+464
+00:27:46,320 --> 00:27:50,780
+[主持人B（未自报姓名）] new challenges and ways to face those challenges together.
+
+465
+00:27:51,080 --> 00:27:52,480
+[主持人B（未自报姓名）] They meet online every month.
+
+466
+00:27:52,740 --> 00:27:55,640
+[主持人B（未自报姓名）] So if you are in the Latam region,
+
+467
+00:27:56,000 --> 00:27:58,420
+[主持人B（未自报姓名）] I encourage you to join this meetup.
+
+468
+00:27:58,800 --> 00:28:01,680
+[主持人B（未自报姓名）] It's a great conversation and a wonderful opportunity.
+
+469
+00:28:02,980 --> 00:28:05,880
+[Shane Coughlan（InnerSource Commons 副总裁）] Now, I'm going to hand over in just a moment
+
+470
+00:28:05,880 --> 00:28:08,720
+[Shane Coughlan（InnerSource Commons 副总裁）] to Matt Coby, who is our moderator
+
+471
+00:28:09,280 --> 00:28:12,440
+[Shane Coughlan（InnerSource Commons 副总裁）] and will be carrying you through the journey today
+
+472
+00:28:12,440 --> 00:28:16,640
+[Shane Coughlan（InnerSource Commons 副总裁）] as you address InnerSource and as you address
+
+473
+00:28:16,640 --> 00:28:18,360
+[Shane Coughlan（InnerSource Commons 副总裁）] what's happening in APEC.
+
+474
+00:28:19,140 --> 00:28:20,760
+[Shane Coughlan（InnerSource Commons 副总裁）] He is going to be the key.
+
+475
+00:28:21,200 --> 00:28:22,960
+[Shane Coughlan（InnerSource Commons 副总裁）] of all the talks coming forward,
+
+476
+00:28:23,260 --> 00:28:25,260
+[Shane Coughlan（InnerSource Commons 副总裁）] he's going to be the center point
+
+477
+00:28:25,260 --> 00:28:29,760
+[Shane Coughlan（InnerSource Commons 副总裁）] of what's happening in the early part of our APEC meeting.
+
+478
+00:28:31,840 --> 00:28:35,220
+[Shane Coughlan（InnerSource Commons 副总裁）] It's an honor and a privilege to have had a chance
+
+479
+00:28:35,220 --> 00:28:36,980
+[Shane Coughlan（InnerSource Commons 副总裁）] to open this event for you.
+
+480
+00:28:37,920 --> 00:28:40,500
+[Shane Coughlan（InnerSource Commons 副总裁）] I'm just one tiny part.
+
+481
+00:28:41,000 --> 00:28:42,920
+[Shane Coughlan（InnerSource Commons 副总裁）] of the InnerSource movement.
+
+482
+00:28:42,980 --> 00:28:46,040
+[Shane Coughlan（InnerSource Commons 副总裁）] I'm a tiny part of the open innovation movement.
+
+483
+00:28:46,500 --> 00:28:49,180
+[Shane Coughlan（InnerSource Commons 副总裁）] I'm a tiny of contributing to things
+
+484
+00:28:49,180 --> 00:28:51,600
+[Shane Coughlan（InnerSource Commons 副总裁）] like open source as well.
+
+485
+00:28:52,560 --> 00:28:55,840
+[Shane Coughlan（InnerSource Commons 副总裁）] 20 years in the industry of innovation
+
+486
+00:28:55,840 --> 00:28:57,560
+[Shane Coughlan（InnerSource Commons 副总裁）] has taught me one thing.
+
+487
+00:28:58,120 --> 00:29:02,300
+[Shane Coughlan（InnerSource Commons 副总裁）] And that is that you can have a tremendous impact.
+
+488
+00:29:02,760 --> 00:29:05,080
+[Shane Coughlan（InnerSource Commons 副总裁）] One person can do more than they think.
+
+489
+00:29:05,300 --> 00:29:07,140
+[Shane Coughlan（InnerSource Commons 副总裁）] especially with persistence
+
+490
+00:29:07,140 --> 00:29:09,840
+[Shane Coughlan（InnerSource Commons 副总裁）] and continuing to lean into innovation.
+
+491
+00:29:10,420 --> 00:29:13,380
+[Shane Coughlan（InnerSource Commons 副总裁）] I'm so glad that we have a wonderful lineup of speakers
+
+492
+00:29:13,380 --> 00:29:14,960
+[Shane Coughlan（InnerSource Commons 副总裁）] and I'm so glad
+
+493
+00:29:14,960 --> 00:29:17,560
+[Shane Coughlan（InnerSource Commons 副总裁）] that Matt can carry you through that discussion.
+
+494
+00:29:18,480 --> 00:29:21,900
+[Shane Coughlan（InnerSource Commons 副总裁）] Thank you very much for your time and enjoy the show.
+

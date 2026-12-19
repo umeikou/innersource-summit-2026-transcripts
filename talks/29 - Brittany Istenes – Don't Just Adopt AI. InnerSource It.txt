@@ -1,0 +1,397 @@
+So, hi everybody, Brittany Istenes here.
+Today we're going to talk about
+don't just adopt AI, InnerSource it.
+You know, we talk about AI as a technology rollout,
+how many licenses do we provision,
+how many people are active.
+Those numbers matter, but they kind of really miss
+what happens after somebody starts using the tool.
+So at a large US-based financial services firm,
+I was able to be a part of a group
+that rolled out GitHub Copilot.
+And by the time I was done with it,
+it was a 94% adoption rate.
+and then agent mode was new, and then all of a sudden,
+agent mode struck up to 78% adopted.
+So those are significant signals,
+especially at enterprise scale.
+But what really excited me was not just simply
+the people trying AI, but what they could build together
+once experimentation became visible and shared.
+And I wanna ask you all to carry one question
+throughout this session.
+When a developer learns something useful today,
+how does the next developer benefit from that tomorrow?
+And that's really where InnerSource
+is gonna be changing the AI strategy.
+So I'm just gonna talk a little bit about me, right?
+So for some of those know, I'm Brittany Istenes.
+I'm currently an independent community architect
+doing some freelance work with some startups.
+It's pretty cool.
+I focus a lot in.
+Open Source, InnerSource, AI Adoption.
+I am a finn-esque SIG co-chair,
+the Open Source Readiness Group
+that was just the panel before Dierbe's talk to-do group.
+Talk Openly Developed, Openly Steering Committee member.
+And I have the great honor
+of being an InnerSource Commons member
+because I'm just so passionate about InnerSource Commons.
+And you can see a little bit about myself,
+I like pinball, I like plants, I like metal music,
+I like my animals, you know, so that's.
+See a little bit about me.
+not just a human there.
+And so where we're gonna head today,
+we'll start with the flashy adoption number,
+but the bigger story is how we stop treating AI
+like a solo activity.
+And that's something that is very concerning to me
+just as a human being, I get nervous about how
+when we're working within particular like AI spaces
+that we kind of close off around each other
+and we just kind of just focus heads down
+on what we have in front of us,
+our bots or agents or whatever.
+You know, I kind of want to kind of
+hopefully break that solo activity.
+We're going to look at also InnerSource
+as an operating model and the community practices
+that really make sharing normal.
+the shared assets and guardrails
+that really keep patterns useful
+and the metrics and the first steps
+that you can actually take in your organization.
+Now, one thing that I really want you to know as well
+is anything that you learn here today,
+feel free to use any of the names
+of any of my forums that I created.
+Feel free to use anything you want.
+Attribution is always nice, but like I said,
+I'm an open and inner sorceress.
+Take it, I don't mind.
+All right, very cool.
+So yeah, big flashy number, 94% adoption, right?
+This is the headline, but it's not the whole story, right?
+It's a reported internal GitHub Copilot adoption
+at this large scale financial services firm.
+And for those that tuned into the FinTech panel
+that was just a little while ago,
+you can see that there's a lot of governance,
+there's a lot policies, there's a lot
+of guardrails that go into all of that.
+People want to use it as like the executive flashy number,
+and I can understand why, but adoption measures use.
+It doesn't tell me whether a developer feels safe
+in showing imperfect results.
+It doesn't tell me whether or not the team avoids a problem
+that the first team already solved
+or whether the organization has actually gained reusability
+and reusable capabilities.
+By the time people were using Copilot regularly,
+I became more interested in a different set of questions.
+Which examples were people trusting?
+Who was actually doing the teaching?
+Could the next team discover a pattern without?
+contacting the original author?
+Could they contribute an improvement?
+You know, a high adoption number is the opening chapter,
+but it's not the ending.
+We had enormous amount of learning that was happening,
+but too much of it could have stayed inside
+with the internal teams.
+So what do we do to really change that?
+So, you know, the hitting cost of starting over, right?
+That's so important.
+You know, we have this huge duplication problem.
+You know, imagine just two capable engineering teams.
+Team A has worked on how to get an agent
+to scaffold meaningful tests for a risky piece of code.
+They figured out the right context to provide,
+what the agent got wrong and how to review the results.
+And it turns out that that's excellent work.
+Now all of a sudden you have team B
+is facing the exact same problem a week later.
+Unless they know somebody in team A,
+the story starts all over again.
+New props, new false starts, new review questions.
+And there may be dozens of versions of the same discovery
+with no clear place to improve with the best one.
+And it's not that people are unwilling to share.
+You know, we do have some friction that happens
+with inside organizations and, you know,
+it's hopefully, you know, they break down those walls,
+but they didn't always have a contributing path,
+a discoverable home for the work
+or a maintainer willing to take feedback.
+And our challenge was to turn learning
+from a private advantage into a shared starting point.
+And that is a fundamental InnerSource problem.
+So what happens when we apply the InnerSource model
+to how developers are using AI, right?
+So we have this InnerSource equation.
+AI adoption is individual activation.
+People start using a tool, they find ways it can help,
+and they develop their own judgment, and we do want that.
+InnerSource gives those isolated discoveries
+a system to travel through.
+It brings familiar open source practices
+inside of the organization, visible work,
+simple contribution paths, shared stewardship,
+documentation, and maintainers who can accept improvements.
+And while those practices meet AI adoption,
+a prompt no longer has to be one person's trick.
+A skill can encode steps and constraints.
+A harness pattern can establish how agent-assisted work
+is structured and reviewed.
+Going back to one of our talks today from Ambari Roy
+from eBay, right, really focusing in
+on the trusted maintainer process of harnesses, you know?
+And then other teams can use it, test it, and make it better.
+The equation is not meant to be mathematics.
+It's a way of describing compounding learning.
+The more contributions flow back,
+the better is the next person's starting point.
+And that only works if the community
+actually moves the knowledge.
+So obviously community is the catalyst and was the catalyst.
+We're all in this room together.
+We are a community, right?
+And also when you're seeing this too,
+this is a lot of steps that we put into our forums
+to ensure that.
+not only were we getting adoption,
+but we're getting meaningful use, right?
+And it looks like a lot of events,
+but every format has a job in the learning system.
+We didn't create six channels just to look busy.
+Office hours where people could really bring a huge blocker,
+and they actually had a question
+without pretending that they had everything figured out,
+right?
+you want to make sure that you feel trusted
+and supported in the community
+when you're trying something new, you know?
+And then when you have other teams
+that are just kind of showcasing like,
+hey, this is new, I learned it, I understood it,
+maybe I could share it.
+We had GitHub Copilot in action.
+This is where developers actually demonstrated
+real work projects.
+And this forum was a grassroots community forum
+that was just based on curiosity and trust.
+Remember, as we're going through all of these AI rollouts and technology rollouts,
+a lot of this stuff is mandated.
+You can't mandate curiosity.
+You can't mandate trust.
+You have to mandate that within your working and your peer-to-peer development.
+And so GitHub Copilot in Action was where folks were showing real work.
+They were showing all of the mess that they were going through.
+They were showing like.
+Well, I couldn't figure it out like this.
+I had to go and do this and run this prompt
+and then this prompt solved this problem.
+And they actually showed it.
+Remember in open source,
+some folks don't like to show their commit history?
+People were just like, just see it.
+Just see this commit history.
+And Flash Edition really,
+it lowered the effort needed to share this useful trick.
+People could just show up, see this prompt,
+see what the prompt does,
+and they just left and went on their way.
+And then Dev Jam was something
+where it was an enterprise level.
+Folks are now all of a sudden
+taking these office hours blockers,
+leveraging Copilot and action,
+leveraging the flash editions,
+and all of a sudden now they're creating
+these enterprise level.
+solutions that other folks can benefit from, and that got showcased out to everyone that wanted to
+tune in. Each one of these forums, particularly GitHub Copilot in Action, we never had less than
+600 people show up for a virtual session. Pretty cool. Dev Jam, you know, that could have got
+higher, so that was really neat. And then what you're building in this beautiful space is now
+you have champions. Champions are coming out of the woodwork and they're like, wow, you know,
+I'm doing this. I could share more. And the whole
+cycle repeats itself.
+And then the learning just keeps multiplying.
+And then also the SIGs and the special interest groups
+that got organically spun up
+were the places where folks could go and trust their peers.
+And then all of a sudden, now you have InnerSource.
+InnerSource is a place where examples
+could live beyond a meeting.
+Someone could discover the work in a new context
+and contribute improvements back.
+Storytelling mattered and we celebrated contributors,
+we made the examples visible,
+and we asked speakers to show what failed and what worked.
+And the community made the next contribution seem possible.
+A forum was valuable when a real question
+or a working pattern was answered
+and gave somebody a place to go next.
+It wasn't attendance for attendance sake.
+And then once people could find out from one another...
+We needed a repeatable learning loop.
+And so now all of a sudden, we have this wild InnerSource flywheel.
+And the sequence really matters, right?
+Trust makes it easier for folks to try.
+And a real developer showing them something,
+showing them the work that another team gives something to reuse.
+Reuse creates a reason to teach, and teaching
+brings the feedback that improves the asset.
+Then the loop starts again.
+All of a sudden, this is why I care so much
+about this return path, because now we're improving.
+And so now all of a sudden, we're at the top of the wheel.
+Ooh, I pushed a little quick there.
+So we're at the of the wheel here and we're improving.
+And this is where the cycle continues.
+If the demo disappears when the session ends,
+we've lost much of the benefit.
+If people can reuse, review, and improve the work,
+now the organization is learning, not just the individual.
+And the loop helps the community grow
+without making a central program team
+the answer to every question.
+Because if you only have one team running,
+then you're gonna create multiple bottlenecks.
+So now you're sharing all this knowledge.
+where folks are continuously being engaged.
+And that's super important.
+Now we have that flywheel
+and we're gonna talk about reuse.
+From prompts to skills to harnesses,
+this is where the community created something lasting.
+More than 100, 100 individual contributors
+were involved in sharing
+and improving reusable knowledge assets.
+That's a big number, you know,
+in InnerSource to get a hundred individual contributors
+in three different projects,
+actively contributing back meaningful work was huge.
+You know, building and improving these knowledge assets,
+the prompts all of a sudden were just a starting point.
+You think about your AI maturity levels, right?
+All of a sudden, prompts are accessible.
+Instead of everybody inventing their own approach,
+for solving the same problem and finding something from scratch,
+we had findable examples for common tasks.
+But we learned the reusable asset needed more than just words in a prompt,
+it needed context, constraints, review checks, and ownerships
+and a way to contribute.
+And that all of a sudden took us to skills.
+Now we have a skills library.
+The skills took us further by packaging
+all of these repeatable steps in the context task needs.
+Harness engineering connected the patterns,
+which came organically next,
+because you're seeing folks growing
+in their maturity of AI.
+They're saying, okay, well,
+this is how I leveraged a prompt.
+Great, now I could build it into a skill
+that can be repeatable.
+And now we're into harnesses.
+And what's even more beautiful about this
+is what the developers did.
+These 100 plus individual contributors across many teams
+created a solution to embed all of these different prompts,
+skills, and harnesses directly into their IDEs
+that they could pull at any useful time.
+which was amazing and it just the cycle just kept going and running and then all
+of a sudden if you think back to a couple of talking points ago about that
+flywheel and those forums the forums themselves matured which was very very
+very cool and then so all these different levels were not a mandatory
+maturity ladder the important practice is that each team can adapt an example
+so another team can validate it
+and then it changes the flow back into the shared source.
+And that's when, because the knowledge itself
+becomes the infrastructure.
+A contributor can leave a program,
+but the useful learning can remain discoverable,
+maintained, and improvable.
+And in a regulated company,
+the shared asset has to be trusted.
+Trust in governance.
+So, as mentioned, we do have these mandates and people will not confidently reuse a shared AI
+pattern if they don't understand why it's acceptable. They don't understand who reviews
+the output or who owns the asset. In a regulated environment, guidance that's buried in a distant
+policy document often leaves developers two choices, guess or wait.
+Neither is a healthy contributor experience.
+We move the guardrails closer to the work now.
+A shared useful example had context, had constraints.
+Review checks were explicit.
+Maintainers and contributors knew
+how changes to be evaluated.
+And the human decision point remained visible and auditable.
+And this is an important InnerSource principle.
+Stewardship and governance should make participation easier.
+The goal isn't to weaken controls,
+it's to make controls usable in the workflow.
+And trust comes,
+this is the biggest thing I want everyone to take away from
+is just trusting this.
+Things are changing rapidly and they're changing very quickly
+and how do we trust everything that's happening?
+Trust comes from being able to inspect how something works,
+understand its limits and improve it responsibly.
+And then once you have this system,
+you have to measure something beyond licenses.
+There are two kinds of signals on this side,
+adoption reached a reported 94%, agent mode 78%.
+And those are USIC signals, as I mentioned before.
+They suggested how widespread
+and sophisticated tool use had become,
+but they are not the proof themselves
+of productivity and reuse gains.
+The more interesting next dashboard asks are,
+who's contributing the examples or the improvements?
+How many teams use a shared pattern
+besides the originating team?
+Is the documentation being updated when feedback arrives?
+Where do people still struggle?
+to judge AI-generated work.
+I measure reuse, contribution, impact together,
+usage as an input, repeatable value as an outcome,
+and I wouldn't claim precise reuse or ROI percentages
+that we haven't measured.
+Repeated friction also is particularly useful.
+If multiple teams struggle to review an agent changes,
+the roadmap may be a better example
+of what the review checks.
+not just another generic training session.
+And so with that, I want to give you all the skills
+on what you could potentially do on Monday or tomorrow.
+Use these tools.
+This is your toolbox, be my guest, name it whatever you want,
+but this is something that you can actually do
+starting tomorrow.
+Find one blocker.
+I don't want you to think leaving here today
+that you need to launch a whole new huge platform,
+a prompt library or for monthly forums or, you know,
+honestly start with a real blocker.
+Ask a developer where they're stuck.
+Turn it into a small demo.
+Show the task, the context, the failed attempts
+and the human reasoning.
+capture enough of the pattern for another developer to try it, but not just the prompts,
+but have the checks to review the ownership, then invite a second team to use it. Watch where the
+guidance fails and improve the shared example. That five-step loop is in InnerSource in action.
+It can start very small and creates the conditions for the next contribution.
+And I'll finish where we began.
+When a developer learns something useful today,
+how does another developer benefit from that tomorrow?
+And if you can make that answer more concrete,
+then you're doing more than just adopting AI,
+you're building organizational capability through community.
+And so thank you so much.
+I would really love to hear what your teams
+are already reusing.
+and we're useful, learning still gets stuck.
+So thank you all so much.

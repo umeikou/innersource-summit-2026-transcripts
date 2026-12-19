@@ -1,0 +1,1324 @@
+1
+00:00:04,700 --> 00:00:06,420
+[Josep Oriol Ayats] This presentation that I'm going to share
+
+2
+00:00:06,420 --> 00:00:10,900
+[Josep Oriol Ayats] is the result of an investigation that we made,
+
+3
+00:00:11,340 --> 00:00:14,420
+[Josep Oriol Ayats] because at the end of the day, the developers,
+
+4
+00:00:14,420 --> 00:00:17,800
+[Josep Oriol Ayats] we are using AI-assisted coding for everything.
+
+5
+00:00:19,340 --> 00:00:22,340
+[Josep Oriol Ayats] And I don't know about the rest of the people,
+
+6
+00:00:22,420 --> 00:00:26,820
+[Josep Oriol Ayats] but we usually run out of tokens quite easily, like really fast.
+
+7
+00:00:26,820 --> 00:00:27,980
+[Josep Oriol Ayats] So...
+
+8
+00:00:28,300 --> 00:00:36,860
+[Josep Oriol Ayats] It was, it popped usually like how can we optimize our token budget, our engineering
+
+9
+00:00:36,860 --> 00:00:41,040
+[Josep Oriol Ayats] budget for tokens, how can we make it more efficient.
+
+10
+00:00:41,580 --> 00:00:50,480
+[Josep Oriol Ayats] So we looked up on the internet, we looked up how the harnesses work and we found out
+
+11
+00:00:50,480 --> 00:00:51,880
+[Josep Oriol Ayats] some interesting approaches.
+
+12
+00:00:52,400 --> 00:00:54,900
+[Josep Oriol Ayats] And at the end of the day, we did some tests.
+
+13
+00:00:55,360 --> 00:00:57,300
+[Josep Oriol Ayats] And it was like, OK, we are doing
+
+14
+00:00:57,300 --> 00:01:01,060
+[Josep Oriol Ayats] InnerSource from other projects that we have tax ago.
+
+15
+00:01:01,520 --> 00:01:05,760
+[Josep Oriol Ayats] And we said, OK, everyone at our company
+
+16
+00:01:05,760 --> 00:01:07,500
+[Josep Oriol Ayats] can benefit from this investigation.
+
+17
+00:01:07,920 --> 00:01:09,260
+[Josep Oriol Ayats] So let's build a tool.
+
+18
+00:01:09,260 --> 00:01:13,480
+[Josep Oriol Ayats] So, what the...
+
+19
+00:01:13,700 --> 00:01:19,940
+[Josep Oriol Ayats] What we did was a toolkit for any developer at our company
+
+20
+00:01:19,940 --> 00:01:22,680
+[Josep Oriol Ayats] that they can download, install, and use,
+
+21
+00:01:23,220 --> 00:01:25,400
+[Josep Oriol Ayats] which is obviously open to every team.
+
+22
+00:01:25,880 --> 00:01:30,840
+[Josep Oriol Ayats] And the important part by our InnerSource operating model
+
+23
+00:01:30,840 --> 00:01:34,360
+[Josep Oriol Ayats] is that they can adapt it to their own needs
+
+24
+00:01:34,360 --> 00:01:35,620
+[Josep Oriol Ayats] and contribute back.
+
+25
+00:01:37,100 --> 00:01:45,220
+[Josep Oriol Ayats] This tool, what it's doing is measuring, it's contributing to the conversation between the human
+
+26
+00:01:45,220 --> 00:01:54,020
+[Josep Oriol Ayats] and the endpoint LLM. So by those means, our tools, what they do is they
+
+27
+00:01:54,020 --> 00:02:00,280
+[Josep Oriol Ayats] interject the conversation at several points, which I'm going to explain, and whatever happens
+
+28
+00:02:00,280 --> 00:02:01,260
+[Josep Oriol Ayats] there is measured.
+
+29
+00:02:01,700 --> 00:02:04,160
+[Josep Oriol Ayats] And then the tools that are there
+
+30
+00:02:04,160 --> 00:02:08,220
+[Josep Oriol Ayats] are being compared against what would be without them.
+
+31
+00:02:08,600 --> 00:02:11,120
+[Josep Oriol Ayats] So we are not only providing tools like,
+
+32
+00:02:11,120 --> 00:02:15,580
+[Josep Oriol Ayats] oh yeah, I wrote that this prompt makes it better,
+
+33
+00:02:16,220 --> 00:02:18,040
+[Josep Oriol Ayats] and you know, it's not enough.
+
+34
+00:02:18,340 --> 00:02:21,720
+[Josep Oriol Ayats] We have measured that those tools actually improved.
+
+35
+00:02:22,280 --> 00:02:23,980
+[Josep Oriol Ayats] And obviously all the...
+
+36
+00:02:24,300 --> 00:02:27,540
+[Josep Oriol Ayats] All those decisions, all those metrics, all those tools
+
+37
+00:02:28,620 --> 00:02:31,480
+[Josep Oriol Ayats] are very well taken care of, like if there
+
+38
+00:02:31,480 --> 00:02:35,100
+[Josep Oriol Ayats] were code assertions or whatever those might be.
+
+39
+00:02:39,840 --> 00:02:44,520
+[Josep Oriol Ayats] So the starting point is that every engineer that
+
+40
+00:02:44,520 --> 00:02:46,320
+[Josep Oriol Ayats] is working with an AI assistant.
+
+41
+00:02:46,800 --> 00:02:50,460
+[Josep Oriol Ayats] And for coding, the sessions usually are long.
+
+42
+00:02:50,800 --> 00:02:53,820
+[Josep Oriol Ayats] So the assistant opens files, searches code,
+
+43
+00:02:54,340 --> 00:02:55,780
+[Josep Oriol Ayats] runs tests, reads logs.
+
+44
+00:02:56,700 --> 00:02:57,820
+[Josep Oriol Ayats] It uses a lot of tokens.
+
+45
+00:03:00,360 --> 00:03:06,740
+[Josep Oriol Ayats] So for some things, we wrote its own instructions.
+
+46
+00:03:08,360 --> 00:03:10,520
+[Josep Oriol Ayats] We let some of the teams.
+
+47
+00:03:10,800 --> 00:03:16,260
+[Josep Oriol Ayats] that were testing some different tools, some different prompts, and at the end of the day
+
+48
+00:03:16,260 --> 00:03:22,700
+[Josep Oriol Ayats] we measured what worked and what didn't work. So what happened at the end of
+
+49
+00:03:22,700 --> 00:03:28,900
+[Josep Oriol Ayats] the day was that there were a lot of problems that were solved again and again for the same
+
+50
+00:03:28,900 --> 00:03:30,960
+[Josep Oriol Ayats] application from the same repositories,
+
+51
+00:03:31,260 --> 00:03:34,300
+[Josep Oriol Ayats] and that was kind of a gold mine.
+
+52
+00:03:34,600 --> 00:03:37,780
+[Josep Oriol Ayats] for making something that was reusable
+
+53
+00:03:37,780 --> 00:03:40,740
+[Josep Oriol Ayats] and was keeping the flexibility of using
+
+54
+00:03:40,740 --> 00:03:44,520
+[Josep Oriol Ayats] an AI-assisted coding on any repository that we might have.
+
+55
+00:03:46,600 --> 00:03:52,240
+[Josep Oriol Ayats] So let's see what is an assistant, a harness,
+
+56
+00:03:52,760 --> 00:03:54,960
+[Josep Oriol Ayats] doing whenever we are interacting
+
+57
+00:03:54,960 --> 00:03:56,660
+[Josep Oriol Ayats] when we are coding.
+
+58
+00:03:56,660 --> 00:03:57,180
+[Josep Oriol Ayats] So.
+
+59
+00:03:58,000 --> 00:04:02,120
+[Josep Oriol Ayats] The important part is that between every turn,
+
+60
+00:04:02,440 --> 00:04:06,220
+[Josep Oriol Ayats] and by turn I mean not only when I speak
+
+61
+00:04:06,220 --> 00:04:08,360
+[Josep Oriol Ayats] and when the agent speaks back,
+
+62
+00:04:08,820 --> 00:04:11,340
+[Josep Oriol Ayats] it's every state that it changes,
+
+63
+00:04:11,680 --> 00:04:14,480
+[Josep Oriol Ayats] like a tool execution or something that happens between,
+
+64
+00:04:15,700 --> 00:04:18,480
+[Josep Oriol Ayats] it has no memory, so it's stateless.
+
+65
+00:04:19,180 --> 00:04:21,240
+[Josep Oriol Ayats] What this means is that at every turn,
+
+66
+00:04:21,700 --> 00:04:26,040
+[Josep Oriol Ayats] all the text, all the information for that session
+
+67
+00:04:26,040 --> 00:04:28,320
+[Josep Oriol Ayats] is being sent again and again.
+
+68
+00:04:29,720 --> 00:04:33,680
+[Josep Oriol Ayats] So what this means is that at every turn,
+
+69
+00:04:34,480 --> 00:04:38,700
+[Josep Oriol Ayats] this conversation keeps getting bigger and bigger.
+
+70
+00:04:39,400 --> 00:04:44,320
+[Josep Oriol Ayats] So at the end of the day, it's like in the first turn
+
+71
+00:04:44,320 --> 00:04:45,620
+[Josep Oriol Ayats] that you can see here.
+
+72
+00:04:45,900 --> 00:04:50,900
+[Josep Oriol Ayats] There is a very short prompt, some instructions,
+
+73
+00:04:51,800 --> 00:04:53,600
+[Josep Oriol Ayats] a tool result that can be very big,
+
+74
+00:04:53,740 --> 00:04:58,380
+[Josep Oriol Ayats] and then the yellow boxes would be like your question,
+
+75
+00:04:58,780 --> 00:05:03,000
+[Josep Oriol Ayats] or answer me this, or try to fix this, please.
+
+76
+00:05:03,880 --> 00:05:06,600
+[Josep Oriol Ayats] Remember to say please when you talk to them.
+
+77
+00:05:08,240 --> 00:05:09,740
+[Josep Oriol Ayats] So at the end of the day,
+
+78
+00:05:09,740 --> 00:05:10,300
+[Josep Oriol Ayats] It's
+
+79
+00:05:11,100 --> 00:05:17,640
+[Josep Oriol Ayats] It's the conversation should be kept small from the beginning
+
+80
+00:05:17,640 --> 00:05:20,440
+[Josep Oriol Ayats] and at every step of the conversation,
+
+81
+00:05:20,880 --> 00:05:22,680
+[Josep Oriol Ayats] trying to keep it as small as possible,
+
+82
+00:05:22,740 --> 00:05:25,900
+[Josep Oriol Ayats] because at every turn, we are paying for that.
+
+83
+00:05:26,800 --> 00:05:30,540
+[Josep Oriol Ayats] And that is kind of the big lever
+
+84
+00:05:30,540 --> 00:05:33,920
+[Josep Oriol Ayats] that we found out that we could actually apply.
+
+85
+00:05:34,260 --> 00:05:35,560
+[Josep Oriol Ayats] But let's see.
+
+86
+00:05:36,200 --> 00:05:37,840
+[Josep Oriol Ayats] What are we built on?
+
+87
+00:05:38,620 --> 00:05:41,180
+[Josep Oriol Ayats] Because we are paying subscriptions,
+
+88
+00:05:41,360 --> 00:05:45,560
+[Josep Oriol Ayats] we are paying by usage, but we have different categories.
+
+89
+00:05:45,980 --> 00:05:48,220
+[Josep Oriol Ayats] So first of all, it's the input.
+
+90
+00:05:49,080 --> 00:05:54,860
+[Josep Oriol Ayats] So whenever we send something new to the LLM,
+
+91
+00:05:55,560 --> 00:06:00,000
+[Josep Oriol Ayats] to CodeCode, Codex, whatever, Geekopilot, we pay.
+
+92
+00:06:00,300 --> 00:06:04,080
+[Josep Oriol Ayats] some specific price, okay, that's it.
+
+93
+00:06:04,440 --> 00:06:07,640
+[Josep Oriol Ayats] Then whenever the conversation keeps going,
+
+94
+00:06:08,300 --> 00:06:09,780
+[Josep Oriol Ayats] a cache is being built.
+
+95
+00:06:10,640 --> 00:06:12,940
+[Josep Oriol Ayats] This cache, the storage,
+
+96
+00:06:13,400 --> 00:06:16,360
+[Josep Oriol Ayats] is paid a little bit more than new tags.
+
+97
+00:06:16,760 --> 00:06:20,280
+[Josep Oriol Ayats] So writing in the cache, it's more expensive usually.
+
+98
+00:06:20,760 --> 00:06:24,480
+[Josep Oriol Ayats] But the trick here, reading from that cache,
+
+99
+00:06:25,000 --> 00:06:29,600
+[Josep Oriol Ayats] that has been previously stored, this is the sweet spot,
+
+100
+00:06:29,880 --> 00:06:34,880
+[Josep Oriol Ayats] because then we pay only for a tenth of the whole price.
+
+101
+00:06:36,220 --> 00:06:41,660
+[Josep Oriol Ayats] So, whatever we do, that cash is the target.
+
+102
+00:06:42,260 --> 00:06:45,900
+[Josep Oriol Ayats] Like, well, how can we get to everything being there?
+
+103
+00:06:46,280 --> 00:06:48,740
+[Josep Oriol Ayats] By the way, a cash,
+
+104
+00:06:49,100 --> 00:06:56,480
+[Josep Oriol Ayats] can be interpreted as well as our context that we are using.
+
+105
+00:06:57,140 --> 00:07:00,520
+[Josep Oriol Ayats] So this is controlled by the inference providers,
+
+106
+00:07:00,840 --> 00:07:03,100
+[Josep Oriol Ayats] like Anthropic, OpenAI, and so.
+
+107
+00:07:03,780 --> 00:07:08,400
+[Josep Oriol Ayats] But we can do things to improve the performance
+
+108
+00:07:08,400 --> 00:07:13,160
+[Josep Oriol Ayats] so that we keep the payment bill a little bit better.
+
+109
+00:07:14,100 --> 00:07:15,560
+[Josep Oriol Ayats] So we can optimize that.
+
+110
+00:07:16,060 --> 00:07:22,380
+[Josep Oriol Ayats] So for example, that is analysis of my usage over one week.
+
+111
+00:07:24,160 --> 00:07:26,720
+[Josep Oriol Ayats] So for one project, one specific project,
+
+112
+00:07:26,920 --> 00:07:29,960
+[Josep Oriol Ayats] I had a lot of conversations, a lot of turns, a lot of fix
+
+113
+00:07:29,960 --> 00:07:30,880
+[Josep Oriol Ayats] this, fix that.
+
+114
+00:07:31,240 --> 00:07:34,780
+[Josep Oriol Ayats] And then the analysis was that for
+
+115
+00:07:35,000 --> 00:07:38,320
+[Josep Oriol Ayats] that specific project, the code base of a conversation,
+
+116
+00:07:38,520 --> 00:07:42,140
+[Josep Oriol Ayats] very long conversation, 97% was reading from a cache.
+
+117
+00:07:43,600 --> 00:07:45,860
+[Josep Oriol Ayats] So actually it's really big
+
+118
+00:07:45,860 --> 00:07:48,620
+[Josep Oriol Ayats] because then you put into perspective
+
+119
+00:07:48,620 --> 00:07:51,500
+[Josep Oriol Ayats] that whatever is happening
+
+120
+00:07:53,640 --> 00:07:59,780
+[Josep Oriol Ayats] in the big scope of the...
+
+121
+00:08:00,500 --> 00:08:03,860
+[Josep Oriol Ayats] of the conversation, you pay very little.
+
+122
+00:08:05,160 --> 00:08:07,780
+[Josep Oriol Ayats] So actually, when you do a write,
+
+123
+00:08:08,180 --> 00:08:11,260
+[Josep Oriol Ayats] please write shorter answers
+
+124
+00:08:11,260 --> 00:08:14,600
+[Josep Oriol Ayats] or be a little bit more concise or that stuff,
+
+125
+00:08:15,360 --> 00:08:19,900
+[Josep Oriol Ayats] that may not affect the whole conversation as much.
+
+126
+00:08:20,980 --> 00:08:23,700
+[Josep Oriol Ayats] So, in any way.
+
+127
+00:08:24,100 --> 00:08:30,020
+[Josep Oriol Ayats] There are some common habits that we found between our developers,
+
+128
+00:08:31,220 --> 00:08:34,220
+[Josep Oriol Ayats] which by the way, I've done those all by myself.
+
+129
+00:08:35,420 --> 00:08:36,440
+[Josep Oriol Ayats] I pay for those.
+
+130
+00:08:37,160 --> 00:08:40,600
+[Josep Oriol Ayats] For example, while loading tables and by tables,
+
+131
+00:08:41,280 --> 00:08:43,760
+[Josep Oriol Ayats] it's not Excel files or CSV files,
+
+132
+00:08:44,080 --> 00:08:47,160
+[Josep Oriol Ayats] meaning big results, big summaries, all of that.
+
+133
+00:08:48,500 --> 00:08:53,080
+[Josep Oriol Ayats] If a tool returns a table, if a tool returns a big answer,
+
+134
+00:08:53,440 --> 00:08:57,380
+[Josep Oriol Ayats] then this is going to be kept in the conversation
+
+135
+00:08:57,380 --> 00:09:01,820
+[Josep Oriol Ayats] from the beginning until the end of the conversation
+
+136
+00:09:01,820 --> 00:09:04,500
+[Josep Oriol Ayats] or compaction or something that happens between.
+
+137
+00:09:05,440 --> 00:09:09,780
+[Josep Oriol Ayats] Also, if we, from our analysis, we
+
+138
+00:09:09,780 --> 00:09:12,180
+[Josep Oriol Ayats] So that's the brief.
+
+139
+00:09:13,100 --> 00:09:18,880
+[Josep Oriol Ayats] The debrief that sometimes we wrote, like, Claude, please
+
+140
+00:09:18,880 --> 00:09:22,320
+[Josep Oriol Ayats] answer me, but debrief, this is the question.
+
+141
+00:09:23,860 --> 00:09:27,540
+[Josep Oriol Ayats] This is only making the answer a little bit shorter.
+
+142
+00:09:27,720 --> 00:09:30,760
+[Josep Oriol Ayats] But all the tool usage is the same.
+
+143
+00:09:31,080 --> 00:09:32,680
+[Josep Oriol Ayats] All the explanation is the same.
+
+144
+00:09:32,980 --> 00:09:37,380
+[Josep Oriol Ayats] Even it gets worse if the debrief, it's like a
+
+145
+00:09:37,600 --> 00:09:39,720
+[Josep Oriol Ayats] moving on on the conversation.
+
+146
+00:09:40,360 --> 00:09:45,160
+[Josep Oriol Ayats] So there are methods that help cleaning up.
+
+147
+00:09:45,420 --> 00:09:50,300
+[Josep Oriol Ayats] For example, if you are doing a coding session with,
+
+148
+00:09:50,300 --> 00:09:54,820
+[Josep Oriol Ayats] for example, Codex or Copilot or Cloud Cowork,
+
+149
+00:09:55,280 --> 00:09:57,620
+[Josep Oriol Ayats] you can see the flow of the conversation.
+
+150
+00:09:58,000 --> 00:10:01,580
+[Josep Oriol Ayats] And maybe you'll say, OK, I'm getting out of context.
+
+151
+00:10:01,740 --> 00:10:03,820
+[Josep Oriol Ayats] I'm going to delete that part of the conversation
+
+152
+00:10:03,820 --> 00:10:06,420
+[Josep Oriol Ayats] and going back to another part.
+
+153
+00:10:06,880 --> 00:10:11,320
+[Josep Oriol Ayats] Well, that is an error, because then you're effectively
+
+154
+00:10:11,320 --> 00:10:15,660
+[Josep Oriol Ayats] deleting the cache, the memory that is actually helping you.
+
+155
+00:10:15,660 --> 00:10:21,500
+[Josep Oriol Ayats] So by that, what
+
+156
+00:10:22,000 --> 00:10:26,200
+[Josep Oriol Ayats] What our analysis made is that the tools
+
+157
+00:10:26,200 --> 00:10:33,180
+[Josep Oriol Ayats] that we were using in our group, we got the best.
+
+158
+00:10:33,400 --> 00:10:35,680
+[Josep Oriol Ayats] We measured what the results were,
+
+159
+00:10:35,880 --> 00:10:41,360
+[Josep Oriol Ayats] like applying some techniques into our code bases.
+
+160
+00:10:41,820 --> 00:10:45,460
+[Josep Oriol Ayats] And what we saw was super interesting, because,
+
+161
+00:10:45,460 --> 00:10:46,480
+[Josep Oriol Ayats] For example...
+
+162
+00:10:47,000 --> 00:11:00,260
+[Josep Oriol Ayats] instead of working with CSV files, if we work with CSV files, for example, or those are having a very,
+
+163
+00:11:00,260 --> 00:11:09,060
+[Josep Oriol Ayats] very big impact and not even with JSON files, for example with which JSON files for LMs are super
+
+164
+00:11:09,060 --> 00:11:09,420
+[Josep Oriol Ayats] rainfall.
+
+165
+00:11:10,000 --> 00:11:10,180
+[Josep Oriol Ayats] So.
+
+166
+00:11:10,900 --> 00:11:14,580
+[Josep Oriol Ayats] Going from, for example, a table that is in JSON file, which
+
+167
+00:11:14,580 --> 00:11:22,100
+[Josep Oriol Ayats] is very common, to a TSV format, it reduces 64% on a big table.
+
+168
+00:11:22,840 --> 00:11:26,300
+[Josep Oriol Ayats] Or, for example, the things that the agents do,
+
+169
+00:11:26,620 --> 00:11:29,400
+[Josep Oriol Ayats] like, OK, I have to look for some specific code.
+
+170
+00:11:30,240 --> 00:11:34,740
+[Josep Oriol Ayats] And that look it up, that looking for some code.
+
+171
+00:11:35,100 --> 00:11:39,580
+[Josep Oriol Ayats] that is filling up the context window
+
+172
+00:11:39,580 --> 00:11:43,820
+[Josep Oriol Ayats] with maybe a hundred occurrences of whatever it was finding.
+
+173
+00:11:44,280 --> 00:11:47,500
+[Josep Oriol Ayats] And that is persisted from here to the next,
+
+174
+00:11:47,560 --> 00:11:48,760
+[Josep Oriol Ayats] to the next, to the next, the next.
+
+175
+00:11:49,260 --> 00:11:52,580
+[Josep Oriol Ayats] So just by optimizing that part,
+
+176
+00:11:53,720 --> 00:12:00,000
+[Josep Oriol Ayats] we could delete 99% of the context that was passed there.
+
+177
+00:12:00,400 --> 00:12:03,760
+[Josep Oriol Ayats] So big, actually a big, big improvement there.
+
+178
+00:12:05,040 --> 00:12:09,880
+[Josep Oriol Ayats] And about the logs that are passed by the tools that
+
+179
+00:12:09,880 --> 00:12:10,740
+[Josep Oriol Ayats] are being used.
+
+180
+00:12:11,220 --> 00:12:13,220
+[Josep Oriol Ayats] So for example, you're running a test,
+
+181
+00:12:13,620 --> 00:12:15,580
+[Josep Oriol Ayats] and then the test fails, for example,
+
+182
+00:12:15,980 --> 00:12:18,700
+[Josep Oriol Ayats] and the output of the test is, I don't know.
+
+183
+00:12:19,700 --> 00:12:22,620
+[Josep Oriol Ayats] 30 lines of code of all the error,
+
+184
+00:12:22,940 --> 00:12:25,040
+[Josep Oriol Ayats] like following where the error comes, for example.
+
+185
+00:12:26,200 --> 00:12:30,820
+[Josep Oriol Ayats] But in order to fix that, we don't need the whole thing.
+
+186
+00:12:31,240 --> 00:12:33,240
+[Josep Oriol Ayats] So maybe it's not that useful.
+
+187
+00:12:33,340 --> 00:12:37,320
+[Josep Oriol Ayats] We could shorten that log that gets passed away.
+
+188
+00:12:38,240 --> 00:12:40,320
+[Josep Oriol Ayats] So for doing that, for example,
+
+189
+00:12:40,600 --> 00:12:42,800
+[Josep Oriol Ayats] Keeping up the really important part,
+
+190
+00:12:43,200 --> 00:12:46,360
+[Josep Oriol Ayats] we measured an average of 88% reduction.
+
+191
+00:12:48,600 --> 00:12:53,140
+[Josep Oriol Ayats] So we actually made those tools so we can,
+
+192
+00:12:53,900 --> 00:12:58,440
+[Josep Oriol Ayats] all the developers there, we can develop without paying
+
+193
+00:12:58,440 --> 00:13:00,800
+[Josep Oriol Ayats] so much in the tokens and actually
+
+194
+00:13:00,800 --> 00:13:03,320
+[Josep Oriol Ayats] being able to keep developing and doing.
+
+195
+00:13:03,700 --> 00:13:08,520
+[Josep Oriol Ayats] Properly our stuff without thinking having to think about about the tokens
+
+196
+00:13:09,940 --> 00:13:10,680
+[Josep Oriol Ayats] So
+
+197
+00:13:13,840 --> 00:13:15,320
+[Josep Oriol Ayats] For example
+
+198
+00:13:15,320 --> 00:13:24,140
+[Josep Oriol Ayats] How how we could optimize the cash so the cash is the big lever as we said before
+
+199
+00:13:24,140 --> 00:13:27,280
+[Josep Oriol Ayats] So if we keep the cash steady
+
+200
+00:13:27,800 --> 00:13:34,500
+[Josep Oriol Ayats] we are able to not consume so much tokens.
+
+201
+00:13:35,080 --> 00:13:38,960
+[Josep Oriol Ayats] Because when we start a new exploration,
+
+202
+00:13:39,540 --> 00:13:42,340
+[Josep Oriol Ayats] let's say we are trying to debug something
+
+203
+00:13:42,340 --> 00:13:45,840
+[Josep Oriol Ayats] that our agent can help us with.
+
+204
+00:13:46,120 --> 00:13:49,960
+[Josep Oriol Ayats] And then it searches through code base, whatever, whatever.
+
+205
+00:13:50,400 --> 00:13:53,880
+[Josep Oriol Ayats] then obviously the context window is going to be filled up,
+
+206
+00:13:53,940 --> 00:13:57,660
+[Josep Oriol Ayats] whatever, but then if it gets to 80%,
+
+207
+00:13:57,660 --> 00:14:00,160
+[Josep Oriol Ayats] it's going to solve whatever needs to be solved,
+
+208
+00:14:00,500 --> 00:14:07,120
+[Josep Oriol Ayats] and then just a new question is going to be using
+
+209
+00:14:07,120 --> 00:14:09,880
+[Josep Oriol Ayats] the cache that is already there, so no new reads,
+
+210
+00:14:10,400 --> 00:14:13,860
+[Josep Oriol Ayats] no more cache, no more context window that is being blown up.
+
+211
+00:14:14,300 --> 00:14:22,780
+[Josep Oriol Ayats] Instead, if we go and edit the previous cache, we fork the conversation somewhere, that is
+
+212
+00:14:22,780 --> 00:14:30,460
+[Josep Oriol Ayats] going to create a new cache writes and it's going to blow up the whole consumption schema.
+
+213
+00:14:32,700 --> 00:14:37,560
+[Josep Oriol Ayats] So, for optimizing, for example,
+
+214
+00:14:38,300 --> 00:14:44,240
+[Josep Oriol Ayats] how much output the agent is going to give us,
+
+215
+00:14:44,880 --> 00:14:48,500
+[Josep Oriol Ayats] really, there is not so much that we can do.
+
+216
+00:14:48,760 --> 00:14:54,680
+[Josep Oriol Ayats] Because the output is directly what Anthropic, OpenAI,
+
+217
+00:14:54,860 --> 00:14:59,040
+[Josep Oriol Ayats] and so the model is bringing to us back.
+
+218
+00:14:59,720 --> 00:15:01,000
+[Josep Oriol Ayats] But there is a trick.
+
+219
+00:15:02,500 --> 00:15:09,260
+[Josep Oriol Ayats] The trick is that we can provide a speaking style skill that
+
+220
+00:15:09,260 --> 00:15:13,180
+[Josep Oriol Ayats] tells the model to speak, let's say, more concisely.
+
+221
+00:15:13,500 --> 00:15:18,000
+[Josep Oriol Ayats] And that was a big surprise, because just
+
+222
+00:15:19,340 --> 00:15:23,740
+[Josep Oriol Ayats] by asking a question, and with that question,
+
+223
+00:15:24,180 --> 00:15:26,180
+[Josep Oriol Ayats] giving an answer concisely.
+
+224
+00:15:26,600 --> 00:15:32,540
+[Josep Oriol Ayats] But that was a really, really big reduction in the output
+
+225
+00:15:32,540 --> 00:15:34,240
+[Josep Oriol Ayats] for long conversations.
+
+226
+00:15:35,380 --> 00:15:39,980
+[Josep Oriol Ayats] Then I don't know if you heard of the caveman skill.
+
+227
+00:15:40,340 --> 00:15:43,300
+[Josep Oriol Ayats] Here I wrote a terse style, which
+
+228
+00:15:43,300 --> 00:15:47,940
+[Josep Oriol Ayats] is a little bit more simplistic, a little bit more bare bones.
+
+229
+00:15:48,640 --> 00:15:49,900
+[Josep Oriol Ayats] Then that skill.
+
+230
+00:15:50,300 --> 00:15:55,280
+[Josep Oriol Ayats] Plus, the answer concisely is giving us the best benefits.
+
+231
+00:15:56,200 --> 00:16:01,680
+[Josep Oriol Ayats] And also, maybe we want to understand truly
+
+232
+00:16:01,680 --> 00:16:04,380
+[Josep Oriol Ayats] what the agent is telling us.
+
+233
+00:16:04,700 --> 00:16:08,460
+[Josep Oriol Ayats] because sometimes agents, or with a lot of instructions,
+
+234
+00:16:09,260 --> 00:16:12,120
+[Josep Oriol Ayats] they are speaking in a language that it's like,
+
+235
+00:16:12,260 --> 00:16:14,500
+[Josep Oriol Ayats] okay, this looks technically correct,
+
+236
+00:16:14,520 --> 00:16:17,540
+[Josep Oriol Ayats] but I don't understand anything that it said to me.
+
+237
+00:16:18,100 --> 00:16:21,080
+[Josep Oriol Ayats] Then we can add a clarity style,
+
+238
+00:16:21,800 --> 00:16:27,540
+[Josep Oriol Ayats] and then we ask the agent to speak a little bit better,
+
+239
+00:16:27,980 --> 00:16:29,580
+[Josep Oriol Ayats] but that...
+
+240
+00:16:29,700 --> 00:16:32,020
+[Josep Oriol Ayats] increases a little bit our consumption.
+
+241
+00:16:32,620 --> 00:16:34,240
+[Josep Oriol Ayats] So those are some of the techniques
+
+242
+00:16:34,240 --> 00:16:36,320
+[Josep Oriol Ayats] that we are providing as well there.
+
+243
+00:16:36,820 --> 00:16:40,040
+[Josep Oriol Ayats] But the most effective one for changing the output
+
+244
+00:16:40,040 --> 00:16:44,020
+[Josep Oriol Ayats] is regulating the thinking effort.
+
+245
+00:16:44,480 --> 00:16:45,320
+[Josep Oriol Ayats] Thinking effort.
+
+246
+00:16:46,600 --> 00:16:53,180
+[Josep Oriol Ayats] that some of the providers say it differently, low, medium, high, x, high, max, ultra code
+
+247
+00:16:53,180 --> 00:16:54,640
+[Josep Oriol Ayats] that there are some of them.
+
+248
+00:16:55,020 --> 00:17:02,760
+[Josep Oriol Ayats] So the thing is that we get built for all the, not only the result that we are getting,
+
+249
+00:17:03,140 --> 00:17:08,360
+[Josep Oriol Ayats] but also all the thinking that the LLM is having.
+
+250
+00:17:08,360 --> 00:17:11,380
+[Josep Oriol Ayats] So, in that regard, if we make...
+
+251
+00:17:11,700 --> 00:17:13,020
+[Josep Oriol Ayats] DLM think a lot.
+
+252
+00:17:13,100 --> 00:17:19,980
+[Josep Oriol Ayats] It's going to be more expensive, not because we
+
+253
+00:17:19,980 --> 00:17:24,840
+[Josep Oriol Ayats] are doing way more profound discovery.
+
+254
+00:17:25,140 --> 00:17:30,460
+[Josep Oriol Ayats] It's because it's literally giving way more output, which,
+
+255
+00:17:30,640 --> 00:17:32,520
+[Josep Oriol Ayats] of course, it's getting summarized and presented
+
+256
+00:17:32,520 --> 00:17:33,800
+[Josep Oriol Ayats] in a nice way.
+
+257
+00:17:33,800 --> 00:17:35,780
+[Josep Oriol Ayats] The thing is...
+
+258
+00:17:35,900 --> 00:17:47,040
+[Josep Oriol Ayats] if we keep the defaults, usually medium or high for most of the models, the token consumption
+
+259
+00:17:47,040 --> 00:17:54,080
+[Josep Oriol Ayats] downstream is going to be way, way more favorable. By the way, we measured that with the same task
+
+260
+00:17:54,080 --> 00:17:55,760
+[Josep Oriol Ayats] executed by a
+
+261
+00:17:56,100 --> 00:17:58,320
+[Josep Oriol Ayats] Cloud, Sonnet, 5.5.
+
+262
+00:17:58,700 --> 00:18:01,040
+[Josep Oriol Ayats] And those are the results that we got.
+
+263
+00:18:01,340 --> 00:18:04,700
+[Josep Oriol Ayats] With maximum thinking, the results were the same,
+
+264
+00:18:05,080 --> 00:18:07,020
+[Josep Oriol Ayats] but it was blown up.
+
+265
+00:18:07,840 --> 00:18:11,400
+[Josep Oriol Ayats] For coding, you actually don't need so much.
+
+266
+00:18:12,020 --> 00:18:15,800
+[Josep Oriol Ayats] So at the end of the day, we built a lot of tools.
+
+267
+00:18:16,660 --> 00:18:18,500
+[Josep Oriol Ayats] We implemented a lot of papers.
+
+268
+00:18:18,500 --> 00:18:20,080
+[Josep Oriol Ayats] and, uh...
+
+269
+00:18:20,700 --> 00:18:24,760
+[Josep Oriol Ayats] All of those, we integrated that into our shared tool,
+
+270
+00:18:24,860 --> 00:18:26,880
+[Josep Oriol Ayats] which is called Safe Tokens.
+
+271
+00:18:27,580 --> 00:18:31,220
+[Josep Oriol Ayats] And this is a list of the ones
+
+272
+00:18:31,220 --> 00:18:33,920
+[Josep Oriol Ayats] that were present by past week.
+
+273
+00:18:34,060 --> 00:18:35,480
+[Josep Oriol Ayats] Now there are some more.
+
+274
+00:18:36,620 --> 00:18:39,020
+[Josep Oriol Ayats] And this is changing,
+
+275
+00:18:39,440 --> 00:18:43,480
+[Josep Oriol Ayats] there are some of the techniques that change the input.
+
+276
+00:18:43,800 --> 00:18:50,020
+[Josep Oriol Ayats] there are some other techniques that change or help modify the cache and then some others
+
+277
+00:18:50,020 --> 00:18:53,260
+[Josep Oriol Ayats] that help modify the output.
+
+278
+00:18:53,940 --> 00:19:03,680
+[Josep Oriol Ayats] So by using all of those in combination, we can actually affect how much we can use our
+
+279
+00:19:03,680 --> 00:19:05,640
+[Josep Oriol Ayats] budget of tokens.
+
+280
+00:19:05,640 --> 00:19:06,780
+[Josep Oriol Ayats] So,
+
+281
+00:19:09,400 --> 00:19:17,380
+[Josep Oriol Ayats] In order to monitor all of that, one part of this tool is a super nice CLI monitor,
+
+282
+00:19:17,860 --> 00:19:23,720
+[Josep Oriol Ayats] which is showing what is the consumption between the models, between the projects,
+
+283
+00:19:24,840 --> 00:19:32,960
+[Josep Oriol Ayats] all of the savings that are happening here, and along with some statistics that might be happening.
+
+284
+00:19:34,500 --> 00:19:36,180
+[Josep Oriol Ayats] for example, with the code.
+
+285
+00:19:37,660 --> 00:19:37,880
+[Josep Oriol Ayats] So.
+
+286
+00:19:43,660 --> 00:19:48,120
+[Josep Oriol Ayats] And how the developers use it, they just download it,
+
+287
+00:19:48,340 --> 00:19:51,120
+[Josep Oriol Ayats] they just install, and everything
+
+288
+00:19:51,120 --> 00:19:53,400
+[Josep Oriol Ayats] gets implemented in a super nice way.
+
+289
+00:19:53,700 --> 00:19:57,140
+[Josep Oriol Ayats] Because when you build with the mentality
+
+290
+00:19:57,140 --> 00:20:02,200
+[Josep Oriol Ayats] that this application has to be portable to other systems,
+
+291
+00:20:02,560 --> 00:20:05,100
+[Josep Oriol Ayats] then you start building with a different architecture in mind.
+
+292
+00:20:05,400 --> 00:20:10,080
+[Josep Oriol Ayats] you will start building with extensibility as a feature
+
+293
+00:20:10,080 --> 00:20:11,420
+[Josep Oriol Ayats] of the application.
+
+294
+00:20:11,820 --> 00:20:19,240
+[Josep Oriol Ayats] So with that, we have been able to create a very, really easy
+
+295
+00:20:19,240 --> 00:20:21,260
+[Josep Oriol Ayats] to port application here.
+
+296
+00:20:23,100 --> 00:20:28,620
+[Josep Oriol Ayats] So just to summarize here and to give
+
+297
+00:20:28,800 --> 00:20:32,700
+[Josep Oriol Ayats] let's say, a proper introduction to the tools
+
+298
+00:20:32,700 --> 00:20:34,080
+[Josep Oriol Ayats] that we implemented there.
+
+299
+00:20:34,960 --> 00:20:37,260
+[Josep Oriol Ayats] And this is going to be just one minute.
+
+300
+00:20:39,340 --> 00:20:43,840
+[Josep Oriol Ayats] Before a tool runs, we inject an index lookup.
+
+301
+00:20:45,640 --> 00:20:49,340
+[Josep Oriol Ayats] We provide some methods to do some graphing
+
+302
+00:20:49,340 --> 00:20:51,740
+[Josep Oriol Ayats] in the data in the repository.
+
+303
+00:20:51,740 --> 00:20:52,340
+[Josep Oriol Ayats] some
+
+304
+00:20:52,900 --> 00:20:55,060
+[Josep Oriol Ayats] path traversal techniques there,
+
+305
+00:20:55,520 --> 00:20:57,900
+[Josep Oriol Ayats] skipping calls by using decision models,
+
+306
+00:20:59,080 --> 00:21:00,980
+[Josep Oriol Ayats] making everything measurable.
+
+307
+00:21:02,200 --> 00:21:07,940
+[Josep Oriol Ayats] Then just before sending the result of the tool,
+
+308
+00:21:08,300 --> 00:21:10,920
+[Josep Oriol Ayats] then we can do some specific compactions,
+
+309
+00:21:11,380 --> 00:21:15,780
+[Josep Oriol Ayats] trimming some of the context, shortening results,
+
+310
+00:21:16,120 --> 00:21:17,680
+[Josep Oriol Ayats] and then obviously...
+
+311
+00:21:17,900 --> 00:21:23,640
+[Josep Oriol Ayats] the styles, like making it answer more concisely
+
+312
+00:21:23,640 --> 00:21:26,800
+[Josep Oriol Ayats] and handling the effort level.
+
+313
+00:21:27,480 --> 00:21:32,820
+[Josep Oriol Ayats] So with that, we have a super nice measuring and counting.
+
+314
+00:21:33,240 --> 00:21:37,020
+[Josep Oriol Ayats] So we can actually provide, like, OK, we are using this,
+
+315
+00:21:37,080 --> 00:21:39,000
+[Josep Oriol Ayats] and we are getting this benefit.
+
+316
+00:21:39,500 --> 00:21:42,240
+[Josep Oriol Ayats] So this is gold.
+
+317
+00:21:42,600 --> 00:21:51,000
+[Josep Oriol Ayats] for us. So the usual questions that I get when showcasing this project is, okay, can those tools
+
+318
+00:21:51,000 --> 00:21:57,960
+[Josep Oriol Ayats] be all used together? Yes. You can actually switch them on and off and use this and not that,
+
+319
+00:21:58,160 --> 00:22:04,400
+[Josep Oriol Ayats] whatever. Every one of those get registered. And if a team has a new technique, developers
+
+320
+00:22:04,400 --> 00:22:05,880
+[Josep Oriol Ayats] to develop the new one or.
+
+321
+00:22:06,100 --> 00:22:09,640
+[Josep Oriol Ayats] it appears a new harness, this is easily extensible.
+
+322
+00:22:10,720 --> 00:22:12,500
+[Josep Oriol Ayats] So, contribution is the key.
+
+323
+00:22:13,440 --> 00:22:16,040
+[Josep Oriol Ayats] We are 100% committed to security.
+
+324
+00:22:16,140 --> 00:22:19,720
+[Josep Oriol Ayats] So, we have super high standards on security
+
+325
+00:22:20,440 --> 00:22:22,500
+[Josep Oriol Ayats] and not only for deployments,
+
+326
+00:22:22,520 --> 00:22:25,420
+[Josep Oriol Ayats] but also for our libraries that we make.
+
+327
+00:22:25,700 --> 00:22:27,000
+[Josep Oriol Ayats] So, that is there.
+
+328
+00:22:27,300 --> 00:22:30,500
+[Josep Oriol Ayats] And of course, we provide really good documentation.
+
+329
+00:22:30,900 --> 00:22:33,920
+[Josep Oriol Ayats] for helping all the developers, which, by the way,
+
+330
+00:22:34,020 --> 00:22:36,360
+[Josep Oriol Ayats] the documentation is also in InnerSource.
+
+331
+00:22:36,780 --> 00:22:41,680
+[Josep Oriol Ayats] So that is how we are approaching attacks.
+

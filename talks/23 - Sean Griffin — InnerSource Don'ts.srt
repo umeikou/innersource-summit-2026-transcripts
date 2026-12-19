@@ -1,0 +1,1248 @@
+1
+00:00:04,900 --> 00:00:09,300
+[Sean Griffin（WellSky）] Hello, everyone. Thank you for joining my session. I do hope that this will be beneficial for you
+
+2
+00:00:09,300 --> 00:00:13,500
+[Sean Griffin（WellSky）] in learning some of the mistakes that we made so you can avoid them when you try to do
+
+3
+00:00:13,500 --> 00:00:18,780
+[Sean Griffin（WellSky）] InnerSource within your organization. So before I get into the content, I do want to just briefly
+
+4
+00:00:18,780 --> 00:00:26,200
+[Sean Griffin（WellSky）] introduce myself. So like we said, I'm Senior Principal Engineer at WellSky. It's a healthcare
+
+5
+00:00:26,200 --> 00:00:29,220
+[Sean Griffin（WellSky）] company based out of Kansas City area. I've worked here.
+
+6
+00:00:29,900 --> 00:00:33,300
+[Sean Griffin（WellSky）] all my professional career for 26 years in county now.
+
+7
+00:00:34,000 --> 00:00:35,620
+[Sean Griffin（WellSky）] Most of my focus throughout that time
+
+8
+00:00:35,620 --> 00:00:38,480
+[Sean Griffin（WellSky）] has really been on shared services and libraries
+
+9
+00:00:38,480 --> 00:00:40,620
+[Sean Griffin（WellSky）] and frameworks and that type of development,
+
+10
+00:00:41,560 --> 00:00:43,480
+[Sean Griffin（WellSky）] commonly known as platform engineering.
+
+11
+00:00:44,160 --> 00:00:46,080
+[Sean Griffin（WellSky）] And I also have played the role of
+
+12
+00:00:46,080 --> 00:00:47,840
+[Sean Griffin（WellSky）] InnerSource champion within my department.
+
+13
+00:00:50,200 --> 00:00:52,660
+[Sean Griffin（WellSky）] So the first don't that I want to express
+
+14
+00:00:52,660 --> 00:00:55,580
+[Sean Griffin（WellSky）] is don't do InnerSource without executive support.
+
+15
+00:00:56,680 --> 00:00:58,440
+[Sean Griffin（WellSky）] And this is pretty important
+
+16
+00:00:58,440 --> 00:01:02,420
+[Sean Griffin（WellSky）] because InnerSource does mean more work for the host team.
+
+17
+00:01:02,580 --> 00:01:06,460
+[Sean Griffin（WellSky）] The host team being the one that's owning the project
+
+18
+00:01:06,460 --> 00:01:08,320
+[Sean Griffin（WellSky）] or offering up to be InnerSource
+
+19
+00:01:08,320 --> 00:01:09,880
+[Sean Griffin（WellSky）] and accept outside contributions.
+
+20
+00:01:10,140 --> 00:01:12,680
+[Sean Griffin（WellSky）] And it's more work for that team because...
+
+21
+00:01:13,200 --> 00:01:16,520
+[Sean Griffin（WellSky）] the bar is higher in a few aspects. The documentation bar is higher.
+
+22
+00:01:17,220 --> 00:01:22,760
+[Sean Griffin（WellSky）] We'll cover a little bit more about this later, but you do need to create more polished
+
+23
+00:01:22,760 --> 00:01:28,100
+[Sean Griffin（WellSky）] documentation if you want to accept outside contributions. In addition to that, the code
+
+24
+00:01:28,100 --> 00:01:33,380
+[Sean Griffin（WellSky）] quality bar can be higher, and you may think, well, the code quality bar should be high regardless
+
+25
+00:01:33,380 --> 00:01:35,320
+[Sean Griffin（WellSky）] of whether a project is in InnerSource or not.
+
+26
+00:01:36,200 --> 00:01:37,820
+[Sean Griffin（WellSky）] that's certainly true to an aspect.
+
+27
+00:01:38,380 --> 00:01:41,700
+[Sean Griffin（WellSky）] But if you're contributing or publicizing your code
+
+28
+00:01:41,700 --> 00:01:43,360
+[Sean Griffin（WellSky）] to accept outside contributions,
+
+29
+00:01:44,480 --> 00:01:46,000
+[Sean Griffin（WellSky）] you may just for reputation sake,
+
+30
+00:01:46,040 --> 00:01:48,560
+[Sean Griffin（WellSky）] you may wanna have a higher bar for that quality.
+
+31
+00:01:49,200 --> 00:01:51,800
+[Sean Griffin（WellSky）] It may need to be a higher level of readability
+
+32
+00:01:53,140 --> 00:01:54,620
+[Sean Griffin（WellSky）] because you're gonna have people
+
+33
+00:01:54,620 --> 00:01:56,080
+[Sean Griffin（WellSky）] that are very unfamiliar with that,
+
+34
+00:01:56,140 --> 00:01:58,480
+[Sean Griffin（WellSky）] maybe coming in and looking at it and contributing to it.
+
+35
+00:01:58,540 --> 00:01:59,860
+[Sean Griffin（WellSky）] And so for those reasons,
+
+36
+00:01:59,940 --> 00:02:01,020
+[Sean Griffin（WellSky）] it can be a little bit more work
+
+37
+00:02:01,020 --> 00:02:01,920
+[Sean Griffin（WellSky）] than it would be otherwise.
+
+38
+00:02:02,860 --> 00:02:05,520
+[Sean Griffin（WellSky）] And then finally, accepting contributions itself
+
+39
+00:02:05,520 --> 00:02:06,600
+[Sean Griffin（WellSky）] can be more work,
+
+40
+00:02:07,480 --> 00:02:10,260
+[Sean Griffin（WellSky）] while the other team may have done the work
+
+41
+00:02:10,260 --> 00:02:11,380
+[Sean Griffin（WellSky）] for that contribution
+
+42
+00:02:11,380 --> 00:02:12,880
+[Sean Griffin（WellSky）] and that's work that you don't have to do.
+
+43
+00:02:13,600 --> 00:02:18,980
+[Sean Griffin（WellSky）] you still have to, you know, as the owning team, you still have to triage that incoming work,
+
+44
+00:02:19,660 --> 00:02:24,060
+[Sean Griffin（WellSky）] review it, approve it, make sure that it's aligned with the direction of the project overall.
+
+45
+00:02:24,500 --> 00:02:30,020
+[Sean Griffin（WellSky）] And that's all additional, you know, overhead, so to speak, to take in these contributions that
+
+46
+00:02:30,020 --> 00:02:35,580
+[Sean Griffin（WellSky）] you wouldn't have to do necessarily if you were not intersourcing your project.
+
+47
+00:02:36,700 --> 00:02:39,640
+[Sean Griffin（WellSky）] In addition to that, InnerSource is cultural.
+
+48
+00:02:40,860 --> 00:02:48,840
+[Sean Griffin（WellSky）] So if you think about organizational culture, a very common one is a roadmap culture,
+
+49
+00:02:49,000 --> 00:02:52,720
+[Sean Griffin（WellSky）] where you have a need from a team, you have a need and a shared component,
+
+50
+00:02:52,820 --> 00:02:55,860
+[Sean Griffin（WellSky）] and so you go meet with that team and you try to get it on their roadmap, right?
+
+51
+00:02:55,940 --> 00:02:58,160
+[Sean Griffin（WellSky）] You say, well, I need this by April.
+
+52
+00:02:59,200 --> 00:03:00,820
+[Sean Griffin（WellSky）] can you make sure that on your roadmap,
+
+53
+00:03:01,180 --> 00:03:03,680
+[Sean Griffin（WellSky）] you get it done by April so that I'm not blocked?
+
+54
+00:03:03,800 --> 00:03:06,520
+[Sean Griffin（WellSky）] And that's the traditional way that we would work
+
+55
+00:03:06,520 --> 00:03:08,320
+[Sean Griffin（WellSky）] before InnerSource came along.
+
+56
+00:03:09,220 --> 00:03:10,400
+[Sean Griffin（WellSky）] And in InnerSource culture,
+
+57
+00:03:10,920 --> 00:03:13,300
+[Sean Griffin（WellSky）] it's really kind of flipping that on its head a little bit.
+
+58
+00:03:13,400 --> 00:03:14,760
+[Sean Griffin（WellSky）] It's like, well, I'll go meet with you,
+
+59
+00:03:14,780 --> 00:03:16,100
+[Sean Griffin（WellSky）] I'll get the buy-in,
+
+60
+00:03:16,840 --> 00:03:18,980
+[Sean Griffin（WellSky）] but then I'm gonna contribute the enhancement myself.
+
+61
+00:03:20,720 --> 00:03:22,080
+[Sean Griffin（WellSky）] And that takes...
+
+62
+00:03:22,500 --> 00:03:28,220
+[Sean Griffin（WellSky）] management buy-in, right? Executive buy-in to say, well, I'm going to do that work myself. Like,
+
+63
+00:03:28,300 --> 00:03:32,560
+[Sean Griffin（WellSky）] we're going to take that on within our team and not just delegate that to somebody else.
+
+64
+00:03:32,800 --> 00:03:39,820
+[Sean Griffin（WellSky）] And if they're not supportive of you in that, then that's not going to be successful, right?
+
+65
+00:03:39,820 --> 00:03:41,040
+[Sean Griffin（WellSky）] that you're kind of fighting upstream.
+
+66
+00:03:41,840 --> 00:03:42,780
+[Sean Griffin（WellSky）] And additionally,
+
+67
+00:03:43,500 --> 00:03:45,280
+[Sean Griffin（WellSky）] even on the shared maintenance and bug fixes.
+
+68
+00:03:45,400 --> 00:03:49,020
+[Sean Griffin（WellSky）] A lot of times we're thinking about contributing enhancements,
+
+69
+00:03:49,420 --> 00:03:53,580
+[Sean Griffin（WellSky）] but maybe you do want to volunteer your time to fix bugs
+
+70
+00:03:53,580 --> 00:03:57,500
+[Sean Griffin（WellSky）] or do maintenance within an in-source project as well.
+
+71
+00:03:57,980 --> 00:03:59,760
+[Sean Griffin（WellSky）] And that can either be encouraged or discouraged
+
+72
+00:03:59,760 --> 00:04:02,640
+[Sean Griffin（WellSky）] by your organization management.
+
+73
+00:04:02,840 --> 00:04:04,840
+[Sean Griffin（WellSky）] And so for those reasons,
+
+74
+00:04:05,300 --> 00:04:10,180
+[Sean Griffin（WellSky）] Getting that executive buy-in is pretty important to set the culture up for success.
+
+75
+00:04:13,000 --> 00:04:15,680
+[Sean Griffin（WellSky）] The second one here is don't pick the wrong type of project.
+
+76
+00:04:17,120 --> 00:04:23,640
+[Sean Griffin（WellSky）] And this is maybe less about InnerSource so much as it really is around the type of project
+
+77
+00:04:23,640 --> 00:04:28,220
+[Sean Griffin（WellSky）] that you can successfully create an abstraction around and create something that really is
+
+78
+00:04:28,220 --> 00:04:29,200
+[Sean Griffin（WellSky）] reusable component.
+
+79
+00:04:29,900 --> 00:04:35,380
+[Sean Griffin（WellSky）] So, if you try to stick to something small and single-focus, like an engineering utility
+
+80
+00:04:35,380 --> 00:04:41,600
+[Sean Griffin（WellSky）] or something like that, you're more likely to have success than if you're trying to
+
+81
+00:04:41,600 --> 00:04:46,120
+[Sean Griffin（WellSky）] InnerSource a full application and trying to meet the varying requirements that everybody
+
+82
+00:04:46,120 --> 00:04:46,520
+[Sean Griffin（WellSky）] challenge.
+
+83
+00:04:47,100 --> 00:04:52,280
+[Sean Griffin（WellSky）] this was a mistake that we actually had made within our company at the gate. When we first
+
+84
+00:04:52,280 --> 00:04:57,700
+[Sean Griffin（WellSky）] started InnerSource, the biggest project that we picked for that was, you know, something that
+
+85
+00:04:57,700 --> 00:05:01,980
+[Sean Griffin（WellSky）] we thought, well, it's a really complicated project and it has a lot of requirements.
+
+86
+00:05:02,000 --> 00:05:06,480
+[Sean Griffin（WellSky）] And so if we get multiple teams contributing to it, we'll
+
+87
+00:05:07,000 --> 00:05:11,700
+[Sean Griffin（WellSky）] have something better off than we would if it was just one team trying to do all the work by everybody.
+
+88
+00:05:12,640 --> 00:05:17,420
+[Sean Griffin（WellSky）] And what ended up happening was everybody came in with their own set of requirements,
+
+89
+00:05:17,580 --> 00:05:22,020
+[Sean Griffin（WellSky）] their own deployment requirements. Some teams wanted it in AWS, and some wanted it in GCP,
+
+90
+00:05:22,180 --> 00:05:25,340
+[Sean Griffin（WellSky）] and others wanted it in Azure, and some people use this, you know, CI
+
+91
+00:05:25,340 --> 00:05:30,580
+[Sean Griffin（WellSky）] Papeline framework and others didn't they used a different one and so it became
+
+92
+00:05:32,000 --> 00:05:36,600
+[Sean Griffin（WellSky）] really difficult to have success and meeting all of those requirements. And it was this constant
+
+93
+00:05:36,600 --> 00:05:44,960
+[Sean Griffin（WellSky）] pressure to just fork and do your own thing, right? And only meet the needs of your application
+
+94
+00:05:44,960 --> 00:05:50,580
+[Sean Griffin（WellSky）] or whatever. And that led to not a very successful experience in InnerSource. And it kind of set the
+
+95
+00:05:50,580 --> 00:05:55,520
+[Sean Griffin（WellSky）] age for trying to break out of that bad example to create other good examples.
+
+96
+00:05:56,980 --> 00:06:02,080
+[Sean Griffin（WellSky）] Definitely steer towards the small, single-focused type of components.
+
+97
+00:06:03,660 --> 00:06:08,820
+[Sean Griffin（WellSky）] And so to illustrate this point a little bit, I've broken it up into different tiers.
+
+98
+00:06:09,180 --> 00:06:13,820
+[Sean Griffin（WellSky）] And the easiest tier, which is tier one, is, again, really about these utility libraries.
+
+99
+00:06:14,040 --> 00:06:18,180
+[Sean Griffin（WellSky）] So not even services, just little libraries that do one thing and do it well.
+
+100
+00:06:18,700 --> 00:06:21,260
+[Sean Griffin（WellSky）] It's pretty easy to, they're definitely the easiest
+
+101
+00:06:21,260 --> 00:06:22,600
+[Sean Griffin（WellSky）] to get readers out of.
+
+102
+00:06:22,820 --> 00:06:24,860
+[Sean Griffin（WellSky）] And for that reason, they're also the easiest
+
+103
+00:06:24,860 --> 00:06:27,080
+[Sean Griffin（WellSky）] to have people understand them
+
+104
+00:06:27,080 --> 00:06:28,520
+[Sean Griffin（WellSky）] and contribute to them as well.
+
+105
+00:06:29,380 --> 00:06:32,060
+[Sean Griffin（WellSky）] Another example in this category might be shared,
+
+106
+00:06:32,060 --> 00:06:34,300
+[Sean Griffin（WellSky）] you know, CICD task definitions.
+
+107
+00:06:34,400 --> 00:06:36,700
+[Sean Griffin（WellSky）] If you're using GitHub Actions, they may be some...
+
+108
+00:06:37,000 --> 00:06:43,060
+[Sean Griffin（WellSky）] composite actions that you write or some workflow definitions that you define and you publish those
+
+109
+00:06:43,060 --> 00:06:49,780
+[Sean Griffin（WellSky）] that people can import and use. Those tend to be pretty high leverage types of projects and things
+
+110
+00:06:49,780 --> 00:06:56,740
+[Sean Griffin（WellSky）] that people can contribute to pretty easily as well. In tier two, we're still pretty, you know,
+
+111
+00:06:57,100 --> 00:07:01,540
+[Sean Griffin（WellSky）] on the easy category here, but here you start to talk about things like...
+
+112
+00:07:01,800 --> 00:07:03,200
+[Sean Griffin（WellSky）] maybe technology frameworks.
+
+113
+00:07:03,760 --> 00:07:04,940
+[Sean Griffin（WellSky）] Spring Boot would be an example
+
+114
+00:07:04,940 --> 00:07:07,100
+[Sean Griffin（WellSky）] of an open source project that fits this category.
+
+115
+00:07:08,180 --> 00:07:10,900
+[Sean Griffin（WellSky）] Things where you still get high leverage,
+
+116
+00:07:11,040 --> 00:07:12,140
+[Sean Griffin（WellSky）] a lot of reuse here,
+
+117
+00:07:12,140 --> 00:07:14,440
+[Sean Griffin（WellSky）] but they're a little bit more complicated
+
+118
+00:07:14,440 --> 00:07:15,960
+[Sean Griffin（WellSky）] than just a library would be.
+
+119
+00:07:16,460 --> 00:07:18,880
+[Sean Griffin（WellSky）] A shared service also fits this requirement as well.
+
+120
+00:07:18,880 --> 00:07:20,260
+[Sean Griffin（WellSky）] Again, it's single focused.
+
+121
+00:07:21,420 --> 00:07:23,760
+[Sean Griffin（WellSky）] The whole point of a shared service is reusability.
+
+122
+00:07:23,820 --> 00:07:26,200
+[Sean Griffin（WellSky）] And so it fits that need for sure.
+
+123
+00:07:27,300 --> 00:07:32,580
+[Sean Griffin（WellSky）] And then console applications, they're typically, you know, built for engineers,
+
+124
+00:07:33,220 --> 00:07:39,340
+[Sean Griffin（WellSky）] and so they can be single focused as well, and for that reason can be a good a good
+
+125
+00:07:39,340 --> 00:07:45,380
+[Sean Griffin（WellSky）] candidate for InnerSource. In tier three, things start to get a little bit more complicated.
+
+126
+00:07:46,300 --> 00:07:51,600
+[Sean Griffin（WellSky）] So micro front-end might be in this category, and certainly micro front-ends, their purpose is reuse.
+
+127
+00:07:52,200 --> 00:07:57,180
+[Sean Griffin（WellSky）] But because of the GUI requirements that come with it,
+
+128
+00:07:58,680 --> 00:08:02,900
+[Sean Griffin（WellSky）] you may have to do additional work to create pluggable themes
+
+129
+00:08:02,900 --> 00:08:04,500
+[Sean Griffin（WellSky）] so that it fits the look and feel
+
+130
+00:08:04,500 --> 00:08:06,020
+[Sean Griffin（WellSky）] of the consuming application.
+
+131
+00:08:06,540 --> 00:08:08,180
+[Sean Griffin（WellSky）] Or you may have...
+
+132
+00:08:09,100 --> 00:08:11,240
+[Sean Griffin（WellSky）] deployments start to come into the picture, right?
+
+133
+00:08:11,680 --> 00:08:14,160
+[Sean Griffin（WellSky）] And so these become a little bit more complicated.
+
+134
+00:08:14,220 --> 00:08:15,620
+[Sean Griffin（WellSky）] Again, they are reusable,
+
+135
+00:08:15,780 --> 00:08:17,300
+[Sean Griffin（WellSky）] so they're InnerSource candidates,
+
+136
+00:08:18,520 --> 00:08:20,620
+[Sean Griffin（WellSky）] but things are getting more complicated.
+
+137
+00:08:21,580 --> 00:08:23,280
+[Sean Griffin（WellSky）] And then finally, when you get to tier four,
+
+138
+00:08:23,540 --> 00:08:26,140
+[Sean Griffin（WellSky）] when you're talking about full GUI applications,
+
+139
+00:08:27,000 --> 00:08:28,200
+[Sean Griffin（WellSky）] these can be the most difficult.
+
+140
+00:08:28,360 --> 00:08:30,660
+[Sean Griffin（WellSky）] Again, it's not saying that InnerSource is impossible
+
+141
+00:08:30,660 --> 00:08:31,940
+[Sean Griffin（WellSky）] in these projects, but...
+
+142
+00:08:32,300 --> 00:08:34,880
+[Sean Griffin（WellSky）] It's just the level of reuse you get out of these
+
+143
+00:08:35,500 --> 00:08:38,320
+[Sean Griffin（WellSky）] can be difficult and meeting everyone's requirements.
+
+144
+00:08:39,620 --> 00:08:41,640
+[Sean Griffin（WellSky）] And that's the example that we had.
+
+145
+00:08:42,100 --> 00:08:44,100
+[Sean Griffin（WellSky）] We started with the big GUI application
+
+146
+00:08:44,100 --> 00:08:45,860
+[Sean Griffin（WellSky）] as the first InnerSource project we did.
+
+147
+00:08:45,940 --> 00:08:48,340
+[Sean Griffin（WellSky）] And it was kind of an uphill battle the whole way.
+
+148
+00:08:51,400 --> 00:08:52,900
+[Sean Griffin（WellSky）] I don't number three is,
+
+149
+00:08:53,200 --> 00:08:55,120
+[Sean Griffin（WellSky）] don't think InnerSource means shared ownership.
+
+150
+00:08:55,900 --> 00:09:01,360
+[Sean Griffin（WellSky）] There was a quote that I remember one of our managers said was, you know, we don't need
+
+151
+00:09:01,360 --> 00:09:04,160
+[Sean Griffin（WellSky）] a dedicated team to own this component because it's InnerSource.
+
+152
+00:09:04,800 --> 00:09:10,100
+[Sean Griffin（WellSky）] And that's just really not a good way to think because if you have multiple people owning
+
+153
+00:09:10,100 --> 00:09:12,740
+[Sean Griffin（WellSky）] something, it really means nobody, nobody owns it.
+
+154
+00:09:13,620 --> 00:09:18,940
+[Sean Griffin（WellSky）] And when you think about InnerSource, what people are looking for is there, it still
+
+155
+00:09:18,940 --> 00:09:19,280
+[Sean Griffin（WellSky）] needs.
+
+156
+00:09:19,800 --> 00:09:25,200
+[Sean Griffin（WellSky）] know, kind of three main things. And when somebody's trying to contribute to InnerSource or reusing
+
+157
+00:09:26,060 --> 00:09:31,960
+[Sean Griffin（WellSky）] an InnerSource project, they're looking for outcomes, right? So, contributors, they want
+
+158
+00:09:31,960 --> 00:09:36,560
+[Sean Griffin（WellSky）] their needs met. They're looking at this as a solution, as a way to unblock themselves
+
+159
+00:09:36,560 --> 00:09:40,380
+[Sean Griffin（WellSky）] and being able to contribute to something that is greater than
+
+160
+00:09:40,700 --> 00:09:45,000
+[Sean Griffin（WellSky）] than would be otherwise if everybody was just kind of doing their own thing.
+
+161
+00:09:46,140 --> 00:09:49,040
+[Sean Griffin（WellSky）] But they're not really wanting to take on the responsibility
+
+162
+00:09:49,040 --> 00:09:51,900
+[Sean Griffin（WellSky）] of all the maintenance of that component. Right.
+
+163
+00:09:51,980 --> 00:09:56,180
+[Sean Griffin（WellSky）] And what they really want is they want to be assured that if I reuse this thing,
+
+164
+00:09:56,760 --> 00:09:59,140
+[Sean Griffin（WellSky）] is there somebody who's going to own it? Right.
+
+165
+00:09:59,300 --> 00:10:02,780
+[Sean Griffin（WellSky）] When somebody when things go bump in the night, is somebody accountable
+
+166
+00:10:02,780 --> 00:10:04,960
+[Sean Griffin（WellSky）] for that thing and say, OK, who do I call?
+
+167
+00:10:05,400 --> 00:10:09,260
+[Sean Griffin（WellSky）] that's going to wake up and help me in my production issue.
+
+168
+00:10:10,700 --> 00:10:13,340
+[Sean Griffin（WellSky）] Or who's going to do the technology upgrades?
+
+169
+00:10:13,500 --> 00:10:15,360
+[Sean Griffin（WellSky）] Who's gonna do the security patching?
+
+170
+00:10:16,180 --> 00:10:18,280
+[Sean Griffin（WellSky）] Who's gonna fix the defects that come in?
+
+171
+00:10:19,420 --> 00:10:21,860
+[Sean Griffin（WellSky）] Certainly anybody, if it's an inter-source project,
+
+172
+00:10:22,360 --> 00:10:23,420
+[Sean Griffin（WellSky）] other teams can contribute.
+
+173
+00:10:23,520 --> 00:10:26,440
+[Sean Griffin（WellSky）] They can volunteer their time to fix those issues.
+
+174
+00:10:26,800 --> 00:10:27,780
+[Sean Griffin（WellSky）] But more often than not,
+
+175
+00:10:27,800 --> 00:10:29,180
+[Sean Griffin（WellSky）] what they're wanting is they're wanting...
+
+176
+00:10:29,500 --> 00:10:35,140
+[Sean Griffin（WellSky）] enhancements need. They're wanting their needs met for their projects and their roadmaps that
+
+177
+00:10:35,140 --> 00:10:40,780
+[Sean Griffin（WellSky）] they need to complete. And so you really do need to have that defined owner. And then
+
+178
+00:10:41,400 --> 00:10:45,340
+[Sean Griffin（WellSky）] not just on the engineering side, but on the product side as well, product ownership still
+
+179
+00:10:45,340 --> 00:10:50,900
+[Sean Griffin（WellSky）] applies. You still need somebody to play that benevolent dictator role to set the direction
+
+180
+00:10:50,900 --> 00:10:54,340
+[Sean Griffin（WellSky）] for the project. And so...
+
+181
+00:10:54,500 --> 00:10:58,960
+[Sean Griffin（WellSky）] product management and having somebody to, you know, if I want to make a contribution and I want
+
+182
+00:10:58,960 --> 00:11:04,180
+[Sean Griffin（WellSky）] to go talk to somebody about it and make sure that I'm doing things in the right way, who am I
+
+183
+00:11:04,180 --> 00:11:10,020
+[Sean Griffin（WellSky）] supposed to go talk to if there's not a dedicated owner for that, for that kind of component?
+
+184
+00:11:13,200 --> 00:11:15,220
+[Sean Griffin（WellSky）] I don't number four is don't ignore
+
+185
+00:11:15,220 --> 00:11:16,660
+[Sean Griffin（WellSky）] the contributor documentation.
+
+186
+00:11:16,940 --> 00:11:18,260
+[Sean Griffin（WellSky）] I talked a little bit at the beginning
+
+187
+00:11:18,260 --> 00:11:20,660
+[Sean Griffin（WellSky）] about how important documentation was
+
+188
+00:11:20,660 --> 00:11:22,620
+[Sean Griffin（WellSky）] and why it's a little bit higher bar.
+
+189
+00:11:23,140 --> 00:11:25,280
+[Sean Griffin（WellSky）] And it's because you do need to contribute,
+
+190
+00:11:25,420 --> 00:11:27,660
+[Sean Griffin（WellSky）] you need to produce contributing documentation
+
+191
+00:11:27,660 --> 00:11:28,860
+[Sean Griffin（WellSky）] that you wouldn't need to
+
+192
+00:11:28,860 --> 00:11:31,660
+[Sean Griffin（WellSky）] if this wasn't an open contribution type of project.
+
+193
+00:11:32,160 --> 00:11:34,260
+[Sean Griffin（WellSky）] So, you know, how do you build it locally?
+
+194
+00:11:35,220 --> 00:11:36,900
+[Sean Griffin（WellSky）] And how do you get it working on your machine?
+
+195
+00:11:37,500 --> 00:11:39,320
+[Sean Griffin（WellSky）] What is the process for contributing?
+
+196
+00:11:40,260 --> 00:11:42,280
+[Sean Griffin（WellSky）] Every team may have a different way
+
+197
+00:11:42,280 --> 00:11:43,660
+[Sean Griffin（WellSky）] that they accept contributions
+
+198
+00:11:43,660 --> 00:11:45,620
+[Sean Griffin（WellSky）] or different expectations that they have
+
+199
+00:11:45,620 --> 00:11:46,620
+[Sean Griffin（WellSky）] for somebody contributing.
+
+200
+00:11:47,080 --> 00:11:48,260
+[Sean Griffin（WellSky）] You need to document those,
+
+201
+00:11:48,380 --> 00:11:49,860
+[Sean Griffin（WellSky）] otherwise people won't know what they are.
+
+202
+00:11:50,600 --> 00:11:52,620
+[Sean Griffin（WellSky）] And then finally, your coding standards, right?
+
+203
+00:11:52,880 --> 00:11:55,140
+[Sean Griffin（WellSky）] What is the way that you code?
+
+204
+00:11:55,180 --> 00:11:57,860
+[Sean Griffin（WellSky）] And I would say it's better to encode this
+
+205
+00:11:57,860 --> 00:11:59,900
+[Sean Griffin（WellSky）] or document this in the form of something
+
+206
+00:11:59,900 --> 00:12:00,780
+[Sean Griffin（WellSky）] that can be enforced.
+
+207
+00:12:01,300 --> 00:12:08,100
+[Sean Griffin（WellSky）] So something like Lint rules, or if you are accepting AI contributions, you may embed rules,
+
+208
+00:12:09,000 --> 00:12:15,820
+[Sean Griffin（WellSky）] or agent skills, or agent definition files into your repo to kind of codify or encode these
+
+209
+00:12:15,820 --> 00:12:21,700
+[Sean Griffin（WellSky）] coding standards. But it's still a good idea to include in your documentation that you have such
+
+210
+00:12:21,700 --> 00:12:22,020
+[Sean Griffin（WellSky）] standards.
+
+211
+00:12:22,800 --> 00:12:30,840
+[Sean Griffin（WellSky）] how people can enforce those if you have codified them just to reduce the burden that you have
+
+212
+00:12:30,840 --> 00:12:32,520
+[Sean Griffin（WellSky）] when you actually get a contribution.
+
+213
+00:12:36,800 --> 00:12:41,700
+[Sean Griffin（WellSky）] Don't number five is don't contribute PRs before a discussion.
+
+214
+00:12:43,000 --> 00:12:47,220
+[Sean Griffin（WellSky）] So, you know, I've had this case where people will just submit a PR to me,
+
+215
+00:12:47,680 --> 00:12:52,140
+[Sean Griffin（WellSky）] to my team, or to a component that I'm responsible for with no discussion.
+
+216
+00:12:52,480 --> 00:12:54,120
+[Sean Griffin（WellSky）] And it turns out that they
+
+217
+00:12:54,500 --> 00:12:59,460
+[Sean Griffin（WellSky）] maybe met half the requirements, but they weren't thinking of the other context that they should
+
+218
+00:12:59,460 --> 00:13:04,360
+[Sean Griffin（WellSky）] have been. If they had just come and talked to me, they would have known about. Or maybe they
+
+219
+00:13:04,360 --> 00:13:09,480
+[Sean Griffin（WellSky）] enhanced some thing that we're deprecating and we're wanting to get rid of. So you can just save
+
+220
+00:13:09,480 --> 00:13:14,280
+[Sean Griffin（WellSky）] a lot of time, both you as a contributor and also for the host team that's accepting that
+
+221
+00:13:14,280 --> 00:13:17,320
+[Sean Griffin（WellSky）] contribution if you just have a quick discussion ahead of time.
+
+222
+00:13:17,900 --> 00:13:19,580
+[Sean Griffin（WellSky）] You know, if you're in GitHub and you have,
+
+223
+00:13:19,760 --> 00:13:21,060
+[Sean Griffin（WellSky）] you can use the discussion tab,
+
+224
+00:13:21,320 --> 00:13:22,780
+[Sean Griffin（WellSky）] create an issue and the issue tracker,
+
+225
+00:13:23,580 --> 00:13:24,920
+[Sean Griffin（WellSky）] but something to actually say,
+
+226
+00:13:25,040 --> 00:13:27,180
+[Sean Griffin（WellSky）] hey, I want to do this thing.
+
+227
+00:13:27,300 --> 00:13:28,100
+[Sean Griffin（WellSky）] Is this a good idea?
+
+228
+00:13:28,220 --> 00:13:29,140
+[Sean Griffin（WellSky）] Am I on the right path?
+
+229
+00:13:29,220 --> 00:13:30,520
+[Sean Griffin（WellSky）] And once you get that alignment
+
+230
+00:13:30,520 --> 00:13:32,200
+[Sean Griffin（WellSky）] and you kind of agree on that direction,
+
+231
+00:13:32,920 --> 00:13:34,360
+[Sean Griffin（WellSky）] then you can create the pull request
+
+232
+00:13:34,360 --> 00:13:36,180
+[Sean Griffin（WellSky）] and actually submit the contribution.
+
+233
+00:13:36,800 --> 00:13:39,820
+[Sean Griffin（WellSky）] Again, this saves time for you as the person doing the development,
+
+234
+00:13:39,940 --> 00:13:43,420
+[Sean Griffin（WellSky）] prevents you from having to redo it if you had the wrong direction.
+
+235
+00:13:43,940 --> 00:13:49,060
+[Sean Griffin（WellSky）] And it also saves time for the people that are accepting your contribution.
+
+236
+00:13:49,160 --> 00:13:52,620
+[Sean Griffin（WellSky）] If they get a blind PR, they have to go ask a bunch of questions.
+
+237
+00:13:52,660 --> 00:13:54,560
+[Sean Griffin（WellSky）] What is this about? Why do you need this?
+
+238
+00:13:55,000 --> 00:13:58,280
+[Sean Griffin（WellSky）] Oh, you didn't go down the right path here. You need to redo it.
+
+239
+00:13:58,300 --> 00:14:00,740
+[Sean Griffin（WellSky）] It just creates a lot of friction that you can avoid up front.
+
+240
+00:14:01,400 --> 00:14:07,800
+[Sean Griffin（WellSky）] um, to have better success. And, um, yeah, more likely get your contribution accepted
+
+241
+00:14:07,800 --> 00:14:11,720
+[Sean Griffin（WellSky）] because if the friction is too high, your PR just made us sit there and never be accepted
+
+242
+00:14:11,720 --> 00:14:12,120
+[Sean Griffin（WellSky）] at all.
+
+243
+00:14:16,600 --> 00:14:21,120
+[Sean Griffin（WellSky）] I don't number six is don't think AI lessons, the benefits of InnerSource.
+
+244
+00:14:21,640 --> 00:14:27,340
+[Sean Griffin（WellSky）] Um, I've seen this unfortunately quite a few times of people thinking, well, AI
+
+245
+00:14:27,340 --> 00:14:31,900
+[Sean Griffin（WellSky）] makes things cheaper, so therefore, uh, InnerSource isn't as important.
+
+246
+00:14:32,060 --> 00:14:37,100
+[Sean Griffin（WellSky）] Reuse isn't as important, uh, the whole SAS is dead thing that was a few months
+
+247
+00:14:37,100 --> 00:14:39,680
+[Sean Griffin（WellSky）] ago, um, you know, thinking we don't.
+
+248
+00:14:39,900 --> 00:14:41,400
+[Sean Griffin（WellSky）] need to pay for SaaS products,
+
+249
+00:14:41,700 --> 00:14:43,440
+[Sean Griffin（WellSky）] because we can just rebuild them ourselves.
+
+250
+00:14:44,660 --> 00:14:46,280
+[Sean Griffin（WellSky）] And I guess what I would say to that is,
+
+251
+00:14:46,280 --> 00:14:47,660
+[Sean Griffin（WellSky）] cheaper doesn't mean cheap.
+
+252
+00:14:48,300 --> 00:14:51,860
+[Sean Griffin（WellSky）] I can generate software cheaply,
+
+253
+00:14:51,900 --> 00:14:54,760
+[Sean Griffin（WellSky）] or more cheaply, generate the code,
+
+254
+00:14:55,680 --> 00:14:57,860
+[Sean Griffin（WellSky）] but AI doesn't make development cheap
+
+255
+00:14:57,860 --> 00:14:59,600
+[Sean Griffin（WellSky）] if it's done right, right?
+
+256
+00:14:59,680 --> 00:15:02,440
+[Sean Griffin（WellSky）] You still need to have somebody review it,
+
+257
+00:15:02,680 --> 00:15:04,380
+[Sean Griffin（WellSky）] understand it, maintain it.
+
+258
+00:15:04,900 --> 00:15:12,260
+[Sean Griffin（WellSky）] um, polish it and fix defects in a way that's done once and not have to be repeated.
+
+259
+00:15:12,280 --> 00:15:18,940
+[Sean Griffin（WellSky）] And so I think this notion that AI just says, well, reuse is, is not as important,
+
+260
+00:15:18,940 --> 00:15:23,700
+[Sean Griffin（WellSky）] um, because AI can just copy and paste the code in multiple places.
+
+261
+00:15:24,200 --> 00:15:25,860
+[Sean Griffin（WellSky）] Um, it's not really the right.
+
+262
+00:15:26,300 --> 00:15:27,880
+[Sean Griffin（WellSky）] is not thinking about it in the right way.
+
+263
+00:15:27,940 --> 00:15:29,820
+[Sean Griffin（WellSky）] And the engineering practices that we've built up
+
+264
+00:15:29,820 --> 00:15:34,460
+[Sean Griffin（WellSky）] before AI still apply just, even just as much
+
+265
+00:15:34,460 --> 00:15:36,160
+[Sean Griffin（WellSky）] when you have AI in the picture.
+
+266
+00:15:39,300 --> 00:15:41,820
+[Sean Griffin（WellSky）] And really a couple of examples of this is, you know,
+
+267
+00:15:41,920 --> 00:15:43,640
+[Sean Griffin（WellSky）] any hardened component that exists
+
+268
+00:15:43,640 --> 00:15:45,640
+[Sean Griffin（WellSky）] is better than one that doesn't, right?
+
+269
+00:15:46,120 --> 00:15:49,040
+[Sean Griffin（WellSky）] An idea sounds great, and then you start implementing it.
+
+270
+00:15:49,040 --> 00:15:50,700
+[Sean Griffin（WellSky）] You find out that, oh, well,
+
+271
+00:15:51,100 --> 00:15:57,240
+[Sean Griffin（WellSky）] know, there's this long tail of the remaining 20% of creating polished documentation and
+
+272
+00:15:57,240 --> 00:16:01,260
+[Sean Griffin（WellSky）] fixing all the defects that might be there and the maintenance that goes with the long-term
+
+273
+00:16:01,260 --> 00:16:05,820
+[Sean Griffin（WellSky）] ownership of a project. And if you already have something that's already done all that stuff and
+
+274
+00:16:05,820 --> 00:16:11,560
+[Sean Griffin（WellSky）] already done all that work and already has a community built around it, that's going to win
+
+275
+00:16:11,980 --> 00:16:12,580
+[Sean Griffin（WellSky）] every time.
+
+276
+00:16:13,700 --> 00:16:16,420
+[Sean Griffin（WellSky）] Additionally, you know, a defect in one shared component,
+
+277
+00:16:16,560 --> 00:16:18,520
+[Sean Griffin（WellSky）] you fix it in one place, everybody's using that,
+
+278
+00:16:18,620 --> 00:16:20,360
+[Sean Griffin（WellSky）] you know that you can be confident
+
+279
+00:16:20,360 --> 00:16:21,780
+[Sean Griffin（WellSky）] that that defect is resolved.
+
+280
+00:16:22,440 --> 00:16:25,360
+[Sean Griffin（WellSky）] If you have 10 implementations of this thing
+
+281
+00:16:25,360 --> 00:16:27,220
+[Sean Griffin（WellSky）] and you fix the defect in one,
+
+282
+00:16:27,340 --> 00:16:29,740
+[Sean Griffin（WellSky）] how do you know that defect didn't exist in the other nine?
+
+283
+00:16:31,620 --> 00:16:34,840
+[Sean Griffin（WellSky）] So again, reuse is still very important here.
+
+284
+00:16:37,500 --> 00:16:40,960
+[Sean Griffin（WellSky）] And I would actually argue that AI increases the benefits of InnerSource.
+
+285
+00:16:42,480 --> 00:16:46,700
+[Sean Griffin（WellSky）] One of the kind of stumbling blocks, I would say, for InnerSource is not being able to
+
+286
+00:16:46,700 --> 00:16:50,600
+[Sean Griffin（WellSky）] understand the code base that you want to contribute to. And AI can really help with this,
+
+287
+00:16:50,640 --> 00:16:55,300
+[Sean Griffin（WellSky）] right? You can point it in unfamiliar code base and ask you questions and have it explain to you
+
+288
+00:16:55,300 --> 00:16:56,780
+[Sean Griffin（WellSky）] the structure and the architecture.
+
+289
+00:16:57,500 --> 00:16:59,560
+[Sean Griffin（WellSky）] and why things were done a certain way,
+
+290
+00:16:59,760 --> 00:17:02,760
+[Sean Griffin（WellSky）] or if there's pieces of code you don't really can't read,
+
+291
+00:17:03,940 --> 00:17:07,740
+[Sean Griffin（WellSky）] then you can help use AI to help understand that.
+
+292
+00:17:07,780 --> 00:17:09,580
+[Sean Griffin（WellSky）] So that's a great way to go.
+
+293
+00:17:09,640 --> 00:17:11,580
+[Sean Griffin（WellSky）] And then also AI can help create
+
+294
+00:17:11,580 --> 00:17:13,140
+[Sean Griffin（WellSky）] project documentation for you.
+
+295
+00:17:13,460 --> 00:17:14,660
+[Sean Griffin（WellSky）] We talked about earlier about
+
+296
+00:17:14,660 --> 00:17:16,500
+[Sean Griffin（WellSky）] how important documentation was.
+
+297
+00:17:17,320 --> 00:17:19,460
+[Sean Griffin（WellSky）] AI makes creating that documentation a lot easier.
+
+298
+00:17:21,400 --> 00:17:31,160
+[Sean Griffin（WellSky）] And then the final one is don't contribute to slop, you know, nobody wants to be that person that's just contributing a bunch of slop PRs to another team and putting the burden on that team.
+
+299
+00:17:31,740 --> 00:17:37,740
+[Sean Griffin（WellSky）] AI makes it easier to contribute, but don't use as an excuse to not understand the code, read the code you're contributing.
+
+300
+00:17:38,260 --> 00:17:43,240
+[Sean Griffin（WellSky）] And again, be the nice person to the team or the project that you're contributing to.
+
+301
+00:17:45,600 --> 00:17:52,460
+[Sean Griffin（WellSky）] So with that, just to recap briefly everything that we talked about. So don't use InnerSource without executive support. Get that cultural buy-in.
+
+302
+00:17:53,360 --> 00:17:59,540
+[Sean Griffin（WellSky）] Don't pick the wrong type of project. Start small. Pick something easily reusable that has well-defined scope.
+
+303
+00:18:00,520 --> 00:18:06,440
+[Sean Griffin（WellSky）] Don't think InnerSource means shared ownership. You still want that accountability and somebody who's going to do the maintenance for that project.
+
+304
+00:18:07,600 --> 00:18:09,360
+[Sean Griffin（WellSky）] Don't ignore, contribute your documentation
+
+305
+00:18:09,360 --> 00:18:11,160
+[Sean Griffin（WellSky）] so that people know how to contribute to it,
+
+306
+00:18:11,240 --> 00:18:12,360
+[Sean Griffin（WellSky）] know what's expected of them.
+
+307
+00:18:13,500 --> 00:18:15,440
+[Sean Griffin（WellSky）] Don't contribute PRs before discussion.
+
+308
+00:18:15,520 --> 00:18:17,220
+[Sean Griffin（WellSky）] Make sure you get that alignment ahead of time
+
+309
+00:18:17,220 --> 00:18:18,360
+[Sean Griffin（WellSky）] to save everyone time.
+
+310
+00:18:19,340 --> 00:18:21,580
+[Sean Griffin（WellSky）] Don't think AI lessens the benefits of InnerSource.
+
+311
+00:18:21,620 --> 00:18:23,580
+[Sean Griffin（WellSky）] It actually increases them.
+
+312
+00:18:24,480 --> 00:18:25,980
+[Sean Griffin（WellSky）] And again, don't contribute slops.
+

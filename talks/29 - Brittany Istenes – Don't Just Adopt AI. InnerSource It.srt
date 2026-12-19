@@ -1,0 +1,1588 @@
+1
+00:00:05,100 --> 00:00:06,860
+[Brittany Istenes] So, hi everybody, Brittany Istenes here.
+
+2
+00:00:07,320 --> 00:00:08,220
+[Brittany Istenes] Today we're going to talk about
+
+3
+00:00:08,220 --> 00:00:10,600
+[Brittany Istenes] don't just adopt AI, InnerSource it.
+
+4
+00:00:11,100 --> 00:00:13,440
+[Brittany Istenes] You know, we talk about AI as a technology rollout,
+
+5
+00:00:13,580 --> 00:00:15,260
+[Brittany Istenes] how many licenses do we provision,
+
+6
+00:00:15,420 --> 00:00:16,860
+[Brittany Istenes] how many people are active.
+
+7
+00:00:17,300 --> 00:00:20,120
+[Brittany Istenes] Those numbers matter, but they kind of really miss
+
+8
+00:00:20,120 --> 00:00:22,440
+[Brittany Istenes] what happens after somebody starts using the tool.
+
+9
+00:00:22,880 --> 00:00:25,740
+[Brittany Istenes] So at a large US-based financial services firm,
+
+10
+00:00:26,060 --> 00:00:27,440
+[Brittany Istenes] I was able to be a part of a group
+
+11
+00:00:27,440 --> 00:00:29,340
+[Brittany Istenes] that rolled out GitHub Copilot.
+
+12
+00:00:29,760 --> 00:00:31,620
+[Brittany Istenes] And by the time I was done with it,
+
+13
+00:00:32,280 --> 00:00:34,920
+[Brittany Istenes] it was a 94% adoption rate.
+
+14
+00:00:35,400 --> 00:00:38,200
+[Brittany Istenes] and then agent mode was new, and then all of a sudden,
+
+15
+00:00:38,860 --> 00:00:41,540
+[Brittany Istenes] agent mode struck up to 78% adopted.
+
+16
+00:00:42,340 --> 00:00:43,900
+[Brittany Istenes] So those are significant signals,
+
+17
+00:00:44,160 --> 00:00:45,460
+[Brittany Istenes] especially at enterprise scale.
+
+18
+00:00:45,740 --> 00:00:48,240
+[Brittany Istenes] But what really excited me was not just simply
+
+19
+00:00:48,240 --> 00:00:51,380
+[Brittany Istenes] the people trying AI, but what they could build together
+
+20
+00:00:51,380 --> 00:00:54,160
+[Brittany Istenes] once experimentation became visible and shared.
+
+21
+00:00:54,580 --> 00:00:57,280
+[Brittany Istenes] And I wanna ask you all to carry one question
+
+22
+00:00:57,280 --> 00:00:58,120
+[Brittany Istenes] throughout this session.
+
+23
+00:00:58,700 --> 00:01:00,900
+[Brittany Istenes] When a developer learns something useful today,
+
+24
+00:01:01,320 --> 00:01:03,720
+[Brittany Istenes] how does the next developer benefit from that tomorrow?
+
+25
+00:01:04,160 --> 00:01:05,940
+[Brittany Istenes] And that's really where InnerSource
+
+26
+00:01:05,940 --> 00:01:07,840
+[Brittany Istenes] is gonna be changing the AI strategy.
+
+27
+00:01:08,600 --> 00:01:11,060
+[Brittany Istenes] So I'm just gonna talk a little bit about me, right?
+
+28
+00:01:11,160 --> 00:01:13,540
+[Brittany Istenes] So for some of those know, I'm Brittany Istenes.
+
+29
+00:01:13,800 --> 00:01:15,960
+[Brittany Istenes] I'm currently an independent community architect
+
+30
+00:01:15,960 --> 00:01:17,780
+[Brittany Istenes] doing some freelance work with some startups.
+
+31
+00:01:18,240 --> 00:01:18,980
+[Brittany Istenes] It's pretty cool.
+
+32
+00:01:19,380 --> 00:01:20,840
+[Brittany Istenes] I focus a lot in.
+
+33
+00:01:21,000 --> 00:01:23,280
+[Brittany Istenes] Open Source, InnerSource, AI Adoption.
+
+34
+00:01:23,600 --> 00:01:25,880
+[Brittany Istenes] I am a finn-esque SIG co-chair,
+
+35
+00:01:25,980 --> 00:01:27,040
+[Brittany Istenes] the Open Source Readiness Group
+
+36
+00:01:27,040 --> 00:01:30,940
+[Brittany Istenes] that was just the panel before Dierbe's talk to-do group.
+
+37
+00:01:31,120 --> 00:01:33,540
+[Brittany Istenes] Talk Openly Developed, Openly Steering Committee member.
+
+38
+00:01:33,900 --> 00:01:35,820
+[Brittany Istenes] And I have the great honor
+
+39
+00:01:35,820 --> 00:01:37,980
+[Brittany Istenes] of being an InnerSource Commons member
+
+40
+00:01:37,980 --> 00:01:40,360
+[Brittany Istenes] because I'm just so passionate about InnerSource Commons.
+
+41
+00:01:40,720 --> 00:01:41,940
+[Brittany Istenes] And you can see a little bit about myself,
+
+42
+00:01:42,100 --> 00:01:43,980
+[Brittany Istenes] I like pinball, I like plants, I like metal music,
+
+43
+00:01:44,100 --> 00:01:45,980
+[Brittany Istenes] I like my animals, you know, so that's.
+
+44
+00:01:46,000 --> 00:01:47,000
+[Brittany Istenes] See a little bit about me.
+
+45
+00:01:47,600 --> 00:01:50,240
+[Brittany Istenes] not just a human there.
+
+46
+00:01:50,740 --> 00:01:52,600
+[Brittany Istenes] And so where we're gonna head today,
+
+47
+00:01:53,440 --> 00:01:55,340
+[Brittany Istenes] we'll start with the flashy adoption number,
+
+48
+00:01:55,460 --> 00:01:57,700
+[Brittany Istenes] but the bigger story is how we stop treating AI
+
+49
+00:01:57,700 --> 00:01:58,920
+[Brittany Istenes] like a solo activity.
+
+50
+00:01:59,260 --> 00:02:01,140
+[Brittany Istenes] And that's something that is very concerning to me
+
+51
+00:02:01,140 --> 00:02:04,020
+[Brittany Istenes] just as a human being, I get nervous about how
+
+52
+00:02:04,700 --> 00:02:07,280
+[Brittany Istenes] when we're working within particular like AI spaces
+
+53
+00:02:07,280 --> 00:02:09,400
+[Brittany Istenes] that we kind of close off around each other
+
+54
+00:02:09,400 --> 00:02:11,500
+[Brittany Istenes] and we just kind of just focus heads down
+
+55
+00:02:11,500 --> 00:02:12,580
+[Brittany Istenes] on what we have in front of us,
+
+56
+00:02:12,720 --> 00:02:13,920
+[Brittany Istenes] our bots or agents or whatever.
+
+57
+00:02:14,360 --> 00:02:16,500
+[Brittany Istenes] You know, I kind of want to kind of
+
+58
+00:02:16,500 --> 00:02:18,420
+[Brittany Istenes] hopefully break that solo activity.
+
+59
+00:02:18,900 --> 00:02:20,420
+[Brittany Istenes] We're going to look at also InnerSource
+
+60
+00:02:20,420 --> 00:02:22,820
+[Brittany Istenes] as an operating model and the community practices
+
+61
+00:02:22,820 --> 00:02:24,120
+[Brittany Istenes] that really make sharing normal.
+
+62
+00:02:24,500 --> 00:02:26,040
+[Brittany Istenes] the shared assets and guardrails
+
+63
+00:02:26,040 --> 00:02:27,720
+[Brittany Istenes] that really keep patterns useful
+
+64
+00:02:27,720 --> 00:02:29,180
+[Brittany Istenes] and the metrics and the first steps
+
+65
+00:02:29,180 --> 00:02:31,160
+[Brittany Istenes] that you can actually take in your organization.
+
+66
+00:02:31,760 --> 00:02:34,380
+[Brittany Istenes] Now, one thing that I really want you to know as well
+
+67
+00:02:34,380 --> 00:02:36,520
+[Brittany Istenes] is anything that you learn here today,
+
+68
+00:02:37,040 --> 00:02:38,740
+[Brittany Istenes] feel free to use any of the names
+
+69
+00:02:38,740 --> 00:02:40,260
+[Brittany Istenes] of any of my forums that I created.
+
+70
+00:02:40,400 --> 00:02:41,700
+[Brittany Istenes] Feel free to use anything you want.
+
+71
+00:02:41,920 --> 00:02:44,040
+[Brittany Istenes] Attribution is always nice, but like I said,
+
+72
+00:02:44,080 --> 00:02:45,760
+[Brittany Istenes] I'm an open and inner sorceress.
+
+73
+00:02:45,760 --> 00:02:47,240
+[Brittany Istenes] Take it, I don't mind.
+
+74
+00:02:47,600 --> 00:02:48,920
+[Brittany Istenes] All right, very cool.
+
+75
+00:02:49,400 --> 00:02:52,820
+[Brittany Istenes] So yeah, big flashy number, 94% adoption, right?
+
+76
+00:02:52,840 --> 00:02:56,640
+[Brittany Istenes] This is the headline, but it's not the whole story, right?
+
+77
+00:02:56,900 --> 00:02:59,300
+[Brittany Istenes] It's a reported internal GitHub Copilot adoption
+
+78
+00:02:59,300 --> 00:03:01,580
+[Brittany Istenes] at this large scale financial services firm.
+
+79
+00:03:01,840 --> 00:03:04,500
+[Brittany Istenes] And for those that tuned into the FinTech panel
+
+80
+00:03:04,500 --> 00:03:05,660
+[Brittany Istenes] that was just a little while ago,
+
+81
+00:03:05,760 --> 00:03:08,380
+[Brittany Istenes] you can see that there's a lot of governance,
+
+82
+00:03:08,580 --> 00:03:10,000
+[Brittany Istenes] there's a lot policies, there's a lot
+
+83
+00:03:10,000 --> 00:03:11,920
+[Brittany Istenes] of guardrails that go into all of that.
+
+84
+00:03:13,300 --> 00:03:16,300
+[Brittany Istenes] People want to use it as like the executive flashy number,
+
+85
+00:03:16,580 --> 00:03:20,220
+[Brittany Istenes] and I can understand why, but adoption measures use.
+
+86
+00:03:20,480 --> 00:03:22,700
+[Brittany Istenes] It doesn't tell me whether a developer feels safe
+
+87
+00:03:22,700 --> 00:03:24,360
+[Brittany Istenes] in showing imperfect results.
+
+88
+00:03:24,700 --> 00:03:27,340
+[Brittany Istenes] It doesn't tell me whether or not the team avoids a problem
+
+89
+00:03:27,340 --> 00:03:29,120
+[Brittany Istenes] that the first team already solved
+
+90
+00:03:29,120 --> 00:03:32,020
+[Brittany Istenes] or whether the organization has actually gained reusability
+
+91
+00:03:32,020 --> 00:03:33,420
+[Brittany Istenes] and reusable capabilities.
+
+92
+00:03:34,080 --> 00:03:36,280
+[Brittany Istenes] By the time people were using Copilot regularly,
+
+93
+00:03:36,460 --> 00:03:39,500
+[Brittany Istenes] I became more interested in a different set of questions.
+
+94
+00:03:40,360 --> 00:03:41,980
+[Brittany Istenes] Which examples were people trusting?
+
+95
+00:03:42,520 --> 00:03:43,860
+[Brittany Istenes] Who was actually doing the teaching?
+
+96
+00:03:44,360 --> 00:03:47,520
+[Brittany Istenes] Could the next team discover a pattern without?
+
+97
+00:03:47,900 --> 00:03:49,660
+[Brittany Istenes] contacting the original author?
+
+98
+00:03:50,100 --> 00:03:51,640
+[Brittany Istenes] Could they contribute an improvement?
+
+99
+00:03:52,240 --> 00:03:54,860
+[Brittany Istenes] You know, a high adoption number is the opening chapter,
+
+100
+00:03:55,240 --> 00:03:56,360
+[Brittany Istenes] but it's not the ending.
+
+101
+00:03:56,600 --> 00:03:59,000
+[Brittany Istenes] We had enormous amount of learning that was happening,
+
+102
+00:03:59,800 --> 00:04:02,080
+[Brittany Istenes] but too much of it could have stayed inside
+
+103
+00:04:02,080 --> 00:04:03,180
+[Brittany Istenes] with the internal teams.
+
+104
+00:04:03,320 --> 00:04:05,120
+[Brittany Istenes] So what do we do to really change that?
+
+105
+00:04:06,420 --> 00:04:10,520
+[Brittany Istenes] So, you know, the hitting cost of starting over, right?
+
+106
+00:04:10,560 --> 00:04:11,700
+[Brittany Istenes] That's so important.
+
+107
+00:04:12,800 --> 00:04:15,300
+[Brittany Istenes] You know, we have this huge duplication problem.
+
+108
+00:04:15,880 --> 00:04:18,920
+[Brittany Istenes] You know, imagine just two capable engineering teams.
+
+109
+00:04:18,980 --> 00:04:20,840
+[Brittany Istenes] Team A has worked on how to get an agent
+
+110
+00:04:20,840 --> 00:04:23,520
+[Brittany Istenes] to scaffold meaningful tests for a risky piece of code.
+
+111
+00:04:23,860 --> 00:04:25,620
+[Brittany Istenes] They figured out the right context to provide,
+
+112
+00:04:25,720 --> 00:04:28,020
+[Brittany Istenes] what the agent got wrong and how to review the results.
+
+113
+00:04:28,360 --> 00:04:30,020
+[Brittany Istenes] And it turns out that that's excellent work.
+
+114
+00:04:30,440 --> 00:04:31,900
+[Brittany Istenes] Now all of a sudden you have team B
+
+115
+00:04:31,900 --> 00:04:34,180
+[Brittany Istenes] is facing the exact same problem a week later.
+
+116
+00:04:34,800 --> 00:04:36,620
+[Brittany Istenes] Unless they know somebody in team A,
+
+117
+00:04:36,720 --> 00:04:38,900
+[Brittany Istenes] the story starts all over again.
+
+118
+00:04:39,040 --> 00:04:41,680
+[Brittany Istenes] New props, new false starts, new review questions.
+
+119
+00:04:42,140 --> 00:04:44,500
+[Brittany Istenes] And there may be dozens of versions of the same discovery
+
+120
+00:04:44,500 --> 00:04:47,380
+[Brittany Istenes] with no clear place to improve with the best one.
+
+121
+00:04:48,100 --> 00:04:50,280
+[Brittany Istenes] And it's not that people are unwilling to share.
+
+122
+00:04:50,500 --> 00:04:52,280
+[Brittany Istenes] You know, we do have some friction that happens
+
+123
+00:04:52,280 --> 00:04:54,160
+[Brittany Istenes] with inside organizations and, you know,
+
+124
+00:04:54,200 --> 00:04:56,240
+[Brittany Istenes] it's hopefully, you know, they break down those walls,
+
+125
+00:04:56,760 --> 00:05:00,340
+[Brittany Istenes] but they didn't always have a contributing path,
+
+126
+00:05:00,480 --> 00:05:02,220
+[Brittany Istenes] a discoverable home for the work
+
+127
+00:05:02,220 --> 00:05:04,200
+[Brittany Istenes] or a maintainer willing to take feedback.
+
+128
+00:05:04,860 --> 00:05:06,340
+[Brittany Istenes] And our challenge was to turn learning
+
+129
+00:05:06,340 --> 00:05:09,080
+[Brittany Istenes] from a private advantage into a shared starting point.
+
+130
+00:05:09,200 --> 00:05:12,780
+[Brittany Istenes] And that is a fundamental InnerSource problem.
+
+131
+00:05:13,200 --> 00:05:16,320
+[Brittany Istenes] So what happens when we apply the InnerSource model
+
+132
+00:05:16,320 --> 00:05:19,660
+[Brittany Istenes] to how developers are using AI, right?
+
+133
+00:05:20,020 --> 00:05:21,900
+[Brittany Istenes] So we have this InnerSource equation.
+
+134
+00:05:22,780 --> 00:05:25,420
+[Brittany Istenes] AI adoption is individual activation.
+
+135
+00:05:25,660 --> 00:05:28,960
+[Brittany Istenes] People start using a tool, they find ways it can help,
+
+136
+00:05:28,980 --> 00:05:31,660
+[Brittany Istenes] and they develop their own judgment, and we do want that.
+
+137
+00:05:32,260 --> 00:05:33,980
+[Brittany Istenes] InnerSource gives those isolated discoveries
+
+138
+00:05:33,980 --> 00:05:35,260
+[Brittany Istenes] a system to travel through.
+
+139
+00:05:35,700 --> 00:05:37,320
+[Brittany Istenes] It brings familiar open source practices
+
+140
+00:05:37,320 --> 00:05:39,980
+[Brittany Istenes] inside of the organization, visible work,
+
+141
+00:05:40,260 --> 00:05:42,480
+[Brittany Istenes] simple contribution paths, shared stewardship,
+
+142
+00:05:42,760 --> 00:05:45,840
+[Brittany Istenes] documentation, and maintainers who can accept improvements.
+
+143
+00:05:46,740 --> 00:05:48,780
+[Brittany Istenes] And while those practices meet AI adoption,
+
+144
+00:05:49,020 --> 00:05:51,580
+[Brittany Istenes] a prompt no longer has to be one person's trick.
+
+145
+00:05:52,300 --> 00:05:54,820
+[Brittany Istenes] A skill can encode steps and constraints.
+
+146
+00:05:55,060 --> 00:05:57,580
+[Brittany Istenes] A harness pattern can establish how agent-assisted work
+
+147
+00:05:57,580 --> 00:05:58,620
+[Brittany Istenes] is structured and reviewed.
+
+148
+00:05:59,020 --> 00:06:01,420
+[Brittany Istenes] Going back to one of our talks today from Ambari Roy
+
+149
+00:06:01,420 --> 00:06:03,660
+[Brittany Istenes] from eBay, right, really focusing in
+
+150
+00:06:03,660 --> 00:06:07,580
+[Brittany Istenes] on the trusted maintainer process of harnesses, you know?
+
+151
+00:06:07,680 --> 00:06:10,200
+[Brittany Istenes] And then other teams can use it, test it, and make it better.
+
+152
+00:06:10,700 --> 00:06:13,060
+[Brittany Istenes] The equation is not meant to be mathematics.
+
+153
+00:06:13,420 --> 00:06:15,560
+[Brittany Istenes] It's a way of describing compounding learning.
+
+154
+00:06:16,200 --> 00:06:18,160
+[Brittany Istenes] The more contributions flow back,
+
+155
+00:06:18,500 --> 00:06:21,040
+[Brittany Istenes] the better is the next person's starting point.
+
+156
+00:06:21,280 --> 00:06:23,460
+[Brittany Istenes] And that only works if the community
+
+157
+00:06:23,460 --> 00:06:26,120
+[Brittany Istenes] actually moves the knowledge.
+
+158
+00:06:28,100 --> 00:06:31,380
+[Brittany Istenes] So obviously community is the catalyst and was the catalyst.
+
+159
+00:06:31,580 --> 00:06:32,700
+[Brittany Istenes] We're all in this room together.
+
+160
+00:06:32,800 --> 00:06:34,880
+[Brittany Istenes] We are a community, right?
+
+161
+00:06:35,000 --> 00:06:36,720
+[Brittany Istenes] And also when you're seeing this too,
+
+162
+00:06:36,880 --> 00:06:39,900
+[Brittany Istenes] this is a lot of steps that we put into our forums
+
+163
+00:06:39,900 --> 00:06:40,680
+[Brittany Istenes] to ensure that.
+
+164
+00:06:40,900 --> 00:06:42,880
+[Brittany Istenes] not only were we getting adoption,
+
+165
+00:06:43,320 --> 00:06:45,560
+[Brittany Istenes] but we're getting meaningful use, right?
+
+166
+00:06:45,620 --> 00:06:46,920
+[Brittany Istenes] And it looks like a lot of events,
+
+167
+00:06:47,140 --> 00:06:50,020
+[Brittany Istenes] but every format has a job in the learning system.
+
+168
+00:06:50,440 --> 00:06:52,980
+[Brittany Istenes] We didn't create six channels just to look busy.
+
+169
+00:06:53,680 --> 00:06:56,680
+[Brittany Istenes] Office hours where people could really bring a huge blocker,
+
+170
+00:06:56,900 --> 00:06:58,480
+[Brittany Istenes] and they actually had a question
+
+171
+00:06:58,480 --> 00:07:01,080
+[Brittany Istenes] without pretending that they had everything figured out,
+
+172
+00:07:01,160 --> 00:07:01,380
+[Brittany Istenes] right?
+
+173
+00:07:02,000 --> 00:07:04,340
+[Brittany Istenes] you want to make sure that you feel trusted
+
+174
+00:07:04,340 --> 00:07:05,520
+[Brittany Istenes] and supported in the community
+
+175
+00:07:05,520 --> 00:07:08,100
+[Brittany Istenes] when you're trying something new, you know?
+
+176
+00:07:08,560 --> 00:07:10,500
+[Brittany Istenes] And then when you have other teams
+
+177
+00:07:10,500 --> 00:07:11,680
+[Brittany Istenes] that are just kind of showcasing like,
+
+178
+00:07:11,800 --> 00:07:13,800
+[Brittany Istenes] hey, this is new, I learned it, I understood it,
+
+179
+00:07:13,800 --> 00:07:14,800
+[Brittany Istenes] maybe I could share it.
+
+180
+00:07:15,040 --> 00:07:16,460
+[Brittany Istenes] We had GitHub Copilot in action.
+
+181
+00:07:16,820 --> 00:07:19,200
+[Brittany Istenes] This is where developers actually demonstrated
+
+182
+00:07:19,200 --> 00:07:20,640
+[Brittany Istenes] real work projects.
+
+183
+00:07:20,720 --> 00:07:22,720
+[Brittany Istenes] And this forum was a grassroots community forum
+
+184
+00:07:22,720 --> 00:07:25,900
+[Brittany Istenes] that was just based on curiosity and trust.
+
+185
+00:07:26,200 --> 00:07:30,340
+[Brittany Istenes] Remember, as we're going through all of these AI rollouts and technology rollouts,
+
+186
+00:07:30,380 --> 00:07:31,660
+[Brittany Istenes] a lot of this stuff is mandated.
+
+187
+00:07:32,160 --> 00:07:33,680
+[Brittany Istenes] You can't mandate curiosity.
+
+188
+00:07:33,900 --> 00:07:35,560
+[Brittany Istenes] You can't mandate trust.
+
+189
+00:07:35,960 --> 00:07:39,560
+[Brittany Istenes] You have to mandate that within your working and your peer-to-peer development.
+
+190
+00:07:40,160 --> 00:07:43,100
+[Brittany Istenes] And so GitHub Copilot in Action was where folks were showing real work.
+
+191
+00:07:43,440 --> 00:07:46,460
+[Brittany Istenes] They were showing all of the mess that they were going through.
+
+192
+00:07:46,460 --> 00:07:47,420
+[Brittany Istenes] They were showing like.
+
+193
+00:07:47,800 --> 00:07:49,400
+[Brittany Istenes] Well, I couldn't figure it out like this.
+
+194
+00:07:49,460 --> 00:07:51,680
+[Brittany Istenes] I had to go and do this and run this prompt
+
+195
+00:07:51,680 --> 00:07:53,260
+[Brittany Istenes] and then this prompt solved this problem.
+
+196
+00:07:53,560 --> 00:07:54,620
+[Brittany Istenes] And they actually showed it.
+
+197
+00:07:54,700 --> 00:07:55,560
+[Brittany Istenes] Remember in open source,
+
+198
+00:07:55,700 --> 00:07:57,220
+[Brittany Istenes] some folks don't like to show their commit history?
+
+199
+00:07:57,700 --> 00:07:59,040
+[Brittany Istenes] People were just like, just see it.
+
+200
+00:07:59,160 --> 00:08:00,500
+[Brittany Istenes] Just see this commit history.
+
+201
+00:08:01,160 --> 00:08:02,280
+[Brittany Istenes] And Flash Edition really,
+
+202
+00:08:02,300 --> 00:08:04,800
+[Brittany Istenes] it lowered the effort needed to share this useful trick.
+
+203
+00:08:04,880 --> 00:08:07,080
+[Brittany Istenes] People could just show up, see this prompt,
+
+204
+00:08:07,160 --> 00:08:08,020
+[Brittany Istenes] see what the prompt does,
+
+205
+00:08:08,100 --> 00:08:09,520
+[Brittany Istenes] and they just left and went on their way.
+
+206
+00:08:10,100 --> 00:08:12,020
+[Brittany Istenes] And then Dev Jam was something
+
+207
+00:08:12,020 --> 00:08:13,840
+[Brittany Istenes] where it was an enterprise level.
+
+208
+00:08:14,620 --> 00:08:15,780
+[Brittany Istenes] Folks are now all of a sudden
+
+209
+00:08:15,780 --> 00:08:17,800
+[Brittany Istenes] taking these office hours blockers,
+
+210
+00:08:18,080 --> 00:08:19,220
+[Brittany Istenes] leveraging Copilot and action,
+
+211
+00:08:19,440 --> 00:08:20,520
+[Brittany Istenes] leveraging the flash editions,
+
+212
+00:08:20,760 --> 00:08:22,000
+[Brittany Istenes] and all of a sudden now they're creating
+
+213
+00:08:22,000 --> 00:08:23,360
+[Brittany Istenes] these enterprise level.
+
+214
+00:08:23,800 --> 00:08:28,580
+[Brittany Istenes] solutions that other folks can benefit from, and that got showcased out to everyone that wanted to
+
+215
+00:08:28,580 --> 00:08:33,240
+[Brittany Istenes] tune in. Each one of these forums, particularly GitHub Copilot in Action, we never had less than
+
+216
+00:08:33,240 --> 00:08:37,760
+[Brittany Istenes] 600 people show up for a virtual session. Pretty cool. Dev Jam, you know, that could have got
+
+217
+00:08:37,760 --> 00:08:42,740
+[Brittany Istenes] higher, so that was really neat. And then what you're building in this beautiful space is now
+
+218
+00:08:42,740 --> 00:08:46,180
+[Brittany Istenes] you have champions. Champions are coming out of the woodwork and they're like, wow, you know,
+
+219
+00:08:46,200 --> 00:08:48,780
+[Brittany Istenes] I'm doing this. I could share more. And the whole
+
+220
+00:08:48,800 --> 00:08:49,960
+[Brittany Istenes] cycle repeats itself.
+
+221
+00:08:50,700 --> 00:08:52,720
+[Brittany Istenes] And then the learning just keeps multiplying.
+
+222
+00:08:53,560 --> 00:08:55,860
+[Brittany Istenes] And then also the SIGs and the special interest groups
+
+223
+00:08:55,860 --> 00:08:57,520
+[Brittany Istenes] that got organically spun up
+
+224
+00:08:57,520 --> 00:09:00,940
+[Brittany Istenes] were the places where folks could go and trust their peers.
+
+225
+00:09:01,940 --> 00:09:04,160
+[Brittany Istenes] And then all of a sudden, now you have InnerSource.
+
+226
+00:09:04,440 --> 00:09:05,980
+[Brittany Istenes] InnerSource is a place where examples
+
+227
+00:09:05,980 --> 00:09:07,540
+[Brittany Istenes] could live beyond a meeting.
+
+228
+00:09:08,200 --> 00:09:10,920
+[Brittany Istenes] Someone could discover the work in a new context
+
+229
+00:09:10,920 --> 00:09:12,600
+[Brittany Istenes] and contribute improvements back.
+
+230
+00:09:13,200 --> 00:09:16,060
+[Brittany Istenes] Storytelling mattered and we celebrated contributors,
+
+231
+00:09:16,500 --> 00:09:17,940
+[Brittany Istenes] we made the examples visible,
+
+232
+00:09:18,020 --> 00:09:21,520
+[Brittany Istenes] and we asked speakers to show what failed and what worked.
+
+233
+00:09:22,080 --> 00:09:24,840
+[Brittany Istenes] And the community made the next contribution seem possible.
+
+234
+00:09:25,740 --> 00:09:27,960
+[Brittany Istenes] A forum was valuable when a real question
+
+235
+00:09:27,960 --> 00:09:29,760
+[Brittany Istenes] or a working pattern was answered
+
+236
+00:09:29,760 --> 00:09:32,060
+[Brittany Istenes] and gave somebody a place to go next.
+
+237
+00:09:32,480 --> 00:09:34,600
+[Brittany Istenes] It wasn't attendance for attendance sake.
+
+238
+00:09:35,020 --> 00:09:37,380
+[Brittany Istenes] And then once people could find out from one another...
+
+239
+00:09:37,600 --> 00:09:39,560
+[Brittany Istenes] We needed a repeatable learning loop.
+
+240
+00:09:41,780 --> 00:09:44,340
+[Brittany Istenes] And so now all of a sudden, we have this wild InnerSource flywheel.
+
+241
+00:09:44,520 --> 00:09:47,120
+[Brittany Istenes] And the sequence really matters, right?
+
+242
+00:09:47,460 --> 00:09:49,880
+[Brittany Istenes] Trust makes it easier for folks to try.
+
+243
+00:09:50,440 --> 00:09:53,260
+[Brittany Istenes] And a real developer showing them something,
+
+244
+00:09:53,540 --> 00:09:56,660
+[Brittany Istenes] showing them the work that another team gives something to reuse.
+
+245
+00:09:56,900 --> 00:09:59,340
+[Brittany Istenes] Reuse creates a reason to teach, and teaching
+
+246
+00:09:59,340 --> 00:10:01,180
+[Brittany Istenes] brings the feedback that improves the asset.
+
+247
+00:10:01,800 --> 00:10:03,060
+[Brittany Istenes] Then the loop starts again.
+
+248
+00:10:04,300 --> 00:10:06,020
+[Brittany Istenes] All of a sudden, this is why I care so much
+
+249
+00:10:06,020 --> 00:10:08,280
+[Brittany Istenes] about this return path, because now we're improving.
+
+250
+00:10:08,560 --> 00:10:10,920
+[Brittany Istenes] And so now all of a sudden, we're at the top of the wheel.
+
+251
+00:10:11,460 --> 00:10:13,640
+[Brittany Istenes] Ooh, I pushed a little quick there.
+
+252
+00:10:14,040 --> 00:10:16,020
+[Brittany Istenes] So we're at the of the wheel here and we're improving.
+
+253
+00:10:16,120 --> 00:10:17,900
+[Brittany Istenes] And this is where the cycle continues.
+
+254
+00:10:18,300 --> 00:10:20,620
+[Brittany Istenes] If the demo disappears when the session ends,
+
+255
+00:10:20,820 --> 00:10:21,860
+[Brittany Istenes] we've lost much of the benefit.
+
+256
+00:10:22,060 --> 00:10:24,040
+[Brittany Istenes] If people can reuse, review, and improve the work,
+
+257
+00:10:24,180 --> 00:10:27,120
+[Brittany Istenes] now the organization is learning, not just the individual.
+
+258
+00:10:27,620 --> 00:10:29,080
+[Brittany Istenes] And the loop helps the community grow
+
+259
+00:10:29,080 --> 00:10:31,880
+[Brittany Istenes] without making a central program team
+
+260
+00:10:31,880 --> 00:10:34,160
+[Brittany Istenes] the answer to every question.
+
+261
+00:10:34,420 --> 00:10:36,320
+[Brittany Istenes] Because if you only have one team running,
+
+262
+00:10:36,920 --> 00:10:38,720
+[Brittany Istenes] then you're gonna create multiple bottlenecks.
+
+263
+00:10:38,780 --> 00:10:40,900
+[Brittany Istenes] So now you're sharing all this knowledge.
+
+264
+00:10:41,200 --> 00:10:43,440
+[Brittany Istenes] where folks are continuously being engaged.
+
+265
+00:10:43,960 --> 00:10:45,840
+[Brittany Istenes] And that's super important.
+
+266
+00:10:47,480 --> 00:10:48,940
+[Brittany Istenes] Now we have that flywheel
+
+267
+00:10:48,940 --> 00:10:50,420
+[Brittany Istenes] and we're gonna talk about reuse.
+
+268
+00:10:51,920 --> 00:10:53,820
+[Brittany Istenes] From prompts to skills to harnesses,
+
+269
+00:10:53,940 --> 00:10:56,140
+[Brittany Istenes] this is where the community created something lasting.
+
+270
+00:10:56,580 --> 00:11:00,020
+[Brittany Istenes] More than 100, 100 individual contributors
+
+271
+00:11:00,020 --> 00:11:01,100
+[Brittany Istenes] were involved in sharing
+
+272
+00:11:01,100 --> 00:11:03,440
+[Brittany Istenes] and improving reusable knowledge assets.
+
+273
+00:11:04,200 --> 00:11:05,540
+[Brittany Istenes] That's a big number, you know,
+
+274
+00:11:05,680 --> 00:11:08,460
+[Brittany Istenes] in InnerSource to get a hundred individual contributors
+
+275
+00:11:08,460 --> 00:11:10,360
+[Brittany Istenes] in three different projects,
+
+276
+00:11:10,800 --> 00:11:13,740
+[Brittany Istenes] actively contributing back meaningful work was huge.
+
+277
+00:11:14,600 --> 00:11:16,880
+[Brittany Istenes] You know, building and improving these knowledge assets,
+
+278
+00:11:17,020 --> 00:11:19,100
+[Brittany Istenes] the prompts all of a sudden were just a starting point.
+
+279
+00:11:19,240 --> 00:11:21,300
+[Brittany Istenes] You think about your AI maturity levels, right?
+
+280
+00:11:21,360 --> 00:11:22,800
+[Brittany Istenes] All of a sudden, prompts are accessible.
+
+281
+00:11:23,220 --> 00:11:26,080
+[Brittany Istenes] Instead of everybody inventing their own approach,
+
+282
+00:11:26,600 --> 00:11:29,720
+[Brittany Istenes] for solving the same problem and finding something from scratch,
+
+283
+00:11:29,880 --> 00:11:32,040
+[Brittany Istenes] we had findable examples for common tasks.
+
+284
+00:11:32,480 --> 00:11:35,280
+[Brittany Istenes] But we learned the reusable asset needed more than just words in a prompt,
+
+285
+00:11:35,440 --> 00:11:37,960
+[Brittany Istenes] it needed context, constraints, review checks, and ownerships
+
+286
+00:11:37,960 --> 00:11:39,160
+[Brittany Istenes] and a way to contribute.
+
+287
+00:11:39,720 --> 00:11:41,700
+[Brittany Istenes] And that all of a sudden took us to skills.
+
+288
+00:11:41,920 --> 00:11:43,340
+[Brittany Istenes] Now we have a skills library.
+
+289
+00:11:44,400 --> 00:11:46,240
+[Brittany Istenes] The skills took us further by packaging
+
+290
+00:11:46,240 --> 00:11:49,280
+[Brittany Istenes] all of these repeatable steps in the context task needs.
+
+291
+00:11:49,600 --> 00:11:51,160
+[Brittany Istenes] Harness engineering connected the patterns,
+
+292
+00:11:51,360 --> 00:11:53,040
+[Brittany Istenes] which came organically next,
+
+293
+00:11:53,460 --> 00:11:54,940
+[Brittany Istenes] because you're seeing folks growing
+
+294
+00:11:54,940 --> 00:11:56,100
+[Brittany Istenes] in their maturity of AI.
+
+295
+00:11:56,340 --> 00:11:57,620
+[Brittany Istenes] They're saying, okay, well,
+
+296
+00:11:57,620 --> 00:11:59,000
+[Brittany Istenes] this is how I leveraged a prompt.
+
+297
+00:11:59,380 --> 00:12:01,680
+[Brittany Istenes] Great, now I could build it into a skill
+
+298
+00:12:01,680 --> 00:12:02,640
+[Brittany Istenes] that can be repeatable.
+
+299
+00:12:02,860 --> 00:12:04,360
+[Brittany Istenes] And now we're into harnesses.
+
+300
+00:12:05,100 --> 00:12:06,820
+[Brittany Istenes] And what's even more beautiful about this
+
+301
+00:12:06,820 --> 00:12:08,180
+[Brittany Istenes] is what the developers did.
+
+302
+00:12:08,360 --> 00:12:11,240
+[Brittany Istenes] These 100 plus individual contributors across many teams
+
+303
+00:12:11,940 --> 00:12:14,840
+[Brittany Istenes] created a solution to embed all of these different prompts,
+
+304
+00:12:14,840 --> 00:12:17,420
+[Brittany Istenes] skills, and harnesses directly into their IDEs
+
+305
+00:12:17,420 --> 00:12:19,320
+[Brittany Istenes] that they could pull at any useful time.
+
+306
+00:12:19,600 --> 00:12:24,720
+[Brittany Istenes] which was amazing and it just the cycle just kept going and running and then all
+
+307
+00:12:24,720 --> 00:12:28,080
+[Brittany Istenes] of a sudden if you think back to a couple of talking points ago about that
+
+308
+00:12:28,080 --> 00:12:33,340
+[Brittany Istenes] flywheel and those forums the forums themselves matured which was very very
+
+309
+00:12:33,340 --> 00:12:38,240
+[Brittany Istenes] very cool and then so all these different levels were not a mandatory
+
+310
+00:12:38,240 --> 00:12:42,100
+[Brittany Istenes] maturity ladder the important practice is that each team can adapt an example
+
+311
+00:12:42,100 --> 00:12:43,680
+[Brittany Istenes] so another team can validate it
+
+312
+00:12:44,200 --> 00:12:46,960
+[Brittany Istenes] and then it changes the flow back into the shared source.
+
+313
+00:12:47,380 --> 00:12:49,560
+[Brittany Istenes] And that's when, because the knowledge itself
+
+314
+00:12:49,560 --> 00:12:50,920
+[Brittany Istenes] becomes the infrastructure.
+
+315
+00:12:51,900 --> 00:12:53,380
+[Brittany Istenes] A contributor can leave a program,
+
+316
+00:12:53,440 --> 00:12:56,560
+[Brittany Istenes] but the useful learning can remain discoverable,
+
+317
+00:12:56,900 --> 00:12:58,180
+[Brittany Istenes] maintained, and improvable.
+
+318
+00:12:58,600 --> 00:12:59,760
+[Brittany Istenes] And in a regulated company,
+
+319
+00:12:59,920 --> 00:13:02,300
+[Brittany Istenes] the shared asset has to be trusted.
+
+320
+00:13:04,040 --> 00:13:05,060
+[Brittany Istenes] Trust in governance.
+
+321
+00:13:05,700 --> 00:13:11,560
+[Brittany Istenes] So, as mentioned, we do have these mandates and people will not confidently reuse a shared AI
+
+322
+00:13:11,560 --> 00:13:15,320
+[Brittany Istenes] pattern if they don't understand why it's acceptable. They don't understand who reviews
+
+323
+00:13:15,320 --> 00:13:21,340
+[Brittany Istenes] the output or who owns the asset. In a regulated environment, guidance that's buried in a distant
+
+324
+00:13:21,340 --> 00:13:27,440
+[Brittany Istenes] policy document often leaves developers two choices, guess or wait.
+
+325
+00:13:28,600 --> 00:13:30,940
+[Brittany Istenes] Neither is a healthy contributor experience.
+
+326
+00:13:31,380 --> 00:13:33,420
+[Brittany Istenes] We move the guardrails closer to the work now.
+
+327
+00:13:33,720 --> 00:13:36,300
+[Brittany Istenes] A shared useful example had context, had constraints.
+
+328
+00:13:36,800 --> 00:13:38,080
+[Brittany Istenes] Review checks were explicit.
+
+329
+00:13:38,220 --> 00:13:39,800
+[Brittany Istenes] Maintainers and contributors knew
+
+330
+00:13:39,800 --> 00:13:41,260
+[Brittany Istenes] how changes to be evaluated.
+
+331
+00:13:41,780 --> 00:13:46,040
+[Brittany Istenes] And the human decision point remained visible and auditable.
+
+332
+00:13:46,880 --> 00:13:49,140
+[Brittany Istenes] And this is an important InnerSource principle.
+
+333
+00:13:49,620 --> 00:13:53,100
+[Brittany Istenes] Stewardship and governance should make participation easier.
+
+334
+00:13:53,600 --> 00:13:55,600
+[Brittany Istenes] The goal isn't to weaken controls,
+
+335
+00:13:55,840 --> 00:13:58,680
+[Brittany Istenes] it's to make controls usable in the workflow.
+
+336
+00:13:59,420 --> 00:14:02,040
+[Brittany Istenes] And trust comes,
+
+337
+00:14:02,720 --> 00:14:05,240
+[Brittany Istenes] this is the biggest thing I want everyone to take away from
+
+338
+00:14:05,240 --> 00:14:06,600
+[Brittany Istenes] is just trusting this.
+
+339
+00:14:07,040 --> 00:14:09,440
+[Brittany Istenes] Things are changing rapidly and they're changing very quickly
+
+340
+00:14:09,440 --> 00:14:11,320
+[Brittany Istenes] and how do we trust everything that's happening?
+
+341
+00:14:11,940 --> 00:14:15,100
+[Brittany Istenes] Trust comes from being able to inspect how something works,
+
+342
+00:14:15,620 --> 00:14:18,460
+[Brittany Istenes] understand its limits and improve it responsibly.
+
+343
+00:14:19,100 --> 00:14:22,060
+[Brittany Istenes] And then once you have this system,
+
+344
+00:14:22,540 --> 00:14:25,260
+[Brittany Istenes] you have to measure something beyond licenses.
+
+345
+00:14:26,940 --> 00:14:28,740
+[Brittany Istenes] There are two kinds of signals on this side,
+
+346
+00:14:28,980 --> 00:14:33,140
+[Brittany Istenes] adoption reached a reported 94%, agent mode 78%.
+
+347
+00:14:33,140 --> 00:14:35,680
+[Brittany Istenes] And those are USIC signals, as I mentioned before.
+
+348
+00:14:36,300 --> 00:14:37,920
+[Brittany Istenes] They suggested how widespread
+
+349
+00:14:37,920 --> 00:14:39,860
+[Brittany Istenes] and sophisticated tool use had become,
+
+350
+00:14:40,240 --> 00:14:42,000
+[Brittany Istenes] but they are not the proof themselves
+
+351
+00:14:42,000 --> 00:14:44,400
+[Brittany Istenes] of productivity and reuse gains.
+
+352
+00:14:45,160 --> 00:14:48,000
+[Brittany Istenes] The more interesting next dashboard asks are,
+
+353
+00:14:48,360 --> 00:14:50,620
+[Brittany Istenes] who's contributing the examples or the improvements?
+
+354
+00:14:51,140 --> 00:14:53,020
+[Brittany Istenes] How many teams use a shared pattern
+
+355
+00:14:53,020 --> 00:14:54,460
+[Brittany Istenes] besides the originating team?
+
+356
+00:14:55,020 --> 00:14:58,140
+[Brittany Istenes] Is the documentation being updated when feedback arrives?
+
+357
+00:14:58,500 --> 00:15:00,460
+[Brittany Istenes] Where do people still struggle?
+
+358
+00:15:01,000 --> 00:15:02,660
+[Brittany Istenes] to judge AI-generated work.
+
+359
+00:15:03,280 --> 00:15:05,960
+[Brittany Istenes] I measure reuse, contribution, impact together,
+
+360
+00:15:06,480 --> 00:15:09,980
+[Brittany Istenes] usage as an input, repeatable value as an outcome,
+
+361
+00:15:10,060 --> 00:15:12,920
+[Brittany Istenes] and I wouldn't claim precise reuse or ROI percentages
+
+362
+00:15:13,440 --> 00:15:14,700
+[Brittany Istenes] that we haven't measured.
+
+363
+00:15:15,360 --> 00:15:18,260
+[Brittany Istenes] Repeated friction also is particularly useful.
+
+364
+00:15:18,700 --> 00:15:21,400
+[Brittany Istenes] If multiple teams struggle to review an agent changes,
+
+365
+00:15:21,780 --> 00:15:23,800
+[Brittany Istenes] the roadmap may be a better example
+
+366
+00:15:23,800 --> 00:15:25,080
+[Brittany Istenes] of what the review checks.
+
+367
+00:15:25,500 --> 00:15:27,560
+[Brittany Istenes] not just another generic training session.
+
+368
+00:15:28,180 --> 00:15:30,600
+[Brittany Istenes] And so with that, I want to give you all the skills
+
+369
+00:15:30,600 --> 00:15:34,680
+[Brittany Istenes] on what you could potentially do on Monday or tomorrow.
+
+370
+00:15:35,160 --> 00:15:36,020
+[Brittany Istenes] Use these tools.
+
+371
+00:15:36,120 --> 00:15:39,640
+[Brittany Istenes] This is your toolbox, be my guest, name it whatever you want,
+
+372
+00:15:39,900 --> 00:15:42,460
+[Brittany Istenes] but this is something that you can actually do
+
+373
+00:15:42,460 --> 00:15:43,540
+[Brittany Istenes] starting tomorrow.
+
+374
+00:15:45,800 --> 00:15:47,840
+[Brittany Istenes] Find one blocker.
+
+375
+00:15:48,340 --> 00:15:51,200
+[Brittany Istenes] I don't want you to think leaving here today
+
+376
+00:15:51,200 --> 00:15:53,680
+[Brittany Istenes] that you need to launch a whole new huge platform,
+
+377
+00:15:54,220 --> 00:15:57,960
+[Brittany Istenes] a prompt library or for monthly forums or, you know,
+
+378
+00:15:58,000 --> 00:15:59,660
+[Brittany Istenes] honestly start with a real blocker.
+
+379
+00:15:59,780 --> 00:16:01,520
+[Brittany Istenes] Ask a developer where they're stuck.
+
+380
+00:16:02,180 --> 00:16:03,600
+[Brittany Istenes] Turn it into a small demo.
+
+381
+00:16:04,220 --> 00:16:07,420
+[Brittany Istenes] Show the task, the context, the failed attempts
+
+382
+00:16:07,960 --> 00:16:09,020
+[Brittany Istenes] and the human reasoning.
+
+383
+00:16:09,800 --> 00:16:16,180
+[Brittany Istenes] capture enough of the pattern for another developer to try it, but not just the prompts,
+
+384
+00:16:16,280 --> 00:16:22,720
+[Brittany Istenes] but have the checks to review the ownership, then invite a second team to use it. Watch where the
+
+385
+00:16:22,720 --> 00:16:28,860
+[Brittany Istenes] guidance fails and improve the shared example. That five-step loop is in InnerSource in action.
+
+386
+00:16:29,380 --> 00:16:32,860
+[Brittany Istenes] It can start very small and creates the conditions for the next contribution.
+
+387
+00:16:33,600 --> 00:16:34,980
+[Brittany Istenes] And I'll finish where we began.
+
+388
+00:16:35,680 --> 00:16:38,300
+[Brittany Istenes] When a developer learns something useful today,
+
+389
+00:16:38,720 --> 00:16:41,440
+[Brittany Istenes] how does another developer benefit from that tomorrow?
+
+390
+00:16:42,000 --> 00:16:44,120
+[Brittany Istenes] And if you can make that answer more concrete,
+
+391
+00:16:44,580 --> 00:16:46,540
+[Brittany Istenes] then you're doing more than just adopting AI,
+
+392
+00:16:46,800 --> 00:16:49,400
+[Brittany Istenes] you're building organizational capability through community.
+
+393
+00:16:50,100 --> 00:16:51,300
+[Brittany Istenes] And so thank you so much.
+
+394
+00:16:51,420 --> 00:16:53,220
+[Brittany Istenes] I would really love to hear what your teams
+
+395
+00:16:53,220 --> 00:16:54,540
+[Brittany Istenes] are already reusing.
+
+396
+00:16:55,100 --> 00:16:57,760
+[Brittany Istenes] and we're useful, learning still gets stuck.
+
+397
+00:16:57,900 --> 00:16:59,120
+[Brittany Istenes] So thank you all so much.
+

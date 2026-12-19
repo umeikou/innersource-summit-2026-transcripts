@@ -1,0 +1,1500 @@
+1
+00:00:04,700 --> 00:00:07,720
+[Dave Nielsen] and I ran an organization, it was a nonprofit,
+
+2
+00:00:08,460 --> 00:00:10,660
+[Dave Nielsen] very, very small organization called Cloud Camp,
+
+3
+00:00:10,740 --> 00:00:15,480
+[Dave Nielsen] and we helped organize unconferences about cloud computing
+
+4
+00:00:15,480 --> 00:00:18,040
+[Dave Nielsen] when cloud computing was very new around the world.
+
+5
+00:00:18,500 --> 00:00:23,500
+[Dave Nielsen] And I personally traveled to 175 of these myself,
+
+6
+00:00:23,500 --> 00:00:25,980
+[Dave Nielsen] and then I helped a total of about 375
+
+7
+00:00:26,540 --> 00:00:29,020
+[Dave Nielsen] of these unconferences around the world.
+
+8
+00:00:30,100 --> 00:00:33,900
+[Dave Nielsen] And so doing that, there's a lot of conversations
+
+9
+00:00:34,440 --> 00:00:38,060
+[Dave Nielsen] and a lot of that content was shared with others.
+
+10
+00:00:38,440 --> 00:00:41,100
+[Dave Nielsen] We enjoyed it, we learned a lot, and then we left.
+
+11
+00:00:41,200 --> 00:00:44,920
+[Dave Nielsen] And then that information kind of just went into the ether
+
+12
+00:00:44,920 --> 00:00:47,300
+[Dave Nielsen] and we carried it with us to other conversations.
+
+13
+00:00:47,900 --> 00:00:50,060
+[Dave Nielsen] And I've always felt like that was.
+
+14
+00:00:50,300 --> 00:00:54,540
+[Dave Nielsen] a great opportunity missed to, you know, capture that information and do something with it.
+
+15
+00:00:54,540 --> 00:00:56,700
+[Dave Nielsen] So that's something that I've always wanted to work on.
+
+16
+00:00:57,200 --> 00:01:05,300
+[Dave Nielsen] And so in my various developer relations efforts, I have worked on that in various ways and
+
+17
+00:01:05,300 --> 00:01:06,340
+[Dave Nielsen] tried different things.
+
+18
+00:01:07,140 --> 00:01:12,340
+[Dave Nielsen] And one of the things I tried recently is I ran an unconference for the California Community
+
+19
+00:01:12,340 --> 00:01:13,040
+[Dave Nielsen] college system.
+
+20
+00:01:13,980 --> 00:01:14,540
+[Dave Nielsen] And
+
+21
+00:01:15,600 --> 00:01:17,400
+[Dave Nielsen] they were interested in finding out
+
+22
+00:01:18,140 --> 00:01:20,580
+[Dave Nielsen] what the California Community College teachers
+
+23
+00:01:20,580 --> 00:01:21,780
+[Dave Nielsen] were thinking about AI,
+
+24
+00:01:22,200 --> 00:01:24,440
+[Dave Nielsen] because this was about a year and a half ago.
+
+25
+00:01:25,500 --> 00:01:27,540
+[Dave Nielsen] And so we ran an on-conference
+
+26
+00:01:27,540 --> 00:01:29,420
+[Dave Nielsen] and we actually recorded the discussions.
+
+27
+00:01:29,920 --> 00:01:32,260
+[Dave Nielsen] We had about 20 different sessions on topics,
+
+28
+00:01:32,380 --> 00:01:34,740
+[Dave Nielsen] everything from what tools to use,
+
+29
+00:01:34,880 --> 00:01:37,440
+[Dave Nielsen] how do I prevent students from cheating,
+
+30
+00:01:37,720 --> 00:01:38,820
+[Dave Nielsen] how do we make it equitable.
+
+31
+00:01:39,400 --> 00:01:40,600
+[Dave Nielsen] a wide range of topics.
+
+32
+00:01:41,140 --> 00:01:44,120
+[Dave Nielsen] We recorded these, we took notes on paper,
+
+33
+00:01:44,340 --> 00:01:45,640
+[Dave Nielsen] we took notes on Google Docs,
+
+34
+00:01:45,920 --> 00:01:48,920
+[Dave Nielsen] we collected all this and we put it into a large document.
+
+35
+00:01:49,200 --> 00:01:50,960
+[Dave Nielsen] We transcribed the audio into text
+
+36
+00:01:50,960 --> 00:01:52,480
+[Dave Nielsen] and put it into a very large document.
+
+37
+00:01:52,980 --> 00:01:56,400
+[Dave Nielsen] And then you could upload that to an LLM and ask questions
+
+38
+00:01:57,000 --> 00:01:58,400
+[Dave Nielsen] and find out what people thought,
+
+39
+00:01:58,840 --> 00:02:00,140
+[Dave Nielsen] find out what tools they were using,
+
+40
+00:02:00,340 --> 00:02:02,700
+[Dave Nielsen] find out how to make it equitable.
+
+41
+00:02:03,100 --> 00:02:04,180
+[Dave Nielsen] It was a really...
+
+42
+00:02:04,300 --> 00:02:10,780
+[Dave Nielsen] really interesting and exciting experience. And so that is one of the reasons why I've been
+
+43
+00:02:10,780 --> 00:02:18,300
+[Dave Nielsen] gravitating towards this Company Brain idea. So, you know, what is a Company Brain? Well,
+
+44
+00:02:18,320 --> 00:02:23,500
+[Dave Nielsen] in a nutshell, it's a system that pulls knowledge from a variety of sources, like Slack and email,
+
+45
+00:02:24,100 --> 00:02:28,080
+[Dave Nielsen] and then it structures it. And that's the trick. How do you get all this?
+
+46
+00:02:28,500 --> 00:02:35,380
+[Dave Nielsen] unstructured data to get structured and then then how do you keep it current that's it's a real
+
+47
+00:02:35,380 --> 00:02:40,940
+[Dave Nielsen] trick it's and this by no means they solve problem uh and then you want to make this available
+
+48
+00:02:40,940 --> 00:02:46,140
+[Dave Nielsen] to for example agents in a way that you can trust that the information that they are using
+
+49
+00:02:46,140 --> 00:02:50,900
+[Dave Nielsen] is accurate so you then you can trust the agents because you really can't trust agents
+
+50
+00:02:51,400 --> 00:02:54,660
+[Dave Nielsen] if you can't trust the information that they're acting on.
+
+51
+00:02:55,420 --> 00:02:57,060
+[Dave Nielsen] So this idea of a Company Brain,
+
+52
+00:02:58,320 --> 00:03:02,060
+[Dave Nielsen] specifically this term was a fairly recent term,
+
+53
+00:03:02,080 --> 00:03:04,640
+[Dave Nielsen] but the idea has been around for a while.
+
+54
+00:03:06,160 --> 00:03:07,840
+[Dave Nielsen] And so, you know, why do we call it a brain?
+
+55
+00:03:08,280 --> 00:03:11,120
+[Dave Nielsen] Well, so when you have all these facts
+
+56
+00:03:11,120 --> 00:03:13,560
+[Dave Nielsen] floating around in conversations and you can extract them,
+
+57
+00:03:13,600 --> 00:03:14,580
+[Dave Nielsen] you know, you're trying to...
+
+58
+00:03:14,900 --> 00:03:21,000
+[Dave Nielsen] keep those facts and you can use those facts to make decisions and you can share expertise and
+
+59
+00:03:21,000 --> 00:03:25,800
+[Dave Nielsen] find out the history of something and that's a lot of what we do when we remember our brain.
+
+60
+00:03:26,560 --> 00:03:32,340
+[Dave Nielsen] We also can relate to different people that we are having conversations with and projects you can
+
+61
+00:03:33,120 --> 00:03:37,260
+[Dave Nielsen] store this information in a knowledge graph if you'd like or in a graph database and that helps
+
+62
+00:03:37,260 --> 00:03:37,500
+[Dave Nielsen] Great.
+
+63
+00:03:37,900 --> 00:03:41,020
+[Dave Nielsen] and retain these relationships to customers and systems
+
+64
+00:03:41,020 --> 00:03:41,780
+[Dave Nielsen] and all sorts of things.
+
+65
+00:03:41,800 --> 00:03:44,640
+[Dave Nielsen] So you're able to connect the pieces of information.
+
+66
+00:03:45,380 --> 00:03:47,840
+[Dave Nielsen] And then you can then use this information
+
+67
+00:03:47,840 --> 00:03:51,980
+[Dave Nielsen] to apply it to new situations that have similarities.
+
+68
+00:03:52,620 --> 00:03:54,960
+[Dave Nielsen] And so you can actually learn from the past
+
+69
+00:03:54,960 --> 00:03:58,880
+[Dave Nielsen] and then use that information to move forward
+
+70
+00:04:00,140 --> 00:04:01,420
+[Dave Nielsen] and learn from.
+
+71
+00:04:02,000 --> 00:04:02,540
+[Dave Nielsen] So
+
+72
+00:04:03,500 --> 00:04:04,540
+[Dave Nielsen] Where does this all come from?
+
+73
+00:04:04,600 --> 00:04:05,620
+[Dave Nielsen] How do we make these connections?
+
+74
+00:04:05,740 --> 00:04:08,260
+[Dave Nielsen] Well, there's a lot of different terms and ways
+
+75
+00:04:08,260 --> 00:04:11,340
+[Dave Nielsen] in which folks have been trying to accomplish this
+
+76
+00:04:11,340 --> 00:04:12,040
+[Dave Nielsen] in the past.
+
+77
+00:04:13,600 --> 00:04:17,260
+[Dave Nielsen] For example, three or four years ago, the idea of RAG,
+
+78
+00:04:17,380 --> 00:04:18,840
+[Dave Nielsen] I think this actually came out about six years ago,
+
+79
+00:04:19,160 --> 00:04:21,000
+[Dave Nielsen] but it became really popular about four years ago.
+
+80
+00:04:21,480 --> 00:04:22,680
+[Dave Nielsen] Retrieval augmented generation,
+
+81
+00:04:22,760 --> 00:04:25,620
+[Dave Nielsen] where you grab the unstructured text,
+
+82
+00:04:26,100 --> 00:04:27,640
+[Dave Nielsen] you chunk it into pieces.
+
+83
+00:04:28,300 --> 00:04:31,640
+[Dave Nielsen] You then put it into a vector database,
+
+84
+00:04:31,840 --> 00:04:33,820
+[Dave Nielsen] into a multidimensional array.
+
+85
+00:04:34,340 --> 00:04:36,940
+[Dave Nielsen] And then that information could then
+
+86
+00:04:36,940 --> 00:04:39,080
+[Dave Nielsen] be used to find similar information.
+
+87
+00:04:40,000 --> 00:04:44,180
+[Dave Nielsen] And you could actually ask a question, which would then
+
+88
+00:04:44,180 --> 00:04:47,360
+[Dave Nielsen] be put into an array, sent to the vector database,
+
+89
+00:04:48,560 --> 00:04:49,740
+[Dave Nielsen] retrieve similar data.
+
+90
+00:04:49,940 --> 00:04:53,080
+[Dave Nielsen] You then send the question and the data to the
+
+91
+00:04:53,200 --> 00:05:00,060
+[Dave Nielsen] LLM and it would then use that data to answer your question and that was very impactful but
+
+92
+00:05:00,060 --> 00:05:05,620
+[Dave Nielsen] it had some serious problems especially around hallucinations which have probably all heard about
+
+93
+00:05:06,320 --> 00:05:11,440
+[Dave Nielsen] and then so that was a gap but it was still very useful very useful for finding information
+
+94
+00:05:11,440 --> 00:05:16,800
+[Dave Nielsen] getting general answers as long as you didn't rely on it you know too much and then
+
+95
+00:05:18,300 --> 00:05:20,000
+[Dave Nielsen] Then the idea of a second brain came up
+
+96
+00:05:20,000 --> 00:05:25,380
+[Dave Nielsen] and this was really a knowledge system used to go beyond,
+
+97
+00:05:25,380 --> 00:05:29,020
+[Dave Nielsen] just rag and create a copy of the information
+
+98
+00:05:29,020 --> 00:05:34,120
+[Dave Nielsen] that you might be using to kind of keep track
+
+99
+00:05:34,120 --> 00:05:35,420
+[Dave Nielsen] of what you might've missed
+
+100
+00:05:37,940 --> 00:05:40,500
+[Dave Nielsen] or kind of take that whole concept forward.
+
+101
+00:05:40,920 --> 00:05:41,540
+[Dave Nielsen] And then.
+
+102
+00:05:42,800 --> 00:05:45,780
+[Dave Nielsen] Andrej Karpathy came up with this concept called an LLM Wiki.
+
+103
+00:05:47,340 --> 00:05:49,800
+[Dave Nielsen] And really what it was, it's a different take on the concept
+
+104
+00:05:49,800 --> 00:05:52,840
+[Dave Nielsen] where if you were to ask a question,
+
+105
+00:05:53,460 --> 00:05:56,740
+[Dave Nielsen] and AI gives you an answer, maybe
+
+106
+00:05:56,740 --> 00:05:58,360
+[Dave Nielsen] that's useful to store, too.
+
+107
+00:05:59,040 --> 00:06:03,160
+[Dave Nielsen] And so you could basically have a store all of the information
+
+108
+00:06:03,160 --> 00:06:05,900
+[Dave Nielsen] that you found out in this LLM Wiki, and then you can.
+
+109
+00:06:06,100 --> 00:06:08,420
+[Dave Nielsen] Use that as yInnerSource for future questions.
+
+110
+00:06:09,320 --> 00:06:11,740
+[Dave Nielsen] So it's a great way to kind of capture the knowledge you've
+
+111
+00:06:11,740 --> 00:06:14,260
+[Dave Nielsen] learned, but can't remember everything.
+
+112
+00:06:15,560 --> 00:06:18,120
+[Dave Nielsen] And then we have this Company Brain concept,
+
+113
+00:06:18,660 --> 00:06:24,620
+[Dave Nielsen] which was popularized by Tom Bloomfield of this past summer
+
+114
+00:06:24,620 --> 00:06:25,900
+[Dave Nielsen] at Y Combinator.
+
+115
+00:06:26,980 --> 00:06:30,260
+[Dave Nielsen] The term comes from long before that, but really
+
+116
+00:06:30,700 --> 00:06:36,840
+[Dave Nielsen] That was captured, that term was coined because he saw,
+
+117
+00:06:37,180 --> 00:06:40,240
+[Dave Nielsen] and Y Combinator saw that there was this whole opportunity
+
+118
+00:06:40,240 --> 00:06:42,660
+[Dave Nielsen] to capture all of this unstructured information
+
+119
+00:06:42,660 --> 00:06:44,460
+[Dave Nielsen] that's in Slack channels primarily,
+
+120
+00:06:44,540 --> 00:06:47,040
+[Dave Nielsen] but it could be anything, email, it could be text messages,
+
+121
+00:06:47,520 --> 00:06:52,000
+[Dave Nielsen] any form of communication that's not being captured
+
+122
+00:06:52,000 --> 00:06:54,780
+[Dave Nielsen] in the past because we just didn't have the tooling.
+
+123
+00:06:55,300 --> 00:06:55,680
+[Dave Nielsen] But...
+
+124
+00:06:56,500 --> 00:06:58,160
+[Dave Nielsen] the information in it is very valuable.
+
+125
+00:06:58,300 --> 00:06:59,780
+[Dave Nielsen] So if you can figure out how to capture
+
+126
+00:06:59,780 --> 00:07:02,020
+[Dave Nielsen] and extract the information and then use that information,
+
+127
+00:07:03,160 --> 00:07:05,200
+[Dave Nielsen] you can take advantage of that
+
+128
+00:07:05,200 --> 00:07:06,880
+[Dave Nielsen] in a way that never has been done before.
+
+129
+00:07:07,740 --> 00:07:10,080
+[Dave Nielsen] So, and then I like this idea of a community brain,
+
+130
+00:07:10,340 --> 00:07:11,720
+[Dave Nielsen] which is similar concepts,
+
+131
+00:07:12,220 --> 00:07:14,460
+[Dave Nielsen] but instead of using Slack or something,
+
+132
+00:07:14,720 --> 00:07:16,260
+[Dave Nielsen] you could use whatever.
+
+133
+00:07:16,700 --> 00:07:21,420
+[Dave Nielsen] community tools you're using. It could be at a conference collecting content. It could be
+
+134
+00:07:22,300 --> 00:07:29,160
+[Dave Nielsen] some of the same tools, or it could be, you know, public channels as well. So
+
+135
+00:07:29,160 --> 00:07:31,220
+[Dave Nielsen] that's an idea that I'm excited about.
+
+136
+00:07:32,300 --> 00:07:33,820
+[Dave Nielsen] And who needs this?
+
+137
+00:07:34,220 --> 00:07:37,040
+[Dave Nielsen] Well, really anywhere where you have knowledge sprawl,
+
+138
+00:07:37,040 --> 00:07:38,980
+[Dave Nielsen] you know, especially in chats and docs,
+
+139
+00:07:39,420 --> 00:07:41,460
+[Dave Nielsen] it can be even structured systems like CRM,
+
+140
+00:07:41,480 --> 00:07:43,540
+[Dave Nielsen] but you're typically not accessing that information
+
+141
+00:07:43,540 --> 00:07:44,240
+[Dave Nielsen] along with others.
+
+142
+00:07:44,780 --> 00:07:47,380
+[Dave Nielsen] And you can, you know, phone calls, tickets, transcript,
+
+143
+00:07:47,520 --> 00:07:50,000
+[Dave Nielsen] transcriptions of videos, all this kind of stuff,
+
+144
+00:07:50,560 --> 00:07:54,820
+[Dave Nielsen] pull this together and then you can save that information
+
+145
+00:07:54,820 --> 00:07:55,180
+[Dave Nielsen] that...
+
+146
+00:07:55,700 --> 00:07:58,900
+[Dave Nielsen] maybe somebody said before and only they really remember
+
+147
+00:07:59,420 --> 00:08:02,360
+[Dave Nielsen] and now they're not there or they're not in the company more
+
+148
+00:08:02,360 --> 00:08:04,280
+[Dave Nielsen] or they've moved on to a different role
+
+149
+00:08:04,900 --> 00:08:06,660
+[Dave Nielsen] and that information has gone with them.
+
+150
+00:08:06,780 --> 00:08:08,660
+[Dave Nielsen] Well, you can now keep that information
+
+151
+00:08:09,180 --> 00:08:11,580
+[Dave Nielsen] or at least find it even if you're still at the company
+
+152
+00:08:11,580 --> 00:08:14,580
+[Dave Nielsen] or you remember the conversation happened
+
+153
+00:08:14,580 --> 00:08:16,700
+[Dave Nielsen] but you can't remember where you can find it.
+
+154
+00:08:17,300 --> 00:08:17,760
+[Dave Nielsen] So.
+
+155
+00:08:19,200 --> 00:08:22,940
+[Dave Nielsen] It's also very useful in finding out where,
+
+156
+00:08:23,160 --> 00:08:24,300
+[Dave Nielsen] when information changes,
+
+157
+00:08:26,040 --> 00:08:28,680
+[Dave Nielsen] so conversations can happen over time,
+
+158
+00:08:28,800 --> 00:08:31,080
+[Dave Nielsen] the same conversation, but something might change.
+
+159
+00:08:32,040 --> 00:08:34,900
+[Dave Nielsen] Maybe a preference changes, tools change,
+
+160
+00:08:35,700 --> 00:08:37,740
+[Dave Nielsen] people in the meeting change, conversations.
+
+161
+00:08:38,400 --> 00:08:44,100
+[Dave Nielsen] about what to do next, change, and all this can be captured and tracked much easier through a company
+
+162
+00:08:44,100 --> 00:08:52,940
+[Dave Nielsen] brain. And then using AI, you can then use that information to get answers that really were not
+
+163
+00:08:52,940 --> 00:08:59,840
+[Dave Nielsen] possible in the past. Okay, so what's an example? So I've run some Company Brain hackathons,
+
+164
+00:09:00,040 --> 00:09:03,060
+[Dave Nielsen] and this is one example. There are many.
+
+165
+00:09:03,600 --> 00:09:11,700
+[Dave Nielsen] But this is a demo app that was actually the winner of the last Company Brain hackathon I ran.
+
+166
+00:09:13,680 --> 00:09:17,880
+[Dave Nielsen] And what the purpose of this one was, is they were trying to track tools.
+
+167
+00:09:18,440 --> 00:09:23,400
+[Dave Nielsen] Like what, when you're managing your project or a large project
+
+168
+00:09:23,400 --> 00:09:26,160
+[Dave Nielsen] and you're trying to understand what tools are being used.
+
+169
+00:09:28,100 --> 00:09:34,280
+[Dave Nielsen] Can you use the conversations and the code and anything else
+
+170
+00:09:34,280 --> 00:09:38,000
+[Dave Nielsen] in the messaging, the product requirements, all of that
+
+171
+00:09:38,000 --> 00:09:40,820
+[Dave Nielsen] to track over time what is the tool we're using now
+
+172
+00:09:40,820 --> 00:09:42,620
+[Dave Nielsen] and maybe what happened in the past?
+
+173
+00:09:42,920 --> 00:09:44,260
+[Dave Nielsen] Because what you don't want to do
+
+174
+00:09:44,260 --> 00:09:46,520
+[Dave Nielsen] is recommend, hey, this is the tool
+
+175
+00:09:46,520 --> 00:09:50,460
+[Dave Nielsen] that we're using as a team, especially
+
+176
+00:09:50,460 --> 00:09:51,820
+[Dave Nielsen] a large distributed team.
+
+177
+00:09:52,300 --> 00:09:53,960
+[Dave Nielsen] when the teams moved on to another tool.
+
+178
+00:09:55,020 --> 00:09:59,140
+[Dave Nielsen] And so that was one way that they demonstrated value
+
+179
+00:09:59,140 --> 00:10:01,780
+[Dave Nielsen] by keeping track of what's the latest that we're using.
+
+180
+00:10:02,740 --> 00:10:05,080
+[Dave Nielsen] And then it can track other decisions
+
+181
+00:10:05,080 --> 00:10:05,780
+[Dave Nielsen] that were made as well.
+
+182
+00:10:05,800 --> 00:10:10,100
+[Dave Nielsen] So it's keeping track of the most recent conversations
+
+183
+00:10:10,100 --> 00:10:12,740
+[Dave Nielsen] and decisions and facts about in that team.
+
+184
+00:10:13,460 --> 00:10:14,120
+[Dave Nielsen] Pretty interesting.
+
+185
+00:10:14,660 --> 00:10:16,900
+[Dave Nielsen] Another example, which.
+
+186
+00:10:17,600 --> 00:10:28,200
+[Dave Nielsen] I think most of us are familiar with now is using while you're having a conversation using
+
+187
+00:10:28,200 --> 00:10:34,960
+[Dave Nielsen] your AI coding agent with your code, there is memory that happened that there's conversations
+
+188
+00:10:34,960 --> 00:10:40,180
+[Dave Nielsen] you have with the agent that has very useful information.
+
+189
+00:10:40,180 --> 00:10:40,920
+[Dave Nielsen] And so.
+
+190
+00:10:41,900 --> 00:10:47,060
+[Dave Nielsen] what you could do is you could just rely on the agent. The agent itself has its own memory
+
+191
+00:10:47,060 --> 00:10:54,740
+[Dave Nielsen] and it's purposely using that memory to provide additional context as you go on,
+
+192
+00:10:55,040 --> 00:11:02,180
+[Dave Nielsen] but it's just specifically for that project and so that information doesn't get shared across
+
+193
+00:11:02,180 --> 00:11:05,440
+[Dave Nielsen] other projects. Sometimes that information is only
+
+194
+00:11:06,500 --> 00:11:09,760
+[Dave Nielsen] remembered for the duration of that coding session.
+
+195
+00:11:10,560 --> 00:11:12,880
+[Dave Nielsen] So you may wanna remember it for future coding sessions.
+
+196
+00:11:12,960 --> 00:11:15,340
+[Dave Nielsen] You may wanna remember it across multiple projects.
+
+197
+00:11:15,440 --> 00:11:17,220
+[Dave Nielsen] You may wanna remember that information
+
+198
+00:11:17,220 --> 00:11:18,620
+[Dave Nielsen] across multiple teams.
+
+199
+00:11:19,140 --> 00:11:23,720
+[Dave Nielsen] And so you can use a Company Brain
+
+200
+00:11:23,720 --> 00:11:25,140
+[Dave Nielsen] to store that information.
+
+201
+00:11:25,880 --> 00:11:29,720
+[Dave Nielsen] Now, the way that works is fairly interesting.
+
+202
+00:11:29,840 --> 00:11:30,880
+[Dave Nielsen] It can actually be done.
+
+203
+00:11:31,100 --> 00:11:38,540
+[Dave Nielsen] automatically. And the way that would be done is you would find a tool or a service that provides
+
+204
+00:11:38,540 --> 00:11:44,280
+[Dave Nielsen] a plug-in for your coding agent, whether it be, you know, Cloud Code or Codex or whoever.
+
+205
+00:11:45,380 --> 00:11:53,680
+[Dave Nielsen] That plug-in then tells the coding agent to do two things. Number one,
+
+206
+00:11:54,500 --> 00:11:57,180
+[Dave Nielsen] When instructions have been given to the coding agent,
+
+207
+00:11:58,340 --> 00:12:01,700
+[Dave Nielsen] it tells the coding agent, hey, use AI, use the LLM
+
+208
+00:12:02,460 --> 00:12:06,360
+[Dave Nielsen] to identify what's important in these instructions
+
+209
+00:12:06,940 --> 00:12:09,020
+[Dave Nielsen] and then send them to the Company Brain.
+
+210
+00:12:10,560 --> 00:12:13,060
+[Dave Nielsen] So it's going to store what it thinks is, what the AI thinks
+
+211
+00:12:13,060 --> 00:12:13,620
+[Dave Nielsen] is important.
+
+212
+00:12:13,660 --> 00:12:17,140
+[Dave Nielsen] It's going to make an LLM call and then save that information
+
+213
+00:12:17,140 --> 00:12:17,920
+[Dave Nielsen] to the Company Brain
+
+214
+00:12:19,600 --> 00:12:22,720
+[Dave Nielsen] Then it's going to also ask, hey,
+
+215
+00:12:22,820 --> 00:12:25,920
+[Dave Nielsen] given the information in this prompt,
+
+216
+00:12:27,280 --> 00:12:30,660
+[Dave Nielsen] what information in the Company Brain is relevant
+
+217
+00:12:30,660 --> 00:12:34,760
+[Dave Nielsen] to send to the LLM when I make my request?
+
+218
+00:12:35,580 --> 00:12:37,540
+[Dave Nielsen] So it's a second call,
+
+219
+00:12:38,440 --> 00:12:39,880
+[Dave Nielsen] but this time it goes to the Company Brain
+
+220
+00:12:39,880 --> 00:12:41,400
+[Dave Nielsen] and it doesn't require an LLM call.
+
+221
+00:12:42,080 --> 00:12:43,540
+[Dave Nielsen] And then the third time.
+
+222
+00:12:43,900 --> 00:12:46,440
+[Dave Nielsen] It's actually going to make the call with the prompt
+
+223
+00:12:46,440 --> 00:12:48,540
+[Dave Nielsen] and the additional information that you shared
+
+224
+00:12:49,140 --> 00:12:52,500
+[Dave Nielsen] so that the additional context can help fill in the gaps
+
+225
+00:12:52,500 --> 00:12:55,640
+[Dave Nielsen] that perhaps you didn't include in your prompt.
+
+226
+00:12:56,280 --> 00:12:59,600
+[Dave Nielsen] And this can reduce tokens, it can reduce coding time.
+
+227
+00:13:00,840 --> 00:13:04,180
+[Dave Nielsen] It is certainly not proven yet as a.
+
+228
+00:13:04,600 --> 00:13:09,480
+[Dave Nielsen] you know, for everyone, but this is a good example of where people are using it today.
+
+229
+00:13:10,320 --> 00:13:14,620
+[Dave Nielsen] And then, obviously, you get back to response from the LLM and that updates your code.
+
+230
+00:13:15,440 --> 00:13:20,600
+[Dave Nielsen] So, this is Coding Agents, definitely a way to use a Company Brain concept.
+
+231
+00:13:22,540 --> 00:13:28,560
+[Dave Nielsen] Onboarding apps, this is, I think, very useful for anybody joining a company.
+
+232
+00:13:29,200 --> 00:13:31,020
+[Dave Nielsen] joining a team, joining a community,
+
+233
+00:13:32,480 --> 00:13:34,460
+[Dave Nielsen] and you have tons of questions,
+
+234
+00:13:34,600 --> 00:13:36,340
+[Dave Nielsen] and you're gonna ask somebody,
+
+235
+00:13:36,580 --> 00:13:38,100
+[Dave Nielsen] like, hey, which tool are we using,
+
+236
+00:13:38,260 --> 00:13:41,940
+[Dave Nielsen] or what channel, or what times are we meeting,
+
+237
+00:13:42,120 --> 00:13:44,900
+[Dave Nielsen] all these kind of things that change often, especially.
+
+238
+00:13:45,760 --> 00:13:49,120
+[Dave Nielsen] And so, you can just have your team use this tool
+
+239
+00:13:49,120 --> 00:13:51,900
+[Dave Nielsen] to ask the questions with the specific purpose
+
+240
+00:13:51,900 --> 00:13:53,900
+[Dave Nielsen] of saving what the most recent.
+
+241
+00:13:54,300 --> 00:14:02,080
+[Dave Nielsen] fact is. And then if the answer doesn't come back right away, it can go into a queue where
+
+242
+00:14:02,080 --> 00:14:08,880
+[Dave Nielsen] the assigned expert or a community member can respond and provide that fact. And now that fact
+
+243
+00:14:08,880 --> 00:14:16,000
+[Dave Nielsen] is now useful for everybody. So this is in lieu of perhaps having a Google Doc that you're
+
+244
+00:14:16,000 --> 00:14:17,160
+[Dave Nielsen] constantly having to update.
+
+245
+00:14:17,700 --> 00:14:20,340
+[Dave Nielsen] And this becomes like a self updating tool.
+
+246
+00:14:22,240 --> 00:14:24,780
+[Dave Nielsen] Okay, so here's an interesting one
+
+247
+00:14:24,780 --> 00:14:27,560
+[Dave Nielsen] that I don't think people think about much
+
+248
+00:14:27,560 --> 00:14:29,340
+[Dave Nielsen] when they're thinking about a Company Brain,
+
+249
+00:14:30,000 --> 00:14:34,780
+[Dave Nielsen] but I ran into this example also at a hackathon.
+
+250
+00:14:37,020 --> 00:14:41,820
+[Dave Nielsen] And this team was building a smart camera.
+
+251
+00:14:42,300 --> 00:14:43,400
+[Dave Nielsen] and security camera.
+
+252
+00:14:43,480 --> 00:14:48,840
+[Dave Nielsen] What that means is they intercept the bits coming
+
+253
+00:14:48,840 --> 00:14:50,780
+[Dave Nielsen] from the camera to the display.
+
+254
+00:14:52,140 --> 00:14:55,480
+[Dave Nielsen] And they use AI to perform object recognition.
+
+255
+00:14:55,640 --> 00:14:58,560
+[Dave Nielsen] And they also know, of course, where that camera is pointed.
+
+256
+00:14:58,800 --> 00:15:03,160
+[Dave Nielsen] And so they collect information about that view.
+
+257
+00:15:03,520 --> 00:15:05,180
+[Dave Nielsen] Like, where is that camera?
+
+258
+00:15:05,440 --> 00:15:06,080
+[Dave Nielsen] What is it?
+
+259
+00:15:06,300 --> 00:15:10,560
+[Dave Nielsen] supposed to see? Is there a schedule of when people are coming and going? Perhaps it's
+
+260
+00:15:10,560 --> 00:15:13,760
+[Dave Nielsen] like a convenience store and the camera's pointing straight out the door and it sees
+
+261
+00:15:13,760 --> 00:15:18,200
+[Dave Nielsen] the bus stop and it sees, you know, whether it's raining, it sees when, what time of day
+
+262
+00:15:18,200 --> 00:15:21,560
+[Dave Nielsen] people are getting off a bus, we see a crowd of people coming by, it sees cars pull into
+
+263
+00:15:21,560 --> 00:15:28,680
+[Dave Nielsen] the driveway. It can have all that historical knowledge in a document. And then
+
+264
+00:15:30,000 --> 00:15:32,820
+[Dave Nielsen] As it sees the information, it can pull that knowledge out
+
+265
+00:15:32,820 --> 00:15:38,360
+[Dave Nielsen] of that Company Brain and then show to the security person,
+
+266
+00:15:38,920 --> 00:15:41,600
+[Dave Nielsen] here's what I see and here's the context about,
+
+267
+00:15:41,800 --> 00:15:43,360
+[Dave Nielsen] why is there a bunch of people
+
+268
+00:15:43,360 --> 00:15:44,360
+[Dave Nielsen] getting off of the bus right now?
+
+269
+00:15:44,520 --> 00:15:48,860
+[Dave Nielsen] Okay, it's three o'clock, it's getting on the bus.
+
+270
+00:15:48,940 --> 00:15:51,000
+[Dave Nielsen] It's three o' clock, people get on their school bus.
+
+271
+00:15:51,900 --> 00:15:52,300
+[Dave Nielsen] So...
+
+272
+00:15:53,700 --> 00:15:57,560
+[Dave Nielsen] you're actually using the images as your context
+
+273
+00:15:58,380 --> 00:16:01,680
+[Dave Nielsen] and then using the identification of those images
+
+274
+00:16:01,680 --> 00:16:03,540
+[Dave Nielsen] as the context to send to the Company Brain
+
+275
+00:16:03,540 --> 00:16:05,820
+[Dave Nielsen] to pull out the appropriate knowledge.
+
+276
+00:16:06,720 --> 00:16:09,220
+[Dave Nielsen] So there's just a lot of different use cases.
+
+277
+00:16:10,340 --> 00:16:12,540
+[Dave Nielsen] Here's another one, one of my favorites.
+
+278
+00:16:13,200 --> 00:16:16,560
+[Dave Nielsen] This is one that is fairly expensive to do right now,
+
+279
+00:16:16,560 --> 00:16:17,980
+[Dave Nielsen] so you probably won't see it a lot,
+
+280
+00:16:18,000 --> 00:16:19,820
+[Dave Nielsen] but I think we will see a lot of this in the future.
+
+281
+00:16:20,240 --> 00:16:24,220
+[Dave Nielsen] And this is personalization for all of your customers.
+
+282
+00:16:24,960 --> 00:16:26,800
+[Dave Nielsen] So if you're a SaaS company, let's say,
+
+283
+00:16:26,820 --> 00:16:28,360
+[Dave Nielsen] and you have a million customers,
+
+284
+00:16:28,900 --> 00:16:31,460
+[Dave Nielsen] you might wanna have a million Company Brains.
+
+285
+00:16:33,020 --> 00:16:34,580
+[Dave Nielsen] You know, maybe we call these customer brains.
+
+286
+00:16:35,680 --> 00:16:37,180
+[Dave Nielsen] And, you know.
+
+287
+00:16:38,840 --> 00:16:44,640
+[Dave Nielsen] The the reason why I think this is extremely useful is that it's such a better way to store
+
+288
+00:16:44,640 --> 00:16:56,080
+[Dave Nielsen] information about your user's preferences. So for example the way that we've stored information
+
+289
+00:16:56,080 --> 00:17:00,720
+[Dave Nielsen] about our users in the past is like we give them a form to fill out says you know what's your
+
+290
+00:17:00,720 --> 00:17:02,180
+[Dave Nielsen] Favorite, I don't know
+
+291
+00:17:03,100 --> 00:17:04,680
+[Dave Nielsen] You know, what's your job title?
+
+292
+00:17:05,300 --> 00:17:07,560
+[Dave Nielsen] Or, you know, what company do you work for?
+
+293
+00:17:07,660 --> 00:17:08,480
+[Dave Nielsen] You know, that kind of thing.
+
+294
+00:17:08,780 --> 00:17:12,200
+[Dave Nielsen] Or maybe it's more along the lines of, you know,
+
+295
+00:17:12,260 --> 00:17:13,280
+[Dave Nielsen] what's your favorite drink?
+
+296
+00:17:13,340 --> 00:17:16,280
+[Dave Nielsen] Or favorite, you know, do you have pets?
+
+297
+00:17:17,480 --> 00:17:19,180
+[Dave Nielsen] Whatever the information is,
+
+298
+00:17:19,780 --> 00:17:22,320
+[Dave Nielsen] usually we've given them in the past a text box
+
+299
+00:17:22,320 --> 00:17:23,920
+[Dave Nielsen] to put that, to answer that information.
+
+300
+00:17:24,040 --> 00:17:25,620
+[Dave Nielsen] And so when it changes,
+
+301
+00:17:26,600 --> 00:17:30,400
+[Dave Nielsen] you overwrite and basically lose the past information.
+
+302
+00:17:31,540 --> 00:17:34,980
+[Dave Nielsen] And I think this is a really good example of where
+
+303
+00:17:37,120 --> 00:17:40,040
+[Dave Nielsen] deleting information is not always the best way to go.
+
+304
+00:17:41,860 --> 00:17:44,480
+[Dave Nielsen] And storing the context of that information
+
+305
+00:17:44,480 --> 00:17:46,520
+[Dave Nielsen] can be very helpful as well.
+
+306
+00:17:47,400 --> 00:17:50,580
+[Dave Nielsen] And specifically, what I'm referring to is if you
+
+307
+00:17:52,400 --> 00:17:56,720
+[Dave Nielsen] delete that information, you lose that context,
+
+308
+00:17:57,580 --> 00:18:01,920
+[Dave Nielsen] forget is actually a better way to go, strangely enough.
+
+309
+00:18:02,260 --> 00:18:03,160
+[Dave Nielsen] And what do I mean by that?
+
+310
+00:18:03,240 --> 00:18:06,160
+[Dave Nielsen] Well, first of all, think about our own brains.
+
+311
+00:18:07,000 --> 00:18:08,280
+[Dave Nielsen] Like in your own brain,
+
+312
+00:18:09,600 --> 00:18:14,400
+[Dave Nielsen] I'll bet you cannot purposely delete information, right?
+
+313
+00:18:14,800 --> 00:18:18,300
+[Dave Nielsen] In fact, if you tried to delete information purposely
+
+314
+00:18:18,300 --> 00:18:21,960
+[Dave Nielsen] in your own brain, I bet you'd remember it more, you know?
+
+315
+00:18:22,540 --> 00:18:29,360
+[Dave Nielsen] And so it's actually very useful to forget sometimes
+
+316
+00:18:29,360 --> 00:18:32,180
+[Dave Nielsen] because that information is not relevant now, but.
+
+317
+00:18:32,500 --> 00:18:33,880
+[Dave Nielsen] it might be relevant in the future.
+
+318
+00:18:34,000 --> 00:18:36,780
+[Dave Nielsen] And so what a Company Brain can do for your customers,
+
+319
+00:18:36,900 --> 00:18:37,720
+[Dave Nielsen] so a customer brain,
+
+320
+00:18:38,260 --> 00:18:41,120
+[Dave Nielsen] is it can identify the new information
+
+321
+00:18:41,120 --> 00:18:44,000
+[Dave Nielsen] and then know that that's the new information,
+
+322
+00:18:44,020 --> 00:18:46,660
+[Dave Nielsen] but it can remember the past information.
+
+323
+00:18:47,140 --> 00:18:48,940
+[Dave Nielsen] It can remember that in a,
+
+324
+00:18:48,940 --> 00:18:52,280
+[Dave Nielsen] basically in a knowledge graph or a graph-like database
+
+325
+00:18:52,280 --> 00:18:54,900
+[Dave Nielsen] where it keeps all the other information,
+
+326
+00:18:54,900 --> 00:18:57,240
+[Dave Nielsen] but it knows what's more recent.
+
+327
+00:18:58,200 --> 00:19:00,040
+[Dave Nielsen] And then if somebody says, for example,
+
+328
+00:19:00,100 --> 00:19:01,480
+[Dave Nielsen] and this is kind of a lame example,
+
+329
+00:19:01,920 --> 00:19:05,200
+[Dave Nielsen] but let's say somebody says, my favorite drink is coffee.
+
+330
+00:19:05,780 --> 00:19:07,680
+[Dave Nielsen] I'm a coffee drinker.
+
+331
+00:19:10,060 --> 00:19:12,960
+[Dave Nielsen] Then that may be time of day related,
+
+332
+00:19:13,040 --> 00:19:16,880
+[Dave Nielsen] or maybe I stopped drinking coffee one day.
+
+333
+00:19:17,140 --> 00:19:18,240
+[Dave Nielsen] I no longer feel like drinking coffee.
+
+334
+00:19:18,280 --> 00:19:21,140
+[Dave Nielsen] So I say my favorite drink is tea or soda or water.
+
+335
+00:19:22,200 --> 00:19:24,560
+[Dave Nielsen] But that might just be short-term.
+
+336
+00:19:24,920 --> 00:19:28,780
+[Dave Nielsen] And so the Company Brain is able to remember
+
+337
+00:19:28,780 --> 00:19:32,180
+[Dave Nielsen] much, much more detail and historical information.
+
+338
+00:19:32,300 --> 00:19:33,220
+[Dave Nielsen] All right, I'm running out of time here.
+
+339
+00:19:33,240 --> 00:19:35,840
+[Dave Nielsen] So I just need to share with you that
+
+340
+00:19:36,720 --> 00:19:39,520
+[Dave Nielsen] this is a process that's been going on for a long time.
+
+341
+00:19:41,300 --> 00:19:42,920
+[Dave Nielsen] We start off with SQL databases.
+
+342
+00:19:43,280 --> 00:19:44,820
+[Dave Nielsen] We needed to store data differently.
+
+343
+00:19:45,240 --> 00:19:48,780
+[Dave Nielsen] And so we had no SQL databases and eventually unstructured
+
+344
+00:19:48,780 --> 00:19:49,800
+[Dave Nielsen] database systems.
+
+345
+00:19:50,160 --> 00:19:51,360
+[Dave Nielsen] And now we have this company brand.
+
+346
+00:19:51,480 --> 00:19:52,380
+[Dave Nielsen] So it's an evolution.
+
+347
+00:19:55,120 --> 00:19:57,780
+[Dave Nielsen] We need all of these systems for various reasons.
+
+348
+00:19:57,920 --> 00:20:00,220
+[Dave Nielsen] But I think it's going to be very valuable to connect them
+
+349
+00:20:00,220 --> 00:20:00,740
+[Dave Nielsen] because.
+
+350
+00:20:01,200 --> 00:20:03,140
+[Dave Nielsen] Our traditional systems are more consistent,
+
+351
+00:20:03,340 --> 00:20:04,440
+[Dave Nielsen] but they're not as fresh.
+
+352
+00:20:04,720 --> 00:20:06,580
+[Dave Nielsen] And so getting access to this fresh information,
+
+353
+00:20:06,600 --> 00:20:08,260
+[Dave Nielsen] I think is gonna be very useful.
+
+354
+00:20:09,440 --> 00:20:11,520
+[Dave Nielsen] There's a ton of companies doing this.
+
+355
+00:20:11,580 --> 00:20:13,620
+[Dave Nielsen] I think right now there's probably hundreds
+
+356
+00:20:13,620 --> 00:20:15,160
+[Dave Nielsen] of startups involved in this.
+
+357
+00:20:15,940 --> 00:20:20,140
+[Dave Nielsen] Maybe we'll even hit two, three, four, 500 at some point.
+
+358
+00:20:20,240 --> 00:20:22,180
+[Dave Nielsen] It's a massive space and everyone,
+
+359
+00:20:22,300 --> 00:20:23,440
+[Dave Nielsen] it's not that hard to get started.
+
+360
+00:20:23,560 --> 00:20:24,640
+[Dave Nielsen] So lots of companies get started,
+
+361
+00:20:24,680 --> 00:20:25,720
+[Dave Nielsen] but it's hard to do well.
+
+362
+00:20:26,760 --> 00:20:28,360
+[Dave Nielsen] We've seen this happen in the past.
+
+363
+00:20:28,540 --> 00:20:31,040
+[Dave Nielsen] We've seen like in the NoSQL space,
+
+364
+00:20:31,120 --> 00:20:33,040
+[Dave Nielsen] we've seen this same thing occur.
+
+365
+00:20:33,540 --> 00:20:36,220
+[Dave Nielsen] We had at least 200 NoSQL companies.
+
+366
+00:20:39,380 --> 00:20:42,580
+[Dave Nielsen] And so this is the area where I think
+
+367
+00:20:42,580 --> 00:20:44,900
+[Dave Nielsen] there's lots of innovation happening right now.
+
+368
+00:20:44,900 --> 00:20:45,440
+[Dave Nielsen] And I think...
+
+369
+00:20:46,600 --> 00:20:49,700
+[Dave Nielsen] Everyone is gonna want a brain of some sort
+
+370
+00:20:49,700 --> 00:20:53,280
+[Dave Nielsen] for their company, their organization, their team,
+
+371
+00:20:53,740 --> 00:20:57,180
+[Dave Nielsen] their individual projects, their customers, their cameras.
+
+372
+00:20:57,940 --> 00:20:59,480
+[Dave Nielsen] You're gonna wanna pay attention to this.
+
+373
+00:20:59,560 --> 00:21:03,200
+[Dave Nielsen] There's a lot of opportunity to be innovative.
+
+374
+00:21:04,040 --> 00:21:06,440
+[Dave Nielsen] And so here's a screen I created to help you understand
+
+375
+00:21:06,440 --> 00:21:07,760
+[Dave Nielsen] what you need to do to get started.
+

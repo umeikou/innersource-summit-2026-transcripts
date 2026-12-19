@@ -1,0 +1,1872 @@
+1
+00:00:05,100 --> 00:00:07,160
+[Guilherme Dellagustin] Let's get started.
+
+2
+00:00:07,620 --> 00:00:11,360
+[Guilherme Dellagustin] InnerSource in the age of AI challenges and opportunities.
+
+3
+00:00:11,800 --> 00:00:12,040
+[Guilherme Dellagustin] Hmm.
+
+4
+00:00:12,800 --> 00:00:16,260
+[Guilherme Dellagustin] What a very specific title, isn't it?
+
+5
+00:00:16,260 --> 00:00:17,800
+[Guilherme Dellagustin] Not generic at all.
+
+6
+00:00:17,900 --> 00:00:20,160
+[Guilherme Dellagustin] I mean, super original, so original
+
+7
+00:00:20,160 --> 00:00:22,520
+[Guilherme Dellagustin] that we already had a talk before in this event
+
+8
+00:00:22,520 --> 00:00:25,060
+[Guilherme Dellagustin] that also started within InnerSource in the age of AI.
+
+9
+00:00:26,460 --> 00:00:28,820
+[Guilherme Dellagustin] Is it possible that I was not very sure
+
+10
+00:00:28,820 --> 00:00:30,300
+[Guilherme Dellagustin] about what I was going to talk about
+
+11
+00:00:30,300 --> 00:00:31,460
+[Guilherme Dellagustin] when I submitted the talk?
+
+12
+00:00:31,900 --> 00:00:34,120
+[Guilherme Dellagustin] Well, I'm not going to confirm nor deny that,
+
+13
+00:00:34,220 --> 00:00:36,460
+[Guilherme Dellagustin] but you will be the judge on whether I could put up
+
+14
+00:00:36,460 --> 00:00:37,460
+[Guilherme Dellagustin] something very good.
+
+15
+00:00:37,800 --> 00:00:41,480
+[Guilherme Dellagustin] or innovative to bring to you here.
+
+16
+00:00:42,400 --> 00:00:44,860
+[Guilherme Dellagustin] So let's start with the agenda.
+
+17
+00:00:45,180 --> 00:00:46,860
+[Guilherme Dellagustin] Of course, challenges and opportunities,
+
+18
+00:00:47,140 --> 00:00:47,820
+[Guilherme Dellagustin] that's in the title.
+
+19
+00:00:48,020 --> 00:00:49,100
+[Guilherme Dellagustin] That's the first topic,
+
+20
+00:00:49,460 --> 00:00:52,720
+[Guilherme Dellagustin] but I will divide it into four more specific sections.
+
+21
+00:00:52,920 --> 00:00:54,900
+[Guilherme Dellagustin] What about adoption of InnerSource?
+
+22
+00:00:54,980 --> 00:00:56,060
+[Guilherme Dellagustin] What about contributions?
+
+23
+00:00:56,700 --> 00:00:59,820
+[Guilherme Dellagustin] What about how it can be impact awareness or?
+
+24
+00:01:00,000 --> 00:01:03,780
+[Guilherme Dellagustin] or foster awareness or not, and security,
+
+25
+00:01:04,020 --> 00:01:07,020
+[Guilherme Dellagustin] which is obviously one very important topic here.
+
+26
+00:01:07,800 --> 00:01:10,100
+[Guilherme Dellagustin] Then the second part of my presentation,
+
+27
+00:01:10,340 --> 00:01:14,360
+[Guilherme Dellagustin] I will talk about one very specific opportunity
+
+28
+00:01:14,360 --> 00:01:17,680
+[Guilherme Dellagustin] that is InnerSource agentic user experience.
+
+29
+00:01:18,620 --> 00:01:21,380
+[Guilherme Dellagustin] I think this topic is new.
+
+30
+00:01:21,900 --> 00:01:24,460
+[Guilherme Dellagustin] I think this maybe I'm even coining the term here.
+
+31
+00:01:25,100 --> 00:01:28,740
+[Guilherme Dellagustin] then bring the takeaways and we'll go into the Q&A.
+
+32
+00:01:29,180 --> 00:01:32,960
+[Guilherme Dellagustin] So let's start with the challenges and opportunities.
+
+33
+00:01:33,380 --> 00:01:36,800
+[Guilherme Dellagustin] And as mentioned, I will divide it into four sections.
+
+34
+00:01:36,840 --> 00:01:39,320
+[Guilherme Dellagustin] So we'll start with InnerSource, in adoption.
+
+35
+00:01:39,620 --> 00:01:41,900
+[Guilherme Dellagustin] And each of the sections I have divided further
+
+36
+00:01:41,900 --> 00:01:43,720
+[Guilherme Dellagustin] into the opportunities, the challenges,
+
+37
+00:01:43,900 --> 00:01:47,160
+[Guilherme Dellagustin] but also potential solutions for these challenges.
+
+38
+00:01:47,500 --> 00:01:49,800
+[Guilherme Dellagustin] Potential, that's why you see a question mark there.
+
+39
+00:01:50,300 --> 00:01:52,760
+[Guilherme Dellagustin] There, I may have seen this already in practice,
+
+40
+00:01:52,900 --> 00:01:55,120
+[Guilherme Dellagustin] but they were not exactly tested,
+
+41
+00:01:55,180 --> 00:01:56,900
+[Guilherme Dellagustin] all of them and they are not proven.
+
+42
+00:01:57,320 --> 00:01:59,940
+[Guilherme Dellagustin] So let's start with the opportunities here.
+
+43
+00:02:00,480 --> 00:02:02,320
+[Guilherme Dellagustin] Well, first of all, with AI,
+
+44
+00:02:02,920 --> 00:02:05,560
+[Guilherme Dellagustin] people are developing more software,
+
+45
+00:02:05,780 --> 00:02:06,920
+[Guilherme Dellagustin] more people are developing.
+
+46
+00:02:07,200 --> 00:02:11,900
+[Guilherme Dellagustin] software now, basically vibe coding. I'm sure you've done it. You saw people doing it in different
+
+47
+00:02:11,900 --> 00:02:18,260
+[Guilherme Dellagustin] ways. And what this means here, another opportunity or an opportunity that comes from this is that
+
+48
+00:02:18,260 --> 00:02:24,720
+[Guilherme Dellagustin] we have more things to potentially InnerSource. So a larger addressable market. But with that,
+
+49
+00:02:25,200 --> 00:02:31,020
+[Guilherme Dellagustin] we have some challenges that come from these opportunities that are first for the people who
+
+50
+00:02:31,020 --> 00:02:36,400
+[Guilherme Dellagustin] are not developing software before or have not been developing it for a while, we have lack of
+
+51
+00:02:36,400 --> 00:02:41,400
+[Guilherme Dellagustin] software development experience. And for the people that are developing more stuff, even if
+
+52
+00:02:41,400 --> 00:02:46,580
+[Guilherme Dellagustin] they were already developers, we may also have the lack of InnerSource experience here.
+
+53
+00:02:47,700 --> 00:02:50,740
+[Guilherme Dellagustin] And these two things, they create yet another opportunity
+
+54
+00:02:50,740 --> 00:02:54,560
+[Guilherme Dellagustin] that is experience or expertise as a contribution.
+
+55
+00:02:55,060 --> 00:02:57,080
+[Guilherme Dellagustin] So this happened to me recently,
+
+56
+00:02:57,700 --> 00:03:01,100
+[Guilherme Dellagustin] that is a colleague developed a software that.
+
+57
+00:03:01,400 --> 00:03:04,500
+[Guilherme Dellagustin] He wanted to distribute in the organization,
+
+58
+00:03:04,600 --> 00:03:07,760
+[Guilherme Dellagustin] but he was not confident that it was good enough
+
+59
+00:03:07,760 --> 00:03:10,780
+[Guilherme Dellagustin] or that it was according to our compliance guidelines
+
+60
+00:03:10,780 --> 00:03:11,940
+[Guilherme Dellagustin] and all those things.
+
+61
+00:03:12,060 --> 00:03:14,740
+[Guilherme Dellagustin] So he asked me for my experience
+
+62
+00:03:14,740 --> 00:03:17,000
+[Guilherme Dellagustin] or if I could bring somebody to help him review
+
+63
+00:03:17,000 --> 00:03:18,360
+[Guilherme Dellagustin] the software for publication.
+
+64
+00:03:18,480 --> 00:03:20,360
+[Guilherme Dellagustin] And that is what I've done.
+
+65
+00:03:20,380 --> 00:03:21,960
+[Guilherme Dellagustin] And that's why I came with this idea
+
+66
+00:03:21,960 --> 00:03:25,220
+[Guilherme Dellagustin] that now experience is also one opportunity
+
+67
+00:03:25,220 --> 00:03:26,160
+[Guilherme Dellagustin] to contribute back.
+
+68
+00:03:26,400 --> 00:03:26,720
+[Guilherme Dellagustin] Bye!
+
+69
+00:03:26,900 --> 00:03:31,600
+[Guilherme Dellagustin] And how do we find these opportunities or how do we promote these opportunities?
+
+70
+00:03:31,700 --> 00:03:35,860
+[Guilherme Dellagustin] There is already at least one potential solution that is documented in Inner
+
+71
+00:03:35,860 --> 00:03:38,820
+[Guilherme Dellagustin] Source Commons as a pattern that is the Geek Marketplace.
+
+72
+00:03:39,260 --> 00:03:42,600
+[Guilherme Dellagustin] So now maybe that is one of the things that we need to put there in the Geek
+
+73
+00:03:42,600 --> 00:03:46,560
+[Guilherme Dellagustin] Marketplace, that is, hey, review my VibeCoded thing and help me
+
+74
+00:03:46,560 --> 00:03:48,100
+[Guilherme Dellagustin] put it up to the standards that are needed.
+
+75
+00:03:48,800 --> 00:03:54,900
+[Guilherme Dellagustin] Now some other potential solutions here are of course AI assisted development best practices
+
+76
+00:03:54,900 --> 00:04:01,040
+[Guilherme Dellagustin] like reusable skills that will tell everybody or allow everybody to reuse this and
+
+77
+00:04:01,780 --> 00:04:07,620
+[Guilherme Dellagustin] tell their agents how to develop software according to the guidelines of your organization.
+
+78
+00:04:07,620 --> 00:04:08,940
+[Guilherme Dellagustin] and also.
+
+79
+00:04:09,300 --> 00:04:13,260
+[Guilherme Dellagustin] AI assisted InnerSource breast practices as reusable skills
+
+80
+00:04:13,260 --> 00:04:15,500
+[Guilherme Dellagustin] so that they also know how to set it up
+
+81
+00:04:15,500 --> 00:04:18,940
+[Guilherme Dellagustin] the best way for getting contributions from humans
+
+82
+00:04:18,940 --> 00:04:23,360
+[Guilherme Dellagustin] and agents, both reading the same documentation.
+
+83
+00:04:24,340 --> 00:04:27,260
+[Guilherme Dellagustin] Of course, they should not be independent,
+
+84
+00:04:27,680 --> 00:04:30,780
+[Guilherme Dellagustin] or ideally, they should come as a bundle because you're
+
+85
+00:04:31,000 --> 00:04:33,920
+[Guilherme Dellagustin] InnerSource AI assisted InnerSource best practices
+
+86
+00:04:33,920 --> 00:04:36,900
+[Guilherme Dellagustin] should be part of your development best practices.
+
+87
+00:04:37,140 --> 00:04:39,580
+[Guilherme Dellagustin] And they should ideally be distributed
+
+88
+00:04:39,580 --> 00:04:41,220
+[Guilherme Dellagustin] to everybody who is developing software
+
+89
+00:04:41,220 --> 00:04:44,180
+[Guilherme Dellagustin] with the last friction as possible and easy to find.
+
+90
+00:04:45,600 --> 00:04:47,920
+[Guilherme Dellagustin] So our next topic here is contributions.
+
+91
+00:04:48,380 --> 00:04:51,040
+[Guilherme Dellagustin] And here, the opportunity that we have
+
+92
+00:04:51,040 --> 00:04:54,440
+[Guilherme Dellagustin] is that contributing has never been easier,
+
+93
+00:04:54,740 --> 00:04:58,640
+[Guilherme Dellagustin] meaning more people can now look at source code
+
+94
+00:04:58,640 --> 00:05:01,240
+[Guilherme Dellagustin] and ask their agents questions about the source code,
+
+95
+00:05:01,440 --> 00:05:04,060
+[Guilherme Dellagustin] tell them to implement something, and send a pull request.
+
+96
+00:05:04,560 --> 00:05:06,700
+[Guilherme Dellagustin] But with that come some challenges.
+
+97
+00:05:06,900 --> 00:05:07,600
+[Guilherme Dellagustin] So first.
+
+98
+00:05:08,300 --> 00:05:11,140
+[Guilherme Dellagustin] I have tooling that can help me do contributions,
+
+99
+00:05:11,360 --> 00:05:13,240
+[Guilherme Dellagustin] but can I find how to do it?
+
+100
+00:05:13,460 --> 00:05:14,500
+[Guilherme Dellagustin] Where is the source code?
+
+101
+00:05:15,180 --> 00:05:16,640
+[Guilherme Dellagustin] Where are the contribution guidelines?
+
+102
+00:05:17,180 --> 00:05:18,960
+[Guilherme Dellagustin] Even if I have an agent that assists me,
+
+103
+00:05:19,140 --> 00:05:20,220
+[Guilherme Dellagustin] can the agent find this?
+
+104
+00:05:20,600 --> 00:05:22,360
+[Guilherme Dellagustin] Can I tell the agent where to find it?
+
+105
+00:05:22,460 --> 00:05:24,540
+[Guilherme Dellagustin] And here, the solution is something
+
+106
+00:05:24,540 --> 00:05:26,760
+[Guilherme Dellagustin] that I will explore a little bit later.
+
+107
+00:05:27,200 --> 00:05:29,960
+[Guilherme Dellagustin] But I would say it's InnerSource user experience
+
+108
+00:05:29,960 --> 00:05:32,480
+[Guilherme Dellagustin] or InnerSource agentic user experience.
+
+109
+00:05:32,560 --> 00:05:35,400
+[Guilherme Dellagustin] We need to think about the InnerSource use cases
+
+110
+00:05:35,400 --> 00:05:37,600
+[Guilherme Dellagustin] as part of the user experience.
+
+111
+00:05:37,700 --> 00:05:39,640
+[Guilherme Dellagustin] If they are using or reusing something
+
+112
+00:05:39,640 --> 00:05:42,420
+[Guilherme Dellagustin] as part of that experience of use and reuse,
+
+113
+00:05:42,500 --> 00:05:44,920
+[Guilherme Dellagustin] they should be able to easily find how to contribute.
+
+114
+00:05:45,220 --> 00:05:45,580
+[Guilherme Dellagustin] So we cannot.
+
+115
+00:05:45,600 --> 00:05:50,520
+[Guilherme Dellagustin] expected just because the source code is open and put on GitHub that they will simply find this.
+
+116
+00:05:51,400 --> 00:05:54,960
+[Guilherme Dellagustin] AI is not going to intrinsically help here
+
+117
+00:05:54,960 --> 00:05:58,740
+[Guilherme Dellagustin] if we did not work to give it the pathways
+
+118
+00:05:58,740 --> 00:06:00,000
+[Guilherme Dellagustin] to find this information.
+
+119
+00:06:01,220 --> 00:06:03,460
+[Guilherme Dellagustin] So the other challenge here was already addressed
+
+120
+00:06:03,460 --> 00:06:07,020
+[Guilherme Dellagustin] many times in the event that is too many pull requests
+
+121
+00:06:07,020 --> 00:06:09,240
+[Guilherme Dellagustin] or unwanted contributions.
+
+122
+00:06:09,980 --> 00:06:10,840
+[Guilherme Dellagustin] And here,
+
+123
+00:06:11,100 --> 00:06:13,300
+[Guilherme Dellagustin] Maybe I am also coining a new term here
+
+124
+00:06:13,300 --> 00:06:15,580
+[Guilherme Dellagustin] that I call defensive InnerSource.
+
+125
+00:06:15,840 --> 00:06:18,400
+[Guilherme Dellagustin] And what that means is adopting InnerSource
+
+126
+00:06:18,400 --> 00:06:20,560
+[Guilherme Dellagustin] to prevent unwanted contributions.
+
+127
+00:06:22,260 --> 00:06:25,520
+[Guilherme Dellagustin] So for most people here that are in the InnerSource game
+
+128
+00:06:25,520 --> 00:06:28,120
+[Guilherme Dellagustin] already for a while, this is just adopting InnerSource.
+
+129
+00:06:28,440 --> 00:06:31,040
+[Guilherme Dellagustin] So what's the difference between defensive InnerSource
+
+130
+00:06:31,040 --> 00:06:32,380
+[Guilherme Dellagustin] and just adopting InnerSource?
+
+131
+00:06:32,520 --> 00:06:35,560
+[Guilherme Dellagustin] I think it's the intent behind it and focusing on
+
+132
+00:06:35,900 --> 00:06:40,120
+[Guilherme Dellagustin] documenting what is in scope, what is part of the vision of the project, what is not,
+
+133
+00:06:40,440 --> 00:06:45,180
+[Guilherme Dellagustin] so that you don't waste, or not you, but the people contributing, don't waste tokens on
+
+134
+00:06:45,180 --> 00:06:48,260
+[Guilherme Dellagustin] their time creating contributions that will not be accepted.
+
+135
+00:06:48,780 --> 00:06:53,980
+[Guilherme Dellagustin] And also telling exactly how you want these contributions to be and which contributions
+
+136
+00:06:53,980 --> 00:06:55,040
+[Guilherme Dellagustin] you want to accept.
+
+137
+00:06:55,400 --> 00:06:57,140
+[Guilherme Dellagustin] Do you even want code contributions?
+
+138
+00:06:57,140 --> 00:06:59,320
+[Guilherme Dellagustin] I have seen people documenting that day.
+
+139
+00:06:59,900 --> 00:07:03,740
+[Guilherme Dellagustin] send me a plan, because coding is not a bottleneck anymore.
+
+140
+00:07:04,000 --> 00:07:06,840
+[Guilherme Dellagustin] Send me a plan, and then I will check with project management
+
+141
+00:07:06,840 --> 00:07:07,560
+[Guilherme Dellagustin] if that's OK.
+
+142
+00:07:07,620 --> 00:07:10,020
+[Guilherme Dellagustin] Then we will implement the code using our own agents.
+
+143
+00:07:10,520 --> 00:07:12,960
+[Guilherme Dellagustin] But we don't want code contributions coming
+
+144
+00:07:12,960 --> 00:07:13,480
+[Guilherme Dellagustin] from agents.
+
+145
+00:07:13,920 --> 00:07:15,560
+[Guilherme Dellagustin] And that was already also a recommendation.
+
+146
+00:07:15,700 --> 00:07:16,740
+[Guilherme Dellagustin] This has to be clear.
+
+147
+00:07:16,860 --> 00:07:17,860
+[Guilherme Dellagustin] It should not be ambiguous.
+
+148
+00:07:18,260 --> 00:07:20,060
+[Guilherme Dellagustin] So we should think about that.
+
+149
+00:07:21,400 --> 00:07:24,060
+[Guilherme Dellagustin] Then we have, of course, the assisted reviews.
+
+150
+00:07:24,280 --> 00:07:27,160
+[Guilherme Dellagustin] If you get contributions, you probably
+
+151
+00:07:27,160 --> 00:07:29,680
+[Guilherme Dellagustin] want to use AI to review the pull requests,
+
+152
+00:07:29,960 --> 00:07:31,720
+[Guilherme Dellagustin] be them code, be them a plan, or whatever,
+
+153
+00:07:32,820 --> 00:07:35,280
+[Guilherme Dellagustin] and facilitate the lives of the reviewers.
+
+154
+00:07:35,540 --> 00:07:37,800
+[Guilherme Dellagustin] But this, I think, it's already taken almost for granted
+
+155
+00:07:37,800 --> 00:07:39,340
+[Guilherme Dellagustin] or should go without saying.
+
+156
+00:07:39,740 --> 00:07:40,940
+[Guilherme Dellagustin] But since we are looking to this,
+
+157
+00:07:41,040 --> 00:07:42,200
+[Guilherme Dellagustin] I thought it would be good to mention.
+
+158
+00:07:43,500 --> 00:07:45,900
+[Guilherme Dellagustin] Now, one thing that I would like to say
+
+159
+00:07:45,900 --> 00:07:48,760
+[Guilherme Dellagustin] that it's still a challenge, it's not solved by AI
+
+160
+00:07:48,760 --> 00:07:51,140
+[Guilherme Dellagustin] and I don't know how to solve this is.
+
+161
+00:07:51,600 --> 00:07:53,740
+[Guilherme Dellagustin] why to do that to the wInnerSource.
+
+162
+00:07:53,960 --> 00:07:55,960
+[Guilherme Dellagustin] I mean, not from the contribution side,
+
+163
+00:07:56,000 --> 00:07:57,580
+[Guilherme Dellagustin] because when people are contributing,
+
+164
+00:07:57,740 --> 00:07:59,740
+[Guilherme Dellagustin] they usually have a motivation to do so.
+
+165
+00:07:59,940 --> 00:08:01,660
+[Guilherme Dellagustin] They will get something out of the contribution,
+
+166
+00:08:01,800 --> 00:08:03,820
+[Guilherme Dellagustin] they will get a feature, they will get a bug fix,
+
+167
+00:08:04,440 --> 00:08:06,440
+[Guilherme Dellagustin] their lives will be easier after the contribution
+
+168
+00:08:06,440 --> 00:08:07,080
+[Guilherme Dellagustin] is accepted.
+
+169
+00:08:07,500 --> 00:08:09,500
+[Guilherme Dellagustin] But for the people accepting the contributions,
+
+170
+00:08:10,000 --> 00:08:12,320
+[Guilherme Dellagustin] this is where we need to think about incentives,
+
+171
+00:08:12,880 --> 00:08:15,280
+[Guilherme Dellagustin] because if they don't have the right incentives
+
+172
+00:08:15,280 --> 00:08:16,580
+[Guilherme Dellagustin] to take something into the.
+
+173
+00:08:16,600 --> 00:08:21,160
+[Guilherme Dellagustin] scope of their project, something that they will have to maintain afterwards, then there's
+
+174
+00:08:21,160 --> 00:08:24,440
+[Guilherme Dellagustin] no amount of tokens that you can give people that will solve this issue.
+
+175
+00:08:24,700 --> 00:08:26,560
+[Guilherme Dellagustin] unless maybe the tokens are the incentives.
+
+176
+00:08:26,720 --> 00:08:29,000
+[Guilherme Dellagustin] But I didn't actually try that.
+
+177
+00:08:29,140 --> 00:08:32,160
+[Guilherme Dellagustin] I just like to say that around kind of as a joke, kind of not.
+
+178
+00:08:33,140 --> 00:08:35,500
+[Guilherme Dellagustin] All right, next part, awareness.
+
+179
+00:08:36,440 --> 00:08:40,380
+[Guilherme Dellagustin] Here, I think the opportunity is on high-profile internal AI
+
+180
+00:08:40,380 --> 00:08:40,780
+[Guilherme Dellagustin] projects.
+
+181
+00:08:41,100 --> 00:08:44,580
+[Guilherme Dellagustin] Every company now I'm sure have AI related projects
+
+182
+00:08:44,580 --> 00:08:46,880
+[Guilherme Dellagustin] that a lot of people inside your organizations
+
+183
+00:08:46,880 --> 00:08:47,960
+[Guilherme Dellagustin] are interested in.
+
+184
+00:08:48,340 --> 00:08:50,960
+[Guilherme Dellagustin] And this is where we could go.
+
+185
+00:08:51,400 --> 00:08:53,780
+[Guilherme Dellagustin] like go with the hype and have strategic,
+
+186
+00:08:54,100 --> 00:08:56,440
+[Guilherme Dellagustin] loud and resource adoption on these AI projects,
+
+187
+00:08:56,660 --> 00:08:58,120
+[Guilherme Dellagustin] basically leading by example.
+
+188
+00:08:58,480 --> 00:09:00,840
+[Guilherme Dellagustin] And what I mean by loud is not just be open
+
+189
+00:09:00,840 --> 00:09:02,500
+[Guilherme Dellagustin] for contributions, but make it clear,
+
+190
+00:09:02,600 --> 00:09:03,680
+[Guilherme Dellagustin] hey, we are in InnerSource
+
+191
+00:09:03,680 --> 00:09:05,020
+[Guilherme Dellagustin] and this is what InnerSource means.
+
+192
+00:09:05,080 --> 00:09:07,800
+[Guilherme Dellagustin] So that our people can get in contact with InnerSource
+
+193
+00:09:07,800 --> 00:09:09,020
+[Guilherme Dellagustin] by using these projects.
+
+194
+00:09:09,740 --> 00:09:12,480
+[Guilherme Dellagustin] And here a challenge is the teams working.
+
+195
+00:09:13,200 --> 00:09:16,160
+[Guilherme Dellagustin] on these projects are likely under high pressure,
+
+196
+00:09:16,320 --> 00:09:17,760
+[Guilherme Dellagustin] even more than the other teams.
+
+197
+00:09:18,440 --> 00:09:21,260
+[Guilherme Dellagustin] And we will certainly have this kind of situation.
+
+198
+00:09:21,540 --> 00:09:24,400
+[Guilherme Dellagustin] I don't know who created this comic here,
+
+199
+00:09:24,800 --> 00:09:26,360
+[Guilherme Dellagustin] but everybody has seen it before.
+
+200
+00:09:27,020 --> 00:09:27,520
+[Guilherme Dellagustin] No thanks.
+
+201
+00:09:29,200 --> 00:09:32,500
+[Guilherme Dellagustin] think that you were mostly in the position of the guy with the round wheels,
+
+202
+00:09:32,560 --> 00:09:35,400
+[Guilherme Dellagustin] but I think that everybody has been in both sides of this situation.
+
+203
+00:09:35,440 --> 00:09:39,500
+[Guilherme Dellagustin] So we have to be understanding of those teams and what we can do here.
+
+204
+00:09:40,340 --> 00:09:44,160
+[Guilherme Dellagustin] So first, when you talk to them, be clear of what's in for them.
+
+205
+00:09:44,360 --> 00:09:45,940
+[Guilherme Dellagustin] You want to get out, uh,
+
+206
+00:09:46,000 --> 00:09:49,160
+[Guilherme Dellagustin] get something out of this relationship by people learning about InnerSource from
+
+207
+00:09:49,160 --> 00:09:51,440
+[Guilherme Dellagustin] their adoption, but they have to get something out of it.
+
+208
+00:09:51,440 --> 00:09:52,800
+[Guilherme Dellagustin] So you have to make that clear.
+
+209
+00:09:53,800 --> 00:09:56,100
+[Guilherme Dellagustin] And here also offer help to contribute
+
+210
+00:09:56,100 --> 00:09:57,040
+[Guilherme Dellagustin] the InnerSource adoption.
+
+211
+00:09:57,240 --> 00:10:01,240
+[Guilherme Dellagustin] Don't just expect them to follow your advice and adopt it,
+
+212
+00:10:01,280 --> 00:10:04,660
+[Guilherme Dellagustin] but really offer help to set up the contribution guidelines
+
+213
+00:10:04,660 --> 00:10:06,320
+[Guilherme Dellagustin] to set the settings for them,
+
+214
+00:10:06,380 --> 00:10:09,660
+[Guilherme Dellagustin] maybe work with them for one or something like that,
+
+215
+00:10:09,720 --> 00:10:12,100
+[Guilherme Dellagustin] but really effectively contribute here to the adoption.
+
+216
+00:10:13,400 --> 00:10:15,380
+[Guilherme Dellagustin] And of course, this is kind of,
+
+217
+00:10:15,480 --> 00:10:16,840
+[Guilherme Dellagustin] together with the what's in for them,
+
+218
+00:10:17,000 --> 00:10:18,860
+[Guilherme Dellagustin] that is convince product managers.
+
+219
+00:10:19,100 --> 00:10:21,960
+[Guilherme Dellagustin] They are often the ones that are creating the pressure.
+
+220
+00:10:22,340 --> 00:10:25,000
+[Guilherme Dellagustin] And if the product managers can buy into the adoption
+
+221
+00:10:25,000 --> 00:10:27,780
+[Guilherme Dellagustin] of InnerSource and relieve a little bit the pressure
+
+222
+00:10:27,780 --> 00:10:30,940
+[Guilherme Dellagustin] of the development team, this can also be helpful.
+
+223
+00:10:32,300 --> 00:10:35,640
+[Guilherme Dellagustin] And here again, these two topics, maybe.
+
+224
+00:10:36,000 --> 00:10:38,700
+[Guilherme Dellagustin] Defensive architecture, if these teams are under high pressure
+
+225
+00:10:38,700 --> 00:10:41,480
+[Guilherme Dellagustin] but also receiving pull requests, questions,
+
+226
+00:10:41,720 --> 00:10:45,000
+[Guilherme Dellagustin] all those things and they have not adopted an InnerSource,
+
+227
+00:10:45,120 --> 00:10:46,860
+[Guilherme Dellagustin] they don't have a community, they don't have
+
+228
+00:10:46,860 --> 00:10:49,640
+[Guilherme Dellagustin] a forum where people can help each other
+
+229
+00:10:49,640 --> 00:10:52,560
+[Guilherme Dellagustin] or they are receiving nonsense contributions,
+
+230
+00:10:52,740 --> 00:10:54,420
+[Guilherme Dellagustin] you can sell the idea to them
+
+231
+00:10:54,420 --> 00:10:57,100
+[Guilherme Dellagustin] with this idea of defensive InnerSource.
+
+232
+00:10:59,100 --> 00:11:02,300
+[Guilherme Dellagustin] So security, here, opportunities.
+
+233
+00:11:02,600 --> 00:11:05,920
+[Guilherme Dellagustin] Frontier models are very good at finding vulnerabilities.
+
+234
+00:11:06,080 --> 00:11:08,760
+[Guilherme Dellagustin] So that means that we can use them
+
+235
+00:11:08,760 --> 00:11:10,900
+[Guilherme Dellagustin] to make our own software more secure.
+
+236
+00:11:11,040 --> 00:11:13,220
+[Guilherme Dellagustin] But the challenge is this is not an opportunity
+
+237
+00:11:13,220 --> 00:11:17,060
+[Guilherme Dellagustin] just for ourselves, it's an opportunity for the attackers too.
+
+238
+00:11:17,540 --> 00:11:21,580
+[Guilherme Dellagustin] And what that means is we can expect an increased impact
+
+239
+00:11:21,580 --> 00:11:24,080
+[Guilherme Dellagustin] or potentially increased impact if there are.
+
+240
+00:11:24,100 --> 00:11:26,440
+[Guilherme Dellagustin] code leaks and what that means is.
+
+241
+00:11:27,300 --> 00:11:30,340
+[Guilherme Dellagustin] security folks are getting more worried about it.
+
+242
+00:11:30,440 --> 00:11:32,420
+[Guilherme Dellagustin] And when they get more worried about this,
+
+243
+00:11:32,740 --> 00:11:36,200
+[Guilherme Dellagustin] what they tend to do is advocate more
+
+244
+00:11:36,200 --> 00:11:37,720
+[Guilherme Dellagustin] for need to know basis.
+
+245
+00:11:38,220 --> 00:11:40,460
+[Guilherme Dellagustin] I'm not saying this with judgment, it's their job.
+
+246
+00:11:40,820 --> 00:11:42,340
+[Guilherme Dellagustin] Their job is to reduce risks.
+
+247
+00:11:42,580 --> 00:11:45,620
+[Guilherme Dellagustin] Our job is to create more information flow
+
+248
+00:11:45,620 --> 00:11:48,060
+[Guilherme Dellagustin] to promote a cross team collaboration.
+
+249
+00:11:48,240 --> 00:11:50,640
+[Guilherme Dellagustin] So sometimes there will be a trade off.
+
+250
+00:11:52,000 --> 00:11:56,980
+[Guilherme Dellagustin] So this can cause more barriers to find information and to contribute to projects.
+
+251
+00:11:57,920 --> 00:12:03,300
+[Guilherme Dellagustin] And what are solutions here? I would say, first of all, secure it before it leaks,
+
+252
+00:12:03,460 --> 00:12:08,080
+[Guilherme Dellagustin] but this is usually not something that InnerSource program offices can do by themselves,
+
+253
+00:12:08,100 --> 00:12:12,100
+[Guilherme Dellagustin] but it's something that we should keep in our minds and help if possible with that.
+
+254
+00:12:12,940 --> 00:12:16,180
+[Guilherme Dellagustin] Then observe and monitor what's going on on security.
+
+255
+00:12:17,260 --> 00:12:19,640
+[Guilherme Dellagustin] decide whether you should bring this or not,
+
+256
+00:12:19,760 --> 00:12:20,740
+[Guilherme Dellagustin] if it's the right time,
+
+257
+00:12:20,760 --> 00:12:23,160
+[Guilherme Dellagustin] if you have the time to support them,
+
+258
+00:12:23,220 --> 00:12:25,980
+[Guilherme Dellagustin] if you bring this to avoid any kind of misunderstanding
+
+259
+00:12:26,980 --> 00:12:29,080
+[Guilherme Dellagustin] and express your concerns.
+
+260
+00:12:30,080 --> 00:12:33,060
+[Guilherme Dellagustin] It's the thing that if they do go with...
+
+261
+00:12:33,300 --> 00:12:37,680
+[Guilherme Dellagustin] less visibility reflects transparency, then there will be an impact in collaboration.
+
+262
+00:12:37,980 --> 00:12:42,640
+[Guilherme Dellagustin] So make that really clear that closing things down is not without its side effects.
+
+263
+00:12:43,600 --> 00:12:46,380
+[Guilherme Dellagustin] And, of course, again, offer help, if possible.
+
+264
+00:12:47,180 --> 00:12:49,620
+[Guilherme Dellagustin] Show that you are interested so that this
+
+265
+00:12:49,620 --> 00:12:52,020
+[Guilherme Dellagustin] can be a good working relationship with them.
+
+266
+00:12:52,640 --> 00:12:54,880
+[Guilherme Dellagustin] And regarding this, we already do have a pattern.
+
+267
+00:12:55,020 --> 00:12:56,380
+[Guilherme Dellagustin] I don't think it's published yet,
+
+268
+00:12:56,460 --> 00:12:59,160
+[Guilherme Dellagustin] but it's in its initial stage for a while.
+
+269
+00:12:59,400 --> 00:13:01,780
+[Guilherme Dellagustin] And I think it can already be used not
+
+270
+00:13:01,780 --> 00:13:03,820
+[Guilherme Dellagustin] to address specifically this concern,
+
+271
+00:13:04,140 --> 00:13:07,640
+[Guilherme Dellagustin] but to address, in general, how to create a relationship
+
+272
+00:13:07,640 --> 00:13:08,400
+[Guilherme Dellagustin] with the folks.
+
+273
+00:13:08,400 --> 00:13:08,460
+[Guilherme Dellagustin] since.
+
+274
+00:13:08,600 --> 00:13:11,360
+[Guilherme Dellagustin] security and work together to balance security and openness.
+
+275
+00:13:13,300 --> 00:13:15,820
+[Guilherme Dellagustin] Now, InnerSource agentic user experience.
+
+276
+00:13:16,080 --> 00:13:17,940
+[Guilherme Dellagustin] So I mentioned this a little bit before.
+
+277
+00:13:18,420 --> 00:13:19,160
+[Guilherme Dellagustin] What is this?
+
+278
+00:13:19,740 --> 00:13:20,360
+[Guilherme Dellagustin] First of all,
+
+279
+00:13:20,600 --> 00:13:22,140
+[Guilherme Dellagustin] InnerSource user experience.
+
+280
+00:13:22,360 --> 00:13:24,100
+[Guilherme Dellagustin] Here I go back a long time
+
+281
+00:13:24,100 --> 00:13:27,220
+[Guilherme Dellagustin] for when I had my first InnerSource experience.
+
+282
+00:13:27,700 --> 00:13:30,480
+[Guilherme Dellagustin] That was, we had this internal dashboard called Bridge
+
+283
+00:13:30,480 --> 00:13:32,240
+[Guilherme Dellagustin] and I was a user of it.
+
+284
+00:13:32,880 --> 00:13:35,680
+[Guilherme Dellagustin] I knew open source, but I didn't knew InnerSource
+
+285
+00:13:35,680 --> 00:13:38,480
+[Guilherme Dellagustin] and I needed something out of this dashboard
+
+286
+00:13:38,480 --> 00:13:39,540
+[Guilherme Dellagustin] that it could not do.
+
+287
+00:13:40,300 --> 00:13:43,400
+[Guilherme Dellagustin] And what I found out very easily from the user interface
+
+288
+00:13:43,400 --> 00:13:45,660
+[Guilherme Dellagustin] was a clear invitation to contribute.
+
+289
+00:13:46,640 --> 00:13:49,500
+[Guilherme Dellagustin] So the use case of turning.
+
+290
+00:13:49,900 --> 00:13:55,040
+[Guilherme Dellagustin] a user into a contributor was considered as part of the user experience of the software.
+
+291
+00:13:55,420 --> 00:14:01,000
+[Guilherme Dellagustin] And this is the, let's say, high-level idea of InnerSource user experience, is thinking
+
+292
+00:14:01,000 --> 00:14:06,320
+[Guilherme Dellagustin] about the InnerSource user stories and use cases when developing the software from a
+
+293
+00:14:06,320 --> 00:14:07,560
+[Guilherme Dellagustin] user experience perspective.
+
+294
+00:14:08,600 --> 00:14:13,660
+[Guilherme Dellagustin] And what's happening now is that we do have kind of a new user
+
+295
+00:14:13,660 --> 00:14:14,160
+[Guilherme Dellagustin] interface.
+
+296
+00:14:14,380 --> 00:14:16,960
+[Guilherme Dellagustin] It's not really new, but it's getting more popular because
+
+297
+00:14:16,960 --> 00:14:18,220
+[Guilherme Dellagustin] of large language models.
+
+298
+00:14:18,280 --> 00:14:22,360
+[Guilherme Dellagustin] And it's even becoming sometimes the ubiquitous user interface.
+
+299
+00:14:23,200 --> 00:14:24,900
+[Guilherme Dellagustin] And in one side, we do have the user.
+
+300
+00:14:25,120 --> 00:14:27,780
+[Guilherme Dellagustin] In the other side, what we do have many times
+
+301
+00:14:27,780 --> 00:14:29,180
+[Guilherme Dellagustin] is reusable skills.
+
+302
+00:14:29,380 --> 00:14:31,300
+[Guilherme Dellagustin] We have A2A servers and MCP servers
+
+303
+00:14:31,300 --> 00:14:34,760
+[Guilherme Dellagustin] that this user interface, this harness connects to.
+
+304
+00:14:35,280 --> 00:14:40,240
+[Guilherme Dellagustin] This here is your work, which is our own harness and...
+
+305
+00:14:40,500 --> 00:14:43,720
+[Guilherme Dellagustin] chat and user interface, agentic user interface.
+
+306
+00:14:44,560 --> 00:14:46,700
+[Guilherme Dellagustin] Our customers use it, but we also use it internally.
+
+307
+00:14:46,860 --> 00:14:49,760
+[Guilherme Dellagustin] So we should look at it from the lenses of open source.
+
+308
+00:14:50,300 --> 00:14:52,740
+[Guilherme Dellagustin] But what happens here is that behind these things
+
+309
+00:14:52,740 --> 00:14:54,920
+[Guilherme Dellagustin] that are reused by our chat,
+
+310
+00:14:55,340 --> 00:14:57,600
+[Guilherme Dellagustin] the reusable skills and servers,
+
+311
+00:14:58,400 --> 00:14:59,720
+[Guilherme Dellagustin] there may be hopefully.
+
+312
+00:15:00,100 --> 00:15:03,340
+[Guilherme Dellagustin] uh, InnerSource projects. So these things are being maintained by other
+
+313
+00:15:03,340 --> 00:15:07,360
+[Guilherme Dellagustin] people and maybe they made it open for open source for contributions for
+
+314
+00:15:07,360 --> 00:15:11,200
+[Guilherme Dellagustin] InnerSource. But can the internal user discovered this?
+
+315
+00:15:11,500 --> 00:15:13,000
+[Guilherme Dellagustin] through our chat here.
+
+316
+00:15:13,300 --> 00:15:15,220
+[Guilherme Dellagustin] So first question, how can the user find
+
+317
+00:15:15,220 --> 00:15:17,980
+[Guilherme Dellagustin] about the opportunities to contribute from this UI?
+
+318
+00:15:18,160 --> 00:15:20,340
+[Guilherme Dellagustin] And second question, can the user propose
+
+319
+00:15:20,340 --> 00:15:22,020
+[Guilherme Dellagustin] a contribution directly from this UI?
+
+320
+00:15:22,520 --> 00:15:25,220
+[Guilherme Dellagustin] So this is the novelty that I think I'm bringing here
+
+321
+00:15:25,220 --> 00:15:28,540
+[Guilherme Dellagustin] where I'm going to kind of demo something,
+
+322
+00:15:28,860 --> 00:15:31,600
+[Guilherme Dellagustin] not really demo, it's screenshots, but it is demoable,
+
+323
+00:15:31,700 --> 00:15:34,380
+[Guilherme Dellagustin] it is real, it's just for the sake of time.
+
+324
+00:15:34,960 --> 00:15:36,480
+[Guilherme Dellagustin] What I have done here to test.
+
+325
+00:15:36,500 --> 00:15:40,240
+[Guilherme Dellagustin] this is to create a demo MCP server that is an InnerSource
+
+326
+00:15:40,240 --> 00:15:41,080
+[Guilherme Dellagustin] projects catalog.
+
+327
+00:15:41,180 --> 00:15:43,000
+[Guilherme Dellagustin] This is just a demo scenario, but it's not
+
+328
+00:15:43,000 --> 00:15:44,060
+[Guilherme Dellagustin] what I am really demoing.
+
+329
+00:15:44,140 --> 00:15:46,460
+[Guilherme Dellagustin] What I'm really demoing here is that the user
+
+330
+00:15:46,460 --> 00:15:49,480
+[Guilherme Dellagustin] will ask something that can't be done with what
+
+331
+00:15:49,480 --> 00:15:51,980
+[Guilherme Dellagustin] the server offers right now, so it's a missing feature.
+
+332
+00:15:52,460 --> 00:15:54,660
+[Guilherme Dellagustin] And the user interface or agentic harness
+
+333
+00:15:54,660 --> 00:15:56,780
+[Guilherme Dellagustin] will inform the user that the feature is missing,
+
+334
+00:15:57,200 --> 00:16:00,700
+[Guilherme Dellagustin] but also that contributions are welcome and offered to propose
+
+335
+00:16:00,700 --> 00:16:01,480
+[Guilherme Dellagustin] and implement that.
+
+336
+00:16:01,500 --> 00:16:03,620
+[Guilherme Dellagustin] contribution and do the implementation for us.
+
+337
+00:16:04,120 --> 00:16:05,380
+[Guilherme Dellagustin] So how does this look like?
+
+338
+00:16:05,660 --> 00:16:07,980
+[Guilherme Dellagustin] We do have an internal user and this internal user
+
+339
+00:16:07,980 --> 00:16:10,640
+[Guilherme Dellagustin] is wondering, can I find projects
+
+340
+00:16:10,640 --> 00:16:11,900
+[Guilherme Dellagustin] to which I can contribute?
+
+341
+00:16:12,360 --> 00:16:12,740
+[Guilherme Dellagustin] So...
+
+342
+00:16:13,000 --> 00:16:17,300
+[Guilherme Dellagustin] He asks, or she asks, they ask the chat,
+
+343
+00:16:17,760 --> 00:16:21,220
+[Guilherme Dellagustin] list projects to which I can contribute at SAP.
+
+344
+00:16:21,700 --> 00:16:24,280
+[Guilherme Dellagustin] So next thing, we do have a list of projects
+
+345
+00:16:24,280 --> 00:16:25,320
+[Guilherme Dellagustin] coming out of the chat.
+
+346
+00:16:26,020 --> 00:16:29,220
+[Guilherme Dellagustin] This list of projects is coming from our InnerSource project
+
+347
+00:16:29,220 --> 00:16:29,560
+[Guilherme Dellagustin] server.
+
+348
+00:16:29,900 --> 00:16:32,220
+[Guilherme Dellagustin] But you can see that it has a number of forks here.
+
+349
+00:16:32,700 --> 00:16:36,640
+[Guilherme Dellagustin] But our user thinks, well, I want that this sorted by stars.
+
+350
+00:16:36,900 --> 00:16:41,360
+[Guilherme Dellagustin] So next thing we ask, sorted by stars.
+
+351
+00:16:41,780 --> 00:16:44,020
+[Guilherme Dellagustin] And what we get back is that the project,
+
+352
+00:16:44,680 --> 00:16:46,060
+[Guilherme Dellagustin] the data returned by the server
+
+353
+00:16:46,060 --> 00:16:50,500
+[Guilherme Dellagustin] doesn't have the star fields, only forks and name.
+
+354
+00:16:51,120 --> 00:16:51,680
+[Guilherme Dellagustin] And...
+
+355
+00:16:52,100 --> 00:16:56,240
+[Guilherme Dellagustin] Typically, if you don't tweak your server in some way,
+
+356
+00:16:56,360 --> 00:16:57,320
+[Guilherme Dellagustin] this is where you stop.
+
+357
+00:16:57,480 --> 00:16:59,240
+[Guilherme Dellagustin] There is no way to get to the point
+
+358
+00:16:59,240 --> 00:17:02,060
+[Guilherme Dellagustin] where you do a feature request or anything like that.
+
+359
+00:17:02,080 --> 00:17:04,440
+[Guilherme Dellagustin] But in our case, we have instrumented
+
+360
+00:17:04,440 --> 00:17:07,920
+[Guilherme Dellagustin] our InnerSource project, MCP server here,
+
+361
+00:17:08,500 --> 00:17:10,560
+[Guilherme Dellagustin] to tell, hey, we accept contributions.
+
+362
+00:17:10,800 --> 00:17:13,240
+[Guilherme Dellagustin] Would you like to go on and propose this contribution?
+
+363
+00:17:13,320 --> 00:17:14,420
+[Guilherme Dellagustin] So I'll say yes.
+
+364
+00:17:15,200 --> 00:17:19,040
+[Guilherme Dellagustin] And here, what the chat gets from the MCP server
+
+365
+00:17:19,040 --> 00:17:21,000
+[Guilherme Dellagustin] are instructions on how to contribute.
+
+366
+00:17:21,240 --> 00:17:22,180
+[Guilherme Dellagustin] So it tells the user,
+
+367
+00:17:22,340 --> 00:17:23,680
+[Guilherme Dellagustin] this is how you should do a contribution,
+
+368
+00:17:23,820 --> 00:17:25,060
+[Guilherme Dellagustin] read the contribution guidelines,
+
+369
+00:17:25,300 --> 00:17:27,080
+[Guilherme Dellagustin] clone the repository, so on, so on.
+
+370
+00:17:27,300 --> 00:17:29,700
+[Guilherme Dellagustin] And it offers, should we do that?
+
+371
+00:17:30,020 --> 00:17:31,260
+[Guilherme Dellagustin] And then I say, yes.
+
+372
+00:17:31,740 --> 00:17:36,400
+[Guilherme Dellagustin] And what happens next is my harness here
+
+373
+00:17:36,400 --> 00:17:38,380
+[Guilherme Dellagustin] looks at the contribution guidelines.
+
+374
+00:17:38,800 --> 00:17:41,440
+[Guilherme Dellagustin] checks the source code, performs a contribution,
+
+375
+00:17:41,600 --> 00:17:43,200
+[Guilherme Dellagustin] and sends a pull request directly
+
+376
+00:17:43,200 --> 00:17:44,960
+[Guilherme Dellagustin] to the repository source code.
+
+377
+00:17:45,760 --> 00:17:47,600
+[Guilherme Dellagustin] How was this enabled?
+
+378
+00:17:47,960 --> 00:17:48,980
+[Guilherme Dellagustin] And this is an experiment.
+
+379
+00:17:49,160 --> 00:17:51,640
+[Guilherme Dellagustin] It's not the solution, but it's one way
+
+380
+00:17:51,640 --> 00:17:54,860
+[Guilherme Dellagustin] I found how to do this so that we can start this discussion.
+
+381
+00:17:55,600 --> 00:17:57,840
+[Guilherme Dellagustin] So first, these are four layers, and they
+
+382
+00:17:57,840 --> 00:17:59,560
+[Guilherme Dellagustin] were implemented with AI, of course,
+
+383
+00:18:00,300 --> 00:18:02,140
+[Guilherme Dellagustin] even helped me with the ideas here.
+
+384
+00:18:02,800 --> 00:18:07,260
+[Guilherme Dellagustin] First server instructions, these are passed to the harness,
+
+385
+00:18:07,380 --> 00:18:08,860
+[Guilherme Dellagustin] which then goes to the LLM.
+
+386
+00:18:09,300 --> 00:18:13,920
+[Guilherme Dellagustin] in the discovery part of the handshake with the MCP server.
+
+387
+00:18:14,300 --> 00:18:16,700
+[Guilherme Dellagustin] Then declared capabilities on two responses.
+
+388
+00:18:17,260 --> 00:18:21,080
+[Guilherme Dellagustin] So every response like the list of projects that come
+
+389
+00:18:21,080 --> 00:18:23,240
+[Guilherme Dellagustin] also comes with declared capabilities saying,
+
+390
+00:18:23,260 --> 00:18:24,800
+[Guilherme Dellagustin] I am open for contributions.
+
+391
+00:18:24,940 --> 00:18:26,600
+[Guilherme Dellagustin] I can sort it by this and this and that.
+
+392
+00:18:27,000 --> 00:18:29,020
+[Guilherme Dellagustin] Then an executable action that is the server
+
+393
+00:18:29,020 --> 00:18:31,820
+[Guilherme Dellagustin] offers an additional tool called proposed contributions
+
+394
+00:18:31,820 --> 00:18:34,000
+[Guilherme Dellagustin] to increase the chances that there will be an action
+
+395
+00:18:34,000 --> 00:18:34,280
+[Guilherme Dellagustin] to be done.
+
+396
+00:18:34,300 --> 00:18:36,660
+[Guilherme Dellagustin] done, and loud actionable failures.
+
+397
+00:18:36,680 --> 00:18:39,500
+[Guilherme Dellagustin] If I say, please sort it by stars, and that's not
+
+398
+00:18:39,500 --> 00:18:42,160
+[Guilherme Dellagustin] supported, then instead of an error message,
+
+399
+00:18:42,280 --> 00:18:45,140
+[Guilherme Dellagustin] it will respond back saying, this is not supported,
+
+400
+00:18:45,380 --> 00:18:47,780
+[Guilherme Dellagustin] but we welcome contributions, and here's what to do.
+
+401
+00:18:47,880 --> 00:18:51,440
+[Guilherme Dellagustin] So we are driving the harness to steer also the user
+
+402
+00:18:51,440 --> 00:18:53,160
+[Guilherme Dellagustin] into contributing missing features,
+
+403
+00:18:53,240 --> 00:18:56,100
+[Guilherme Dellagustin] so also bringing in their source awareness and
+
+404
+00:18:56,300 --> 00:18:58,360
+[Guilherme Dellagustin] promoting a culture of collaboration.
+
+405
+00:18:59,700 --> 00:19:03,140
+[Guilherme Dellagustin] Here, I would say there are side effects
+
+406
+00:19:03,140 --> 00:19:04,940
+[Guilherme Dellagustin] or there are things that I expect to be an issue,
+
+407
+00:19:05,220 --> 00:19:06,220
+[Guilherme Dellagustin] like context pollution.
+
+408
+00:19:06,340 --> 00:19:08,840
+[Guilherme Dellagustin] This came from a colleague that gave me feedback.
+
+409
+00:19:09,160 --> 00:19:11,720
+[Guilherme Dellagustin] There is only so much attention to give even for machines.
+
+410
+00:19:11,820 --> 00:19:14,300
+[Guilherme Dellagustin] And this is something that we need to think of
+
+411
+00:19:14,300 --> 00:19:15,900
+[Guilherme Dellagustin] in these scenarios that is.
+
+412
+00:19:16,200 --> 00:19:17,820
+[Guilherme Dellagustin] Yes, we are using the context
+
+413
+00:19:17,820 --> 00:19:20,340
+[Guilherme Dellagustin] and we are competing for the usage with other things.
+
+414
+00:19:20,440 --> 00:19:23,080
+[Guilherme Dellagustin] So when we adopt this, we have to be mindful of that.
+
+415
+00:19:23,220 --> 00:19:24,480
+[Guilherme Dellagustin] It is a trade-off.
+
+416
+00:19:25,740 --> 00:19:27,480
+[Guilherme Dellagustin] So it is demoable.
+
+417
+00:19:27,740 --> 00:19:30,740
+[Guilherme Dellagustin] If you want to try that out with your own harness.
+
+418
+00:19:31,300 --> 00:19:34,000
+[Guilherme Dellagustin] whichever harness that supports MCP server,
+
+419
+00:19:34,580 --> 00:19:35,680
+[Guilherme Dellagustin] please scan the source code.
+
+420
+00:19:35,860 --> 00:19:37,240
+[Guilherme Dellagustin] I'll post a link in the chat later,
+
+421
+00:19:37,280 --> 00:19:38,700
+[Guilherme Dellagustin] and then you can try it out.
+
+422
+00:19:39,180 --> 00:19:43,620
+[Guilherme Dellagustin] But please understand that this is just proof of concept.
+
+423
+00:19:43,980 --> 00:19:46,580
+[Guilherme Dellagustin] Think about not how to solve it,
+
+424
+00:19:46,680 --> 00:19:49,300
+[Guilherme Dellagustin] but about the question, how we can enable
+
+425
+00:19:49,300 --> 00:19:52,580
+[Guilherme Dellagustin] this type of user experience.
+
+426
+00:19:52,900 --> 00:19:54,240
+[Guilherme Dellagustin] with agentic solutions.
+
+427
+00:19:54,440 --> 00:19:55,760
+[Guilherme Dellagustin] That's the most important thing,
+
+428
+00:19:55,800 --> 00:19:57,880
+[Guilherme Dellagustin] and that's a discussion we should have as a community.
+
+429
+00:19:59,360 --> 00:20:00,360
+[Guilherme Dellagustin] All right, so key takeaways.
+
+430
+00:20:01,300 --> 00:20:02,960
+[Guilherme Dellagustin] AI brings a lot of opportunities,
+
+431
+00:20:03,220 --> 00:20:07,040
+[Guilherme Dellagustin] but the effort is required to maximize the value out of them.
+
+432
+00:20:07,280 --> 00:20:08,560
+[Guilherme Dellagustin] It doesn't solve all the problems.
+
+433
+00:20:08,660 --> 00:20:09,620
+[Guilherme Dellagustin] That's the second one.
+
+434
+00:20:10,000 --> 00:20:11,860
+[Guilherme Dellagustin] The intrinsic benefits of AI do not
+
+435
+00:20:11,860 --> 00:20:13,220
+[Guilherme Dellagustin] solve all InnerSource challenges.
+
+436
+00:20:13,660 --> 00:20:16,220
+[Guilherme Dellagustin] We really still need to put a lot of effort
+
+437
+00:20:16,220 --> 00:20:19,880
+[Guilherme Dellagustin] from the side of the InnerSource program offices
+
+438
+00:20:19,880 --> 00:20:22,100
+[Guilherme Dellagustin] or OSPOS that are driving InnerSource.
+
+439
+00:20:23,160 --> 00:20:25,920
+[Guilherme Dellagustin] And last one, user experience.
+
+440
+00:20:26,300 --> 00:20:28,580
+[Guilherme Dellagustin] InnerSource user experience is still relevant.
+
+441
+00:20:28,780 --> 00:20:31,200
+[Guilherme Dellagustin] This is a problem we had not solved yet before AI,
+
+442
+00:20:31,260 --> 00:20:33,880
+[Guilherme Dellagustin] but it's still relevant in AI, and we should discuss this.
+
+443
+00:20:33,980 --> 00:20:37,080
+[Guilherme Dellagustin] We should discuss how to bring the InnerSource user
+
+444
+00:20:37,080 --> 00:20:39,420
+[Guilherme Dellagustin] stories, the InnerSource use cases,
+
+445
+00:20:39,800 --> 00:20:42,620
+[Guilherme Dellagustin] into the overall user experience of what we are delivering here
+
+446
+00:20:42,620 --> 00:20:44,460
+[Guilherme Dellagustin] so that people learn that they can contribute
+
+447
+00:20:44,460 --> 00:20:45,980
+[Guilherme Dellagustin] and also learn about InnerSource
+
+448
+00:20:45,980 --> 00:20:49,100
+[Guilherme Dellagustin] through the usage of the things or what they reuse.
+
+449
+00:20:51,000 --> 00:20:53,100
+[Guilherme Dellagustin] Final thing here, one quote from a colleague
+
+450
+00:20:53,100 --> 00:20:54,780
+[Guilherme Dellagustin] that asked me for information
+
+451
+00:20:54,780 --> 00:20:56,280
+[Guilherme Dellagustin] and I told him the information,
+
+452
+00:20:56,340 --> 00:20:57,360
+[Guilherme Dellagustin] but I also told him,
+
+453
+00:20:57,500 --> 00:21:01,060
+[Guilherme Dellagustin] hey, in the future you will be able to find that information
+
+454
+00:21:01,060 --> 00:21:02,600
+[Guilherme Dellagustin] onto Wax with AI.
+
+455
+00:21:02,720 --> 00:21:03,260
+[Guilherme Dellagustin] And he said,
+
+456
+00:21:03,900 --> 00:21:08,540
+[Guilherme Dellagustin] I would always appreciate the chance to reach out to you in person to wax is no replacement
+
+457
+00:21:08,540 --> 00:21:10,960
+[Guilherme Dellagustin] for a great colleague and it never will be.
+
+458
+00:21:11,240 --> 00:21:15,300
+[Guilherme Dellagustin] So I think we need to keep an eye on the need for human connection.
+
+459
+00:21:15,560 --> 00:21:20,300
+[Guilherme Dellagustin] And I think this was also mentioned here before in another presentation that is in their source
+
+460
+00:21:20,300 --> 00:21:21,800
+[Guilherme Dellagustin] can erode relationships.
+
+461
+00:21:21,820 --> 00:21:23,940
+[Guilherme Dellagustin] I think it was from Claire, great presentation.
+
+462
+00:21:24,460 --> 00:21:26,360
+[Guilherme Dellagustin] And this goes into that direction.
+
+463
+00:21:26,360 --> 00:21:28,600
+[Guilherme Dellagustin] and we should always keep an eye on that and think.
+
+464
+00:21:28,900 --> 00:21:29,540
+[Guilherme Dellagustin] How can?
+
+465
+00:21:30,100 --> 00:21:34,840
+[Guilherme Dellagustin] we mitigate that or even revert the situation and use AI to promote relationships.
+
+466
+00:21:35,040 --> 00:21:39,380
+[Guilherme Dellagustin] And that's, I think, one role or one task that is left for us because it's very related
+
+467
+00:21:39,380 --> 00:21:42,800
+[Guilherme Dellagustin] to InnerSource and we cannot expect other people to solve that for us.
+
+468
+00:21:43,740 --> 00:21:45,820
+[Guilherme Dellagustin] So with that, thank you very much.
+

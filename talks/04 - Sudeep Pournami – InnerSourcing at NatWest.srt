@@ -1,0 +1,884 @@
+1
+00:00:05,600 --> 00:00:09,360
+[Sudeep Pournami] Right, so we are turning possibilities into progress,
+
+2
+00:00:09,400 --> 00:00:10,120
+[Sudeep Pournami] as you see there.
+
+3
+00:00:10,220 --> 00:00:15,780
+[Sudeep Pournami] We are a huge organization in terms of our size.
+
+4
+00:00:15,960 --> 00:00:17,780
+[Sudeep Pournami] We are having retail, private,
+
+5
+00:00:17,800 --> 00:00:20,480
+[Sudeep Pournami] and commercial institutional banking operations.
+
+6
+00:00:21,120 --> 00:00:23,260
+[Sudeep Pournami] As you noted in within the video as well,
+
+7
+00:00:23,720 --> 00:00:27,400
+[Sudeep Pournami] we have a pool of really talented people
+
+8
+00:00:27,400 --> 00:00:30,400
+[Sudeep Pournami] in our organization who all need to work together.
+
+9
+00:00:30,900 --> 00:00:33,460
+[Sudeep Pournami] to be building solutions which can help our customers.
+
+10
+00:00:34,380 --> 00:00:39,340
+[Sudeep Pournami] That is the, let's say, backdrop of this conversation.
+
+11
+00:00:40,280 --> 00:00:44,720
+[Sudeep Pournami] I am an architect who is trying to codify architecture
+
+12
+00:00:44,720 --> 00:00:49,540
+[Sudeep Pournami] so that the way in which these solutions are built
+
+13
+00:00:50,060 --> 00:00:55,360
+[Sudeep Pournami] are effective, fluid, and less time-consuming as possible.
+
+14
+00:00:56,200 --> 00:00:57,900
+[Sudeep Pournami] That's what we're calling architecture as code.
+
+15
+00:00:59,400 --> 00:01:01,260
+[Sudeep Pournami] I'll let you read through the slides quickly as well,
+
+16
+00:01:01,780 --> 00:01:04,580
+[Sudeep Pournami] but the key thing here is
+
+17
+00:01:04,580 --> 00:01:08,180
+[Sudeep Pournami] to have architecture as code done effectively.
+
+18
+00:01:09,420 --> 00:01:12,820
+[Sudeep Pournami] We need to be looking at four pillars, we feel.
+
+19
+00:01:13,100 --> 00:01:14,360
+[Sudeep Pournami] We need to be lookin' at
+
+20
+00:01:14,360 --> 00:01:16,200
+[Sudeep Pournami] having good references of architecture.
+
+21
+00:01:16,380 --> 00:01:19,020
+[Sudeep Pournami] We need to have a good vehicle.
+
+22
+00:01:19,500 --> 00:01:24,560
+[Sudeep Pournami] to codify and self-serve architecture.
+
+23
+00:01:24,700 --> 00:01:27,320
+[Sudeep Pournami] And I'll go into a quick example of how we do that in a bit.
+
+24
+00:01:28,000 --> 00:01:31,060
+[Sudeep Pournami] We need to have a good way of testing out new tech
+
+25
+00:01:31,060 --> 00:01:33,900
+[Sudeep Pournami] and new architecture, that's what we call incubation.
+
+26
+00:01:34,360 --> 00:01:37,720
+[Sudeep Pournami] And we need to be able to sort of govern and police
+
+27
+00:01:38,220 --> 00:01:42,400
+[Sudeep Pournami] the use of tech in an effective non-intrusive way as well,
+
+28
+00:01:42,460 --> 00:01:43,380
+[Sudeep Pournami] that's what we're calling governance.
+
+29
+00:01:45,000 --> 00:01:46,140
+[Sudeep Pournami] With all of that, we should be able
+
+30
+00:01:46,140 --> 00:01:47,320
+[Sudeep Pournami] to achieve architecture excellence.
+
+31
+00:01:47,480 --> 00:01:49,300
+[Sudeep Pournami] That's our thinking, and you should listen
+
+32
+00:01:49,300 --> 00:01:52,420
+[Sudeep Pournami] to our architecture fellow, Srividya Gopalan,
+
+33
+00:01:52,500 --> 00:01:56,020
+[Sudeep Pournami] who's also my boss, who talks quite eloquently about it.
+
+34
+00:01:56,040 --> 00:01:58,860
+[Sudeep Pournami] You can find the article that's on the screen
+
+35
+00:01:58,860 --> 00:02:00,620
+[Sudeep Pournami] in the Economic Times as well.
+
+36
+00:02:01,360 --> 00:02:04,600
+[Sudeep Pournami] But just to bring this concept of architecture score
+
+37
+00:02:04,600 --> 00:02:09,540
+[Sudeep Pournami] to life a bit more, what we are truly trying to do here is
+
+38
+00:02:10,520 --> 00:02:14,240
+[Sudeep Pournami] to allow for builders in the organization,
+
+39
+00:02:14,660 --> 00:02:17,560
+[Sudeep Pournami] say a senior engineer who is trying to propose
+
+40
+00:02:17,560 --> 00:02:24,880
+[Sudeep Pournami] a new solution, to be able to do that without being delayed.
+
+41
+00:02:25,760 --> 00:02:27,000
+[Sudeep Pournami] Why am I talking about delay here?
+
+42
+00:02:27,340 --> 00:02:30,580
+[Sudeep Pournami] In large organizations, when you have an idea
+
+43
+00:02:30,580 --> 00:02:32,060
+[Sudeep Pournami] that you need to productionize.
+
+44
+00:02:33,200 --> 00:02:40,300
+[Sudeep Pournami] Mostly what happens is you pull together something like a design artifact, a high-level solution
+
+45
+00:02:40,300 --> 00:02:47,140
+[Sudeep Pournami] design diagram or something of that nature. You syndicate that. You go through in some cases
+
+46
+00:02:47,140 --> 00:02:54,280
+[Sudeep Pournami] particular review authorities, design authorities, arrive at opinions, feedback,
+
+47
+00:02:55,040 --> 00:02:57,900
+[Sudeep Pournami] cycle through them. A very helpful process.
+
+48
+00:02:58,780 --> 00:03:01,680
+[Sudeep Pournami] to improve your design, perfect your design,
+
+49
+00:03:02,080 --> 00:03:04,420
+[Sudeep Pournami] but unfortunately quite time consuming as well.
+
+50
+00:03:05,080 --> 00:03:08,280
+[Sudeep Pournami] And depending on the amount of access that you have to people,
+
+51
+00:03:09,820 --> 00:03:12,300
+[Sudeep Pournami] that will define the amount of time that you take for it.
+
+52
+00:03:12,820 --> 00:03:14,860
+[Sudeep Pournami] This becomes a blocker at times.
+
+53
+00:03:16,420 --> 00:03:18,800
+[Sudeep Pournami] What we are trying to do in architecture as code
+
+54
+00:03:19,320 --> 00:03:22,200
+[Sudeep Pournami] is to provide a plethora of tools.
+
+55
+00:03:23,000 --> 00:03:27,360
+[Sudeep Pournami] which allow your builders, your engineers,
+
+56
+00:03:29,480 --> 00:03:35,800
+[Sudeep Pournami] to build and deploy governed, proven solutions.
+
+57
+00:03:36,900 --> 00:03:40,980
+[Sudeep Pournami] To do that, we need to have architecture move left.
+
+58
+00:03:41,880 --> 00:03:43,420
+[Sudeep Pournami] In the product development life cycle,
+
+59
+00:03:43,620 --> 00:03:45,200
+[Sudeep Pournami] in the software development life cycle,
+
+60
+00:03:45,700 --> 00:03:47,800
+[Sudeep Pournami] We need architecture to be on the fingertips
+
+61
+00:03:47,800 --> 00:03:48,660
+[Sudeep Pournami] of the engineer.
+
+62
+00:03:49,500 --> 00:03:51,720
+[Sudeep Pournami] So to give an example,
+
+63
+00:03:52,000 --> 00:03:58,880
+[Sudeep Pournami] what if NatWest recommends Python flask-based
+
+64
+00:03:58,880 --> 00:04:00,640
+[Sudeep Pournami] third-three tier applications,
+
+65
+00:04:01,320 --> 00:04:05,540
+[Sudeep Pournami] and also where required Java, Spring Boot,
+
+66
+00:04:05,820 --> 00:04:06,980
+[Sudeep Pournami] and Spring-based applications.
+
+67
+00:04:07,880 --> 00:04:08,240
+[Sudeep Pournami] But...
+
+68
+00:04:09,100 --> 00:04:12,480
+[Sudeep Pournami] If one of my engineers is building using Golang,
+
+69
+00:04:13,900 --> 00:04:17,360
+[Sudeep Pournami] they need to be aware that the precedence and the patterns
+
+70
+00:04:17,360 --> 00:04:19,760
+[Sudeep Pournami] are against what they're doing there.
+
+71
+00:04:20,020 --> 00:04:23,020
+[Sudeep Pournami] But equally, they need to be supported to say,
+
+72
+00:04:23,360 --> 00:04:26,560
+[Sudeep Pournami] if you think there's a genuine need to do Golang, here you go.
+
+73
+00:04:26,640 --> 00:04:28,040
+[Sudeep Pournami] This is how you create an ADR.
+
+74
+00:04:28,740 --> 00:04:31,300
+[Sudeep Pournami] Our target state is one where.
+
+75
+00:04:31,900 --> 00:04:34,420
+[Sudeep Pournami] These information will be available directly from your IDE.
+
+76
+00:04:35,260 --> 00:04:36,760
+[Sudeep Pournami] So while you are coding in Golan,
+
+77
+00:04:37,920 --> 00:04:42,820
+[Sudeep Pournami] your AI-assisted IDE, be it Kiro, be it any other,
+
+78
+00:04:43,500 --> 00:04:47,720
+[Sudeep Pournami] would essentially prompt you that here are the patterns
+
+79
+00:04:47,720 --> 00:04:49,300
+[Sudeep Pournami] which you could use for the context
+
+80
+00:04:49,300 --> 00:04:50,080
+[Sudeep Pournami] that you're trying to build.
+
+81
+00:04:51,000 --> 00:04:55,660
+[Sudeep Pournami] If you really want Golang, here is how you create a new ADR and here is how you
+
+82
+00:04:55,660 --> 00:05:00,160
+[Sudeep Pournami] create a new architecture to set a record. That's the target state that we're trying to get to.
+
+83
+00:05:00,840 --> 00:05:06,080
+[Sudeep Pournami] So now that is the context of architecture as code. Just wanted to give everyone the
+
+84
+00:05:06,080 --> 00:05:13,960
+[Sudeep Pournami] view of that. Now if you think about it, this will only succeed if you get really good buy-in from
+
+85
+00:05:13,960 --> 00:05:14,260
+[Sudeep Pournami] the community.
+
+86
+00:05:15,700 --> 00:05:18,820
+[Sudeep Pournami] This will only succeed if the community sees this
+
+87
+00:05:18,820 --> 00:05:20,600
+[Sudeep Pournami] as their own solution.
+
+88
+00:05:21,620 --> 00:05:24,360
+[Sudeep Pournami] And this will only succeed if, the features
+
+89
+00:05:24,360 --> 00:05:26,080
+[Sudeep Pournami] that we are building to support it
+
+90
+00:05:26,080 --> 00:05:28,300
+[Sudeep Pournami] are genuinely needed by the builders.
+
+91
+00:05:29,720 --> 00:05:31,960
+[Sudeep Pournami] Put those two requirements together.
+
+92
+00:05:32,560 --> 00:05:35,920
+[Sudeep Pournami] One, buy in from the community.
+
+93
+00:05:36,540 --> 00:05:39,720
+[Sudeep Pournami] Two, genuine inner sourcing features.
+
+94
+00:05:41,000 --> 00:05:43,600
+[Sudeep Pournami] where the reason why we looked at inner sourcing
+
+95
+00:05:43,600 --> 00:05:46,380
+[Sudeep Pournami] as a method to deliver architecture as code.
+
+96
+00:05:47,100 --> 00:05:48,620
+[Sudeep Pournami] And I think that point is very important.
+
+97
+00:05:49,080 --> 00:05:52,100
+[Sudeep Pournami] If you look at larger organizations,
+
+98
+00:05:52,920 --> 00:05:54,100
+[Sudeep Pournami] and this is my opinion,
+
+99
+00:05:54,840 --> 00:05:58,960
+[Sudeep Pournami] there is, in some cases, a method whereby
+
+100
+00:05:58,960 --> 00:06:01,520
+[Sudeep Pournami] a particular project or an activity that's progressing
+
+101
+00:06:01,520 --> 00:06:03,360
+[Sudeep Pournami] is labeled inner sourcing.
+
+102
+00:06:03,840 --> 00:06:05,480
+[Sudeep Pournami] And that's more of...
+
+103
+00:06:05,800 --> 00:06:08,360
+[Sudeep Pournami] a decision taken by the delivery team to say,
+
+104
+00:06:08,400 --> 00:06:11,520
+[Sudeep Pournami] I'm building something, you could use it,
+
+105
+00:06:11,740 --> 00:06:14,160
+[Sudeep Pournami] you could improve it, you could let me know
+
+106
+00:06:14,160 --> 00:06:15,820
+[Sudeep Pournami] what to change and I will change.
+
+107
+00:06:16,280 --> 00:06:18,020
+[Sudeep Pournami] I genuinely don't believe that's Inner Sourcing.
+
+108
+00:06:18,140 --> 00:06:20,040
+[Sudeep Pournami] That's just a labeling of Inner Sourcing.
+
+109
+00:06:20,460 --> 00:06:23,480
+[Sudeep Pournami] We don't want that to be the case in our case in NatWest.
+
+110
+00:06:24,020 --> 00:06:25,700
+[Sudeep Pournami] So we generally have a need for Inner Sourcing.
+
+111
+00:06:26,280 --> 00:06:27,280
+[Sudeep Pournami] So to do...
+
+112
+00:06:27,600 --> 00:06:34,280
+[Sudeep Pournami] architecture as code and in a source manner. What we essentially did is we put together
+
+113
+00:06:35,080 --> 00:06:41,180
+[Sudeep Pournami] a construct, a platform, and a framework for architecture as code. There's an internal
+
+114
+00:06:41,180 --> 00:06:48,900
+[Sudeep Pournami] naming for it, but essentially what we did is we designed our architecture as code system
+
+115
+00:06:49,900 --> 00:06:52,800
+[Sudeep Pournami] to be genuinely in a source enabled.
+
+116
+00:06:53,060 --> 00:06:57,400
+[Sudeep Pournami] What I mean by that is we created a very decoupled,
+
+117
+00:06:57,720 --> 00:07:04,040
+[Sudeep Pournami] pluggable architecture, a three-tier web API-based
+
+118
+00:07:04,040 --> 00:07:05,460
+[Sudeep Pournami] architecture was put together.
+
+119
+00:07:05,940 --> 00:07:11,500
+[Sudeep Pournami] But more importantly, we became the first in a source
+
+120
+00:07:11,500 --> 00:07:13,340
+[Sudeep Pournami] contributor rather than the
+
+121
+00:07:13,900 --> 00:07:15,460
+[Sudeep Pournami] the owner of the system.
+
+122
+00:07:16,240 --> 00:07:21,800
+[Sudeep Pournami] We tried out a couple of agents which we wanted to build.
+
+123
+00:07:21,880 --> 00:07:25,440
+[Sudeep Pournami] We started off with a foundational technology catalog
+
+124
+00:07:25,440 --> 00:07:29,600
+[Sudeep Pournami] kind of a feature where I could map all solutions in the bank
+
+125
+00:07:29,600 --> 00:07:30,920
+[Sudeep Pournami] into a single view.
+
+126
+00:07:31,160 --> 00:07:36,860
+[Sudeep Pournami] And that view would be visible from either a UI or an API
+
+127
+00:07:36,860 --> 00:07:38,360
+[Sudeep Pournami] or from the IDE.
+
+128
+00:07:38,800 --> 00:07:40,420
+[Sudeep Pournami] to what I was mentioning earlier.
+
+129
+00:07:41,020 --> 00:07:43,600
+[Sudeep Pournami] So we became the first contributor,
+
+130
+00:07:44,940 --> 00:07:47,780
+[Sudeep Pournami] but we utilized that framework
+
+131
+00:07:47,780 --> 00:07:51,640
+[Sudeep Pournami] and we advertise that framework to a lot of opportunities.
+
+132
+00:07:51,920 --> 00:07:54,180
+[Sudeep Pournami] What am I talking about in terms of opportunities here?
+
+133
+00:07:54,480 --> 00:07:55,620
+[Sudeep Pournami] This, to give you an example,
+
+134
+00:07:56,340 --> 00:07:59,380
+[Sudeep Pournami] we took the framework of architecture as code building
+
+135
+00:07:59,380 --> 00:08:01,340
+[Sudeep Pournami] to an internal
+
+136
+00:08:03,600 --> 00:08:07,760
+[Sudeep Pournami] architecture training cohort that we had,
+
+137
+00:08:08,300 --> 00:08:10,340
+[Sudeep Pournami] an enterprise architecture training cohort,
+
+138
+00:08:10,840 --> 00:08:12,420
+[Sudeep Pournami] Thinktogaph in that regard.
+
+139
+00:08:14,000 --> 00:08:17,220
+[Sudeep Pournami] And we knew that that program needed
+
+140
+00:08:17,220 --> 00:08:20,660
+[Sudeep Pournami] very valuable capstone projects to be given
+
+141
+00:08:20,660 --> 00:08:23,740
+[Sudeep Pournami] to their candidates who are going through training.
+
+142
+00:08:24,460 --> 00:08:26,520
+[Sudeep Pournami] We asked the question, why would you not use?
+
+143
+00:08:26,900 --> 00:08:29,020
+[Sudeep Pournami] a framework of this nature, a platform of this nature,
+
+144
+00:08:29,420 --> 00:08:31,900
+[Sudeep Pournami] so that they could build features
+
+145
+00:08:31,900 --> 00:08:34,080
+[Sudeep Pournami] on architecture as code platform
+
+146
+00:08:34,700 --> 00:08:35,800
+[Sudeep Pournami] as a part of their program,
+
+147
+00:08:36,040 --> 00:08:38,100
+[Sudeep Pournami] as a part of they're learning rhythm.
+
+148
+00:08:38,540 --> 00:08:39,940
+[Sudeep Pournami] That was accepted very well.
+
+149
+00:08:40,840 --> 00:08:46,360
+[Sudeep Pournami] In fact, the design authoring solution
+
+150
+00:08:46,360 --> 00:08:48,700
+[Sudeep Pournami] that I talked about earlier, right?
+
+151
+00:08:48,900 --> 00:08:50,080
+[Sudeep Pournami] The one where...
+
+152
+00:08:50,200 --> 00:08:52,660
+[Sudeep Pournami] an engineer can define what you want to build
+
+153
+00:08:52,660 --> 00:08:56,360
+[Sudeep Pournami] and basis of which the system would create
+
+154
+00:08:56,360 --> 00:08:58,480
+[Sudeep Pournami] a design artifact for you.
+
+155
+00:08:59,120 --> 00:09:05,200
+[Sudeep Pournami] And then that would refer back to your architectural patterns,
+
+156
+00:09:05,980 --> 00:09:07,240
+[Sudeep Pournami] foundation technology, all of that,
+
+157
+00:09:07,540 --> 00:09:10,740
+[Sudeep Pournami] and be available on your IDE to tell you go, go Lang
+
+158
+00:09:10,740 --> 00:09:14,680
+[Sudeep Pournami] or go Python, that was indeed built.
+
+159
+00:09:15,200 --> 00:09:18,660
+[Sudeep Pournami] using this particular Epic AppStorm project.
+
+160
+00:09:19,220 --> 00:09:23,760
+[Sudeep Pournami] So that became two agents that we are productionizing
+
+161
+00:09:23,760 --> 00:09:26,480
+[Sudeep Pournami] next week, actually, and that came through
+
+162
+00:09:26,480 --> 00:09:30,660
+[Sudeep Pournami] from the enterprise learning cohort.
+
+163
+00:09:31,540 --> 00:09:34,360
+[Sudeep Pournami] On similar lines, what we also did is
+
+164
+00:09:35,080 --> 00:09:38,480
+[Sudeep Pournami] we have a really good appetite to be bringing in
+
+165
+00:09:38,800 --> 00:09:43,020
+[Sudeep Pournami] AI enabled new talent into the organization.
+
+166
+00:09:43,280 --> 00:09:44,500
+[Sudeep Pournami] So our intern programs,
+
+167
+00:09:45,260 --> 00:09:47,080
+[Sudeep Pournami] our graduate programs are booming now.
+
+168
+00:09:48,520 --> 00:09:52,500
+[Sudeep Pournami] And their quality is next world, if you ask me.
+
+169
+00:09:52,880 --> 00:09:56,300
+[Sudeep Pournami] I think a completely AI native workforce,
+
+170
+00:09:57,180 --> 00:09:59,220
+[Sudeep Pournami] able to think outside of the box,
+
+171
+00:10:01,200 --> 00:10:03,140
+[Sudeep Pournami] not slowed down by...
+
+172
+00:10:03,400 --> 00:10:11,400
+[Sudeep Pournami] precedences that I have or my generation has been very invigorating and it's been quite
+
+173
+00:10:11,400 --> 00:10:20,040
+[Sudeep Pournami] refreshing to see. But our intern program also needed quite important problem statements.
+
+174
+00:10:20,040 --> 00:10:27,420
+[Sudeep Pournami] And we wish we were very, very keen that the problem statements are not like look at this.
+
+175
+00:10:27,600 --> 00:10:34,080
+[Sudeep Pournami] project, look at this area, do a bit of a confluence page building on that. No, we didn't
+
+176
+00:10:34,080 --> 00:10:38,120
+[Sudeep Pournami] want that to be the case. We wanted it to be actual hands-on. So we gave the same framework,
+
+177
+00:10:38,260 --> 00:10:45,160
+[Sudeep Pournami] the same platform to 100 interns, and we gave them about four weeks to build features.
+
+178
+00:10:46,860 --> 00:10:50,140
+[Sudeep Pournami] For people who have done things of similar nature before would be thinking,
+
+179
+00:10:51,000 --> 00:10:55,800
+[Sudeep Pournami] that's gonna be a merge request, a merge bottleneck.
+
+180
+00:10:56,240 --> 00:10:57,260
+[Sudeep Pournami] You're not wrong, yeah.
+
+181
+00:10:57,380 --> 00:11:01,520
+[Sudeep Pournami] It was quite challenging to look at all the merges
+
+182
+00:11:01,520 --> 00:11:02,620
+[Sudeep Pournami] which were requested.
+
+183
+00:11:03,200 --> 00:11:07,500
+[Sudeep Pournami] But even with about 55 percentage merge happening
+
+184
+00:11:07,500 --> 00:11:11,480
+[Sudeep Pournami] with a lot of effort, we figured out about seven agents.
+
+185
+00:11:12,080 --> 00:11:15,240
+[Sudeep Pournami] We managed to build seven agents only from the intern.
+
+186
+00:11:15,700 --> 00:11:17,880
+[Sudeep Pournami] community in only four weeks.
+
+187
+00:11:18,300 --> 00:11:21,980
+[Sudeep Pournami] And if you look at why I'm doing this, go back to that point.
+
+188
+00:11:22,320 --> 00:11:23,020
+[Sudeep Pournami] I needed scale.
+
+189
+00:11:23,300 --> 00:11:26,100
+[Sudeep Pournami] I needed to be able to build these features, the features
+
+190
+00:11:26,100 --> 00:11:29,300
+[Sudeep Pournami] that people wanted, and I wanted to build that in scale.
+
+191
+00:11:29,900 --> 00:11:33,800
+[Sudeep Pournami] And this was a bit of a light bulb for us to say,
+
+192
+00:11:33,800 --> 00:11:34,780
+[Sudeep Pournami] ah, this can work.
+
+193
+00:11:34,960 --> 00:11:35,580
+[Sudeep Pournami] This can work.
+
+194
+00:11:36,000 --> 00:11:40,220
+[Sudeep Pournami] So now we have a fully established in a sourcing rhythm.
+
+195
+00:11:41,700 --> 00:11:46,500
+[Sudeep Pournami] we have multiple parallel features being developed.
+
+196
+00:11:47,360 --> 00:11:49,840
+[Sudeep Pournami] And more importantly, the community has bought in.
+
+197
+00:11:50,040 --> 00:11:53,720
+[Sudeep Pournami] The community is seeing this as something that is theirs.
+
+198
+00:11:54,400 --> 00:11:56,500
+[Sudeep Pournami] And I believe genuinely that that's
+
+199
+00:11:56,500 --> 00:12:00,500
+[Sudeep Pournami] going to be the real value that the system brings in.
+
+200
+00:12:01,380 --> 00:12:06,020
+[Sudeep Pournami] Where we are, let's say, work in progress is
+
+201
+00:12:06,500 --> 00:12:10,180
+[Sudeep Pournami] the maintenance, the maintainer council rhythm.
+
+202
+00:12:10,840 --> 00:12:13,640
+[Sudeep Pournami] We do not want the maintainer group
+
+203
+00:12:13,640 --> 00:12:17,360
+[Sudeep Pournami] to be not representing any areas.
+
+204
+00:12:17,460 --> 00:12:20,240
+[Sudeep Pournami] So we are going with a maintainer council approach
+
+205
+00:12:20,240 --> 00:12:24,060
+[Sudeep Pournami] where all technology representative areas
+
+206
+00:12:24,060 --> 00:12:26,620
+[Sudeep Pournami] in our organization will be having a part to play.
+
+207
+00:12:27,500 --> 00:12:34,980
+[Sudeep Pournami] Also, we'll have contributors acting as our maintainers
+
+208
+00:12:34,980 --> 00:12:35,740
+[Sudeep Pournami] who are required as well.
+
+209
+00:12:35,820 --> 00:12:37,320
+[Sudeep Pournami] So that's something that we're figuring out,
+
+210
+00:12:37,380 --> 00:12:38,280
+[Sudeep Pournami] to be very honest.
+
+211
+00:12:38,920 --> 00:12:41,800
+[Sudeep Pournami] Getting that through an organization of our size
+
+212
+00:12:41,800 --> 00:12:44,640
+[Sudeep Pournami] has been slightly tricky, but we'll get there.
+
+213
+00:12:44,760 --> 00:12:45,460
+[Sudeep Pournami] We'll get there.
+
+214
+00:12:46,020 --> 00:12:49,900
+[Sudeep Pournami] So that's this is top tour of architecture as code
+
+215
+00:12:49,900 --> 00:12:51,620
+[Sudeep Pournami] and how design.
+
+216
+00:12:54,820 --> 00:13:01,960
+[Sudeep Pournami] itself considered in a source, not as an afterthought and how that's giving bearing fruit for us
+
+217
+00:13:01,960 --> 00:13:04,460
+[Sudeep Pournami] and in terms of the outcome that we're trying to achieve as well.
+
+218
+00:13:04,840 --> 00:13:10,360
+[Sudeep Pournami] So my only takeaway to call out here is if you're doing in a source, do it for the right
+
+219
+00:13:10,360 --> 00:13:10,760
+[Sudeep Pournami] reasons.
+
+220
+00:13:10,760 --> 00:13:16,500
+[Sudeep Pournami] Do it when it's genuinely useful and do it with your design.
+
+221
+00:13:18,000 --> 00:13:22,320
+[Sudeep Pournami] buying it fully, then you can get quite a lot of benefit out of it.
+

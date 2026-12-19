@@ -1,0 +1,2320 @@
+1
+00:00:04,400 --> 00:00:05,800
+[Micaela Eller] Hey, David, how's it going?
+
+2
+00:00:06,700 --> 00:00:07,120
+[Micaela Eller] Welcome.
+
+3
+00:00:07,600 --> 00:00:08,400
+[David Spinks] Good to see you, Michaela.
+
+4
+00:00:08,900 --> 00:00:16,000
+[Micaela Eller] Yeah. So first of all, I'm going to just kind of hold up your book here and notice all of the little sorts of notes that I've taken.
+
+5
+00:00:16,560 --> 00:00:20,120
+[Micaela Eller] So be prepared. I'm going to give you some I have lots and lots of questions.
+
+6
+00:00:20,840 --> 00:00:27,220
+[Micaela Eller] But the goal for this would just really just to be have sort of a fluid conversation to talk about your area of expertise,
+
+7
+00:00:27,400 --> 00:00:32,900
+[Micaela Eller] which is community building and belonging and bringing people together and mine,
+
+8
+00:00:32,900 --> 00:00:33,880
+[Micaela Eller] which is built.
+
+9
+00:00:33,900 --> 00:00:41,520
+[Micaela Eller] building open source programs within organizations like EY and IBM.
+
+10
+00:00:42,100 --> 00:00:45,960
+[Micaela Eller] So do you, one thing I was hoping we could maybe start with
+
+11
+00:00:45,960 --> 00:00:48,260
+[Micaela Eller] is first of all, I wanted to thank you.
+
+12
+00:00:48,500 --> 00:00:53,940
+[Micaela Eller] for volunteering to let us share your book with our winners
+
+13
+00:00:53,940 --> 00:00:57,180
+[Micaela Eller] that are going to be awarded for each of our sections.
+
+14
+00:00:57,500 --> 00:00:59,360
+[Micaela Eller] We'll figure out how to get them signed,
+
+15
+00:00:59,720 --> 00:01:03,500
+[Micaela Eller] as well as what not everybody is aware of
+
+16
+00:01:03,500 --> 00:01:06,460
+[Micaela Eller] is that you've also offered up a coaching,
+
+17
+00:01:06,580 --> 00:01:08,800
+[Micaela Eller] one coaching session for each of those.
+
+18
+00:01:08,980 --> 00:01:11,440
+[Micaela Eller] And so I wanted to say thank you so much for that
+
+19
+00:01:11,440 --> 00:01:13,480
+[Micaela Eller] and being willing to share that with them.
+
+20
+00:01:13,500 --> 00:01:15,140
+[Micaela Eller] with this community.
+
+21
+00:01:15,700 --> 00:01:19,700
+[Micaela Eller] So I think that hopefully whoever wins that will come back and tell us all about it.
+
+22
+00:01:20,400 --> 00:01:21,120
+[David Spinks] Sounds great.
+
+23
+00:01:21,500 --> 00:01:21,560
+[David Spinks] Yeah.
+
+24
+00:01:21,620 --> 00:01:21,920
+[David Spinks] Happy to.
+
+25
+00:01:21,980 --> 00:01:22,300
+[David Spinks] All right.
+
+26
+00:01:22,400 --> 00:01:24,040
+[Micaela Eller] Well, I'll let you introduce yourself.
+
+27
+00:01:24,200 --> 00:01:25,120
+[Micaela Eller] Everybody's heard about me.
+
+28
+00:01:25,180 --> 00:01:26,920
+[Micaela Eller] So we don't really need to talk about me right now.
+
+29
+00:01:27,120 --> 00:01:28,920
+[Micaela Eller] This is all about you.
+
+30
+00:01:29,680 --> 00:01:31,040
+[David Spinks] Well, I think it's about us.
+
+31
+00:01:31,560 --> 00:01:32,880
+[David Spinks] We'll have a good conversation.
+
+32
+00:01:34,620 --> 00:01:34,920
+[David Spinks] Yeah.
+
+33
+00:01:34,920 --> 00:01:37,640
+[David Spinks] So I've been building communities online.
+
+34
+00:01:38,500 --> 00:01:41,960
+[David Spinks] since middle school, started out with video games.
+
+35
+00:01:42,840 --> 00:01:44,740
+[David Spinks] When I was struggling making friends locally,
+
+36
+00:01:44,840 --> 00:01:46,100
+[David Spinks] I turned to the internet.
+
+37
+00:01:46,240 --> 00:01:48,320
+[David Spinks] Before that was a normal thing to do.
+
+38
+00:01:48,860 --> 00:01:50,440
+[David Spinks] And that became a career.
+
+39
+00:01:50,820 --> 00:01:53,280
+[David Spinks] My first job out of college was a community manager,
+
+40
+00:01:53,480 --> 00:01:55,640
+[David Spinks] which wasn't really a job at the time.
+
+41
+00:01:56,300 --> 00:01:58,620
+[David Spinks] So we kind of had to figure it out as we went.
+
+42
+00:01:59,300 --> 00:02:04,180
+[David Spinks] And so I ran community for a number of different startups and tech companies.
+
+43
+00:02:04,820 --> 00:02:08,500
+[David Spinks] And I've also always been an entrepreneur, started multiple companies,
+
+44
+00:02:08,580 --> 00:02:11,680
+[David Spinks] and I've always been kind of creating, writing, building on the internet.
+
+45
+00:02:13,040 --> 00:02:20,060
+[David Spinks] And my, my most recent organization was called CMX and I was my team.
+
+46
+00:02:20,500 --> 00:02:26,600
+[David Spinks] Launched a conference for the community industry really to try to bring the whole industry together
+
+47
+00:02:26,600 --> 00:02:30,700
+[David Spinks] And and that turned into a pretty big movement of community professionals
+
+48
+00:02:30,700 --> 00:02:37,360
+[David Spinks] We have tens of thousands of members from all over the world local chapters big events research training programs
+
+49
+00:02:37,360 --> 00:02:41,520
+[David Spinks] Just anything we can do to help professionalize
+
+50
+00:02:41,800 --> 00:02:44,140
+[David Spinks] what we are calling the community industry, right?
+
+51
+00:02:44,200 --> 00:02:46,120
+[David Spinks] We all knew community out in the world,
+
+52
+00:02:46,160 --> 00:02:47,660
+[David Spinks] but the idea of building community
+
+53
+00:02:47,660 --> 00:02:50,340
+[David Spinks] in the context of business was pretty novel
+
+54
+00:02:50,340 --> 00:02:52,000
+[David Spinks] and there weren't a lot of best practices
+
+55
+00:02:52,000 --> 00:02:52,900
+[David Spinks] for how to do that.
+
+56
+00:02:53,600 --> 00:02:57,420
+[David Spinks] So we worked hard to establish those norms.
+
+57
+00:02:58,740 --> 00:03:01,140
+[David Spinks] I ran that company for eight years.
+
+58
+00:03:01,240 --> 00:03:03,000
+[David Spinks] We were acquired after five.
+
+59
+00:03:03,140 --> 00:03:04,120
+[David Spinks] I stepped down.
+
+60
+00:03:04,500 --> 00:03:07,060
+[David Spinks] after a few more years with the acquiring company,
+
+61
+00:03:08,040 --> 00:03:09,900
+[David Spinks] wrote the book, The Business of Belonging,
+
+62
+00:03:10,040 --> 00:03:13,380
+[David Spinks] which really was an attempt to capture all that we learned,
+
+63
+00:03:13,520 --> 00:03:15,920
+[David Spinks] all the frameworks, all the models, all the methodologies
+
+64
+00:03:16,680 --> 00:03:20,080
+[David Spinks] into just one cohesive guide and present it in a way
+
+65
+00:03:20,080 --> 00:03:21,820
+[David Spinks] that's really down to earth and relatable,
+
+66
+00:03:22,160 --> 00:03:24,440
+[David Spinks] because sometimes a lot of community talk
+
+67
+00:03:24,440 --> 00:03:26,100
+[David Spinks] can be very nebulous.
+
+68
+00:03:26,900 --> 00:03:31,780
+[David Spinks] And so that book has, yeah, now reached tens of thousands of people around the
+
+69
+00:03:31,780 --> 00:03:34,500
+[David Spinks] world. It's been translated in multiple languages.
+
+70
+00:03:34,580 --> 00:03:39,300
+[David Spinks] So it's really cool just to see this thing wasn't a thing is
+
+71
+00:03:39,300 --> 00:03:43,800
+[David Spinks] now reaching a lot of people around the world. And now I'm a coach.
+
+72
+00:03:44,040 --> 00:03:45,460
+[David Spinks] So I've kind of
+
+73
+00:03:46,100 --> 00:03:51,140
+[David Spinks] slowed down my life a lot. I have three kids, we live in the suburbs, you know, I have a lot more
+
+74
+00:03:51,140 --> 00:03:56,460
+[David Spinks] work-life balance and I'm really enjoying just coaching. I do one-on-one and group coaching with
+
+75
+00:03:56,460 --> 00:04:02,100
+[David Spinks] community leaders, creators, just founders, entrepreneurs and helping them bring their
+
+76
+00:04:03,410 --> 00:04:07,450
+[Micaela Eller] awesome wow well that is so much I am so
+
+77
+00:04:07,900 --> 00:04:14,360
+[Micaela Eller] inspired by your journey and I'm feeling like I need to get going online because I
+
+78
+00:04:14,360 --> 00:04:15,740
+[Micaela Eller] clearly haven't done enough at this point.
+
+79
+00:04:16,000 --> 00:04:21,120
+[Micaela Eller] Um, just kidding. Um, so, okay, so I knew the other now is called enough already.
+
+80
+00:04:21,680 --> 00:04:25,520
+[David Spinks] We can have a different conversation about what is enough, but that's fair.
+
+81
+00:04:25,820 --> 00:04:30,380
+[Micaela Eller] That's fair. That's fair. Well, okay. So it's when, when you wrote the,
+
+82
+00:04:30,520 --> 00:04:33,460
+[Micaela Eller] so I appreciate you sort of mentioning why you kind of wrote the book.
+
+83
+00:04:33,580 --> 00:04:37,960
+[Micaela Eller] What was sort of the initial kind of impetus or trigger that made you say, okay,
+
+84
+00:04:38,040 --> 00:04:40,980
+[Micaela Eller] this really needs to get assembled into a cohesive thing.
+
+85
+00:04:41,000 --> 00:04:43,660
+[Micaela Eller] And I have a second question that's a follow-on to that,
+
+86
+00:04:43,940 --> 00:04:46,080
+[Micaela Eller] which is, you know, what's changed?
+
+87
+00:04:46,500 --> 00:04:51,760
+[Micaela Eller] Since you wrote the since you started writing the book since the book was published and today
+
+88
+00:04:52,420 --> 00:04:57,600
+[David Spinks] Oh good question. So um, I wanted to write the book for a long time
+
+89
+00:04:57,600 --> 00:05:03,300
+[David Spinks] And writing a book is hard and I turns out I have adhd. I didn't know that at the time
+
+90
+00:05:03,300 --> 00:05:05,180
+[David Spinks] My therapist has clued me in
+
+91
+00:05:05,180 --> 00:05:07,240
+[David Spinks] and so uh, it was just
+
+92
+00:05:07,600 --> 00:05:09,360
+[David Spinks] really hard to get going on it.
+
+93
+00:05:09,680 --> 00:05:13,000
+[David Spinks] I wrote probably three different 70 page drafts
+
+94
+00:05:13,000 --> 00:05:15,260
+[David Spinks] that never saw the light of day.
+
+95
+00:05:16,180 --> 00:05:18,240
+[David Spinks] You know, easy to get the first bit out
+
+96
+00:05:18,240 --> 00:05:20,880
+[David Spinks] and then actually organizing it and getting to a book
+
+97
+00:05:20,880 --> 00:05:23,900
+[David Spinks] and pitching publishers that that part wasn't fun.
+
+98
+00:05:24,280 --> 00:05:27,360
+[David Spinks] It was actually COVID that was like the kick in the ass
+
+99
+00:05:28,620 --> 00:05:31,060
+[David Spinks] and presented the opportunity because.
+
+100
+00:05:31,400 --> 00:05:35,260
+[David Spinks] Suddenly, everything closed down, everything moved online,
+
+101
+00:05:35,720 --> 00:05:38,680
+[David Spinks] and this concept of online community
+
+102
+00:05:38,680 --> 00:05:40,860
+[David Spinks] became our only form of community.
+
+103
+00:05:41,880 --> 00:05:43,280
+[David Spinks] And so...
+
+104
+00:05:43,400 --> 00:05:46,100
+[David Spinks] I had published an article with a first round review,
+
+105
+00:05:46,200 --> 00:05:48,600
+[David Spinks] my first round capital, it's a good publication.
+
+106
+00:05:49,160 --> 00:05:52,060
+[David Spinks] And an editor from Wiley saw my article
+
+107
+00:05:52,060 --> 00:05:54,800
+[David Spinks] and reached out to me to ask me to write a book.
+
+108
+00:05:55,040 --> 00:05:55,740
+[David Spinks] Imagine that.
+
+109
+00:05:55,780 --> 00:05:57,100
+[David Spinks] And I was like, funny you should ask.
+
+110
+00:05:57,720 --> 00:06:00,560
+[David Spinks] I have a full draft and proposal ready.
+
+111
+00:06:01,200 --> 00:06:05,780
+[David Spinks] And we, um, because it was like COVID and prime time, we like accelerated it.
+
+112
+00:06:05,840 --> 00:06:08,720
+[David Spinks] So published it in nine months instead of the usual 18.
+
+113
+00:06:09,260 --> 00:06:10,620
+[David Spinks] It was wild. It was wild.
+
+114
+00:06:11,000 --> 00:06:15,800
+[David Spinks] That's right. So that's that's kind of what made it come to the world really great
+
+115
+00:06:15,800 --> 00:06:19,960
+[Micaela Eller] I also heard you use the word we so your name is on the front of the book
+
+116
+00:06:19,960 --> 00:06:22,340
+[Micaela Eller] It sounds to me like there was more than just you
+
+117
+00:06:24,760 --> 00:06:31,960
+[David Spinks] Like yeah, and and I mean all the frameworks in the book were developed in collaboration with my team right so the CMX team
+
+118
+00:06:32,400 --> 00:06:34,740
+[David Spinks] who are all in the book there as well.
+
+119
+00:06:35,140 --> 00:06:36,460
+[David Spinks] It was definitely a team effort
+
+120
+00:06:36,460 --> 00:06:40,440
+[David Spinks] to create a lot of the IP and the knowledge that's in there.
+
+121
+00:06:42,580 --> 00:06:45,360
+[David Spinks] And what's changed since I've published it?
+
+122
+00:06:47,320 --> 00:06:48,060
+[David Spinks] Good question.
+
+123
+00:06:50,100 --> 00:06:58,500
+[David Spinks] You know, I think, I mean, obviously AI has changed a whole lot of things about how we need each other, how we work together, how we exchange information and support.
+
+124
+00:06:58,620 --> 00:07:01,700
+[David Spinks] I know that's that's a big theme here that we may touch on.
+
+125
+00:07:03,920 --> 00:07:08,240
+[David Spinks] And some things haven't changed, you know, I think in some ways.
+
+126
+00:07:08,700 --> 00:07:16,060
+[David Spinks] Community is still struggling sometimes to get buy-in within companies and like I'm seeing a lot of the same kinds of conversations
+
+127
+00:07:16,060 --> 00:07:17,520
+[David Spinks] that we had before
+
+128
+00:07:18,140 --> 00:07:21,980
+[David Spinks] but I also think it's becoming more established like I see the
+
+129
+00:07:22,820 --> 00:07:29,800
+[David Spinks] Level of the way people are talking about it and the experts in the field and the quality of the information and content
+
+130
+00:07:29,800 --> 00:07:31,700
+[David Spinks] That's putting out being put out there
+
+131
+00:07:32,100 --> 00:07:40,100
+[David Spinks] improving. I'm seeing community technology really starting to meet more of that consumer feeling,
+
+132
+00:07:41,340 --> 00:07:47,020
+[David Spinks] more clean looking, more intentionally designed state that I think a lot of enterprise software
+
+133
+00:07:47,020 --> 00:07:53,680
+[David Spinks] had struggled with for a long time. So I think it's still evolving. Some things haven't changed,
+
+134
+00:07:53,680 --> 00:07:54,340
+[David Spinks] some things have.
+
+135
+00:07:55,900 --> 00:08:17,860
+[Micaela Eller] All right, so, okay, so let me ask you sort of, okay, so with InnerSource, one of the benefits of InnerSource is the ability to be able to reuse things, to build upon other things, and to develop sort of innovation or innovative ideas, to share ideas more rapidly, not constantly reinventing the wheel.
+
+136
+00:08:18,400 --> 00:08:21,660
+[Micaela Eller] If you translate that and those behaviors into community,
+
+137
+00:08:22,100 --> 00:08:23,680
+[Micaela Eller] especially as it relates to innovation,
+
+138
+00:08:24,240 --> 00:08:26,460
+[Micaela Eller] what do you see happening within the community space
+
+139
+00:08:26,460 --> 00:08:29,240
+[Micaela Eller] that is innovative or that drives innovation
+
+140
+00:08:29,240 --> 00:08:30,660
+[Micaela Eller] in some way, shape, or form?
+
+141
+00:08:30,860 --> 00:08:33,300
+[Micaela Eller] I'm really just kind of trying to get to the heart of,
+
+142
+00:08:33,300 --> 00:08:34,680
+[Micaela Eller] where does innovation happen?
+
+143
+00:08:35,540 --> 00:08:38,100
+[Micaela Eller] I've always had a hypothesis within the community,
+
+144
+00:08:38,160 --> 00:08:38,620
+[Micaela Eller] it's with people.
+
+145
+00:08:38,900 --> 00:08:40,580
+[Micaela Eller] Right? It's not going to be with your AI.
+
+146
+00:08:41,020 --> 00:08:43,560
+[Micaela Eller] So how do we help facilitate that?
+
+147
+00:08:43,620 --> 00:08:45,280
+[Micaela Eller] And then also, what do you see happening
+
+148
+00:08:45,280 --> 00:08:46,700
+[Micaela Eller] within the community space?
+
+149
+00:08:48,100 --> 00:08:48,480
+[David Spinks] Well, yeah.
+
+150
+00:08:48,680 --> 00:08:52,360
+[David Spinks] I mean, community is a vehicle for innovation, right?
+
+151
+00:08:52,420 --> 00:08:55,880
+[David Spinks] Like look at most great innovations and it happened.
+
+152
+00:08:56,400 --> 00:09:03,840
+[David Spinks] In community or from somebody who is building on the previous innovations of others, right?
+
+153
+00:09:04,160 --> 00:09:06,080
+[David Spinks] So the exchange of information is
+
+154
+00:09:07,580 --> 00:09:11,840
+[David Spinks] Is what what allows innovation to happen, you know, you look at things like
+
+155
+00:09:12,700 --> 00:09:14,120
+[David Spinks] finding the COVID vaccine.
+
+156
+00:09:14,400 --> 00:09:17,260
+[David Spinks] Like the way they did that was to create a coalition
+
+157
+00:09:17,260 --> 00:09:19,860
+[David Spinks] of researchers who were all exchanging information
+
+158
+00:09:19,860 --> 00:09:20,960
+[David Spinks] and data with each other.
+
+159
+00:09:21,260 --> 00:09:22,400
+[David Spinks] If everyone was isolated,
+
+160
+00:09:23,080 --> 00:09:25,520
+[David Spinks] probably wouldn't have happened nearly as fast, right?
+
+161
+00:09:26,320 --> 00:09:28,400
+[David Spinks] And for some reason that just brought up
+
+162
+00:09:28,400 --> 00:09:30,720
+[David Spinks] like the early feminist movement for me,
+
+163
+00:09:31,460 --> 00:09:33,820
+[David Spinks] where, you know, for women for a long time
+
+164
+00:09:33,820 --> 00:09:34,920
+[David Spinks] weren't allowed to read.
+
+165
+00:09:35,300 --> 00:09:38,180
+[David Spinks] right? They were literally not allowed to even learn how to read.
+
+166
+00:09:38,520 --> 00:09:41,240
+[Micaela Eller] And so we couldn't wear pants either. That was the other one.
+
+167
+00:09:43,240 --> 00:09:46,040
+[Micaela Eller] It's just such a weird, weird thing. You know,
+
+168
+00:09:46,760 --> 00:09:50,940
+[David Spinks] very strange choices back then. Yeah. Yeah. But like that was what,
+
+169
+00:09:50,940 --> 00:09:52,080
+[David Spinks] what I've learned about it is like,
+
+170
+00:09:52,280 --> 00:09:55,520
+[David Spinks] that's actually what held women back for a long time because they'd have to keep
+
+171
+00:09:55,520 --> 00:09:56,520
+[David Spinks] reinventing the wheel.
+
+172
+00:09:56,900 --> 00:10:01,320
+[David Spinks] they think like, Oh, I just discovered this new idea about how women can be in
+
+173
+00:10:01,320 --> 00:10:04,020
+[David Spinks] the world when actually all these other women had discovered it,
+
+174
+00:10:04,300 --> 00:10:06,840
+[David Spinks] but because they weren't allowed to read or exchange information,
+
+175
+00:10:07,160 --> 00:10:11,580
+[David Spinks] it really stopped them from progressing and coordinating and moving.
+
+176
+00:10:12,080 --> 00:10:14,840
+[David Spinks] So that exchange of information, that collaboration,
+
+177
+00:10:15,060 --> 00:10:18,900
+[David Spinks] that's literally like a core requirement for innovation to happen.
+
+178
+00:10:19,600 --> 00:10:25,680
+[Micaela Eller] Right, right. One of the things that you talk about in the book really kind of revolves around
+
+179
+00:10:25,680 --> 00:10:31,760
+[Micaela Eller] sort of the community life cycle. You mentioned this thing about social identity cycle and sort
+
+180
+00:10:31,760 --> 00:10:38,320
+[Micaela Eller] of how that relates to building the community and bringing people together so that it can thrive
+
+181
+00:10:38,320 --> 00:10:42,240
+[Micaela Eller] as opposed to something that just kind of like we're going to throw this community out there
+
+182
+00:10:42,240 --> 00:10:43,000
+[Micaela Eller] and hope for the best.
+
+183
+00:10:43,300 --> 00:10:46,640
+[Micaela Eller] So this organic growth is never really organic, is it?
+
+184
+00:10:46,880 --> 00:10:49,960
+[Micaela Eller] It's like something that you actually have to put intention behind it, right?
+
+185
+00:10:50,000 --> 00:10:54,660
+[Micaela Eller] So I'd like to hear if you could tell us more about that so that this can help others work
+
+186
+00:10:54,660 --> 00:10:57,860
+[Micaela Eller] on developing their own communities within their own organizations.
+
+187
+00:10:59,300 --> 00:11:12,340
+[David Spinks] Yeah, well, so one thing I would kind of adapt there is that they are organic, but you also need to be creating and experimenting in order to see if that organic community can emerge, right?
+
+188
+00:11:12,340 --> 00:11:12,540
+[David Spinks] Okay.
+
+189
+00:11:12,900 --> 00:11:15,460
+[David Spinks] And so something that's changed since I wrote the book
+
+190
+00:11:15,460 --> 00:11:18,940
+[David Spinks] is my understanding of community design
+
+191
+00:11:18,940 --> 00:11:20,860
+[David Spinks] has evolved as well.
+
+192
+00:11:21,200 --> 00:11:22,260
+[David Spinks] And something I've been really into
+
+193
+00:11:22,260 --> 00:11:23,460
+[David Spinks] is what I've been referring to
+
+194
+00:11:23,460 --> 00:11:25,160
+[David Spinks] as emergence community design.
+
+195
+00:11:25,960 --> 00:11:29,040
+[David Spinks] So recognizing communities as complex systems.
+
+196
+00:11:29,700 --> 00:11:31,820
+[David Spinks] So it's not like when we're building a community,
+
+197
+00:11:32,040 --> 00:11:33,740
+[David Spinks] the way a lot of people try to do it is like,
+
+198
+00:11:33,780 --> 00:11:34,960
+[David Spinks] almost like you're building an airplane.
+
+199
+00:11:35,380 --> 00:11:37,820
+[David Spinks] Like we just need all the right pieces in the right order
+
+200
+00:11:37,820 --> 00:11:40,280
+[David Spinks] and boom, you have airplane, congrats.
+
+201
+00:11:40,580 --> 00:11:41,720
+[David Spinks] But really, we're kind of like
+
+202
+00:11:41,720 --> 00:11:44,000
+[David Spinks] inventing the airplane every time, right?
+
+203
+00:11:44,060 --> 00:11:45,780
+[David Spinks] We don't know if this thing's gonna fly.
+
+204
+00:11:45,880 --> 00:11:48,280
+[David Spinks] We have to just keep putting different pieces together
+
+205
+00:11:48,280 --> 00:11:49,280
+[David Spinks] and see.
+
+206
+00:11:50,000 --> 00:11:53,660
+[David Spinks] And so really what we're doing is crafting experiments,
+
+207
+00:11:53,920 --> 00:11:56,940
+[David Spinks] putting it out into the world and see if it like taps
+
+208
+00:11:56,940 --> 00:11:59,380
+[David Spinks] into that river of connection
+
+209
+00:11:59,380 --> 00:12:02,240
+[David Spinks] and the way that people want to be collaborating.
+
+210
+00:12:02,660 --> 00:12:04,240
+[David Spinks] And sometimes it works and great.
+
+211
+00:12:04,420 --> 00:12:06,260
+[David Spinks] There's like, it feels like wind in our sails,
+
+212
+00:12:06,400 --> 00:12:08,680
+[David Spinks] like, wow, this community is organically growing
+
+213
+00:12:08,680 --> 00:12:10,280
+[David Spinks] and taking on a life of its own.
+
+214
+00:12:10,600 --> 00:12:12,380
+[David Spinks] And sometimes we miss and it's like,
+
+215
+00:12:12,400 --> 00:12:13,800
+[David Spinks] wow, it really feels like.
+
+216
+00:12:14,500 --> 00:12:18,260
+[David Spinks] I'm pulling teeth to get people to show up and participate here.
+
+217
+00:12:18,660 --> 00:12:19,880
+[David Spinks] Why is that?
+
+218
+00:12:19,900 --> 00:12:23,800
+[David Spinks] I'm sure you need to adapt the experiment and try again.
+
+219
+00:12:25,020 --> 00:12:28,760
+[Micaela Eller] It seems to me like that's a little bit like your experience with writing a
+
+220
+00:12:28,760 --> 00:12:31,620
+[Micaela Eller] book, right? So you, you know, it's, it's a, what's the expression?
+
+221
+00:12:32,180 --> 00:12:35,980
+[Micaela Eller] Luck is what happens when opportunity meets preparation, right? It's,
+
+222
+00:12:35,980 --> 00:12:37,860
+[Micaela Eller] it's a little bit. So if you want to be lucky,
+
+223
+00:12:38,400 --> 00:12:40,120
+[Micaela Eller] You need to look for those opportunities.
+
+224
+00:12:40,340 --> 00:12:41,660
+[Micaela Eller] You need to put yourself in a position
+
+225
+00:12:41,660 --> 00:12:42,600
+[Micaela Eller] for those opportunities,
+
+226
+00:12:42,720 --> 00:12:43,800
+[Micaela Eller] but then you also need to prepare
+
+227
+00:12:43,800 --> 00:12:45,080
+[Micaela Eller] to have those opportunities.
+
+228
+00:12:45,280 --> 00:12:46,420
+[Micaela Eller] And I think building community
+
+229
+00:12:46,420 --> 00:12:48,240
+[Micaela Eller] sounds to me like it's much the same.
+
+230
+00:12:49,160 --> 00:12:49,840
+[David Spinks] Yeah, exactly.
+
+231
+00:12:50,120 --> 00:12:51,800
+[David Spinks] Yeah, and there are things we can learn
+
+232
+00:12:51,800 --> 00:12:53,440
+[David Spinks] about how to create environments
+
+233
+00:12:53,440 --> 00:12:56,860
+[David Spinks] where community is more likely to emerge, right?
+
+234
+00:12:57,000 --> 00:12:57,980
+[David Spinks] Like it's about...
+
+235
+00:12:58,200 --> 00:13:01,620
+[David Spinks] So the social identity cycle, one is identification.
+
+236
+00:13:01,980 --> 00:13:04,620
+[David Spinks] So there's three stages, identification, participation,
+
+237
+00:13:05,180 --> 00:13:05,820
+[David Spinks] and validation.
+
+238
+00:13:06,700 --> 00:13:09,120
+[David Spinks] So just identification on its own
+
+239
+00:13:09,120 --> 00:13:11,680
+[David Spinks] is such a critical thing to get right.
+
+240
+00:13:11,960 --> 00:13:14,100
+[David Spinks] Are the right people in the room?
+
+241
+00:13:14,700 --> 00:13:18,000
+[David Spinks] And are you creating a social identity that's
+
+242
+00:13:18,000 --> 00:13:20,700
+[David Spinks] really appealing to them, either because they already
+
+243
+00:13:20,700 --> 00:13:22,660
+[David Spinks] identify with it or they aspire?
+
+244
+00:13:23,000 --> 00:13:25,000
+[David Spinks] to identify with it, right?
+
+245
+00:13:25,540 --> 00:13:28,440
+[David Spinks] And I think anyone who's built community for long enough
+
+246
+00:13:28,440 --> 00:13:31,380
+[David Spinks] has had the experience where if you get the right people
+
+247
+00:13:31,380 --> 00:13:34,100
+[David Spinks] in the room, the right environment,
+
+248
+00:13:34,420 --> 00:13:37,620
+[David Spinks] you almost kind of just starts going on its own
+
+249
+00:13:37,620 --> 00:13:39,560
+[David Spinks] because everyone's so excited.
+
+250
+00:13:39,820 --> 00:13:43,500
+[David Spinks] The first CMX Summit we hosted was,
+
+251
+00:13:43,700 --> 00:13:45,620
+[David Spinks] we had 300 community professionals
+
+252
+00:13:45,620 --> 00:13:46,860
+[David Spinks] come from all over the world.
+
+253
+00:13:47,300 --> 00:13:51,000
+[David Spinks] And it was like the first time they had ever been in a room
+
+254
+00:13:51,000 --> 00:13:54,060
+[David Spinks] where everyone was doing similar work to them
+
+255
+00:13:54,060 --> 00:13:56,440
+[David Spinks] and identified as a community professional
+
+256
+00:13:56,440 --> 00:13:57,580
+[David Spinks] or community manager.
+
+257
+00:13:58,000 --> 00:13:59,180
+[David Spinks] And they were like, oh my,
+
+258
+00:13:59,220 --> 00:14:01,620
+[David Spinks] there was just so much energy just rippling
+
+259
+00:14:01,620 --> 00:14:04,720
+[David Spinks] through the room without like before a single speaker
+
+260
+00:14:04,720 --> 00:14:06,640
+[David Spinks] went on stage or anything happened
+
+261
+00:14:06,640 --> 00:14:08,320
+[David Spinks] because the right people.
+
+262
+00:14:08,700 --> 00:14:11,000
+[David Spinks] that were hungry, hungry to meet each other,
+
+263
+00:14:11,100 --> 00:14:12,580
+[David Spinks] were brought into a room together.
+
+264
+00:14:13,660 --> 00:14:17,660
+[David Spinks] So just, identification's a really key element of that.
+
+265
+00:14:18,020 --> 00:14:20,220
+[David Spinks] And then we have participation is the second one.
+
+266
+00:14:20,500 --> 00:14:23,380
+[David Spinks] So like, how are you asking them to participate?
+
+267
+00:14:23,640 --> 00:14:25,700
+[David Spinks] Is it a way that they're actually motivated
+
+268
+00:14:25,700 --> 00:14:26,700
+[David Spinks] to participate?
+
+269
+00:14:27,140 --> 00:14:29,780
+[David Spinks] Do they feel safe to participate in that way?
+
+270
+00:14:29,960 --> 00:14:33,200
+[David Spinks] So creating that sort of environment of safety.
+
+271
+00:14:33,800 --> 00:14:38,820
+[David Spinks] Um, do they feel, um, clear on what to do and what's normal and what's not.
+
+272
+00:14:39,280 --> 00:14:43,720
+[David Spinks] So designing the container that really makes participation possible and
+
+273
+00:14:43,720 --> 00:14:45,000
+[David Spinks] clear and exciting.
+
+274
+00:14:45,660 --> 00:14:48,840
+[David Spinks] And then the third one is validation, which is really important because
+
+275
+00:14:48,840 --> 00:14:53,440
+[David Spinks] it's turns out what motivates most people to participate is, is feeling
+
+276
+00:14:53,440 --> 00:14:57,300
+[David Spinks] some sort of validation, which can be internal validation.
+
+277
+00:14:58,300 --> 00:15:07,940
+[David Spinks] So just like a feeling of like contribution, and, and connection, and just feeling that
+
+278
+00:15:07,940 --> 00:15:13,560
+[David Spinks] like good feeling we get when we're participating, and we're seeing it have impact on other people.
+
+279
+00:15:13,680 --> 00:15:13,800
+[David Spinks] Right?
+
+280
+00:15:14,380 --> 00:15:18,360
+[David Spinks] Important like we need to feel like, oh, my answer to that question actually impacted
+
+281
+00:15:18,360 --> 00:15:18,860
+[David Spinks] someone.
+
+282
+00:15:18,860 --> 00:15:21,100
+[David Spinks] And then there's also external which
+
+283
+00:15:21,500 --> 00:15:29,080
+[David Spinks] could be things that are relational, like gratitude and acknowledgement, like someone saying thank you,
+
+284
+00:15:29,160 --> 00:15:35,500
+[David Spinks] someone saying, wow, this impacted me. And you can use things like badges and rewards and points or money.
+
+285
+00:15:36,420 --> 00:15:41,720
+[David Spinks] In my experience and based on the research, often those external rewards can work.
+
+286
+00:15:42,100 --> 00:15:44,860
+[David Spinks] but they can kind of replace the intrinsic motivation.
+
+287
+00:15:44,980 --> 00:15:46,300
+[David Spinks] And so we want to be really careful
+
+288
+00:15:46,300 --> 00:15:48,140
+[David Spinks] about not overusing those.
+
+289
+00:15:49,000 --> 00:15:50,460
+[Micaela Eller] I think that that's a really good point
+
+290
+00:15:50,460 --> 00:15:53,860
+[Micaela Eller] because one of the earlier talks that we had
+
+291
+00:15:53,860 --> 00:15:58,360
+[Micaela Eller] was about that United Nations paper and case study
+
+292
+00:15:58,360 --> 00:16:00,980
+[Micaela Eller] that was shared earlier and that was talked about.
+
+293
+00:16:01,240 --> 00:16:04,300
+[Micaela Eller] And I think what was interesting to me was that, you know,
+
+294
+00:16:04,360 --> 00:16:05,100
+[Micaela Eller] the...
+
+295
+00:16:06,000 --> 00:16:11,260
+[Micaela Eller] The project and the initiatives were structured in a way that this was your own time that
+
+296
+00:16:11,260 --> 00:16:13,100
+[Micaela Eller] you had to volunteer for on your weekends.
+
+297
+00:16:13,120 --> 00:16:16,720
+[Micaela Eller] So you're giving up your weekends, you're giving up you're afternoons, you're doing
+
+298
+00:16:16,720 --> 00:16:21,080
+[Micaela Eller] all these kinds of things and they thought they might have 50 people signing up.
+
+299
+00:16:21,400 --> 00:16:25,540
+[Micaela Eller] they had 300 and they're expecting probably a thousand more they're going to do it again
+
+300
+00:16:25,540 --> 00:16:29,900
+[Micaela Eller] they're expecting a thousand more and I think there is that sort of that you know that intrinsic
+
+301
+00:16:29,900 --> 00:16:35,660
+[Micaela Eller] motivation if you can trigger that in some way people need to find a way to have purpose
+
+302
+00:16:35,660 --> 00:16:40,680
+[Micaela Eller] we need to you know we need to make meaning in some way and I think that's where sort of
+
+303
+00:16:40,680 --> 00:16:44,300
+[Micaela Eller] that belonging I like that you use the word belonging specifically because
+
+304
+00:16:44,700 --> 00:16:46,100
+[Micaela Eller] I feel like I'm a part of something.
+
+305
+00:16:46,260 --> 00:16:47,320
+[Micaela Eller] I kind of felt like that when I joined
+
+306
+00:16:47,320 --> 00:16:49,280
+[Micaela Eller] the InnerSource Commons, you know,
+
+307
+00:16:49,640 --> 00:16:51,140
+[Micaela Eller] for the first meeting that I ever did.
+
+308
+00:16:51,300 --> 00:16:53,720
+[Micaela Eller] And then the first thing, event I ever participated in
+
+309
+00:16:53,720 --> 00:16:54,500
+[Micaela Eller] was like, oh.
+
+310
+00:16:55,000 --> 00:17:10,620
+[Micaela Eller] I'm with my people they get it. They understand what I'm trying to do. They understand the challenges that I'm experiencing. They know what I'm going through and I can share with them both my wins, my losses, my frustrations and all those other kinds of things. And so
+
+311
+00:17:11,300 --> 00:17:15,200
+[Micaela Eller] There can be a diminishing return, I think, on those external motivations.
+
+312
+00:17:15,460 --> 00:17:20,980
+[Micaela Eller] I think it can be a good way to maybe get things started or as a marker to say,
+
+313
+00:17:21,200 --> 00:17:26,140
+[Micaela Eller] I'm going to celebrate that I did this thing, and I now have this tangible thing
+
+314
+00:17:26,140 --> 00:17:31,460
+[Micaela Eller] that supports that, but without that intrinsic motivation, it feels empty and hollow,
+
+315
+00:17:31,500 --> 00:17:33,640
+[Micaela Eller] and then now you're just collecting things to collect things.
+
+316
+00:17:33,900 --> 00:17:34,760
+[David Spinks] Yeah, exactly.
+
+317
+00:17:35,280 --> 00:17:35,880
+[Micaela Eller] Yeah, yeah, yeah.
+
+318
+00:17:36,300 --> 00:17:41,860
+[Micaela Eller] Um, okay. So let's see here. Um, there's a couple of key things. Oh, what are they?
+
+319
+00:17:42,040 --> 00:17:44,740
+[Micaela Eller] Okay. So there's two things that I wanted to ask you about that I thought was kind of
+
+320
+00:17:44,740 --> 00:17:49,940
+[Micaela Eller] an interesting thing that you mentioned in the book and, and something that's, um, specific,
+
+321
+00:17:49,940 --> 00:17:55,720
+[Micaela Eller] um, the coolness factor. Can you talk about that a little bit? Because I never thought
+
+322
+00:17:55,720 --> 00:17:58,360
+[Micaela Eller] about that before in the context of like.
+
+323
+00:17:59,000 --> 00:18:02,600
+[Micaela Eller] that even remotely being important, but I think I'm, I think I kind of,
+
+324
+00:18:02,660 --> 00:18:03,540
+[Micaela Eller] I'm starting to get it,
+
+325
+00:18:03,560 --> 00:18:07,000
+[Micaela Eller] but if you could kind of elaborate on and you use that word very specifically,
+
+326
+00:18:07,100 --> 00:18:08,900
+[Micaela Eller] so I'm trying to help me understand that a little bit.
+
+327
+00:18:10,000 --> 00:18:11,260
+[David Spinks] Yeah. So, you know,
+
+328
+00:18:11,260 --> 00:18:16,020
+[David Spinks] if you think about like what makes someone feel cool or something cool,
+
+329
+00:18:16,180 --> 00:18:21,160
+[David Spinks] it's like there's a draw to them in some way. Right. And,
+
+330
+00:18:21,460 --> 00:18:21,880
+[David Spinks] um,
+
+331
+00:18:22,100 --> 00:18:26,640
+[David Spinks] in society, there tends to be standards around what is cool.
+
+332
+00:18:26,860 --> 00:18:29,560
+[David Spinks] And in American society, you know, we get the jock,
+
+333
+00:18:29,680 --> 00:18:34,880
+[David Spinks] we get the big, you know, the strong, buff, handsome man,
+
+334
+00:18:35,060 --> 00:18:36,820
+[David Spinks] the football player, the cheerleader,
+
+335
+00:18:37,420 --> 00:18:40,060
+[David Spinks] like there's these kinds of quintessential who is cool,
+
+336
+00:18:40,400 --> 00:18:43,020
+[David Spinks] right, it takes us all right back to middle school.
+
+337
+00:18:43,360 --> 00:18:45,680
+[David Spinks] And so like going back to my middle school, like.
+
+338
+00:18:46,100 --> 00:18:49,640
+[David Spinks] didn't feel so cool in my, in my local community.
+
+339
+00:18:50,040 --> 00:18:54,180
+[David Spinks] But then I started playing Tony Hawk's pro skater four and I was really good at
+
+340
+00:18:54,180 --> 00:18:58,560
+[David Spinks] it. And, and there I felt really cool, right? It was like,
+
+341
+00:18:58,880 --> 00:19:00,900
+[David Spinks] I found a place where I was like,
+
+342
+00:19:01,260 --> 00:19:04,800
+[David Spinks] people were drawn to the skills and the presence that I had there.
+
+343
+00:19:04,880 --> 00:19:09,420
+[David Spinks] And I think that's kind of what communities do. They create a new reality,
+
+344
+00:19:09,480 --> 00:19:10,480
+[David Spinks] a new social
+
+345
+00:19:11,000 --> 00:19:18,740
+[David Spinks] environment, a new culture that redefines what is cool, right. So where like nerds aren't
+
+346
+00:19:18,740 --> 00:19:24,660
+[David Spinks] cool in middle school or high school, you can create a community for nerds that like
+
+347
+00:19:24,660 --> 00:19:28,480
+[David Spinks] really celebrates their attributes and their identity and who they are.
+
+348
+00:19:29,000 --> 00:19:34,260
+[Micaela Eller] Right, so different contexts make different situations and circumstances make you cool
+
+349
+00:19:34,260 --> 00:19:40,680
+[Micaela Eller] in a different situation or, you know, basically kind of you draw people to you and you are
+
+350
+00:19:40,680 --> 00:19:45,800
+[Micaela Eller] drawn to other people and it's a way of sort of sharing that experience together.
+
+351
+00:19:46,200 --> 00:19:46,760
+[David Spinks] Yeah, exactly.
+
+352
+00:19:47,560 --> 00:19:47,860
+[Micaela Eller] Yeah.
+
+353
+00:19:48,300 --> 00:19:49,360
+[Micaela Eller] That makes sense.
+
+354
+00:19:50,000 --> 00:19:52,600
+[Micaela Eller] All right, so then, so you also talked a little bit about,
+
+355
+00:19:52,680 --> 00:19:55,980
+[Micaela Eller] so within the community, you mentioned identity, right?
+
+356
+00:19:56,100 --> 00:20:00,040
+[Micaela Eller] But then there's also sort of a moment in which identity
+
+357
+00:20:00,040 --> 00:20:03,660
+[Micaela Eller] and personality of the community kind of come together.
+
+358
+00:20:04,340 --> 00:20:04,960
+[Micaela Eller] Do you know what I mean?
+
+359
+00:20:05,120 --> 00:20:07,460
+[Micaela Eller] It's like, they're sort of like, okay, yes, I can say,
+
+360
+00:20:07,700 --> 00:20:09,620
+[Micaela Eller] this is what the community is for, here's what we're doing,
+
+361
+00:20:09,740 --> 00:20:11,920
+[Micaela Eller] these are the people that we want to have involved.
+
+362
+00:20:12,300 --> 00:20:13,620
+[Micaela Eller] these are the things that we're doing,
+
+363
+00:20:13,780 --> 00:20:15,440
+[Micaela Eller] but then there's sort of a personality piece
+
+364
+00:20:15,440 --> 00:20:16,160
+[Micaela Eller] that comes to it.
+
+365
+00:20:16,320 --> 00:20:19,580
+[Micaela Eller] Can you kind of walk me through that trend,
+
+366
+00:20:20,080 --> 00:20:20,760
+[Micaela Eller] it's not even a transition,
+
+367
+00:20:20,840 --> 00:20:24,560
+[Micaela Eller] but just that flow in terms of how these communities evolve,
+
+368
+00:20:24,760 --> 00:20:26,340
+[Micaela Eller] especially for somebody who,
+
+369
+00:20:26,340 --> 00:20:27,480
+[Micaela Eller] I imagine somebody is getting started,
+
+370
+00:20:27,600 --> 00:20:28,760
+[Micaela Eller] they're trying to build their community
+
+371
+00:20:28,760 --> 00:20:31,020
+[Micaela Eller] within their own organizations,
+
+372
+00:20:31,100 --> 00:20:33,220
+[Micaela Eller] or they have one that's kind of languished a little bit.
+
+373
+00:20:33,280 --> 00:20:35,960
+[Micaela Eller] And so how do you kind of help resurrect them
+
+374
+00:20:35,960 --> 00:20:37,200
+[Micaela Eller] by identifying...
+
+375
+00:20:37,400 --> 00:20:41,660
+[Micaela Eller] identity of that community and then also giving it a little bit of a personality.
+
+376
+00:20:43,180 --> 00:20:48,840
+[David Spinks] Right so yeah when anyone joins a community what you have is like their individual personality,
+
+377
+00:20:49,500 --> 00:20:55,040
+[David Spinks] their individual identity, meeting with this social identity right.
+
+378
+00:20:55,500 --> 00:20:58,800
+[David Spinks] And in the book, I talked about the social identity cycle,
+
+379
+00:20:59,000 --> 00:21:00,840
+[David Spinks] which was really, in part, inspired
+
+380
+00:21:00,840 --> 00:21:02,600
+[David Spinks] by social identity theory.
+
+381
+00:21:03,880 --> 00:21:04,060
+[David Spinks] OK.
+
+382
+00:21:04,760 --> 00:21:05,220
+[Micaela Eller] What's that?
+
+383
+00:21:05,620 --> 00:21:07,860
+[David Spinks] So social identity theory basically
+
+384
+00:21:07,860 --> 00:21:10,620
+[David Spinks] says that people move through three stages.
+
+385
+00:21:11,400 --> 00:21:13,820
+[David Spinks] as they join a community.
+
+386
+00:21:14,080 --> 00:21:16,420
+[David Spinks] The first one is, let's see if I remember everything here.
+
+387
+00:21:16,540 --> 00:21:18,040
+[David Spinks] You're putting me to the test on my book.
+
+388
+00:21:19,120 --> 00:21:20,980
+[David Spinks] So the first one is social categorization.
+
+389
+00:21:21,100 --> 00:21:26,180
+[David Spinks] So it might just be like, I work in an InnerSource.
+
+390
+00:21:26,680 --> 00:21:29,520
+[David Spinks] This is a InnerSource.
+
+391
+00:21:29,800 --> 00:21:37,120
+[David Spinks] Community and so I categorize myself like I check the boxes of like that external identity that I see
+
+392
+00:21:38,220 --> 00:21:44,480
+[David Spinks] With with this community, so it's kind of like the most shallow level of identifying with the community. Oh, I play basketball
+
+393
+00:21:44,480 --> 00:21:46,680
+[David Spinks] That's a basketball community. I'm a mom
+
+394
+00:21:46,680 --> 00:21:50,400
+[David Spinks] Community for moms so very kind of that surface level
+
+395
+00:21:51,000 --> 00:21:53,360
+[David Spinks] But that's enough to get us in the door, right?
+
+396
+00:21:53,360 --> 00:21:55,140
+[David Spinks] And say, OK, I'm going to go to an event.
+
+397
+00:21:55,200 --> 00:21:57,160
+[David Spinks] I'm going to start participating in the forum.
+
+398
+00:21:57,220 --> 00:21:58,160
+[David Spinks] I'm going to engage.
+
+399
+00:21:58,820 --> 00:22:01,820
+[David Spinks] And then the second level is social identification.
+
+400
+00:22:02,220 --> 00:22:04,820
+[David Spinks] So that's where you start to identify
+
+401
+00:22:04,820 --> 00:22:07,540
+[David Spinks] as a member of the community itself.
+
+402
+00:22:08,000 --> 00:22:11,420
+[David Spinks] So I'm not just an InnerSource professional.
+
+403
+00:22:11,680 --> 00:22:13,740
+[David Spinks] I'm part of the InnerSource commons.
+
+404
+00:22:14,300 --> 00:22:17,060
+[David Spinks] Right? Or if you do you have a name for your members? Do you
+
+405
+00:22:17,060 --> 00:22:18,580
+[David Spinks] lose like something you call them?
+
+406
+00:22:19,580 --> 00:22:22,440
+[Micaela Eller] So I've actually seen a couple of times I think my favorite
+
+407
+00:22:22,440 --> 00:22:25,000
+[Micaela Eller] name I've ever seen was inner sorcerers.
+
+408
+00:22:25,400 --> 00:22:29,720
+[Micaela Eller] Inner sorcerers. Yeah, that's not, but I've seen inner sorcerers,
+
+409
+00:22:29,880 --> 00:22:32,540
+[Micaela Eller] but I like inner sorcerers personally. It sounds like magic.
+
+410
+00:22:32,860 --> 00:22:37,220
+[David Spinks] Yeah, exactly. It's got some whimsy to it. Yeah. Inner sorcerers, right?
+
+411
+00:22:37,340 --> 00:22:41,000
+[David Spinks] So now I, I'm not just identifying as a professional in this space.
+
+412
+00:22:41,160 --> 00:22:45,900
+[David Spinks] I'm identifying specifically as an inner sorcerer, as a member of this community.
+
+413
+00:22:46,320 --> 00:22:47,800
+[David Spinks] The one that came to mind for me was Innie.
+
+414
+00:22:48,100 --> 00:22:49,920
+[David Spinks] like innies and outies, like belly buns.
+
+415
+00:22:50,360 --> 00:22:51,960
+[David Spinks] But I like my clothes a little better.
+
+416
+00:22:53,080 --> 00:22:54,140
+[Micaela Eller] So, yeah.
+
+417
+00:22:54,140 --> 00:22:55,680
+[Micaela Eller] Not getting magical, too, depending.
+
+418
+00:22:56,400 --> 00:22:58,140
+[David Spinks] Right, yeah, it could be.
+
+419
+00:22:58,660 --> 00:23:01,780
+[David Spinks] And so now you're starting to really adopt
+
+420
+00:23:01,780 --> 00:23:04,140
+[David Spinks] the unique identity of that community.
+
+421
+00:23:04,600 --> 00:23:05,880
+[David Spinks] Maybe there are social norms.
+
+422
+00:23:06,040 --> 00:23:08,480
+[David Spinks] Maybe there are inside jokes that everyone uses.
+
+423
+00:23:08,620 --> 00:23:09,160
+[David Spinks] Maybe...
+
+424
+00:23:09,400 --> 00:23:12,580
+[David Spinks] you start to get to know what the social fabric looks like,
+
+425
+00:23:12,640 --> 00:23:16,760
+[David Spinks] who's in leadership, who's implicitly in leadership,
+
+426
+00:23:16,920 --> 00:23:19,980
+[David Spinks] even if it's not explicit, where to go.
+
+427
+00:23:20,040 --> 00:23:21,320
+[David Spinks] So you just become really familiar
+
+428
+00:23:21,320 --> 00:23:22,760
+[David Spinks] and you start to really adopt
+
+429
+00:23:22,760 --> 00:23:25,060
+[David Spinks] that social identity of the community.
+
+430
+00:23:25,720 --> 00:23:27,740
+[David Spinks] Then the third is social comparison.
+
+431
+00:23:28,400 --> 00:23:31,840
+[David Spinks] And this is where you start to have such a strong
+
+432
+00:23:31,840 --> 00:23:33,580
+[David Spinks] sense of identity in the community.
+
+433
+00:23:34,000 --> 00:23:36,120
+[David Spinks] that you start comparing your community
+
+434
+00:23:36,120 --> 00:23:39,460
+[David Spinks] to like that other InnerSource community
+
+435
+00:23:39,460 --> 00:23:41,940
+[David Spinks] that like screw those guys, like all they do.
+
+436
+00:23:41,940 --> 00:23:42,480
+[David Spinks] Ha ha ha!
+
+437
+00:23:42,980 --> 00:23:47,420
+[Micaela Eller] We don't do that. That's no, we just partner with them instead. We would just rather work
+
+438
+00:23:47,420 --> 00:23:50,800
+[Micaela Eller] with people rather than like, you know, but there is, I can see what you mean, though,
+
+439
+00:23:50,920 --> 00:23:55,380
+[Micaela Eller] by there's a comparison, like we do this this way. Maybe if we do this a different way,
+
+440
+00:23:55,420 --> 00:23:58,300
+[Micaela Eller] or maybe we can kind of figure out how to partner up because neither one of us has figured
+
+441
+00:23:58,300 --> 00:24:03,600
+[Micaela Eller] this thing out yet. You know, we work a lot with the FINOS, for example. And we've had
+
+442
+00:24:03,600 --> 00:24:07,580
+[Micaela Eller] a speaker here from from from FINOS talking to us and and you know,
+
+443
+00:24:07,600 --> 00:24:12,620
+[Micaela Eller] They have an inter-source special interest group that we participate in and have partnered
+
+444
+00:24:12,620 --> 00:24:13,260
+[Micaela Eller] with them.
+
+445
+00:24:13,680 --> 00:24:16,140
+[Micaela Eller] And so, yeah, I think it's a very similar kind of thing.
+
+446
+00:24:16,800 --> 00:24:34,680
+[David Spinks] Yeah, right. So so maybe they're still part of that kind of like ecosystem you're part of. But yeah, I would just get curious, like, where are you sensing any development of like in group and out group? Like, maybe for you guys, it's not other InnerSource communities, you feel very collaborative there. But it's like, all these
+
+447
+00:24:35,600 --> 00:24:39,760
+[David Spinks] AI people that are saying, we don't need InnerSource anymore. Like,
+
+448
+00:24:39,880 --> 00:24:44,800
+[David Spinks] right. Yes. Like, so is there some enemy? Is there some out group or even if it's
+
+449
+00:24:44,800 --> 00:24:47,520
+[David Spinks] not like aggressive, it could just still be like, Oh,
+
+450
+00:24:47,580 --> 00:24:51,760
+[David Spinks] this is how we differentiate ourselves from other communities there.
+
+451
+00:24:52,020 --> 00:24:55,800
+[David Spinks] And so, yeah, you can just imagine as someone joins your community,
+
+452
+00:24:55,940 --> 00:24:59,500
+[David Spinks] them really moving through these stages as they go through that cycle,
+
+453
+00:24:59,560 --> 00:25:00,380
+[David Spinks] they participate.
+
+454
+00:25:01,000 --> 00:25:06,260
+[David Spinks] they identify, they participate, they feel validation, and then that identification just
+
+455
+00:25:06,260 --> 00:25:10,960
+[David Spinks] deepens and deepens and deepened as they become more immersed in the community.
+
+456
+00:25:11,520 --> 00:25:14,480
+[Micaela Eller] Right, right, right. That makes sense. So there's like a multiple sort of cycles.
+
+457
+00:25:14,620 --> 00:25:18,680
+[Micaela Eller] You cycle through that sort of, what was it, social identity.
+
+458
+00:25:19,200 --> 00:25:23,840
+[Micaela Eller] cycle where you kind of cycle through it several times and then that just kind of pulls you into
+
+459
+00:25:24,480 --> 00:25:29,600
+[Micaela Eller] the in-group until you're like me and you're organizing the summit and
+
+460
+00:25:30,320 --> 00:25:35,640
+[Micaela Eller] you just decide all right i got to do something because i want to help in some way right yeah
+
+461
+00:25:35,640 --> 00:25:40,820
+[David Spinks] yeah more and more to the center of that that community right yeah yeah yeah no that that makes
+
+462
+00:25:40,820 --> 00:25:44,180
+[Micaela Eller] a lot of sense okay so one of the things i wanted to also talk about that's been brought
+
+463
+00:25:44,200 --> 00:25:49,100
+[Micaela Eller] caught up in some previous talks earlier today, and one of them was
+
+464
+00:25:49,500 --> 00:25:55,320
+[Micaela Eller] Um, in relation to like, um, you, I think you, I can't remember how you framed it, but
+
+465
+00:25:55,320 --> 00:25:59,940
+[Micaela Eller] it was something about like, you know, putting in intentional bounding and deciding who doesn't
+
+466
+00:25:59,940 --> 00:26:02,220
+[Micaela Eller] belong, which is a difficult conversation, right?
+
+467
+00:26:02,340 --> 00:26:07,700
+[Micaela Eller] Especially at a time when things like DEI programs have been sort of, you know, um,
+
+468
+00:26:07,700 --> 00:26:08,040
+[Micaela Eller] We'll be right back.
+
+469
+00:26:08,500 --> 00:26:10,940
+[Micaela Eller] and we don't really have this sort of focus
+
+470
+00:26:10,940 --> 00:26:12,760
+[Micaela Eller] or openness around that.
+
+471
+00:26:13,000 --> 00:26:15,100
+[Micaela Eller] And so, you know, a lot of they've been de-invested,
+
+472
+00:26:15,140 --> 00:26:16,320
+[Micaela Eller] all these other kinds of things.
+
+473
+00:26:16,600 --> 00:26:17,440
+[Micaela Eller] And now you're saying,
+
+474
+00:26:17,580 --> 00:26:20,160
+[Micaela Eller] yeah, don't let some people in.
+
+475
+00:26:20,440 --> 00:26:21,760
+[Micaela Eller] How do you balance that?
+
+476
+00:26:21,860 --> 00:26:23,540
+[Micaela Eller] And what's the value of that?
+
+477
+00:26:23,720 --> 00:26:25,140
+[Micaela Eller] Because somebody else talked about
+
+478
+00:26:25,140 --> 00:26:26,920
+[Micaela Eller] having this notion of positive friction
+
+479
+00:26:26,920 --> 00:26:28,540
+[Micaela Eller] and then guard rails, right?
+
+480
+00:26:28,620 --> 00:26:29,840
+[Micaela Eller] Having these sort of guard rails
+
+481
+00:26:29,840 --> 00:26:32,820
+[Micaela Eller] that maybe slow things down at the right time.
+
+482
+00:26:33,100 --> 00:26:40,080
+[David Spinks] um you know that sort of thing does that make sense yeah totally right yeah friction can really
+
+483
+00:26:40,080 --> 00:26:45,660
+[David Spinks] add to the sense of community that someone has if it's harder to get into one thing that does is
+
+484
+00:26:45,660 --> 00:26:51,040
+[David Spinks] just tests for their motivation like how do they really care like do you want to join the u.s
+
+485
+00:26:51,040 --> 00:26:55,620
+[David Spinks] military you can't just like sign your name and start tomorrow like you have to go through training
+
+486
+00:26:55,620 --> 00:26:56,380
+[David Spinks] and tests.
+
+487
+00:26:56,740 --> 00:26:56,860
+[David Spinks] Thank you.
+
+488
+00:26:57,100 --> 00:27:00,680
+[David Spinks] you know, there's, there's boundaries because there's a certain level of
+
+489
+00:27:00,680 --> 00:27:05,540
+[David Spinks] quality or a certain identity in communities. It's the same thing,
+
+490
+00:27:05,700 --> 00:27:08,220
+[David Spinks] right? There, there are communities that you just click a button, boom,
+
+491
+00:27:08,340 --> 00:27:11,760
+[David Spinks] you're a member. Welcome. And like you, even as I say that,
+
+492
+00:27:11,920 --> 00:27:16,720
+[David Spinks] I can start to already feel like what kind of community emerges there where the
+
+493
+00:27:16,720 --> 00:27:20,940
+[David Spinks] doors are wide open for anybody to come in anyway. Right. Right.
+
+494
+00:27:20,940 --> 00:27:21,960
+[David Spinks] Might be different, right?
+
+495
+00:27:22,300 --> 00:27:29,000
+[David Spinks] And then but but you can get more specific and say, you know, this is a community for for these kinds of people
+
+496
+00:27:29,000 --> 00:27:33,020
+[David Spinks] Even in DEI. It's a very common thing, right? You you might have
+
+497
+00:27:34,580 --> 00:27:36,780
+[David Spinks] Community just for the the
+
+498
+00:27:37,200 --> 00:27:41,940
+[David Spinks] Like a black resource community just for people who identify as black or african-american
+
+499
+00:27:41,940 --> 00:27:47,420
+[David Spinks] You might have a hispanic community or one just for women because there's something unique about their experience
+
+500
+00:27:47,420 --> 00:27:53,160
+[David Spinks] That it allows a different kind of community environment to emerge when you curate it in that way
+
+501
+00:27:53,160 --> 00:27:55,820
+[David Spinks] We have men's groups same thing, right?
+
+502
+00:27:56,440 --> 00:27:58,880
+[David Spinks] and so there's always going to be like
+
+503
+00:27:59,400 --> 00:28:01,100
+[David Spinks] some level of
+
+504
+00:28:01,700 --> 00:28:07,020
+[David Spinks] of criteria you know even if you look at you know some of the most open
+
+505
+00:28:07,020 --> 00:28:11,040
+[David Spinks] communities might be something like a church or a temple
+
+506
+00:28:11,040 --> 00:28:13,020
+[David Spinks] where they're just like anyone's welcome here
+
+507
+00:28:13,020 --> 00:28:17,700
+[David Spinks] even there there's still like a baseline expectation of how to conduct yourself
+
+508
+00:28:17,700 --> 00:28:22,200
+[David Spinks] and the kinds of values you need to bring and your intentions for being there
+
+509
+00:28:22,200 --> 00:28:23,860
+[David Spinks] right if you go in there and you like
+
+510
+00:28:24,200 --> 00:28:30,840
+[David Spinks] Cause a ruckus or or you you really violate the like safety of that space you're going to be asked to leave
+
+511
+00:28:30,840 --> 00:28:34,100
+[David Spinks] So so the intention here isn't to exclude
+
+512
+00:28:34,100 --> 00:28:38,740
+[David Spinks] In a way that is harmful, right? I think that's what we want to avoid
+
+513
+00:28:38,740 --> 00:28:42,600
+[David Spinks] It's harmful when it's not intentional when it's unconscious
+
+514
+00:28:42,600 --> 00:28:48,100
+[David Spinks] When it's done from a place of bias when it's done from the place of hate or anger
+
+515
+00:28:48,500 --> 00:28:51,380
+[David Spinks] Like those, that can really be harmful.
+
+516
+00:28:51,680 --> 00:28:52,960
+[David Spinks] But when it's done with intention,
+
+517
+00:28:53,160 --> 00:28:57,400
+[David Spinks] because you're clearly trying to create a unique experience
+
+518
+00:28:57,400 --> 00:29:00,680
+[David Spinks] around an identity, and you're doing the work
+
+519
+00:29:00,680 --> 00:29:02,320
+[David Spinks] to be conscious of your biases,
+
+520
+00:29:02,480 --> 00:29:05,780
+[David Spinks] to make sure there's no unconscious exclusion happening,
+
+521
+00:29:06,480 --> 00:29:09,320
+[David Spinks] that's, I think, a very healthy way to build community.
+
+522
+00:29:10,700 --> 00:29:12,120
+[Micaela Eller] Okay, that makes a lot of sense.
+
+523
+00:29:12,220 --> 00:29:13,760
+[Micaela Eller] And I think that's just a difficult conversation
+
+524
+00:29:13,760 --> 00:29:15,620
+[Micaela Eller] to have at times, but I think it's,
+
+525
+00:29:15,680 --> 00:29:16,900
+[Micaela Eller] I'm glad that you included it.
+
+526
+00:29:16,940 --> 00:29:19,340
+[Micaela Eller] And I'm glad that it's actually been brought up recently
+
+527
+00:29:19,340 --> 00:29:21,140
+[Micaela Eller] and that people are kind of talking about this.
+
+528
+00:29:21,200 --> 00:29:23,120
+[Micaela Eller] Cause I think when you're getting ready
+
+529
+00:29:23,120 --> 00:29:25,120
+[Micaela Eller] to create these communities, build them,
+
+530
+00:29:25,140 --> 00:29:27,000
+[Micaela Eller] and you're trying to teach others how to do that.
+
+531
+00:29:27,020 --> 00:29:28,400
+[Micaela Eller] So that's kind of what I'm trying to do, right?
+
+532
+00:29:28,480 --> 00:29:32,000
+[Micaela Eller] Is I'm trying to teach all of these code owners
+
+533
+00:29:32,000 --> 00:29:32,940
+[Micaela Eller] and repo owners.
+
+534
+00:29:33,300 --> 00:29:36,580
+[Micaela Eller] how they can build and grow their own communities
+
+535
+00:29:36,580 --> 00:29:38,020
+[Micaela Eller] so they can get the contributions
+
+536
+00:29:38,020 --> 00:29:39,940
+[Micaela Eller] and what do they need to know, et cetera, et cetera.
+
+537
+00:29:40,200 --> 00:29:43,180
+[Micaela Eller] Kind of having that sort of set of guardrails or boundaries
+
+538
+00:29:43,180 --> 00:29:44,500
+[Micaela Eller] I think really, really helps.
+
+539
+00:29:45,440 --> 00:29:47,380
+[Micaela Eller] Okay, so last question I'm gonna ask
+
+540
+00:29:47,380 --> 00:29:49,540
+[Micaela Eller] because we have only about two minutes left.
+
+541
+00:29:50,120 --> 00:29:52,580
+[Micaela Eller] And the last question is, you mentioned something about,
+
+542
+00:29:52,620 --> 00:29:54,700
+[Micaela Eller] I just, I think it's talk funny.
+
+543
+00:29:55,500 --> 00:30:01,120
+[Micaela Eller] So this sort of notion of activation and talking funny and, you know, creating really good
+
+544
+00:30:01,120 --> 00:30:02,000
+[Micaela Eller] genuine debate.
+
+545
+00:30:02,060 --> 00:30:05,640
+[Micaela Eller] So can you just elaborate on that a little bit more and then when you're done with that,
+
+546
+00:30:05,700 --> 00:30:09,380
+[Micaela Eller] if you could just kind of add some final words and maybe let people know where they can find
+
+547
+00:30:09,380 --> 00:30:09,580
+[Micaela Eller] you.
+
+548
+00:30:10,180 --> 00:30:10,840
+[David Spinks] Yeah, sure.
+
+549
+00:30:11,720 --> 00:30:16,940
+[David Spinks] Yeah, I mean, this might be my own like personal flavor of community building, like my style
+
+550
+00:30:16,940 --> 00:30:19,100
+[David Spinks] as a leader, but I think humor is really powerful.
+
+551
+00:30:19,700 --> 00:30:22,840
+[David Spinks] and especially in spaces that can feel a little stuffy,
+
+552
+00:30:23,040 --> 00:30:24,540
+[David Spinks] especially in like professional spaces,
+
+553
+00:30:25,480 --> 00:30:27,580
+[David Spinks] like, you know, InnerSource might sometimes feel
+
+554
+00:30:27,580 --> 00:30:31,460
+[David Spinks] a little like, you know a little technical, right?
+
+555
+00:30:31,720 --> 00:30:35,520
+[David Spinks] So like, really like injecting humor, I think,
+
+556
+00:30:35,660 --> 00:30:38,500
+[David Spinks] is a way of creating psychological safety for people.
+
+557
+00:30:39,000 --> 00:30:44,300
+[David Spinks] It draws people in, it's energizing, there's something really powerful about humor in creating
+
+558
+00:30:44,300 --> 00:30:47,140
+[David Spinks] community that I've just found time and time again.
+
+559
+00:30:49,200 --> 00:30:52,920
+[David Spinks] And then debate, yeah, like facilitating intentional conflict.
+
+560
+00:30:53,960 --> 00:30:58,640
+[David Spinks] I know like one pattern I've had in the past as a community leader is being conflict avoidant.
+
+561
+00:30:59,040 --> 00:31:03,880
+[David Spinks] And I think that can really hurt the community because a lot of growth comes from conflict.
+
+562
+00:31:04,500 --> 00:31:10,260
+[David Spinks] And so that could be debating ideas that can be disagreements about who we are and what our values are
+
+563
+00:31:10,260 --> 00:31:17,260
+[David Spinks] But really creating an environment that can hold conflict. There's a great new book from Priya Parker the art of fighting
+
+564
+00:31:17,260 --> 00:31:23,820
+[Micaela Eller] That's all about this like that. Oh, I love Priya Parker the Art Gallery is her other book that I've got which is fantastic
+
+565
+00:31:27,500 --> 00:31:28,580
+[David Spinks] the proper shout out.
+
+566
+00:31:28,740 --> 00:31:30,440
+[Micaela Eller] Yes, I will be getting that book for sure.
+
+567
+00:31:30,760 --> 00:31:31,620
+[David Spinks] Yeah, it's really good.
+
+568
+00:31:31,620 --> 00:31:34,600
+[David Spinks] And it's all about how fighting is a really core component
+
+569
+00:31:34,600 --> 00:31:37,120
+[David Spinks] of building community and how it's actually really
+
+570
+00:31:38,260 --> 00:31:40,540
+[David Spinks] important we don't just try to get rid of it.
+
+571
+00:31:40,860 --> 00:31:41,700
+[Micaela Eller] Exactly, exactly.
+
+572
+00:31:41,840 --> 00:31:42,660
+[Micaela Eller] All right, any final words?
+
+573
+00:31:43,700 --> 00:31:46,860
+[David Spinks] Um, yes, like I said, uh, I'm a, I'm a coach.
+
+574
+00:31:47,020 --> 00:31:48,340
+[David Spinks] So if anyone's looking for coaching,
+
+575
+00:31:48,360 --> 00:31:50,220
+[David Spinks] you can find me at davidspinks.com.
+
+576
+00:31:50,400 --> 00:31:54,580
+[David Spinks] I do one-on-one coaching group coaching and, um,
+
+577
+00:31:55,180 --> 00:31:58,180
+[David Spinks] I have a newsletter called enough already and you can subscribe there.
+
+578
+00:31:59,020 --> 00:32:02,600
+[Micaela Eller] Awesome. Thanks so much. Um, well, thank you so much for joining us.
+
+579
+00:32:02,700 --> 00:32:05,560
+[Micaela Eller] Really appreciate your time, your expertise and, uh,
+
+580
+00:32:05,640 --> 00:32:08,360
+[Micaela Eller] looking forward to hearing more from you, uh, in the future.
+

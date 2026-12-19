@@ -1,0 +1,1036 @@
+1
+00:00:04,500 --> 00:00:14,580
+[Wiky Li] Thank you for joining this session. So, I'm Wiky Li from China. So, we are running the
+
+2
+00:00:14,580 --> 00:00:22,380
+[Wiky Li] InnerSource team in China to accelerate the AI adoption through the InnerSource community.
+
+3
+00:00:22,380 --> 00:00:26,720
+[Wiky Li] So today, I would like to share our experience.
+
+4
+00:00:27,000 --> 00:00:29,840
+[Wiky Li] how we run that in the InnerSource community
+
+5
+00:00:29,840 --> 00:00:32,520
+[Wiky Li] to accelerate the AI adoption.
+
+6
+00:00:33,040 --> 00:00:36,320
+[Wiky Li] For today's session, I will cover three items.
+
+7
+00:00:36,780 --> 00:00:39,760
+[Wiky Li] The first one is about AI coding challenge,
+
+8
+00:00:40,280 --> 00:00:43,300
+[Wiky Li] especially for the AI coding, you know,
+
+9
+00:00:43,420 --> 00:00:45,520
+[Wiky Li] scale out in a large organization.
+
+10
+00:00:45,900 --> 00:00:48,780
+[Wiky Li] And the second thing is about our ETC approach,
+
+11
+00:00:49,820 --> 00:00:51,060
+[Wiky Li] effective harness.
+
+12
+00:00:51,500 --> 00:00:53,500
+[Wiky Li] tooling, and InnerSource community
+
+13
+00:00:53,500 --> 00:00:55,020
+[Wiky Li] to solve these challenges.
+
+14
+00:00:55,640 --> 00:01:00,160
+[Wiky Li] And last one is about, I will share you some case study
+
+15
+00:01:00,160 --> 00:01:06,920
+[Wiky Li] or examples how we are to leverage the ETC mechanism.
+
+16
+00:01:10,100 --> 00:01:13,300
+[Wiky Li] Start from the challenge, when we,
+
+17
+00:01:13,680 --> 00:01:15,380
+[Wiky Li] so recently, if you look.
+
+18
+00:01:15,600 --> 00:01:18,840
+[Wiky Li] look at the AI codings, you know, industry,
+
+19
+00:01:19,700 --> 00:01:23,220
+[Wiky Li] that AI coding practice is evolved very quickly.
+
+20
+00:01:24,160 --> 00:01:27,500
+[Wiky Li] You know, from the, I think, last two years,
+
+21
+00:01:27,600 --> 00:01:30,820
+[Wiky Li] we are talking a problem engineer, the contest engineer.
+
+22
+00:01:31,680 --> 00:01:34,340
+[Wiky Li] Now we are talking the harness loop engineer,
+
+23
+00:01:34,820 --> 00:01:36,600
+[Wiky Li] even on some graph engineer.
+
+24
+00:01:36,940 --> 00:01:38,380
+[Wiky Li] So it's evolved very quickly.
+
+25
+00:01:38,700 --> 00:01:42,900
+[Wiky Li] But if we look at the result, implementation result,
+
+26
+00:01:45,020 --> 00:01:48,660
+[Wiky Li] here is some report, screenshot, or insights
+
+27
+00:01:48,660 --> 00:01:51,420
+[Wiky Li] from the DORA report last year.
+
+28
+00:01:53,240 --> 00:01:55,100
+[Wiky Li] So the results quite varied.
+
+29
+00:01:55,780 --> 00:02:01,160
+[Wiky Li] So AI is more like an amplifier to amplify your strengths,
+
+30
+00:02:01,280 --> 00:02:02,080
+[Wiky Li] even your weakness.
+
+31
+00:02:02,800 --> 00:02:06,840
+[Wiky Li] So if your team is a strong team with the standards,
+
+32
+00:02:07,260 --> 00:02:09,740
+[Wiky Li] with the pipelines, with all the guardrails,
+
+33
+00:02:10,220 --> 00:02:14,000
+[Wiky Li] that definitely can help you to accelerate
+
+34
+00:02:14,000 --> 00:02:15,920
+[Wiky Li] the delivery efficiency.
+
+35
+00:02:16,200 --> 00:02:19,420
+[Wiky Li] But if your team never have,
+
+36
+00:02:19,420 --> 00:02:21,800
+[Wiky Li] do not have weak controls,
+
+37
+00:02:22,900 --> 00:02:25,480
+[Wiky Li] lack of standards, it will bring some chaos.
+
+38
+00:02:27,700 --> 00:02:31,720
+[Wiky Li] So here are five challenges we identified
+
+39
+00:02:31,720 --> 00:02:35,220
+[Wiky Li] when we're scaling the AI coding adoption.
+
+40
+00:02:35,940 --> 00:02:38,080
+[Wiky Li] The first one is that we are not talking
+
+41
+00:02:38,080 --> 00:02:39,580
+[Wiky Li] about the coding generation.
+
+42
+00:02:40,120 --> 00:02:42,660
+[Wiky Li] We are talking about end-to-end efficiency.
+
+43
+00:02:43,740 --> 00:02:46,360
+[Wiky Li] So the second thing is that we need
+
+44
+00:02:46,360 --> 00:02:50,820
+[Wiky Li] to integrate the enterprise contact with the AI
+
+45
+00:02:50,820 --> 00:02:51,640
+[Wiky Li] She's in.
+
+46
+00:02:52,100 --> 00:02:56,480
+[Wiky Li] ensure that AI is generate some coding or context based
+
+47
+00:02:56,480 --> 00:03:00,020
+[Wiky Li] on our background or our knowledge.
+
+48
+00:03:00,720 --> 00:03:04,160
+[Wiky Li] And third thing is about quality and the security.
+
+49
+00:03:07,220 --> 00:03:11,160
+[Wiky Li] The last one is about engineer experience.
+
+50
+00:03:11,440 --> 00:03:13,180
+[Wiky Li] So we do not want to.
+
+51
+00:03:13,400 --> 00:03:16,620
+[Wiky Li] the AI adoption is only for a small group of people.
+
+52
+00:03:17,020 --> 00:03:21,500
+[Wiky Li] We want the AI to empower every engineer in the organization
+
+53
+00:03:21,500 --> 00:03:25,200
+[Wiky Li] rather than, you know, only a couple of teams.
+
+54
+00:03:25,860 --> 00:03:30,600
+[Wiky Li] That's definitely not the efficiency gain
+
+55
+00:03:30,600 --> 00:03:31,900
+[Wiky Li] for the whole organization.
+
+56
+00:03:33,400 --> 00:03:34,380
+[Wiky Li] Oh, okay.
+
+57
+00:03:35,300 --> 00:03:37,900
+[Wiky Li] Second part, I will talk about the ETC approach
+
+58
+00:03:37,900 --> 00:03:40,840
+[Wiky Li] we are adopting to solve the five challenges.
+
+59
+00:03:41,840 --> 00:03:44,120
+[Wiky Li] So when we come out to the ETC approach,
+
+60
+00:03:45,620 --> 00:03:47,580
+[Wiky Li] when we look at the traditional way,
+
+61
+00:03:47,860 --> 00:03:51,000
+[Wiky Li] when an engineer to master a new skill,
+
+62
+00:03:51,720 --> 00:03:53,720
+[Wiky Li] we actually use the ETC approach.
+
+63
+00:03:54,560 --> 00:03:57,360
+[Wiky Li] Firstly, we may buy a book called
+
+64
+00:03:57,360 --> 00:03:59,480
+[Wiky Li] Effective Java or C-Sharp.
+
+65
+00:04:00,000 --> 00:04:01,960
+[Wiky Li] to harness that skill.
+
+66
+00:04:02,980 --> 00:04:08,380
+[Wiky Li] Then the second one is to install a good tool,
+
+67
+00:04:08,660 --> 00:04:13,380
+[Wiky Li] help us to develop for the coding part.
+
+68
+00:04:13,780 --> 00:04:16,340
+[Wiky Li] And last one, normally we will draw in.
+
+69
+00:04:16,700 --> 00:04:20,800
+[Wiky Li] join a community like a Stack Overflow to ask questions,
+
+70
+00:04:21,180 --> 00:04:22,360
+[Wiky Li] to share the experience.
+
+71
+00:04:22,580 --> 00:04:24,800
+[Wiky Li] So this is a traditional way how the engineer
+
+72
+00:04:24,800 --> 00:04:26,100
+[Wiky Li] to master a skill.
+
+73
+00:04:26,680 --> 00:04:31,460
+[Wiky Li] So we applied the ETC approach
+
+74
+00:04:31,460 --> 00:04:34,560
+[Wiky Li] for the AI coding adoption as well.
+
+75
+00:04:35,780 --> 00:04:38,100
+[Wiky Li] So first one is about effective harness.
+
+76
+00:04:38,600 --> 00:04:43,680
+[Wiky Li] which we co-build the skills, the data rules,
+
+77
+00:04:44,060 --> 00:04:46,540
+[Wiky Li] and share the practice how we're using AI.
+
+78
+00:04:47,040 --> 00:04:48,600
+[Wiky Li] The second thing is about tooling.
+
+79
+00:04:49,100 --> 00:04:52,040
+[Wiky Li] So we bought a lot of popular tooling,
+
+80
+00:04:52,240 --> 00:04:53,820
+[Wiky Li] like they have compiler, Cloud Code,
+
+81
+00:04:53,940 --> 00:04:56,280
+[Wiky Li] Open Code, the vendor product.
+
+82
+00:04:58,400 --> 00:05:01,780
+[Wiky Li] The second thing is we also build some InnerSource tooling.
+
+83
+00:05:02,100 --> 00:05:02,360
+[Wiky Li] It's not.
+
+84
+00:05:02,800 --> 00:05:06,180
+[Wiky Li] just for coding, for the whole end-to-end,
+
+85
+00:05:06,440 --> 00:05:08,620
+[Wiky Li] from analysis, design, deployment,
+
+86
+00:05:08,700 --> 00:05:11,640
+[Wiky Li] anything in the delivery life cycle.
+
+87
+00:05:12,380 --> 00:05:14,640
+[Wiky Li] The last one is about the community,
+
+88
+00:05:14,920 --> 00:05:17,900
+[Wiky Li] because all those tooling, all the skills,
+
+89
+00:05:18,100 --> 00:05:21,280
+[Wiky Li] all the contests we needed to co-build to share,
+
+90
+00:05:21,600 --> 00:05:27,520
+[Wiky Li] that will be an approach to accelerate the...
+
+91
+00:05:27,800 --> 00:05:32,740
+[Wiky Li] AI and to scale the adoption.
+
+92
+00:05:36,000 --> 00:05:42,580
+[Wiky Li] Here are some case study how we are running the ETC approach. So give you
+
+93
+00:05:42,580 --> 00:05:49,860
+[Wiky Li] example for the coding agents we bought from the industry. Our approach
+
+94
+00:05:49,860 --> 00:05:57,800
+[Wiky Li] is to use SDD and TDD as a guardrail to ensure the output quality and to
+
+95
+00:05:57,800 --> 00:05:59,780
+[Wiky Li] reduce the ambiguity.
+
+96
+00:06:01,700 --> 00:06:04,760
+[Wiky Li] So SDD, I think there are a couple of the frameworks
+
+97
+00:06:05,300 --> 00:06:07,000
+[Wiky Li] you will see in the industry.
+
+98
+00:06:07,820 --> 00:06:12,180
+[Wiky Li] OpenSPI is one of the framework we are using quite popular
+
+99
+00:06:12,180 --> 00:06:15,220
+[Wiky Li] to, you know, to from the design coding
+
+100
+00:06:16,780 --> 00:06:18,540
+[Wiky Li] and even the implementation.
+
+101
+00:06:19,240 --> 00:06:22,980
+[Wiky Li] But the second thing is about how we ensure
+
+102
+00:06:22,980 --> 00:06:25,780
+[Wiky Li] that the AI is
+
+103
+00:06:26,500 --> 00:06:30,320
+[Wiky Li] you know, generate the right code with a good quality.
+
+104
+00:06:31,380 --> 00:06:35,160
+[Wiky Li] So we are using the TDD plus STD.
+
+105
+00:06:36,820 --> 00:06:39,200
+[Wiky Li] Previously for the traditional way,
+
+106
+00:06:39,460 --> 00:06:43,200
+[Wiky Li] TDD is more like a concept rather than a practical way
+
+107
+00:06:43,200 --> 00:06:47,600
+[Wiky Li] because every time you needed to take care of,
+
+108
+00:06:47,600 --> 00:06:51,240
+[Wiky Li] you know, the cost or, you know, the ROI.
+
+109
+00:06:51,600 --> 00:06:54,280
+[Wiky Li] So we are not fully adopt the TDD
+
+110
+00:06:54,280 --> 00:06:56,080
+[Wiky Li] for the traditional development.
+
+111
+00:06:56,280 --> 00:06:59,060
+[Wiky Li] But when we're talking about AI coding error,
+
+112
+00:07:00,280 --> 00:07:02,680
+[Wiky Li] coding generation is not a blocker.
+
+113
+00:07:03,360 --> 00:07:08,240
+[Wiky Li] So TDD is like a mandatory way to define the test cases,
+
+114
+00:07:08,520 --> 00:07:12,820
+[Wiky Li] define the scenarios to, you know, to got a very fun.
+
+115
+00:07:13,100 --> 00:07:16,260
+[Wiky Li] whether the AI coding generation is correct.
+
+116
+00:07:17,020 --> 00:07:18,880
+[Wiky Li] So there are two things I would share here
+
+117
+00:07:18,880 --> 00:07:22,960
+[Wiky Li] is we're using the butterfly test case design checklist
+
+118
+00:07:23,760 --> 00:07:26,020
+[Wiky Li] to cover all the scenarios.
+
+119
+00:07:26,500 --> 00:07:30,360
+[Wiky Li] And second thing is using the given one
+
+120
+00:07:30,360 --> 00:07:32,960
+[Wiky Li] then to define the criteria for each scenario.
+
+121
+00:07:33,440 --> 00:07:35,940
+[Wiky Li] Then those TDD cases, test cases.
+
+122
+00:07:36,400 --> 00:07:40,420
+[Wiky Li] you know, to verify the AI coding generation.
+
+123
+00:07:42,000 --> 00:07:44,640
+[Wiky Li] The second thing I want to share is about InnerSource tooling.
+
+124
+00:07:45,120 --> 00:07:48,380
+[Wiky Li] We have now just bought some vendor products.
+
+125
+00:07:48,580 --> 00:07:53,480
+[Wiky Li] We also built some internal tools through the InnerSource approach.
+
+126
+00:07:53,780 --> 00:07:56,400
+[Wiky Li] So, one example is for the software.
+
+127
+00:07:56,900 --> 00:08:03,580
+[Wiky Li] end-to-end delivery, we are building the multiple agent solutions from the design, from the
+
+128
+00:08:03,580 --> 00:08:10,520
+[Wiky Li] requirement analysis, design cogeneration, review, testing, and deployment. So it's multiple agents
+
+129
+00:08:10,520 --> 00:08:20,860
+[Wiky Li] to work in sequential way to deliver, you know, the user requirement into the production. And apart
+
+130
+00:08:20,860 --> 00:08:21,360
+[Wiky Li] from that.
+
+131
+00:08:21,800 --> 00:08:27,500
+[Wiky Li] We started these InnerSource communities from 2022.
+
+132
+00:08:29,900 --> 00:08:37,740
+[Wiky Li] So every year we have an event to encourage the people to submit the InnerSource products.
+
+133
+00:08:38,320 --> 00:08:44,260
+[Wiky Li] Then we have an SME group to evaluate this product and identify the goods.
+
+134
+00:08:44,700 --> 00:08:47,660
+[Wiky Li] quality in a source product to promote it.
+
+135
+00:08:48,460 --> 00:08:52,680
+[Wiky Li] So this year is a fixed year.
+
+136
+00:08:52,860 --> 00:08:54,940
+[Wiky Li] We run the InnerSource campaign.
+
+137
+00:08:55,440 --> 00:08:57,640
+[Wiky Li] So when we, if you look at the numbers
+
+138
+00:08:58,200 --> 00:09:01,200
+[Wiky Li] after the AI coding, the InnerSource tooling,
+
+139
+00:09:02,300 --> 00:09:06,460
+[Wiky Li] it's grew sharply, we saw a lot of submissions.
+
+140
+00:09:07,000 --> 00:09:12,120
+[Wiky Li] Because, you know, it's quite easy to, you know, to build a tooling in the AI era.
+
+141
+00:09:12,580 --> 00:09:17,880
+[Wiky Li] So how can, so one of the challenges for us is that how can we
+
+142
+00:09:18,600 --> 00:09:22,820
+[Wiky Li] to select the good quality in-source tooling from those,
+
+143
+00:09:22,820 --> 00:09:24,300
+[Wiky Li] you know, huge submissions.
+
+144
+00:09:25,060 --> 00:09:28,800
+[Wiky Li] The traditional way we are using the SME sub-matter experts
+
+145
+00:09:28,800 --> 00:09:31,280
+[Wiky Li] to review the, you know, each product,
+
+146
+00:09:31,540 --> 00:09:33,440
+[Wiky Li] their role report, their documentation,
+
+147
+00:09:33,760 --> 00:09:35,580
+[Wiky Li] it's never work because it's too many.
+
+148
+00:09:36,340 --> 00:09:39,680
+[Wiky Li] So we are in our in-source community,
+
+149
+00:09:40,300 --> 00:09:43,500
+[Wiky Li] we build an AI evaluation tool, which is based.
+
+150
+00:09:43,800 --> 00:09:55,760
+[Wiky Li] to grab their report information, their documentation, their adoption rates, et cetera, then we will
+
+151
+00:09:55,760 --> 00:10:07,780
+[Wiky Li] have the six dimensions and report for each product, then it's quite useful and cost-saving.
+
+152
+00:10:08,000 --> 00:10:16,760
+[Wiky Li] especially for the pre-selection phase so we can say, you know, to like a short list,
+
+153
+00:10:17,340 --> 00:10:23,760
+[Wiky Li] the potential quality quality fund product, then we will assign SMEs to do the human review.
+
+154
+00:10:24,440 --> 00:10:31,340
+[Wiky Li] So here is some example for the, you know, for the address of submissions. We run that.
+
+155
+00:10:31,600 --> 00:10:33,940
+[Wiky Li] agent or to evaluate the products.
+
+156
+00:10:34,340 --> 00:10:36,880
+[Wiky Li] So every product will have the evaluation report.
+
+157
+00:10:37,340 --> 00:10:41,560
+[Wiky Li] So based on the score, that is quite easy
+
+158
+00:10:41,560 --> 00:10:43,740
+[Wiky Li] for the InnerSource community to show the list
+
+159
+00:10:43,740 --> 00:10:46,580
+[Wiky Li] of the good InnerSource products.
+
+160
+00:10:48,220 --> 00:10:51,580
+[Wiky Li] The second thing I want to share is about effectiveness,
+
+161
+00:10:52,460 --> 00:10:53,000
+[Wiky Li] effective harness.
+
+162
+00:10:53,460 --> 00:10:55,660
+[Wiky Li] So you know that if you want to use.
+
+163
+00:10:55,900 --> 00:11:06,540
+[Wiky Li] the AI better, so that the guardrails, the practice, the knowledge, even some skills
+
+164
+00:11:06,540 --> 00:11:14,100
+[Wiky Li] is quite important. So, if you spend time on those guardrails and skills, we needed
+
+165
+00:11:14,100 --> 00:11:15,640
+[Wiky Li] to, you know, to.
+
+166
+00:11:16,900 --> 00:11:22,760
+[Wiky Li] encourage more people to use it, to feedback it, enhance it, and make it better and better.
+
+167
+00:11:24,560 --> 00:11:32,880
+[Wiky Li] So we create, in our InnerSource community, we build an AI coding practice sharing platform.
+
+168
+00:11:32,940 --> 00:11:37,280
+[Wiky Li] We call it PromBook. So a couple, two years ago, it's a
+
+169
+00:11:37,500 --> 00:11:39,360
+[Wiky Li] we only have a feature like a prompt library.
+
+170
+00:11:40,140 --> 00:11:43,580
+[Wiky Li] So how to share the prompt, how to write a good prompt.
+
+171
+00:11:44,140 --> 00:11:46,400
+[Wiky Li] And then we have the agent skills.
+
+172
+00:11:46,880 --> 00:11:49,140
+[Wiky Li] You know, people can submit their skill.
+
+173
+00:11:49,260 --> 00:11:52,020
+[Wiky Li] Then we have an auto approach to evaluate the skills
+
+174
+00:11:52,020 --> 00:11:54,360
+[Wiky Li] and then share the skills.
+
+175
+00:11:54,580 --> 00:11:58,080
+[Wiky Li] We integrate those skills with the developer tools
+
+176
+00:11:58,080 --> 00:12:00,780
+[Wiky Li] to bring the better engineer experience to...
+
+177
+00:12:01,100 --> 00:12:09,680
+[Wiky Li] you know, every skill could be like, could be assessed by every engineer in a quite easily.
+
+178
+00:12:12,260 --> 00:12:21,080
+[Wiky Li] So this is the community. We build the like a prompt book, share print platform to,
+
+179
+00:12:21,080 --> 00:12:24,040
+[Wiky Li] and those people went out during this journey with,
+
+180
+00:12:24,500 --> 00:12:25,200
+[Wiky Li] before we.
+
+181
+00:12:25,400 --> 00:12:32,480
+[Wiky Li] We didn't know each other at the beginning, but because of the community, because of the
+
+182
+00:12:32,480 --> 00:12:37,800
+[Wiky Li] Innosauce Parlor, we gathered together to co-build this parlor.
+
+183
+00:12:39,460 --> 00:12:40,920
+[Wiky Li] Last one is about community.
+
+184
+00:12:40,920 --> 00:12:48,800
+[Wiky Li] So, as I said, AI coding is not for the small team or, you know,
+
+185
+00:12:48,800 --> 00:12:49,700
+[Wiky Li] Oh, oh.
+
+186
+00:12:50,000 --> 00:12:57,640
+[Wiky Li] a couple of engineers to improve efficiency. We want everyone in the organization to be
+
+187
+00:12:57,640 --> 00:13:07,560
+[Wiky Li] catch up and no one should be left behind. So we use the community to scale the AI adoption.
+
+188
+00:13:08,320 --> 00:13:13,940
+[Wiky Li] Here is one example and a program we are running for three years.
+
+189
+00:13:14,300 --> 00:13:16,580
+[Wiky Li] and to accelerate the AI adoption.
+
+190
+00:13:17,380 --> 00:13:20,300
+[Wiky Li] We started this program in 2024.
+
+191
+00:13:21,120 --> 00:13:23,920
+[Wiky Li] So at that time, we introduced the GitHub compiler.
+
+192
+00:13:24,240 --> 00:13:27,100
+[Wiky Li] But when we see the data, look at the usage,
+
+193
+00:13:28,340 --> 00:13:32,760
+[Wiky Li] people are just using the sample prompt for the code
+
+194
+00:13:32,760 --> 00:13:33,140
+[Wiky Li] generation.
+
+195
+00:13:33,340 --> 00:13:37,320
+[Wiky Li] The quality is even a lot of people didn't use the AI.
+
+196
+00:13:37,900 --> 00:13:45,500
+[Wiky Li] So we start a game fund challenge to build a stock trading product, a small app to trade
+
+197
+00:13:46,100 --> 00:13:50,740
+[Wiky Li] in the Hengsheng index in Hong Kong because Hengsheng Index belongs to HSBC Group.
+
+198
+00:13:50,900 --> 00:13:55,300
+[Wiky Li] So we link up with the Hengshen index and to build this game.
+
+199
+00:13:55,300 --> 00:14:01,700
+[Wiky Li] then every engineer team, they form a virtual team.
+
+200
+00:14:02,100 --> 00:14:06,080
+[Wiky Li] then use the AI to design the algorithm
+
+201
+00:14:06,080 --> 00:14:09,820
+[Wiky Li] to build the trading app, then we have a computation.
+
+202
+00:14:10,300 --> 00:14:11,720
+[Wiky Li] So that's quite interesting.
+
+203
+00:14:12,040 --> 00:14:17,320
+[Wiky Li] And we have like 500 people join the computation.
+
+204
+00:14:18,440 --> 00:14:23,880
+[Wiky Li] And last year, we evolved the cookup to that stage.
+
+205
+00:14:24,880 --> 00:14:25,480
+[Wiky Li] We are now
+
+206
+00:14:25,800 --> 00:14:35,580
+[Wiky Li] Because we do not want people to play the AI coding like a game or just perform.
+
+207
+00:14:35,720 --> 00:14:37,740
+[Wiky Li] We want to bring more business values.
+
+208
+00:14:39,120 --> 00:14:48,420
+[Wiky Li] So last year, we focused on business-focused challenges to every team needed to build solutions
+
+209
+00:14:48,420 --> 00:14:49,280
+[Wiky Li] for the target.
+
+210
+00:14:49,900 --> 00:14:52,900
+[Wiky Li] challenges to bring more value to the business.
+
+211
+00:14:53,500 --> 00:15:00,440
+[Wiky Li] And this year, we trust more of these events as well.
+
+212
+00:15:00,720 --> 00:15:07,460
+[Wiky Li] So we are focused on that AIS DLC to let every team to...
+
+213
+00:15:07,800 --> 00:15:14,080
+[Wiky Li] build guardrails, like SDD or STD, TDD, or multiple agents
+
+214
+00:15:14,080 --> 00:15:18,140
+[Wiky Li] solutions to deliver the business solutions
+
+215
+00:15:18,140 --> 00:15:20,060
+[Wiky Li] and from the end-to-end efficiency,
+
+216
+00:15:20,260 --> 00:15:23,240
+[Wiky Li] rather than coding part or the single part
+
+217
+00:15:23,240 --> 00:15:25,260
+[Wiky Li] we want to be end-to- end efficiency
+
+218
+00:15:25,260 --> 00:15:28,280
+[Wiky Li] and so with the strong guardrails.
+
+219
+00:15:30,600 --> 00:15:30,780
+[Wiky Li] OK.
+
+220
+00:15:31,300 --> 00:15:35,480
+[Wiky Li] The last part is about some recap and key takeaways.
+
+221
+00:15:38,000 --> 00:15:42,280
+[Wiky Li] So what I'm sharing is that our ETC approach,
+
+222
+00:15:42,760 --> 00:15:45,700
+[Wiky Li] effective harness, tooling, and community.
+
+223
+00:15:47,620 --> 00:15:51,800
+[Wiky Li] We learned this approach from the traditional way,
+
+224
+00:15:51,920 --> 00:15:55,160
+[Wiky Li] how the engineer to master a skill.
+
+225
+00:15:55,600 --> 00:15:59,820
+[Wiky Li] to solve the five challenges in the enterprise level
+
+226
+00:16:00,420 --> 00:16:01,460
+[Wiky Li] for the AI adoption.
+
+227
+00:16:02,340 --> 00:16:07,640
+[Wiky Li] So how to end-to-end improve the efficiency
+
+228
+00:16:07,640 --> 00:16:13,160
+[Wiky Li] and generate anything based on the enterprise context
+
+229
+00:16:13,160 --> 00:16:14,280
+[Wiky Li] and the outputs.
+
+230
+00:16:16,000 --> 00:16:20,360
+[Wiky Li] coding or any context should follow our quality gate
+
+231
+00:16:20,360 --> 00:16:23,940
+[Wiky Li] and security gates and then it's about the scaling.
+
+232
+00:16:24,340 --> 00:16:27,200
+[Wiky Li] We want everyone to be a part of this journey.
+
+233
+00:16:27,700 --> 00:16:30,200
+[Wiky Li] No, I don't want anyone to be left behind.
+
+234
+00:16:31,340 --> 00:16:36,100
+[Wiky Li] So that will be helpful for the organization
+
+235
+00:16:36,100 --> 00:16:37,860
+[Wiky Li] end-to-end to improve the efficiency.
+
+236
+00:16:40,500 --> 00:16:42,580
+[Wiky Li] And the last thing I want to share
+
+237
+00:16:42,580 --> 00:16:46,620
+[Wiky Li] is about some takeaways from a personal experience
+
+238
+00:16:46,620 --> 00:16:56,160
+[Wiky Li] that's for the AI arrow, how we can survive in this AI arrow.
+
+239
+00:16:56,760 --> 00:17:01,780
+[Wiky Li] First one, if we're dealing with AI tool or agents,
+
+240
+00:17:02,540 --> 00:17:05,420
+[Wiky Li] so always keeping the human in the lead.
+
+241
+00:17:05,900 --> 00:17:25,180
+[Wiky Li] We are in charge of everything and accountable for the decisions. So I'll never, you know, to like like the AI to autopilot always take the lead that agent or tooling is just you, you know, your employee something, you know, or your.
+
+242
+00:17:26,000 --> 00:17:32,720
+[Wiky Li] Your teammates so you you get the teammates to deliver the the right thing and you have the
+
+243
+00:17:33,460 --> 00:17:35,580
+[Wiky Li] You have the criteria to judge
+
+244
+00:17:35,580 --> 00:17:39,160
+[Wiky Li] The output the second thing is that for the InnerSource?
+
+245
+00:17:41,720 --> 00:17:47,220
+[Wiky Li] InnerSource build products, so we are not
+
+246
+00:17:48,100 --> 00:17:49,800
+[Wiky Li] collaborated with humans.
+
+247
+00:17:50,080 --> 00:17:54,520
+[Wiky Li] We also collaborated AI to build the InnerSource products.
+
+248
+00:17:56,100 --> 00:17:59,420
+[Wiky Li] So the standard, the technical standard,
+
+249
+00:17:59,420 --> 00:18:02,480
+[Wiky Li] the category is more important than ever before
+
+250
+00:18:03,360 --> 00:18:08,760
+[Wiky Li] because that's one can help the AI
+
+251
+00:18:08,760 --> 00:18:12,580
+[Wiky Li] to join as a virtual teammates to co-build the product.
+
+252
+00:18:13,400 --> 00:18:19,520
+[Wiky Li] The last one is that for the AI adoption,
+
+253
+00:18:20,300 --> 00:18:23,160
+[Wiky Li] try to scale the AI adoption.
+
+254
+00:18:23,680 --> 00:18:30,740
+[Wiky Li] I think the community may be a good choice or a good channel
+
+255
+00:18:30,740 --> 00:18:36,580
+[Wiky Li] help us to create like a cross-department platform.
+
+256
+00:18:37,400 --> 00:18:42,300
+[Wiky Li] to share the co-built products, to share the experience,
+
+257
+00:18:42,540 --> 00:18:49,620
+[Wiky Li] you know, then that's every team can be empowered in our area.
+
+258
+00:18:50,380 --> 00:18:52,600
+[Wiky Li] So that's pretty much about my sharing.
+
+259
+00:18:52,780 --> 00:18:53,180
+[Wiky Li] Thank you.
+
